@@ -1,0 +1,12 @@
+{
+  "sha256": "efc06fd10a4c8457712715842a8007c30f75b98fc2447a7b0d08c8d809d8d15c",
+  "markers": {"1": 17, "17": 18, "21": 19, "28": 20, "38": 21, "48": 22, "50": 23, "60": 24, "73": 25, "86": 26, "100": 27, "124": 28, "132": 29, "145": 30, "160": 31, "172": 32},
+  "scans": "pages 17–32 et 8 pages du supplément nº 8 examinées",
+  "collation": "structure, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a39/",
+    "missing": ["Supplément nº 8, pages 9–16 disponibles en fac-similé sans transcription identifiée."],
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "source_additions": ["La transcription comporte un sommaire initial et une section allemande placée après les mentions finales. Ces éléments ont été conservés à leur emplacement dans la transcription."]
+  }
+}

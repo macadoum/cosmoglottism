@@ -52,13 +52,15 @@ def write_facsimile(issue, edition_path, entries):
 
 def restore(issue, specifications):
     identifier = issue["id"]
-    entries, assets, sources, print_pages = [], [], {}, []
+    entries, assets, sources, print_pages, scan_views = [], [], {}, [], {}
     if "pdf" in issue:
         with pdfium.PdfDocument(CACHE / identifier / "facsimile.pdf") as document:
-            for page in range(1, issue["pages"] + 1):
-                width, height = document.get_page_size(page - 1)
+            for view in range(1, issue["pages"] + 1):
+                page = issue.get("pdf_print_start", 1) + view - 1
+                scan_views[page] = view
+                width, height = document.get_page_size(view - 1)
                 print_pages.append({"page": page, "ratio": round(height / width, 6),
-                                    "source": f'/facsimiles/{identifier}.pdf#page={page}'})
+                                    "source": f'/facsimiles/{identifier}.pdf#page={view}'})
     if "iiif" in issue:
         manifest = json.loads((CACHE / identifier / "iiif.json").read_bytes())
         for canvas in canvases(manifest, issue["iiif_pages"]):
@@ -73,9 +75,14 @@ def restore(issue, specifications):
                             "width": preview.width, "height": preview.height})
             print_pages.append({"page": page, "ratio": round(original.height / original.width, 6),
                                 "source": f'/facsimile/{identifier}/#scan-{page}'})
+            if str(page) in issue.get("page_labels", {}):
+                label = issue["page_labels"][str(page)]
+                entries[-1]["label"] = label
+                print_pages[-1]["label"] = label
             sources[page] = painting_url
+            scan_views[page] = page
     for spec in specifications:
-        page = spec.get("view", spec["page"])
+        page = spec.get("view", scan_views.get(spec["page"], spec["page"]))
         image = source_view(identifier, page, "pdf" in issue)
         left, top, right, bottom = spec["box"]
         if not (0 <= left < right <= 1 and 0 <= top < bottom <= 1):
@@ -97,7 +104,7 @@ def restore(issue, specifications):
         crop.thumbnail((1320, 1600), Image.Resampling.LANCZOS)
         relative = f"illustrationes/{identifier}/{stem}.webp"
         save(ROOT / "static" / relative, image_bytes(crop, "WEBP", quality=91, method=6))
-        source = sources.get(page) or f'{issue.get("pdf")}#page={page}'
+        source = sources[page] if "iiif" in issue else f'{issue["pdf"]}#page={page}'
         assets.append(dict(spec, issue=identifier, source=source, source_credit=issue["scan_provider"],
                            width=crop.width, height=crop.height, web=f"/{relative}",
                            original=original.relative_to(ROOT).as_posix()))
@@ -106,7 +113,8 @@ def restore(issue, specifications):
     for frame in print_pages:
         frame["figures"] = [
             {name: asset[name] for name in ("id", "box", "width", "height", "web", "alt", "source")}
-            for asset in assets if asset.get("view", asset["page"]) == frame["page"]
+            for asset in assets if asset["page"] == frame["page"]
+            and asset.get("view", scan_views[asset["page"]]) == scan_views[frame["page"]]
         ]
     record = json.dumps(print_pages, ensure_ascii=False, indent=2) + "\n"
     save(ROOT / f"static/pagines/{identifier}.json", record.encode())

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "bandeau-informationes",
+    "role": "cover",
+    "page": 11,
+    "box": [
+      0.052,
+      0.0,
+      0.976,
+      0.094
+    ],
+    "alt": "Bandeau dessinat del duesim númere de Cosmoglotta-Informationes",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnXDuiQD/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 193,
+    "web": "/illustrationes/b2/bandeau-informationes.webp",
+    "original": "illustrations/originales/b2/bandeau-informationes.png"
+  },
+  {
+    "id": "insigne-podobsky",
+    "role": "illustration",
+    "page": 14,
+    "after": 63,
+    "box": [
+      0.753,
+      0.365,
+      0.928,
+      0.485
+    ],
+    "alt": "Astre con ott puntes proposit de J. Podobsky",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnrrWCq3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 370,
+    "height": 363,
+    "web": "/illustrationes/b2/insigne-podobsky.webp",
+    "original": "illustrations/originales/b2/insigne-podobsky.png"
+  },
+  {
+    "id": "insigne-boon",
+    "role": "illustration",
+    "page": 14,
+    "after": 69,
+    "box": [
+      0.076,
+      0.548,
+      0.309,
+      0.709
+    ],
+    "ellipses": [
+      [
+        0.077,
+        0.549,
+        0.308,
+        0.709
+      ]
+    ],
+    "alt": "Insigne circulari del piramide e del sole proposit de C. J. Boon",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnrrWCq3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 492,
+    "height": 488,
+    "web": "/illustrationes/b2/insigne-boon.webp",
+    "original": "illustrations/originales/b2/insigne-boon.png"
+  },
+  {
+    "id": "insigne-gilbert",
+    "role": "illustration",
+    "page": 15,
+    "after": 75,
+    "box": [
+      0.77,
+      0.16,
+      0.943,
+      0.292
+    ],
+    "alt": "Insigne oval del sole e del mare proposit de William Gilbert",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnyQ32yK/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 366,
+    "height": 399,
+    "web": "/illustrationes/b2/insigne-gilbert.webp",
+    "original": "illustrations/originales/b2/insigne-gilbert.png"
+  },
+  {
+    "id": "insigne-segerstahl",
+    "role": "illustration",
+    "page": 15,
+    "after": 78,
+    "box": [
+      0.067,
+      0.385,
+      0.25,
+      0.516
+    ],
+    "alt": "Insigne circulari con du nucleos proposit de Segerstähl",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnyQ32yK/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 386,
+    "height": 397,
+    "web": "/illustrationes/b2/insigne-segerstahl.webp",
+    "original": "illustrations/originales/b2/insigne-segerstahl.png"
+  },
+  {
+    "id": "insignes-berger",
+    "role": "illustration",
+    "page": 15,
+    "after": 85,
+    "box": [
+      0.499,
+      0.79,
+      0.887,
+      0.92
+    ],
+    "ellipses": [
+      [
+        0.506,
+        0.793,
+        0.685,
+        0.917
+      ],
+      [
+        0.707,
+        0.79,
+        0.887,
+        0.917
+      ]
+    ],
+    "alt": "Du variantes del insigne con tilde discussat de Ric Berger",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnyQ32yK/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 820,
+    "height": 394,
+    "web": "/illustrationes/b2/insignes-berger.webp",
+    "original": "illustrations/originales/b2/insignes-berger.png"
+  },
+  {
+    "id": "insigne-stockholm",
+    "role": "illustration",
+    "page": 16,
+    "after": 90,
+    "box": [
+      0.766,
+      0.187,
+      0.999,
+      0.291
+    ],
+    "alt": "Insigne adoptet del societé Occidental de Stockholm, con un indication de 45 grados",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQo5wZs7b/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 492,
+    "height": 315,
+    "web": "/illustrationes/b2/insigne-stockholm.webp",
+    "original": "illustrations/originales/b2/insigne-stockholm.png"
+  },
+  {
+    "id": "insignes-weinberg",
+    "role": "illustration",
+    "page": 16,
+    "after": 94,
+    "box": [
+      0.693,
+      0.414,
+      0.993,
+      0.553
+    ],
+    "alt": "Li du variantes del arc-in-ciel proposit de Weinberg",
+    "issue": "b2",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQo5wZs7b/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 634,
+    "height": 421,
+    "web": "/illustrationes/b2/insignes-weinberg.webp",
+    "original": "illustrations/originales/b2/insignes-weinberg.png"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "sha256": "00af08a4e0679c03ce3b726f02f11b78df6a53a89be4f84520214a893e2d1c24",
+  "headings": {"180": 2, "181": 3, "184": 3, "187": 3, "190": 3, "192": 3, "194": 3, "196": 3, "199": 3, "201": 3, "203": 3, "206": 3, "208": 3, "217": 3, "219": 3, "223": 2, "238": 2},
+  "omit": [148, 235, 236, 237],
+  "verse": [150, 151],
+  "markers": {"1": 11, "24": 12, "46": 13, "53": 14, "74": 15, "86": 16, "100": 17, "110": 18, "135": 19, "155": 20, "168": 21, "180": 22, "222": 23, "238": 24},
+  "scans": "vues 11–24 du volume B 1935, avec l’Occidental-Bulletin de Prague (vue 22)",
+  "collation": "structure, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/b2/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "verified_edits": ["p. 12 : rétablissement de la liste des souscripteurs avec la numérotation imprimée (24–27).", "p. 19 : retour à la ligne des vers et retrait de la directive AsciiDoc.", "p. 22 (vue 23) : trois blocs dupliqués dans la source HTML ont été ramenés à leur occurrence imprimée."]
+  }
+}

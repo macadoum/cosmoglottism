@@ -130,8 +130,11 @@ def asciidoc_table(raw):
 
 def marker(issue, label):
     page = escape(str(label))
+    display = issue.get("page_labels", {}).get(str(label), label)
+    title = f"Págine {display}" if isinstance(display, int) else display
+    link = f"p. {display}" if isinstance(display, int) else display
     return (f'<div class="page-marker" id="p-{page}" data-edition="true" data-pagefind-ignore="all" '
-            f'aria-label="Págine {page}"><a href="#p-{page}">p. {page}</a></div>')
+            f'aria-label="{escape(title, quote=True)}"><a href="#p-{page}">{escape(link)}</a></div>')
 
 
 def figure(asset):
@@ -154,6 +157,7 @@ def issue_content(issue, raw, annotations, assets):
     inserted = {int(i): value for i, value in annotations.get("insert_before", {}).items()}
     replacements = {int(i): pair for i, pair in annotations.get("replace", {}).items()}
     omitted = set(annotations.get("omit", []))
+    verse = set(annotations.get("verse", []))
     esperanto = set(annotations.get("esperanto", []))
     note_calls = {note["call"]: note for note in annotations.get("footnotes", [])}
     note_texts = {}
@@ -233,6 +237,20 @@ def issue_content(issue, raw, annotations, assets):
                 waiting_table = editorial
                 continue
             block, editorial = asciidoc_table(editorial)
+        elif numbered := re.fullmatch(r"\[start=(\d+)\]\s*\n((?:\. [^\n]+\n?)+)", editorial.strip()):
+            block = etree.Element("ol", {"start": numbered[1]})
+            items = [line.removeprefix(". ") for line in numbered[2].splitlines()]
+            for item in items:
+                entry = etree.SubElement(block, "li")
+                entry.text, entry.tail = item, "\n"
+            editorial = "\n".join(items)
+        if index in verse:
+            lines = editorial.strip().splitlines()
+            block = etree.Element("p", {"class": "verse"})
+            block.text = lines[0]
+            for line in lines[1:]:
+                separator = etree.SubElement(block, "br")
+                separator.tail = f"\n{line}"
         if index in headings:
             block.tag = f"h{headings[index]}"
         if block.tag == "h2":
@@ -268,7 +286,7 @@ def issue_content(issue, raw, annotations, assets):
             expected.append(note_text)
         if parallel and index == parallel[1]:
             output.append("</div>")
-    unused = (set(headings) | set(pages) | set(after_assets) | set(inserted) | set(replacements) | omitted) - validated_blocks
+    unused = (set(headings) | set(pages) | set(after_assets) | set(inserted) | set(replacements) | omitted | verse) - validated_blocks
     if unused:
         raise ValueError(f'{issue["id"]}: annotations sans bloc : {sorted(unused)}')
     if waiting_table is not None:

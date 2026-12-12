@@ -1,0 +1,15 @@
+{
+  "sha256": "9bb7a252c9885946b132c75165497adc77fc66732504d51266ab5efa1b31e6d2",
+  "headings": {"69": 3},
+  "replace": {"1": ["VIX.", "XIV."], "102": ["ante 40 annus", "ante 4000 annus"]},
+  "footnotes": [{"call": 6, "after": 10, "id": "nota-18", "pattern": "footnote:\\[([^\\]]+)\\]"}],
+  "markers": {"1": 17, "6": 18, "11": 19, "21": 20, "29": 21, "61": 22, "72": 23, "88": 24, "103": 25, "113": 26, "127": 27, "143": 28, "155": 29, "173": 30, "186": 31, "213": 32},
+  "scans": "16 vues (pages 17–32) examinées",
+  "collation": "structure, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a101/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "verified_edits": ["p. 17 : chiffre romain XIV rétabli dans le bandeau imprimé.", "p. 18 : note de bas de page liée à son appel.", "p. 24 : « 4000 annus » rétabli d’après la page imprimée."],
+    "reuse_note": "L’article de Ric Berger sur le dessin enfantin comporte une mention imprimée interdisant sa reproduction."
+  }
+}

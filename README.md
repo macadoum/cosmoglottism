@@ -1,6 +1,6 @@
 # Cosmoglotta — Archives numériques
 
-Édition pilote des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient A 38, A 100, B 1 et A 158. Les fac-similés se consultent depuis les éditions HTML.
+Édition locale des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient A 38, A 39, A 100, A 101, A 158, B 1, B 2 et B 3. Les fac-similés se consultent depuis les éditions HTML.
 
 ## Consulter la version locale
 

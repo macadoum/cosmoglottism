@@ -10,13 +10,15 @@
     </object>
   {% else %}
     <nav class="scan-index" aria-label="Págines original">
-      {% for scan in page.scans %}<a href="#scan-{{ scan.page }}">{{ scan.page }}</a>{% endfor %}
+      {% for scan in page.scans %}<a href="#scan-{{ scan.page }}">{{ scan.label|default(scan.page) }}</a>{% endfor %}
     </nav>
     <div class="scan-pages">
       {% for scan in page.scans %}
         <figure id="scan-{{ scan.page }}">
-          <a href="{{ scan.source }}"><img src="{{ scan.file }}" width="{{ scan.width }}" height="{{ scan.height }}" loading="lazy" alt="Facsimile, págine {{ scan.page }}"></a>
-          <figcaption>Págine {{ scan.page }}</figcaption>
+          {% set scanLabel = scan.label|default(scan.page) %}
+          {% set caption = scanLabel matches '/^[0-9]+$/' ? 'Págine ' ~ scanLabel : scanLabel %}
+          <a href="{{ scan.source }}"><img src="{{ scan.file }}" width="{{ scan.width }}" height="{{ scan.height }}" loading="lazy" alt="Facsimile · {{ caption }}"></a>
+          <figcaption>{{ caption }}</figcaption>
         </figure>
       {% endfor %}
     </div>

@@ -7,6 +7,7 @@ const { chromium, devices } = require(process.env.PLAYWRIGHT_MODULE || 'playwrig
 const baseURL = process.env.COSMOGLOTTA_URL || 'http://127.0.0.1:8314/';
 const screenshots = process.argv[2] || 'verification/local';
 const catalogue = JSON.parse(await readFile('CATALOGUE.json', 'utf8'));
+const editionsById = new Map(catalogue.map(issue => [issue.id, issue.path]));
 await mkdir(screenshots, { recursive: true });
 
 const browser = await chromium.launch({
@@ -47,10 +48,11 @@ async function search(page, query, expected) {
     await match.waitFor();
     assert.ok(word.startsWith(await match.textContent()));
     await page.waitForFunction(() => document.activeElement?.id === 'occurrence-trovat');
-    assert.ok(await match.evaluate(element => {
+    await page.waitForFunction(() => {
+      const element = document.getElementById('occurrence-trovat');
       const box = element.getBoundingClientRect();
       return box.bottom > 0 && box.top < innerHeight;
-    }));
+    }).catch(error => { throw new Error(`Occurrence hors de l’écran pour « ${query} » sur ${page.url()}`, { cause: error }); });
   } else {
     await page.getByText('Null resultate.', { exact: true }).waitFor();
   }
@@ -90,14 +92,14 @@ try {
     });
     await load(page, '/');
     const cards = page.locator('.issue-list li:visible');
-    assert.equal(await cards.count(), 4);
+    assert.equal(await cards.count(), catalogue.length);
     if (profile === 'ordinateur') await page.screenshot({path: `${screenshots}/accueil.png`});
     await page.locator('[name=serie]').selectOption('B');
-    assert.equal(await cards.count(), 1);
+    assert.equal(await cards.count(), catalogue.filter(issue => issue.series === 'B').length);
     await page.locator('[name=annu]').selectOption('1950');
     await page.getByText('Null númere por ti selection.').waitFor();
     await page.locator('[name=serie]').selectOption('');
-    assert.equal(await cards.count(), 1);
+    assert.equal(await cards.count(), catalogue.filter(issue => issue.year === 1950).length);
     await page.locator('[name=annu]').selectOption('');
     await page.locator('[name=ordine]').selectOption('number');
     assert.equal(await cards.first().getAttribute('data-number'), '1');
@@ -120,6 +122,8 @@ try {
       await page.locator('.page-index summary').click();
       const printed = page.locator('.page-index a').last();
       const pageHash = await printed.getAttribute('href');
+      const lastPage = issue.page_markers.at(-1);
+      assert.equal(await printed.textContent(), String(issue.page_labels?.[lastPage] ?? lastPage));
       await printed.click();
       assert.equal(new URL(page.url()).hash, pageHash);
       await page.locator('.reading-modes a').last().click();
@@ -152,6 +156,13 @@ try {
         await chooser.selectOption(String(frame.page));
         const sheet = page.locator(`#p-${frame.page}.print-sheet`);
         assert.equal(await page.locator('.print-sheet').count(), 1);
+        const label = issue.page_labels?.[frame.page] ?? frame.page;
+        assert.equal(await chooser.locator('option:checked').textContent(), String(label));
+        if (typeof label === 'number') {
+          assert.equal(await sheet.locator('.print-folio').textContent(), String(label));
+        } else {
+          assert.equal(await sheet.locator('.print-folio').count(), 0);
+        }
         assert.equal(await sheet.locator('.print-illustration').count(), frame.figures.length);
         assert.ok((await sheet.locator('.print-flow').textContent()).trim().length);
         for (const figure of frame.figures) {
@@ -173,15 +184,17 @@ try {
       assert.equal(await chooser.inputValue(), String(issue.page_markers.at(-2)));
       await page.locator('[data-print-direction="1"]').click();
       assert.equal(await chooser.inputValue(), String(last));
-      if (profile === 'ordinateur' && issue.id === 'a100') {
-        await chooser.selectOption('11');
+      const illustratedPage = {
+        a100: ['11', 'a100-pages-originales'],
+        a101: ['28', 'a101-dessines'],
+        b1: ['3', 'b1-insignes'],
+        b2: ['14', 'b2-insignes'],
+      }[issue.id];
+      if (profile === 'ordinateur' && illustratedPage) {
+        const [printedPage, filename] = illustratedPage;
+        await chooser.selectOption(printedPage);
         await page.locator('.print-controls').evaluate(element => element.scrollIntoView());
-        await page.screenshot({path: `${screenshots}/a100-pages-originales.png`});
-      }
-      if (profile === 'ordinateur' && issue.id === 'b1') {
-        await chooser.selectOption('3');
-        await page.locator('.print-controls').evaluate(element => element.scrollIntoView());
-        await page.screenshot({path: `${screenshots}/b1-insignes.png`});
+        await page.screenshot({path: `${screenshots}/${filename}.png`});
       }
       await page.locator('.theme-choice').selectOption('gabinete');
       assert.equal(await page.locator('html').getAttribute('data-reading-theme'), 'gabinete');
@@ -195,15 +208,17 @@ try {
       await page.locator('.theme-choice').selectOption('continu');
     }
     const queries = [
-      ['transtemporanes', catalogue[0].path], ['wapiti', catalogue[1].path],
-      ['mimeografat', catalogue[2].path], ['alfabet Braille', catalogue[3].path],
+      ['transtemporanes', 'a38'], ['wapiti', 'a100'],
+      ['mimeografat', 'b1'], ['alfabet Braille', 'a158'],
+      ['Saareeste', 'a39'], ['automatisme', 'a101'],
+      ['Segerstähl', 'b2'], ['Leipziger Allerlei', 'b3'],
       ['xyztrouvaillexyz', null]
     ];
-    for (const [query, expected] of queries) {
+    for (const [query, id] of queries) {
       await load(page, '/sercha/');
-      await search(page, query, expected);
+      await search(page, query, id ? editionsById.get(id) : null);
     }
-    await load(page, catalogue[1].path + '?tema=original&trova=compatre&occ=2#art-93');
+    await load(page, editionsById.get('a100') + '?tema=original&trova=compatre&occ=2#art-93');
     assert.equal(await page.locator('#p-11 #occurrence-trovat').textContent(), 'compatre');
     await load(page, '/verification-inconnue/', 404);
     result.push({ profile, editions: catalogue.length, facsimiles: catalogue.length,

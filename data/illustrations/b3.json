@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau-informationes",
+    "role": "cover",
+    "page": 25,
+    "box": [
+      0.047,
+      0.008,
+      0.963,
+      0.101
+    ],
+    "alt": "Bandeau dessinat del triesim númere de Cosmoglotta-Informationes",
+    "issue": "b3",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 192,
+    "web": "/illustrationes/b3/bandeau-informationes.webp",
+    "original": "illustrations/originales/b3/bandeau-informationes.png"
+  }
+]

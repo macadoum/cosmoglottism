@@ -95,7 +95,10 @@ def main():
                 assert image.is_file() and 0 <= x1 < x2 <= 1 and 0 <= y1 < y2 <= 1, figure
                 printed_figures.append(figure["id"])
         expected_figures = [asset["id"] for asset in assets
-                            if asset.get("view", asset["page"]) in issue["page_markers"]]
+                            if asset["page"] in issue["page_markers"]
+                            and ("view" not in asset
+                                 or asset["view"] == (asset["page"] - issue.get("pdf_print_start", 1) + 1
+                                                      if issue.get("pdf") else asset["page"]))]
         assert sorted(printed_figures) == sorted(expected_figures), path
         counts.append({"numero": issue["title"], "mots": issue["words"],
                        "articles": len(toc), "illustrations": len(figures),

@@ -3,16 +3,21 @@
 ## Textes et bibliographie
 
 - A 38, A 100 et B 1 proviennent des pages individuelles d’Occidental-lang.com. Le [Plan de Aparition](https://occidental-lang.com/cosmoglotta/planDeAparition.html) distingue A 38 de son supplément nº 7 et référence A 100 à côté de B 1. [A 38](https://occidental-lang.com/cosmoglotta/nro/038.html), [A 100](https://occidental-lang.com/cosmoglotta/nro/100.html), [B 1](https://occidental-lang.com/cosmoglotta/nro/B-001.html).
+- A 39, A 101, B 2 et B 3 proviennent du même ensemble de transcriptions. Le supplément nº 8 d’A 39 est consultable dans le fac-similé. [A 39](https://occidental-lang.com/cosmoglotta/nro/039.html), [A 101](https://occidental-lang.com/cosmoglotta/nro/101.html), [B 2](https://occidental-lang.com/cosmoglotta/nro/B-002.html), [B 3](https://occidental-lang.com/cosmoglotta/nro/B-003.html).
 - A 158 provient de la transcription de Dave MacLeod dans PBworks. Le nom, le mois, l’année et les fins de pages 113 à 126 concordent avec les scans de l’ÖNB. [Transcription d’A 158](https://cosmoglotta.pbworks.com/w/page/132030174/Cosmoglotta%20A%20158%20%28dec%201950%29).
 - La page d’accueil d’Occidental-lang.com indique que l’orthographe des transcriptions a été actualisée. Son dépôt public n’expose pas de licence via le point d’accès GitHub consulté. PBworks affiche une mention d’usage non commercial. La republication des transcriptions et les droits des textes originaux demandent une vérification par contributeur ou titulaire. [Occidental-lang.com](https://occidental-lang.com/), [dépôt des transcriptions](https://github.com/occidental-lang/cosmoglotta), [index PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage).
 
 ## Fac-similés
 
-| Pilote | Exemplaire utilisé et périmètre | Mention relevée |
+| Numéro | Exemplaire utilisé et périmètre | Mention relevée |
 |---|---|---|
 | A 38 | [BitArkivo / Internet Archive](https://archive.org/details/Kosmoglott-Cosmoglotta_1927_n038_jan-feb), p. 1–16 de la revue, puis p. 1–8 du supplément nº 7 | Licence non renseignée dans la notice API |
+| A 39 | [BitArkivo / Internet Archive](https://archive.org/details/Kosmoglott-Cosmoglotta_1927_n039_mar-apr), p. 17–32 de la revue, puis p. 9–16 du supplément nº 8 | Licence non renseignée dans la notice API |
 | A 100 | [BitArkivo / Internet Archive](https://archive.org/details/Kosmoglott-Cosmoglotta_1935_n100_jan-feb), p. 1–16 | Licence non renseignée dans la notice API |
+| A 101 | [BitArkivo / Internet Archive](https://archive.org/details/Kosmoglott-Cosmoglotta_1935_n101_mar-apr), p. 17–32 | Licence non renseignée dans la notice API. Mention imprimée de non-reproduction sous l’article illustré de Ric Berger, p. 28. |
 | B 1 | [ANNO / ÖNB, manifeste 13191A5B](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B), vues 1–10, annexe de Prague comprise | Copyright Not Evaluated |
+| B 2 | [ANNO / ÖNB, manifeste 13191A5B](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B), vues 11–24, annexe de Prague à la vue 22 | Copyright Not Evaluated |
+| B 3 | [ANNO / ÖNB, manifeste 13191A5B](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B), vues 25–32, annexe de Prague à la vue 32 | Copyright Not Evaluated |
 | A 158 | [ANNO / ÖNB, manifeste 13191A59](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A59), p. 113–126 du volume 1950 | Copyright Not Evaluated |
 
 L’écran de sécurité du visualiseur ANNO a bloqué l’accès direct automatisé. La Wayback Machine a permis de retrouver une première vue de B 1, puis les manifestes actuels de l’API publique de l’ÖNB ont fourni les images originales consultables dans la résolution Web. Pour A 158, les images incorporées à la notice du blog renvoyaient une erreur 403 et l’élément Scribd encore signalé sur cette page correspondait au numéro d’octobre. [API publique de l’ÖNB](https://api.onb.ac.at/), [copie archivée d’ANNO B 1](https://web.archive.org/web/20210413203535/https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0m&datum=1935&page=1&size=45), [notice du blog pour A 158](https://cosmoglotta.blogspot.com/2011/02/nr-158-december-1950.html).

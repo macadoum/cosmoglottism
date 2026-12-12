@@ -12,6 +12,18 @@
     "notice": "Li suplement nro 7 (8 págines) es visibil in li facsimile. Su textu manca in li transcription usat."
   },
   {
+    "id": "a39", "series": "A", "year": 1927, "number": 39, "date": "1927-03-01",
+    "period": "Marte–April 1927", "edition": "Cosmoglotta", "style": "vienna",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/039.html",
+    "selector": "//main", "heading_xpath": "./h1[1]", "identity": "Cosmoglotta A 39",
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1927_n039_mar-apr",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n039_mar-apr/Kosmoglott-Cosmoglotta_%281927%29_n039_mar-apr.pdf",
+    "pdf_sha1": "d69a74a94118396be65beb14f1aa8d101d2f7432",
+    "pages": 16, "pdf_print_start": 17, "supplement_pages": 8, "views": 24,
+    "notice": "Li suplement nro 8 (p. 9–16) es visibil in li facsimile. Su textu manca in li transcription usat."
+  },
+  {
     "id": "a100", "series": "A", "year": 1935, "number": 100, "date": "1935-01-01",
     "period": "Januar–Februar 1935", "edition": "Cosmoglotta", "style": "magazine",
     "transcript": "https://occidental-lang.com/cosmoglotta/nro/100.html",
@@ -32,6 +44,41 @@
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B",
     "iiif_pages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
     "pages": 10, "views": 10
+  },
+  {
+    "id": "a101", "series": "A", "year": 1935, "number": 101, "date": "1935-03-01",
+    "period": "Marte–April 1935", "edition": "Cosmoglotta", "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/101.html",
+    "selector": "//main", "heading_xpath": "./h1[1]", "identity": "Cosmoglotta A 101",
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1935_n101_mar-apr",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf",
+    "pdf_sha1": "c26f547746572829f418850853f1dc9194b8fabb",
+    "pages": 16, "pdf_print_start": 17, "views": 16
+  },
+  {
+    "id": "b2", "series": "B", "year": 1935, "number": 2, "date": "1935-04-01",
+    "period": "April–Junio 1935", "edition": "Cosmoglotta-Informationes", "style": "bulletin",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/B-002.html",
+    "selector": "//main", "heading_xpath": "./h1[1]", "identity": "Cosmoglotta B 02",
+    "scan": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0m&datum=1935&page=11&size=45",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B",
+    "iiif_pages": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
+    "page_labels": {"22": "Suplement de Praha", "23": 22, "24": 23},
+    "pages": 14, "views": 14
+  },
+  {
+    "id": "b3", "series": "B", "year": 1935, "number": 3, "date": "1935-07-01",
+    "period": "Julí–Septembre 1935", "edition": "Cosmoglotta-Informationes", "style": "bulletin",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/B-003.html",
+    "selector": "//main", "heading_xpath": "./h1[1]", "identity": "Cosmoglotta B 03",
+    "scan": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0m&datum=1935&page=25&size=45",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B",
+    "iiif_pages": [25, 26, 27, 28, 29, 30, 31, 32],
+    "page_labels": {"32": "Suplement de Praha"},
+    "pages": 8, "views": 8
   },
   {
     "id": "a158", "series": "A", "year": 1950, "number": 158, "date": "1950-12-01",

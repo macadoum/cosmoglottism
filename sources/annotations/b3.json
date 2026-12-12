@@ -1,0 +1,13 @@
+{
+  "sha256": "5c11fbbb86f47b5dbe4e983367576f1771c32a5869363008dbe33eb2f7d983d8",
+  "headings": {"80": 2, "98": 2, "99": 3, "101": 3, "103": 3, "105": 3, "108": 3, "114": 3, "116": 3, "118": 3, "120": 3, "122": 3},
+  "replace": {"85": ["{asterisk}", "*"]},
+  "markers": {"1": 25, "16": 26, "27": 27, "44": 28, "60": 29, "80": 30, "89": 31, "98": 32},
+  "scans": "vues 25–32 du volume B 1935, avec l’Occidental-Bulletin de Prague (vue 32)",
+  "collation": "structure, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/b3/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "verified_edits": ["p. 30 : marqueur AsciiDoc {asterisk} rendu par le caractère imprimé."]
+  }
+}

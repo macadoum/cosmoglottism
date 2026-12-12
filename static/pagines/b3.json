@@ -1,0 +1,66 @@
+[
+  {
+    "page": 25,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-25",
+    "figures": [
+      {
+        "id": "bandeau-informationes",
+        "box": [
+          0.047,
+          0.008,
+          0.963,
+          0.101
+        ],
+        "width": 1320,
+        "height": 192,
+        "web": "/illustrationes/b3/bandeau-informationes.webp",
+        "alt": "Bandeau dessinat del triesim númere de Cosmoglotta-Informationes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kRHra7XVw/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-26",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-27",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-28",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-29",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-30",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-31",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.433507,
+    "source": "/facsimile/b3/#scan-32",
+    "label": "Suplement de Praha",
+    "figures": []
+  }
+]

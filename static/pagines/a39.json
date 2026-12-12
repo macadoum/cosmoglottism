@@ -1,0 +1,113 @@
+[
+  {
+    "page": 17,
+    "ratio": 1.635375,
+    "source": "/facsimiles/a39.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.019,
+          0.055,
+          0.916,
+          0.298
+        ],
+        "width": 1320,
+        "height": 585,
+        "web": "/illustrationes/a39/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, marte-april 1927",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n039_mar-apr/Kosmoglott-Cosmoglotta_%281927%29_n039_mar-apr.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.623047,
+    "source": "/facsimiles/a39.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a39.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.615907,
+    "source": "/facsimiles/a39.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.624266,
+    "source": "/facsimiles/a39.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.631527,
+    "source": "/facsimiles/a39.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.630285,
+    "source": "/facsimiles/a39.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.619279,
+    "source": "/facsimiles/a39.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.629302,
+    "source": "/facsimiles/a39.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.613153,
+    "source": "/facsimiles/a39.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.632512,
+    "source": "/facsimiles/a39.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.604027,
+    "source": "/facsimiles/a39.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.618076,
+    "source": "/facsimiles/a39.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.622678,
+    "source": "/facsimiles/a39.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.606731,
+    "source": "/facsimiles/a39.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.638889,
+    "source": "/facsimiles/a39.pdf#page=16",
+    "figures": []
+  }
+]

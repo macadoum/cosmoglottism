@@ -1,0 +1,262 @@
+[
+  {
+    "page": 17,
+    "ratio": 1.478927,
+    "source": "/facsimiles/a101.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.047,
+          0.112,
+          0.892,
+          0.151
+        ],
+        "width": 993,
+        "height": 67,
+        "web": "/illustrationes/a101/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, marte-april 1935",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.459527,
+    "source": "/facsimiles/a101.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.478927,
+    "source": "/facsimiles/a101.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.450062,
+    "source": "/facsimiles/a101.pdf#page=4",
+    "figures": [
+      {
+        "id": "gravura-floral",
+        "box": [
+          0.195,
+          0.037,
+          0.804,
+          0.351
+        ],
+        "width": 741,
+        "height": 554,
+        "web": "/illustrationes/a101/gravura-floral.webp",
+        "alt": "Gravura de flores e folies",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "ratio": 1.474619,
+    "source": "/facsimiles/a101.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.469697,
+    "source": "/facsimiles/a101.pdf#page=6",
+    "figures": [
+      {
+        "id": "dessines-1-4",
+        "box": [
+          0.156,
+          0.72,
+          0.851,
+          0.922
+        ],
+        "width": 826,
+        "height": 353,
+        "web": "/illustrationes/a101/dessines-1-4.webp",
+        "alt": "Fig. 1–4 · Un plante in li quar etapes del dessin infantin",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "ratio": 1.471483,
+    "source": "/facsimiles/a101.pdf#page=7",
+    "figures": [
+      {
+        "id": "dessines-5-8",
+        "box": [
+          0.12,
+          0.298,
+          0.821,
+          0.496
+        ],
+        "width": 830,
+        "height": 345,
+        "web": "/illustrationes/a101/dessines-5-8.webp",
+        "alt": "Fig. 5–8 · Un hom in li quar etapes del dessin infantin",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=7"
+      },
+      {
+        "id": "dessines-9-13",
+        "box": [
+          0.04,
+          0.725,
+          0.869,
+          0.925
+        ],
+        "width": 982,
+        "height": 348,
+        "web": "/illustrationes/a101/dessines-9-13.webp",
+        "alt": "Fig. 9–13 · Capes in profil, movement de un hom e un cavalero",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "ratio": 1.478316,
+    "source": "/facsimiles/a101.pdf#page=8",
+    "figures": [
+      {
+        "id": "dessines-14-17",
+        "box": [
+          0.11,
+          0.258,
+          0.974,
+          0.405
+        ],
+        "width": 1016,
+        "height": 255,
+        "web": "/illustrationes/a101/dessines-14-17.webp",
+        "alt": "Fig. 14–17 · Quar dessines de domes in perspective",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "ratio": 1.485199,
+    "source": "/facsimiles/a101.pdf#page=9",
+    "figures": [
+      {
+        "id": "dessines-18-19",
+        "box": [
+          0.127,
+          0.016,
+          0.897,
+          0.221
+        ],
+        "width": 898,
+        "height": 355,
+        "web": "/illustrationes/a101/dessines-18-19.webp",
+        "alt": "Fig. 18–19 · Domes sur un rute e persones circum un table",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "ratio": 1.46608,
+    "source": "/facsimiles/a101.pdf#page=10",
+    "figures": [
+      {
+        "id": "dessines-20-22",
+        "box": [
+          0.07,
+          0.101,
+          0.867,
+          0.239
+        ],
+        "width": 951,
+        "height": 241,
+        "web": "/illustrationes/a101/dessines-20-22.webp",
+        "alt": "Fig. 20–22 · Ornament, monte e árbores inclinat",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "page": 27,
+    "ratio": 1.48329,
+    "source": "/facsimiles/a101.pdf#page=11",
+    "figures": [
+      {
+        "id": "dessines-23-26",
+        "box": [
+          0.072,
+          0.03,
+          0.885,
+          0.171
+        ],
+        "width": 949,
+        "height": 244,
+        "web": "/illustrationes/a101/dessines-23-26.webp",
+        "alt": "Fig. 23–26 · Personages dessinat de infantes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "ratio": 1.464912,
+    "source": "/facsimiles/a101.pdf#page=12",
+    "figures": [
+      {
+        "id": "dessines-27-28",
+        "box": [
+          0.083,
+          0.097,
+          0.926,
+          0.426
+        ],
+        "width": 1009,
+        "height": 577,
+        "web": "/illustrationes/a101/dessines-27-28.webp",
+        "alt": "Fig. 27–28 · Du dessines de un farme in un paisage",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "ratio": 1.47275,
+    "source": "/facsimiles/a101.pdf#page=13",
+    "figures": [
+      {
+        "id": "gravura-cruce",
+        "box": [
+          0.072,
+          0.051,
+          0.888,
+          0.28
+        ],
+        "width": 966,
+        "height": 399,
+        "web": "/illustrationes/a101/gravura-cruce.webp",
+        "alt": "Cavalero, vent-moline e árbores in un paisage",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n101_mar-apr/Kosmoglott-Cosmoglotta_%281935%29_n101_mar-apr.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "ratio": 1.473418,
+    "source": "/facsimiles/a101.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.469697,
+    "source": "/facsimiles/a101.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.487113,
+    "source": "/facsimiles/a101.pdf#page=16",
+    "figures": []
+  }
+]

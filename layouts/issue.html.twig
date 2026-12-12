@@ -22,7 +22,7 @@
       {% if page.printed_pages %}
         <details class="page-index">
           <summary>Págines original</summary>
-          <nav aria-label="Págines original">{% for number in page.printed_pages %}<a href="#p-{{ number }}">{{ number }}</a>{% endfor %}</nav>
+          <nav aria-label="Págines original">{% for number in page.printed_pages %}<a href="#p-{{ number }}">{{ issue.page_labels[number]|default(number) }}</a>{% endfor %}</nav>
         </details>
       {% endif %}
     </aside>

@@ -1,0 +1,205 @@
+[
+  {
+    "page": 11,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-11",
+    "figures": [
+      {
+        "id": "bandeau-informationes",
+        "box": [
+          0.052,
+          0.0,
+          0.976,
+          0.094
+        ],
+        "width": 1320,
+        "height": 193,
+        "web": "/illustrationes/b2/bandeau-informationes.webp",
+        "alt": "Bandeau dessinat del duesim númere de Cosmoglotta-Informationes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnXDuiQD/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-12",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-13",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-14",
+    "figures": [
+      {
+        "id": "insigne-podobsky",
+        "box": [
+          0.753,
+          0.365,
+          0.928,
+          0.485
+        ],
+        "width": 370,
+        "height": 363,
+        "web": "/illustrationes/b2/insigne-podobsky.webp",
+        "alt": "Astre con ott puntes proposit de J. Podobsky",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnrrWCq3/full/max/0/default.jpg"
+      },
+      {
+        "id": "insigne-boon",
+        "box": [
+          0.076,
+          0.548,
+          0.309,
+          0.709
+        ],
+        "width": 492,
+        "height": 488,
+        "web": "/illustrationes/b2/insigne-boon.webp",
+        "alt": "Insigne circulari del piramide e del sole proposit de C. J. Boon",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnrrWCq3/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-15",
+    "figures": [
+      {
+        "id": "insigne-gilbert",
+        "box": [
+          0.77,
+          0.16,
+          0.943,
+          0.292
+        ],
+        "width": 366,
+        "height": 399,
+        "web": "/illustrationes/b2/insigne-gilbert.webp",
+        "alt": "Insigne oval del sole e del mare proposit de William Gilbert",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnyQ32yK/full/max/0/default.jpg"
+      },
+      {
+        "id": "insigne-segerstahl",
+        "box": [
+          0.067,
+          0.385,
+          0.25,
+          0.516
+        ],
+        "width": 386,
+        "height": 397,
+        "web": "/illustrationes/b2/insigne-segerstahl.webp",
+        "alt": "Insigne circulari con du nucleos proposit de Segerstähl",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnyQ32yK/full/max/0/default.jpg"
+      },
+      {
+        "id": "insignes-berger",
+        "box": [
+          0.499,
+          0.79,
+          0.887,
+          0.92
+        ],
+        "width": 820,
+        "height": 394,
+        "web": "/illustrationes/b2/insignes-berger.webp",
+        "alt": "Du variantes del insigne con tilde discussat de Ric Berger",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQnyQ32yK/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-16",
+    "figures": [
+      {
+        "id": "insigne-stockholm",
+        "box": [
+          0.766,
+          0.187,
+          0.999,
+          0.291
+        ],
+        "width": 492,
+        "height": 315,
+        "web": "/illustrationes/b2/insigne-stockholm.webp",
+        "alt": "Insigne adoptet del societé Occidental de Stockholm, con un indication de 45 grados",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQo5wZs7b/full/max/0/default.jpg"
+      },
+      {
+        "id": "insignes-weinberg",
+        "box": [
+          0.693,
+          0.414,
+          0.993,
+          0.553
+        ],
+        "width": 634,
+        "height": 421,
+        "web": "/illustrationes/b2/insignes-weinberg.webp",
+        "alt": "Li du variantes del arc-in-ciel proposit de Weinberg",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQo5wZs7b/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 17,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-17",
+    "figures": []
+  },
+  {
+    "page": 18,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-18",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-19",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-20",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-21",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-22",
+    "label": "Suplement de Praha",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-23",
+    "label": 22,
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.433507,
+    "source": "/facsimile/b2/#scan-24",
+    "label": 23,
+    "figures": []
+  }
+]

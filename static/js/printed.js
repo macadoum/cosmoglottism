@@ -117,7 +117,7 @@ export async function makePrintedReader(host, transcript) {
   const original = host.querySelector('.print-scan');
   let position = 0;
   for (const frame of frames) {
-    chooser.add(new Option(String(frame.page), String(frame.page)));
+    chooser.add(new Option(String(frame.label ?? frame.page), String(frame.page)));
     for (const figure of frame.figures) anchors.set(figure.id, frame.page);
   }
 
@@ -133,10 +133,13 @@ export async function makePrintedReader(host, transcript) {
     flow.className = 'print-flow';
     flow.append(...floatBands(frame), pages.get(frame.page).cloneNode(true));
     sheet.append(flow, ...frame.figures.map(figure => printFigure(figure, frame.ratio)));
-    const folio = document.createElement('p');
-    folio.className = 'print-folio';
-    folio.textContent = String(frame.page);
-    sheet.append(folio);
+    const printedLabel = frame.label ?? frame.page;
+    if (typeof printedLabel === 'number') {
+      const folio = document.createElement('p');
+      folio.className = 'print-folio';
+      folio.textContent = String(printedLabel);
+      sheet.append(folio);
+    }
     output.replaceChildren(sheet);
     chooser.value = String(frame.page);
     counter.textContent = `${position + 1} / ${frames.length}`;

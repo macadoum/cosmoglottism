@@ -35,3 +35,16 @@ Le travail reste local. La clarification des droits de réutilisation et la vali
 - Pagefind repère les numéros pertinents. Chaque extrait conduit à son occurrence dans le texte sélectionnable, la surligne et la place dans la fenêtre de lecture. Le sommaire sert à naviguer entre les articles.
 - Le menu de lecture ajoute une vue paginée et un cabinet nocturne. Les coordonnées des illustrations sont tirées des scans. Le texte est recomposé autour des illustrations et les débuts de page approximatifs restent signalés dans le catalogue. Le thème paginé couvre les 56 pages des éditions transcrites. Le supplément d’A 38 est accessible par le fac-similé.
 - Les trois profils Chromium ont parcouru les 56 pages et vérifié la position des images ainsi que l’absence de chevauchement avec le texte. Les essais ont également vérifié le surlignage au point d’arrivée, les changements de thème, le retour aux fac-similés et la recherche sans résultat.
+
+## Extension du catalogue
+
+| Numéro ajouté | Pages en lecture numérique | Vues du fac-similé | Recadrages |
+|---|---:|---:|---:|
+| A 39 | 16 | 24 | 2 |
+| A 101 | 16 | 16 | 11 |
+| B 2 | 14 | 14 | 8 |
+| B 3 | 8 | 8 | 1 |
+
+Le dossier de restauration comprend 54 nouvelles pages transcrites et 62 vues. Les 28 dessins du A 101 sont regroupés comme sur les pages imprimées. Les annexes de Prague du B 2 et du B 3 sont intégrées à la lecture. Le supplément nº 8 du A 39 reste consultable en fac-similé, sa transcription n’ayant pas été retrouvée.
+
+La compilation locale produit 22 fichiers HTML. Le contrôle automatique valide 737 liens et références locales et Pagefind indexe les huit numéros. Les annotations conservent les repères approximatifs et les corrections confirmées sur les scans.
