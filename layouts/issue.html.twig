@@ -5,11 +5,12 @@
 {% block head %}<script type="module" src="/js/issue.js"></script>{% endblock %}
 {% block main %}
 <main id="contenete" class="frame">
-  <nav class="crumb" aria-label="Positional navigation"><a href="/#numeros">Archives</a><span aria-hidden="true">/</span><span>{{ issue.year }}</span></nav>
   <header class="issue-masthead">
-    <p class="issue-label">Serie {{ issue.series }} <span aria-hidden="true">·</span> Nr {{ issue.number }}</p>
-    <h1>{{ issue.edition }}</h1>
-    <div class="issue-deck"><p>{{ issue.period }}</p><p>{{ issue.pages }} págines</p></div>
+    <h1>Serie {{ issue.series }} <span aria-hidden="true">·</span> Nr {{ issue.number }}</h1>
+    <div class="issue-deck">
+      {% if issue.edition != 'Cosmoglotta' %}<p>{{ issue.edition }}</p>{% endif %}
+      <p>{{ issue.period }}</p>
+    </div>
   </header>
   <div class="issue-body">
     <aside class="issue-side">
@@ -27,19 +28,26 @@
       {% endif %}
     </aside>
     <div class="reading">
-      <nav class="reading-modes" aria-label="Modes de letura">
-        <a href="#edition" aria-current="true">Edition digital</a>
-        <a href="{{ issue.facsimile_path|default(issue.scan) }}">Facsimile <span aria-hidden="true">↗</span></a>
-        <label class="theme-menu" hidden>Tema
+      <nav class="reading-modes" aria-label="Control de letura">
+        <label class="theme-menu" hidden>Letura
           <select class="theme-choice">
             <option value="continu">Letura continuat</option>
             <option value="original">Págines del original</option>
             <option value="gabinete">Gabinete nocturn</option>
           </select>
         </label>
+        <div class="print-controls" role="group" aria-label="Navigation inter págines" hidden>
+          <button type="button" data-print-direction="-1" aria-label="Págine precedent" title="Págine precedent">←</button>
+          <label>Págine <select class="print-jump"></select></label>
+          <span class="print-current" aria-live="polite"></span>
+          <button type="button" data-print-direction="1" aria-label="Págine secuent" title="Págine secuent">→</button>
+        </div>
+        <a class="reader-facsimile" href="{{ issue.facsimile_path|default(issue.scan) }}">
+          <span class="facsimile-issue">Facsimile</span><span class="facsimile-page">Scan del págine</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </nav>
       <p class="theme-status" role="status" hidden></p>
-      {% if issue.notice|default %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
       <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
            data-series="{{ issue.series }}" data-year="{{ issue.year }}"
            data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">
@@ -52,23 +60,18 @@
         {% endif %}
         {{ page.content|raw }}
         <div class="print-reader" data-pages="/pagines/{{ issue.id }}.json" hidden>
-          <nav class="print-controls" aria-label="Navigation inter págines">
-            <button type="button" data-print-direction="-1" aria-label="Págine precedent">← <span>Precedent</span></button>
-            <label>Págine <select class="print-jump"></select></label>
-            <span class="print-current" aria-live="polite"></span>
-            <button type="button" data-print-direction="1" aria-label="Págine secuent"><span>Secuent</span> →</button>
-            <a class="print-scan" href="{{ issue.facsimile_path }}">Scan original</a>
-          </nav>
           <div class="print-canvas"></div>
         </div>
       </div>
-      <aside class="references">
-        <h2>Fontes</h2>
+      <details class="references">
+        <summary>{% if issue.notice|default %}Fontes e notas{% else %}Fontes del númere{% endif %}</summary>
+        {% if issue.notice|default %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
+        <a href="{{ issue.facsimile_path|default(issue.scan) }}">Facsimile complet</a>
         <a href="{{ issue.transcript }}">Transcription</a>
         <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
         {% if issue.iiif|default %}<a href="{{ issue.iiif }}">Manifest IIIF</a>{% endif %}
         {% if issue.pdf|default %}<a href="{{ issue.pdf }}">PDF del fonte</a>{% endif %}
-      </aside>
+      </details>
     </div>
   </div>
   <nav class="issue-navigation" aria-label="Navigation inter númeres">

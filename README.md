@@ -12,7 +12,15 @@ node scripts/serve.mjs 8314
 
 Ouvrir [Cosmoglotta en local](http://127.0.0.1:8314/). Le serveur écoute sur la boucle locale.
 
-Le menu `Tema` des numéros propose la lecture continue, les pages de l’original et le cabinet nocturne. En mode paginé, les illustrations reprennent leurs coordonnées sur le scan et le texte reste sélectionnable. La composition du texte s’adapte à la largeur d’écran et certains débuts de page restent calés sur le paragraphe le plus proche. Le choix du thème est mémorisé par le navigateur. Les extraits de recherche ouvrent l’occurrence correspondante et la surlignent dans le numéro.
+Le menu `Letura` des numéros propose la lecture continue, les pages de l’original et le cabinet nocturne. En mode paginé, les illustrations reprennent leurs coordonnées sur le scan et le texte reste sélectionnable. La composition du texte s’adapte à la largeur d’écran et certains débuts de page restent calés sur le paragraphe le plus proche. Le choix du thème est mémorisé par le navigateur. Les extraits de recherche ouvrent l’occurrence correspondante et la surlignent dans le numéro.
+
+## Règle typographique
+
+Les trois modes composent le texte en Georgia, avec Source Serif Pro comme police de repli. La lecture continue et le cabinet nocturne limitent la largeur de la colonne. Dans les pages de l’original, le retrait de première ligne marque les paragraphes. La taille et l’interligne restent lisibles sur écran étroit.
+
+Le gras distingue les titres et les mises en relief déjà présentes dans la transcription. Les lignes introduites par un tiret simple ont un retrait suspendu. Les signatures et mentions de provenance reconnues sont en italique. Les suites de tirets qui servent de séparateurs deviennent des filets. Ces règles sont appliquées à l’import et par la feuille de style commune aux huit numéros. Le texte éditorial conserve son empreinte.
+
+Le sommaire indique l’article en cours. En mode paginé, le sélecteur, les flèches et l’accès au scan de la page sont regroupés dans la barre de lecture. Le fac-similé du numéro complet est aussi accessible avec les sources.
 
 ## Construire
 

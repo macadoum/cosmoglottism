@@ -10,6 +10,7 @@ function byPage(root, frames) {
     const instances = copies.get(source);
     if (!instances.has(page)) {
       const wrapper = source.cloneNode(false);
+      if (source.matches('.review-article')) wrapper.dataset.article = source.id;
       if (instances.size) {
         wrapper.removeAttribute('id');
         wrapper.removeAttribute('aria-labelledby');
@@ -104,17 +105,16 @@ function printFigure(figure, ratio) {
   return link;
 }
 
-export async function makePrintedReader(host, transcript) {
+export async function makePrintedReader(host, transcript, controls, original, onPageChange) {
   const response = await fetch(host.dataset.pages);
   if (!response.ok) throw new Error('Facsimile ínaccessibil');
   const frames = await response.json();
   const { pages, anchors } = byPage(transcript, frames);
   const output = host.querySelector('.print-canvas');
-  const counter = host.querySelector('.print-current');
-  const previous = host.querySelector('[data-print-direction="-1"]');
-  const next = host.querySelector('[data-print-direction="1"]');
-  const chooser = host.querySelector('.print-jump');
-  const original = host.querySelector('.print-scan');
+  const counter = controls.querySelector('.print-current');
+  const previous = controls.querySelector('[data-print-direction="-1"]');
+  const next = controls.querySelector('[data-print-direction="1"]');
+  const chooser = controls.querySelector('.print-jump');
   let position = 0;
   for (const frame of frames) {
     chooser.add(new Option(String(frame.label ?? frame.page), String(frame.page)));
@@ -146,6 +146,7 @@ export async function makePrintedReader(host, transcript) {
     previous.disabled = position === 0;
     next.disabled = position === frames.length - 1;
     original.href = frame.source;
+    onPageChange();
   }
 
   function turn(label) {

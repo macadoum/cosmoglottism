@@ -48,3 +48,7 @@ Le travail reste local. La clarification des droits de réutilisation et la vali
 Le dossier de restauration comprend 54 nouvelles pages transcrites et 62 vues. Les 28 dessins du A 101 sont regroupés comme sur les pages imprimées. Les annexes de Prague du B 2 et du B 3 sont intégrées à la lecture. Le supplément nº 8 du A 39 reste consultable en fac-similé, sa transcription n’ayant pas été retrouvée.
 
 La compilation locale produit 22 fichiers HTML. Le contrôle automatique valide 737 liens et références locales et Pagefind indexe les huit numéros. Les illustrations réservent leur place avant chargement pour que l’occurrence surlignée reste visible. Les annotations conservent les repères approximatifs et les corrections confirmées sur les scans.
+
+## Refonte du lecteur
+
+La page 121 d’A 158 a servi à définir la règle typographique commune. Le lecteur distingue les titres, le corps du texte, les filets, les répliques et les signatures. Les empreintes des textes importés restent les mêmes. Le sommaire suit l’article en cours et la barre de lecture regroupe la pagination et l’accès au scan correspondant.

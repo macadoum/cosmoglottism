@@ -119,11 +119,15 @@ try {
       const natural = await page.locator('.lead-figure img').evaluate(img => img.naturalWidth);
       assert.ok(natural > 0);
       if (profile !== 'tablette') await page.screenshot({path: `${screenshots}/${issue.id}-${profile}.png`});
-      if (profile === 'telephone') await page.locator('.contents summary').click();
+      if (await page.locator('.contents').getAttribute('open') === null) {
+        await page.locator('.contents summary').click();
+      }
       const toc = page.locator('.contents a').first();
       const hash = await toc.getAttribute('href');
       await toc.click();
       assert.equal(new URL(page.url()).hash, hash);
+      await page.waitForFunction(anchor =>
+        document.querySelector(`.contents [href="${anchor}"]`)?.getAttribute('aria-current') === 'location', hash);
       assert.equal(await page.locator('.article-nav').count(), 0);
       await page.locator('.page-index summary').click();
       const printed = page.locator('.page-index a').last();
@@ -150,6 +154,7 @@ try {
       await load(page, issue.path + '?tema=original');
       const chooser = page.locator('select.print-jump');
       await chooser.waitFor();
+      assert.equal(await page.locator('.page-index').isVisible(), false);
       const first = issue.page_markers[0];
       const last = issue.page_markers.at(-1);
       assert.equal(await chooser.inputValue(), String(first));
@@ -162,6 +167,9 @@ try {
         await chooser.selectOption(String(frame.page));
         const sheet = page.locator(`#p-${frame.page}.print-sheet`);
         assert.equal(await page.locator('.print-sheet').count(), 1);
+        assert.equal(await page.locator('.reader-facsimile').getAttribute('href'), frame.source);
+        assert.ok(await sheet.evaluate(element => element.scrollWidth <= element.clientWidth + 1),
+          `Débordement sur ${issue.id}, p. ${frame.page}`);
         const label = issue.page_labels?.[frame.page] ?? frame.page;
         assert.equal(await chooser.locator('option:checked').textContent(), String(label));
         if (typeof label === 'number') {
@@ -199,8 +207,23 @@ try {
       if (profile === 'ordinateur' && illustratedPage) {
         const [printedPage, filename] = illustratedPage;
         await chooser.selectOption(printedPage);
-        await page.locator('.print-controls').evaluate(element => element.scrollIntoView());
+        await page.evaluate(() => window.scrollTo(0, 0));
         await page.screenshot({path: `${screenshots}/${filename}.png`});
+      }
+      if (issue.id === 'a158') {
+        await chooser.selectOption('121');
+        const page121 = page.locator('#p-121');
+        assert.equal(await page121.locator('.edition-divider').count(), 2);
+        assert.equal(await page121.locator('.edition-credit').count(), 2);
+        assert.equal(await page121.locator('.dash-line').count(), 10);
+        assert.equal(await page121.getByRole('heading', { name: 'Lingual Complication in Koréa' }).count(), 1);
+        if (profile !== 'tablette') {
+          await page.evaluate(() => window.scrollTo(0, 0));
+          await page.screenshot({path: `${screenshots}/a158-page121-${profile}.png`});
+        }
+        if (profile === 'ordinateur') {
+          await page121.screenshot({path: `${screenshots}/a158-page121-integrale.png`});
+        }
       }
       await page.locator('.theme-choice').selectOption('gabinete');
       assert.equal(await page.locator('html').getAttribute('data-reading-theme'), 'gabinete');

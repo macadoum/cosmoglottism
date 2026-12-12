@@ -15,6 +15,12 @@ from fetch_sources import BIBLIOGRAPHY, CACHE, ROOT
 
 ALLOWED = set("a abbr b blockquote br caption cite dd div dl dt em h2 h3 h4 h5 h6 hr i li ol p pre q s small span strong sub sup table tbody td tfoot th thead tr u ul".split())
 PAGE_END = re.compile(r"-\s*(\d+)\s*-")
+INITIALS = r"(?:[A-Z]\.\s*){2,5}"
+SIGNATURE = re.compile(rf"(?:Com\.\s*)?{INITIALS}|(?:[A-Z]\.\s*){{1,3}}[A-ZÀ-ÖØ-Þ][\w’'-]+\.?")
+ATTRIBUTION = re.compile(r"\((?:Secun|Ex|Adaptat|Traductet)\s+.{3,170}\)", re.IGNORECASE)
+DIVIDER = re.compile(r"(?:[-–—]\s*){4,}")
+DASH_LINE = re.compile(r"^[-–—][ \u00a0]+\S")
+TRAILING_SIGNATURE = re.compile(rf"(.+?)([ \u00a0]{{2,}})({INITIALS})", re.DOTALL)
 
 
 def json_file(path):
@@ -148,6 +154,25 @@ def figure(asset):
             f'Original · p. {escape(str(asset["page"]))}</a></figcaption></figure>')
 
 
+def style_paragraph(block, value):
+    if block.tag != "p" or block.get("class") == "verse":
+        return
+    if not len(block) and DIVIDER.fullmatch(value):
+        block.tag = "div"
+        block.set("class", "edition-divider")
+        block.set("role", "separator")
+        block.set("data-pagefind-ignore", "all")
+        raw_mark = etree.SubElement(block, "span", {"hidden": ""})
+        raw_mark.text, block.text = block.text, None
+    elif SIGNATURE.fullmatch(value) or ATTRIBUTION.fullmatch(value):
+        block.set("class", "edition-credit")
+    elif DASH_LINE.match(value):
+        block.set("class", "dash-line")
+        if not len(block) and (signature := TRAILING_SIGNATURE.fullmatch(block.text or "")):
+            block.text = signature[1] + signature[2]
+            etree.SubElement(block, "span", {"class": "edition-signature"}).text = signature[3]
+
+
 def issue_content(issue, raw, annotations, assets):
     blocks = source_blocks(issue, raw)
     fixed = annotations.get("sha256")
@@ -274,6 +299,8 @@ def issue_content(issue, raw, annotations, assets):
             label = int(page_end[1])
             block.set("class", "printed-page-end")
             upcoming_page = label + 1 if label < last_printed else None
+        else:
+            style_paragraph(block, value)
         if block.tag == "p" and not len(block) and not block.attrib:
             markdown_blocks[len(output)] = markdown_paragraph(block)
         output.append(serialize(block))

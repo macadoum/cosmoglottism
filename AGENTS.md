@@ -6,5 +6,6 @@
 - Comparer les transcriptions aux scans originaux. Documenter les corrections attestées dans `sources/annotations/`. Conserver les signatures, les langues, l’ordre et la présentation significative. L’orthographe des transcriptions reste la base de travail et les écarts avec le papier restent à relever.
 - Conserver les informations de provenance, de page et de placement de chaque image. Modifier les coordonnées dans `sources/illustrations.json`, puis relancer `scripts/restore_images.py`.
 - Réserver les fichiers générés aux scripts et intégrer les corrections en amont. L’import signale les fichiers modifiés à la main.
+- Appliquer la règle typographique commune du README. Réserver les mises en relief du corps aux marques présentes dans la transcription ou attestées au fac-similé.
 - En fin d’intervention, compiler Cecil puis Pagefind, vérifier les ancres, les médias et le texte construit. Vérifier également l’affichage étroit, le sommaire et la recherche.
 - Le dépôt KBooks sert de référence en lecture seule. La publication sur un dépôt distant ou sur Netlify attend la validation du rendu et des droits de réutilisation.
