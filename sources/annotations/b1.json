@@ -1,0 +1,14 @@
+{
+  "sha256": "1d6cccf1ca2e01cfe1f55840dc4f3f63bf3476bffadce26a9ef3cd1b2b8f013a",
+  "headings": {"23": 2, "187": 3, "191": 3, "193": 3, "195": 3, "201": 3, "203": 3, "206": 3, "209": 3, "211": 3},
+  "insert_before": {"186": "Occidental-Bulletin"},
+  "replace": {"40": ["{bracket}", "["]},
+  "markers": {"1": 1, "22": 2, "35": 3, "56": 4, "75": 5, "97": 6, "120": 7, "142": 8, "165": 9, "186": 10},
+  "scans": "10 vues examinées et limite du numéro confirmée par la première vue du nº 2",
+  "collation": "structure et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/b1/",
+    "verified_edits": ["p. 2 : structure du tableau des souscripteurs rétablie en HTML depuis les cellules AsciiDoc.", "p. 3 : marqueur AsciiDoc {bracket} rendu par le crochet correspondant.", "p. 10 : ajout d’un titre de navigation pour l’Occidental-Bulletin de Prague."],
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  }
+}

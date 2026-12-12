@@ -1,0 +1,369 @@
+"""Generate Markdown editions and catalogue from cached transcriptions and editorial annotations."""
+
+import argparse
+import hashlib
+import json
+import re
+from copy import deepcopy
+from html import escape
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+
+from lxml import etree, html
+
+from fetch_sources import BIBLIOGRAPHY, CACHE, ROOT
+
+ALLOWED = set("a abbr b blockquote br caption cite dd div dl dt em h2 h3 h4 h5 h6 hr i li ol p pre q s small span strong sub sup table tbody td tfoot th thead tr u ul".split())
+PAGE_END = re.compile(r"-\s*(\d+)\s*-")
+
+
+def json_file(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def normalized(text):
+    return " ".join(text.split())
+
+
+def key(text):
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def serialize(element):
+    return html.tostring(element, encoding="unicode", with_tail=False)
+
+
+def markdown_paragraph(element):
+    text = re.sub(r"[\r\n\t ]+", " ", (element.text or "")).strip(" ")
+    text = text.replace("&", "&amp;")
+    return re.sub(r"([\\`*_{}\[\]()#+.!|<>-])", r"\\\1", text)
+
+
+def relevant_text(block):
+    return normalized(block.text_content())
+
+
+def source_blocks(issue, raw):
+    root = html.fromstring(raw, parser=html.HTMLParser(encoding="utf-8"))
+    candidates = root.xpath(issue["selector"])
+    if len(candidates) != 1:
+        raise ValueError(f'{issue["id"]}: la zone éditoriale doit être unique')
+    container = candidates[0]
+    expected = issue["identity"]
+    if issue.get("heading_xpath"):
+        matching = [b for b in container if b.tag == "h1" and expected in relevant_text(b)]
+        if len(matching) != 1:
+            raise ValueError(f'{issue["id"]}: titre de numéro absent ou répété')
+        start = container.index(matching[0])
+        end = next((i for i in range(start + 1, len(container))
+                    if container[i].tag == "h1"), len(container))
+        return [(i - start, container[i]) for i in range(start + 1, end)]
+    if expected not in root.xpath("string(//title)"):
+        raise ValueError(f'{issue["id"]}: identité PBworks inattendue')
+    return list(enumerate(container))
+
+
+def bibliography_entry(issue, bibliography, raw):
+    rows = [link for link in bibliography.xpath("//main//table//a[@href]")
+            if urljoin(BIBLIOGRAPHY, link.get("href")) == issue["transcript"]]
+    root = html.fromstring(raw, parser=html.HTMLParser(encoding="utf-8"))
+    title = normalized(root.xpath("string(//main/h1 | //h1[@class='pagetitle box'])"))
+    if len(rows) == 1:
+        return {"source": BIBLIOGRAPHY, "notice": relevant_text(rows[0].getparent()),
+                "titre_transcription": title}
+    return {"source": issue["transcript"], "titre_transcription": title}
+
+
+def clean(block, issue):
+    node = deepcopy(block)
+    for comment in node.xpath(".//comment()"):
+        parent = comment.getparent()
+        if comment.tail:
+            previous = comment.getprevious()
+            if previous is None:
+                parent.text = (parent.text or "") + comment.tail
+            else:
+                previous.tail = (previous.tail or "") + comment.tail
+        parent.remove(comment)
+    for child in list(node.iter()):
+        if child.tag not in ALLOWED:
+            raise ValueError(f'{issue["id"]}: balise éditoriale à examiner : {child.tag}')
+        attrs = {k: v for k, v in child.attrib.items()
+                 if k in {"href", "lang", "colspan", "rowspan", "start", "scope"}}
+        child.attrib.clear()
+        child.attrib.update(attrs)
+        if child.tag == "a":
+            href = child.get("href")
+            if href and href.startswith("#") and node.tag in {"h2", "h3", "h4"}:
+                child.drop_tag()
+            elif href:
+                url = urljoin(issue["transcript"], href)
+                if urlsplit(url).scheme in {"http", "https", "mailto"}:
+                    child.set("href", url)
+                else:
+                    child.drop_tag()
+    return node
+
+
+def asciidoc_table(raw):
+    lines = raw.splitlines()
+    if not (lines[0].startswith("[cols=") and lines[1].strip() == "|===" and lines[-1].strip() == "|==="):
+        raise ValueError("Tableau AsciiDoc non reconnu")
+    table = etree.Element("table")
+    header = etree.SubElement(table, "thead")
+    body = etree.SubElement(table, "tbody")
+    for index, line in enumerate(lines[2:-1]):
+        data = [cell.strip() for cell in line.strip().split("|")[1:]]
+        if len(data) != 3:
+            raise ValueError(f"Tableau AsciiDoc : ligne {index + 1} non reconnue")
+        row = etree.SubElement(header if index == 0 else body, "tr")
+        for value in data:
+            cell = etree.SubElement(row, "th" if index == 0 else "td")
+            if index == 0:
+                cell.set("scope", "col")
+            cell.text = value
+            cell.tail = " "
+    wrap = etree.Element("div", {"class": "table-scroll", "tabindex": "0", "role": "region", "aria-label": "Tabell"})
+    wrap.append(table)
+    return wrap, " ".join(table.itertext())
+
+
+def marker(issue, label):
+    page = escape(str(label))
+    return (f'<span class="page-marker" id="p-{page}" data-edition="true" data-pagefind-ignore="all" '
+            f'aria-label="Págine {page}"><a href="#p-{page}">p. {page}</a></span>')
+
+
+def figure(asset):
+    identifier = escape(asset["id"], quote=True)
+    caption = escape(asset.get("caption", ""))
+    label = escape(asset.get("alt", ""), quote=True)
+    return (f'<figure class="historical-figure" id="{identifier}" data-edition="true" data-pagefind-ignore="all">'
+            f'<img src="/illustrationes/{asset["issue"]}/{identifier}.webp" width="{asset["width"]}" '
+            f'height="{asset["height"]}" alt="{label}" loading="lazy" decoding="async">'
+            f'<figcaption>{caption}<a href="{escape(asset["source"], quote=True)}" rel="external">'
+            f'Original · p. {escape(str(asset["page"]))}</a></figcaption></figure>')
+
+
+def issue_content(issue, raw, annotations, assets):
+    blocks = source_blocks(issue, raw)
+    fixed = annotations.get("sha256")
+    if fixed and fixed != hashlib.sha256(raw).hexdigest():
+        raise ValueError(f'{issue["id"]}: les annotations nécessitent la transcription validée')
+    headings = {int(i): h for i, h in annotations.get("headings", {}).items()}
+    inserted = {int(i): value for i, value in annotations.get("insert_before", {}).items()}
+    replacements = {int(i): pair for i, pair in annotations.get("replace", {}).items()}
+    omitted = set(annotations.get("omit", []))
+    esperanto = set(annotations.get("esperanto", []))
+    note_calls = {note["call"]: note for note in annotations.get("footnotes", [])}
+    note_texts = {}
+    source_by_index = dict(blocks)
+    pages = {int(i): label for i, label in annotations.get("markers", {}).items()}
+    parallel = annotations.get("parallel")
+    toc, output, expected, printed = [], [], [], []
+    markdown_blocks = {}
+    after_assets = {}
+    for asset in assets:
+        if "after" in asset and asset.get("role") != "cover":
+            after_assets.setdefault(asset["after"], []).append(asset)
+    section_open = False
+    validated_blocks = set()
+    waiting_table = None
+    upcoming_page = annotations.get("first_printed_page")
+    last_printed = max((int(m[1]) for _, b in blocks if (m := PAGE_END.fullmatch(relevant_text(b)))), default=0)
+
+    def open_article(index, title):
+        nonlocal section_open
+        identity = f"art-{index}"
+        if section_open:
+            output.append(f'<div class="article-nav-slot" data-article="{len(toc) - 1}" data-edition="true"></div>')
+            output.append("</section>")
+        section_open = True
+        output.append(f'<section markdown="1" class="review-article" id="{identity}" aria-labelledby="{identity}-title">')
+        toc.append({"id": identity, "title": re.sub(r"\s+footnote:\[.*?\]$", "", title)})
+        return f"{identity}-title"
+
+    for index, original in blocks:
+        value = relevant_text(original)
+        if not value and original.tag != "hr":
+            continue
+        if original.tag == "div" and not value:
+            continue
+        block = clean(original, issue)
+        validated_blocks.add(index)
+        if index in omitted:
+            continue
+        if index in replacements:
+            before, after = replacements[index]
+            pattern = re.compile(r"\s+".join(re.escape(part) for part in before.split()))
+            if len(block) or len(pattern.findall(block.text or "")) != 1:
+                raise ValueError(f'{issue["id"]}: correction ambiguë au bloc {index}')
+            block.text = pattern.sub(after, block.text, count=1)
+        if index in esperanto:
+            block.set("lang", "eo")
+        original_editorial = block.text_content()
+        if index in note_calls:
+            note = note_calls[index]
+            candidates = [(part, attr, match) for part in block.iter() for attr in ("text", "tail")
+                          if (part != block or attr != "tail")
+                          and (match := re.search(note["pattern"], getattr(part, attr) or ""))]
+            if len(candidates) != 1:
+                raise ValueError(f'{issue["id"]}: appel de note ambigu au bloc {index}')
+            part, attr, match = candidates[0]
+            text = (relevant_text(source_by_index[note["text_block"]]).removeprefix(note["prefix"]).strip()
+                    if "text_block" in note else normalized(match[1]))
+            note_texts[note["after"]] = (note["id"], text)
+            old = getattr(part, attr)
+            before, after = old[:match.start()].rstrip(), old[match.end():]
+            setattr(part, attr, before)
+            sup = etree.Element("sup", {"id": f'{note["id"]}-ref', "data-edition": "true"})
+            etree.SubElement(sup, "a", {"href": f'#{note["id"]}', "role": "doc-noteref"}).text = "*"
+            if attr == "text":
+                part.insert(0, sup)
+            else:
+                part.addnext(sup)
+            sup.tail = after
+            original_editorial = original_editorial.replace(old, before + after, 1)
+        editorial = original_editorial
+        page_end = PAGE_END.fullmatch(value) if annotations.get("first_printed_page") else None
+        if waiting_table is not None:
+            block, editorial = asciidoc_table(waiting_table + "\n" + editorial)
+            waiting_table = None
+        elif value.startswith("[cols=") and "|===" in value:
+            if not editorial.rstrip().endswith("|==="):
+                waiting_table = editorial
+                continue
+            block, editorial = asciidoc_table(editorial)
+        if index in headings:
+            block.tag = f"h{headings[index]}"
+        if block.tag == "h2":
+            block.set("id", open_article(index, value))
+        if index in inserted:
+            title = inserted[index]
+            title_id = open_article(index, title)
+            output.append(f'<h2 id="{title_id}">{escape(title)}</h2>')
+            expected.append(title)
+        if parallel and index == parallel[0]:
+            output.append('<div markdown="1" class="parallel-text">')
+        if index in pages:
+            label = pages[index]
+            output.append(marker(issue, label))
+            printed.append(label)
+        if upcoming_page:
+            output.append(marker(issue, upcoming_page))
+            printed.append(upcoming_page)
+            upcoming_page = None
+        if page_end:
+            label = int(page_end[1])
+            block.set("class", "printed-page-end")
+            upcoming_page = label + 1 if label < last_printed else None
+        if block.tag == "p" and not len(block) and not block.attrib:
+            markdown_blocks[len(output)] = markdown_paragraph(block)
+        output.append(serialize(block))
+        expected.append(editorial)
+        output.extend(figure(asset) for asset in after_assets.get(index, []))
+        if index in note_texts:
+            note_id, note_text = note_texts.pop(index)
+            output.append(f'<aside class="footnote" id="{note_id}" role="doc-footnote">{escape(note_text)} '
+                          f'<a data-edition="true" href="#{note_id}-ref" aria-label="Retornar al textu">↩</a></aside>')
+            expected.append(note_text)
+        if parallel and index == parallel[1]:
+            output.append("</div>")
+    unused = (set(headings) | set(pages) | set(after_assets) | set(inserted) | set(replacements) | omitted) - validated_blocks
+    if unused:
+        raise ValueError(f'{issue["id"]}: annotations sans bloc : {sorted(unused)}')
+    if waiting_table is not None:
+        raise ValueError(f'{issue["id"]}: tableau sans fin')
+    if note_texts:
+        raise ValueError(f'{issue["id"]}: notes sans point d’insertion')
+    if section_open:
+        output.extend([f'<div class="article-nav-slot" data-article="{len(toc) - 1}" data-edition="true"></div>', "</section>"])
+    for i, entry in enumerate(toc):
+        nav = []
+        if i:
+            nav.append(f'<a href="#{toc[i - 1]["id"]}">← Articul precedent</a>')
+        if i + 1 < len(toc):
+            nav.append(f'<a href="#{toc[i + 1]["id"]}">Secuent articul →</a>')
+        before = f'<div class="article-nav-slot" data-article="{i}" data-edition="true"></div>'
+        after = (f'<nav class="article-nav" data-edition="true" data-pagefind-ignore="all" '
+                 f'aria-label="Navigation inter articules">{"".join(nav)}</nav>')
+        output[output.index(before)] = after
+    rendered = '<div class="transcription" data-pagefind-body>\n' + "\n".join(output) + "\n</div>"
+    parsed = html.fragment_fromstring(rendered)
+    for item in parsed.xpath(".//*[@data-edition='true']"):
+        item.drop_tree()
+    expected_text = normalized("\n".join(expected))
+    if normalized(parsed.text_content()) != expected_text:
+        raise ValueError(f'{issue["id"]}: écart de texte après conversion éditoriale')
+    markdown = '<div markdown="1" class="transcription" data-pagefind-body>\n\n' + "\n\n".join(
+        markdown_blocks.get(i, part) for i, part in enumerate(output)
+    ) + "\n\n</div>"
+    return markdown, toc, printed, expected_text
+
+
+def write(path, content, check, previous=None):
+    existing = path.read_text(encoding="utf-8") if path.exists() else None
+    if existing != content:
+        if check:
+            raise SystemExit(f"Génération à mettre à jour : {path.relative_to(ROOT)}")
+        if previous is not None and existing is not None and key(existing) != previous:
+            raise SystemExit(f"Édition manuelle à conserver : {path.relative_to(ROOT)}")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8", newline="\n")
+
+
+def main(check):
+    issues = json_file(ROOT / "sources/pilotes.json")
+    bibliography = html.fromstring((CACHE / "bibliographie.html").read_bytes(),
+                                  parser=html.HTMLParser(encoding="utf-8"))
+    catalogue = []
+    generated_file = ROOT / "sources/generated-files.json"
+    previous = json_file(generated_file) if generated_file.exists() else {}
+    generated = {}
+
+    def write_generated(relative, content):
+        write(ROOT / relative, content, check, previous.get(relative, "") if previous else None)
+        generated[relative] = key(content)
+
+    for issue in issues:
+        identifier = issue["id"]
+        cache = CACHE / identifier
+        raw = (cache / "transcription.html").read_bytes()
+        annotations = json_file(ROOT / "sources/annotations" / f"{identifier}.json")
+        asset_path = ROOT / "data/illustrations" / f"{identifier}.json"
+        assets = json_file(asset_path) if asset_path.exists() else []
+        edition, toc, markers, text = issue_content(issue, raw, annotations, assets)
+        metadata = {k: v for k, v in issue.items() if k not in {"selector", "heading_xpath", "identity"}}
+        metadata.update({k: v for k, v in annotations.get("metadata", {}).items()})
+        metadata["bibliography"] = bibliography_entry(issue, bibliography, raw)
+        metadata["reuse"] = {
+            "text": "Mention d’usage non commercial sur PBworks." if identifier == "a158"
+            else "Aucune licence relevée dans le dépôt de la transcription.",
+            "scan": json_file(cache / "iiif.json").get("rights") if issue.get("iiif")
+            else "Aucune licence renseignée dans la notice Internet Archive.",
+            "public": "Conditions de republication à clarifier."
+        }
+        slug = f'{issue["series"].lower()}/{issue["year"]}/{issue["number"]:03}'
+        path = f'/numeros/{slug}/'
+        title = f'Cosmoglotta {issue["series"]} {issue["number"]}'
+        cover = next((a for a in assets if a["role"] == "cover"), None)
+        status = {"transcription": "importée", "collation": annotations.get("collation", "à compléter"),
+                  "scans": annotations.get("scans", "à vérifier")}
+        catalogue.append(dict(metadata, title=title, path=path, status=status, cover=cover,
+                              sections=len(toc), page_markers=markers, illustrations=len(assets),
+                              source_sha256=hashlib.sha256(raw).hexdigest(), text_sha256=key(text),
+                              words=len(text.split())))
+        front = {"title": title, "layout": "issue", "issue_id": identifier, "toc_entries": toc,
+                 "printed_pages": markers, "sections": len(toc)}
+        lines = "\n".join(f"{name}: {json.dumps(value, ensure_ascii=False)}" for name, value in front.items())
+        write_generated(f"pages/numeros/{slug}.md", f"---\n{lines}\n---\n\n{edition}\n")
+    record = json.dumps(catalogue, ensure_ascii=False, indent=2) + "\n"
+    write_generated("CATALOGUE.json", record)
+    write_generated("data/catalogue.json", record)
+    write(generated_file, json.dumps(generated, indent=2, sort_keys=True) + "\n", check)
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--check", action="store_true")
+    main(cli.parse_args().check)

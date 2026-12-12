@@ -1,0 +1,20 @@
+{
+  "sha256": "0800f09bf92d8072b15e2bede4f87ab50db0e5225940f0db1128ad26634d82bf",
+  "headings": {"172": 2, "173": 2, "181": 2, "186": 2},
+  "markers": {"1": 1, "11": 2, "19": 3, "27": 4, "43": 5, "55": 6, "73": 7, "84": 8, "87": 9, "97": 10, "107": 11, "121": 12, "138": 13, "148": 14, "164": 15, "186": 16},
+  "parallel": [7, 66],
+  "esperanto": [9, 13, 17, 21, 25, 29, 33, 37, 41, 45, 49, 53, 57, 63, 64, 65, 66],
+  "footnotes": [
+    {"call":84,"after":86,"id":"nota-8","pattern":"footnote:\\[([^\\]]+)\\]"},
+    {"call":154,"after":163,"id":"nota-14","pattern":"footnote:\\[\\{pednote860\\}\\]","text_block":152,"prefix":":pednote860:"}
+  ],
+  "omit": [152,153],
+  "scans": "vus 1–16 et 8 pages du supplément nº 7",
+  "collation": "structure et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a38/",
+    "missing": ["Supplément nº 7, 8 pages disponibles en fac-similé sans transcription identifiée."],
+    "verified_edits": ["p. 8 et p. 14 : conversion des deux balises AsciiDoc en appels de note et notes liées. Le renvoi interne AsciiDoc est remplacé par l’ancre HTML de l’article."],
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  }
+}

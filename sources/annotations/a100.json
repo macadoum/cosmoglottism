@@ -1,0 +1,16 @@
+{
+  "sha256": "d9debded0f757d36cda3d46fadfb50ccd1a53027c150728d1801b9e794e4cb8c",
+  "headings": {"2": 2, "150": 3, "163": 3},
+  "insert_before": {"140": "Li urs piscator"},
+  "replace": {"83": ["circa annus", "circa 200 annus"]},
+  "omit": [158, 159, 160, 161],
+  "markers": {"1": 1, "8": 2, "22": 3, "26": 4, "37": 5, "48": 6, "60": 7, "66": 8, "75": 9, "85": 10, "93": 11, "108": 12, "123": 13, "131": 14, "140": 15, "153": 16},
+  "scans": "16 vues examinées",
+  "collation": "structure et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a100/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "notice": "Li transcription contene variates ortografic. Vide li facsimile por li forme printat.",
+    "verified_edits": ["p. 9 : rétablissement du nombre 200 dans le texte sur le ski.", "p. 15 : rétablissement du titre imprimé Li urs piscator.", "p. 16 : retrait de la répétition du début de la notice sur Hermann Tanner dans la transcription."]
+  }
+}

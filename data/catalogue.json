@@ -1,0 +1,354 @@
+[
+  {
+    "id": "a38",
+    "series": "A",
+    "year": 1927,
+    "number": 38,
+    "date": "1927-01-01",
+    "period": "Januar–Februar 1927",
+    "edition": "Cosmoglotta",
+    "style": "vienna",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/038.html",
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1927_n038_jan-feb",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n038_jan-feb/Kosmoglott-Cosmoglotta_%281927%29_n038_jan-feb.pdf",
+    "pdf_sha1": "19f899a9afa8af86bc23422262f32106fff355ba",
+    "pages": 16,
+    "supplement_pages": 8,
+    "views": 24,
+    "notice": "Li suplement nro 7 (8 págines) es visibil in li facsimile. Su textu manca in li transcription usat.",
+    "facsimile_path": "/facsimile/a38/",
+    "missing": [
+      "Supplément nº 7, 8 pages disponibles en fac-similé sans transcription identifiée."
+    ],
+    "verified_edits": [
+      "p. 8 et p. 14 : conversion des deux balises AsciiDoc en appels de note et notes liées. Le renvoi interne AsciiDoc est remplacé par l’ancre HTML de l’article."
+    ],
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "38 + s.7",
+      "titre_transcription": "Cosmoglotta A 38 (jan-feb 1927)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 38",
+    "path": "/numeros/a/1927/038/",
+    "status": {
+      "transcription": "importée",
+      "collation": "structure et graphisme contrôlés sur les scans",
+      "scans": "vus 1–16 et 8 pages du supplément nº 7"
+    },
+    "cover": {
+      "id": "bandeau",
+      "role": "cover",
+      "page": 1,
+      "box": [
+        0.035,
+        0.065,
+        0.86,
+        0.295
+      ],
+      "alt": "Bandeau original de Cosmoglotta, januar-februar 1927",
+      "issue": "a38",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n038_jan-feb/Kosmoglott-Cosmoglotta_%281927%29_n038_jan-feb.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1250,
+      "height": 547,
+      "web": "/illustrationes/a38/bandeau.webp",
+      "original": "illustrations/originales/a38/bandeau.png"
+    },
+    "sections": 16,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "illustrations": 3,
+    "source_sha256": "0800f09bf92d8072b15e2bede4f87ab50db0e5225940f0db1128ad26634d82bf",
+    "text_sha256": "ae0d1f75b94b5a498b64706c9cacc829cbf750e78a5cdd1dfd42ef721e52c9e4",
+    "words": 6947
+  },
+  {
+    "id": "a100",
+    "series": "A",
+    "year": 1935,
+    "number": 100,
+    "date": "1935-01-01",
+    "period": "Januar–Februar 1935",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/100.html",
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1935_n100_jan-feb",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf",
+    "pdf_sha1": "a05dbc4b19e68c47814bd246f6c96a3fac7e7b0e",
+    "pages": 16,
+    "views": 16,
+    "facsimile_path": "/facsimile/a100/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "notice": "Li transcription contene variates ortografic. Vide li facsimile por li forme printat.",
+    "verified_edits": [
+      "p. 9 : rétablissement du nombre 200 dans le texte sur le ski.",
+      "p. 15 : rétablissement du titre imprimé Li urs piscator.",
+      "p. 16 : retrait de la répétition du début de la notice sur Hermann Tanner dans la transcription."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "100",
+      "titre_transcription": "Cosmoglotta A 100 (jan-feb 1935)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 100",
+    "path": "/numeros/a/1935/100/",
+    "status": {
+      "transcription": "importée",
+      "collation": "structure et graphisme contrôlés sur les scans",
+      "scans": "16 vues examinées"
+    },
+    "cover": {
+      "id": "cignes",
+      "role": "cover",
+      "page": 1,
+      "box": [
+        0.078,
+        0.055,
+        0.916,
+        0.536
+      ],
+      "alt": "Gravura de un cigne e su yun avies sur li unesim págine",
+      "issue": "a100",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 988,
+      "height": 837,
+      "web": "/illustrationes/a100/cignes.webp",
+      "original": "illustrations/originales/a100/cignes.png"
+    },
+    "sections": 17,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "illustrations": 11,
+    "source_sha256": "d9debded0f757d36cda3d46fadfb50ccd1a53027c150728d1801b9e794e4cb8c",
+    "text_sha256": "7973cbaa7ae237e922e531c21f8a6d3f95a6ecef12bc1f50edc51302fed1bbb1",
+    "words": 6406
+  },
+  {
+    "id": "b1",
+    "series": "B",
+    "year": 1935,
+    "number": 1,
+    "date": "1935-01-01",
+    "period": "Januar–Marte 1935",
+    "edition": "Cosmoglotta-Informationes",
+    "style": "bulletin",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/B-001.html",
+    "scan": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0m&datum=1935&page=1&size=45",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B",
+    "iiif_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pages": 10,
+    "views": 10,
+    "facsimile_path": "/facsimile/b1/",
+    "verified_edits": [
+      "p. 2 : structure du tableau des souscripteurs rétablie en HTML depuis les cellules AsciiDoc.",
+      "p. 3 : marqueur AsciiDoc {bracket} rendu par le crochet correspondant.",
+      "p. 10 : ajout d’un titre de navigation pour l’Occidental-Bulletin de Prague."
+    ],
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "B1",
+      "titre_transcription": "Cosmoglotta B 01 (jan-feb-mar 1935)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta B 1",
+    "path": "/numeros/b/1935/001/",
+    "status": {
+      "transcription": "importée",
+      "collation": "structure et graphisme contrôlés sur les scans",
+      "scans": "10 vues examinées et limite du numéro confirmée par la première vue du nº 2"
+    },
+    "cover": {
+      "id": "bandeau-informationes",
+      "role": "cover",
+      "page": 1,
+      "box": [
+        0.073,
+        0.054,
+        0.986,
+        0.151
+      ],
+      "alt": "Bandeau dessinat del unesim númere de Cosmoglotta-Informationes",
+      "issue": "b1",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+      "source_credit": "ANNO / Österreichische Nationalbibliothek",
+      "width": 1320,
+      "height": 200,
+      "web": "/illustrationes/b1/bandeau-informationes.webp",
+      "original": "illustrations/originales/b1/bandeau-informationes.png"
+    },
+    "sections": 16,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "illustrations": 8,
+    "source_sha256": "1d6cccf1ca2e01cfe1f55840dc4f3f63bf3476bffadce26a9ef3cd1b2b8f013a",
+    "text_sha256": "ec4cb051cd74fc377984914eac0d42df3724563303592c74610a125b80d38a0c",
+    "words": 5533
+  },
+  {
+    "id": "a158",
+    "series": "A",
+    "year": 1950,
+    "number": 158,
+    "date": "1950-12-01",
+    "period": "Decembre 1950",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/w/page/132030174/Cosmoglotta%20A%20158%20%28dec%201950%29",
+    "scan": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0g&datum=1950&page=113&size=45",
+    "scan_alternate": "https://cosmoglotta.blogspot.com/2011/02/nr-158-december-1950.html",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A59",
+    "iiif_pages": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
+    "pages": 14,
+    "views": 14,
+    "facsimile_path": "/facsimile/a158/",
+    "notice": "Li grille del cruce-parol es conservat quam image original. Li transcription da solmen un indication a ti loc.",
+    "missing": [
+      "Grille des réponses au nº 157 absente du texte PBworks et rétablie sous forme d’illustration originale."
+    ],
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/w/page/132030174/Cosmoglotta%20A%20158%20%28dec%201950%29",
+      "titre_transcription": "Cosmoglotta A 158 (dec 1950)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 158",
+    "path": "/numeros/a/1950/158/",
+    "status": {
+      "transcription": "importée",
+      "collation": "structure et graphisme contrôlés sur les scans",
+      "scans": "14 vues (pages 113–126) examinées"
+    },
+    "cover": {
+      "id": "bandeau-interlingue-union",
+      "role": "cover",
+      "page": 113,
+      "box": [
+        0.027,
+        0.025,
+        0.898,
+        0.302
+      ],
+      "alt": "Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950",
+      "issue": "a158",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4ncGcnoHqf/full/max/0/default.jpg",
+      "source_credit": "ANNO / Österreichische Nationalbibliothek",
+      "width": 1277,
+      "height": 569,
+      "web": "/illustrationes/a158/bandeau-interlingue-union.webp",
+      "original": "illustrations/originales/a158/bandeau-interlingue-union.png"
+    },
+    "sections": 14,
+    "page_markers": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+    ],
+    "illustrations": 2,
+    "source_sha256": "23f61a680d7529695e7caad6f26f7a6ef1ff04e060abeac9482ad6aec18aa0a6",
+    "text_sha256": "3c878777550bafc56d3c26ee79dc5e4b7518dfafd49f928d47af101ffb21893a",
+    "words": 6697
+  }
+]

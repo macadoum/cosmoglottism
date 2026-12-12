@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau-interlingue-union",
+    "role": "cover",
+    "page": 113,
+    "box": [
+      0.027,
+      0.025,
+      0.898,
+      0.302
+    ],
+    "alt": "Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950",
+    "issue": "a158",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4ncGcnoHqf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1277,
+    "height": 569,
+    "web": "/illustrationes/a158/bandeau-interlingue-union.webp",
+    "original": "illustrations/originales/a158/bandeau-interlingue-union.png"
+  },
+  {
+    "id": "cruce-parol",
+    "role": "illustration",
+    "page": 125,
+    "after": 353,
+    "box": [
+      0.027,
+      0.322,
+      0.529,
+      0.676
+    ],
+    "alt": "Grille completat del cruce-parol del númere 157",
+    "issue": "a158",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4ncmj3wSeq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 736,
+    "height": 727,
+    "web": "/illustrationes/a158/cruce-parol.webp",
+    "original": "illustrations/originales/a158/cruce-parol.png"
+  }
+]

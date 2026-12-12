@@ -1,0 +1,9 @@
+.cache/
+.cecil/
+_site/
+node_modules/
+__pycache__/
+sources/cache/
+illustrations/originales/
+cecil.phar
+verification/local/

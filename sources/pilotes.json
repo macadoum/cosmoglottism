@@ -1,0 +1,48 @@
+[
+  {
+    "id": "a38", "series": "A", "year": 1927, "number": 38, "date": "1927-01-01",
+    "period": "Januar–Februar 1927", "edition": "Cosmoglotta", "style": "vienna",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/038.html",
+    "selector": "//main", "heading_xpath": "./h1[1]", "identity": "Cosmoglotta A 38",
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1927_n038_jan-feb",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n038_jan-feb/Kosmoglott-Cosmoglotta_%281927%29_n038_jan-feb.pdf",
+    "pdf_sha1": "19f899a9afa8af86bc23422262f32106fff355ba",
+    "pages": 16, "supplement_pages": 8, "views": 24,
+    "notice": "Li suplement nro 7 (8 págines) es visibil in li facsimile. Su textu manca in li transcription usat."
+  },
+  {
+    "id": "a100", "series": "A", "year": 1935, "number": 100, "date": "1935-01-01",
+    "period": "Januar–Februar 1935", "edition": "Cosmoglotta", "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/100.html",
+    "selector": "//main", "heading_xpath": "./h1[1]", "identity": "Cosmoglotta A 100",
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1935_n100_jan-feb",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf",
+    "pdf_sha1": "a05dbc4b19e68c47814bd246f6c96a3fac7e7b0e",
+    "pages": 16, "views": 16
+  },
+  {
+    "id": "b1", "series": "B", "year": 1935, "number": 1, "date": "1935-01-01",
+    "period": "Januar–Marte 1935", "edition": "Cosmoglotta-Informationes", "style": "bulletin",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/B-001.html",
+    "selector": "//main", "heading_xpath": "./h1[1]", "identity": "Cosmoglotta B 01",
+    "scan": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0m&datum=1935&page=1&size=45",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B",
+    "iiif_pages": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "pages": 10, "views": 10
+  },
+  {
+    "id": "a158", "series": "A", "year": 1950, "number": 158, "date": "1950-12-01",
+    "period": "Decembre 1950", "edition": "Cosmoglotta", "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/w/page/132030174/Cosmoglotta%20A%20158%20%28dec%201950%29",
+    "selector": "//*[@id='wikipage-inner']", "identity": "Cosmoglotta A 158",
+    "scan": "https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0g&datum=1950&page=113&size=45",
+    "scan_alternate": "https://cosmoglotta.blogspot.com/2011/02/nr-158-december-1950.html",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A59",
+    "iiif_pages": [113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126],
+    "pages": 14, "views": 14
+  }
+]
