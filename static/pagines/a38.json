@@ -1,0 +1,128 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.568317,
+    "source": "/facsimiles/a38.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.035,
+          0.065,
+          0.86,
+          0.295
+        ],
+        "width": 1250,
+        "height": 547,
+        "web": "/illustrationes/a38/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, januar-februar 1927",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n038_jan-feb/Kosmoglott-Cosmoglotta_%281927%29_n038_jan-feb.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.632512,
+    "source": "/facsimiles/a38.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.623047,
+    "source": "/facsimiles/a38.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.644711,
+    "source": "/facsimiles/a38.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.614937,
+    "source": "/facsimiles/a38.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a38.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.627202,
+    "source": "/facsimiles/a38.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a38.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.637982,
+    "source": "/facsimiles/a38.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.619883,
+    "source": "/facsimiles/a38.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.638889,
+    "source": "/facsimiles/a38.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.628067,
+    "source": "/facsimiles/a38.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.631527,
+    "source": "/facsimiles/a38.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.630906,
+    "source": "/facsimiles/a38.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.620858,
+    "source": "/facsimiles/a38.pdf#page=15",
+    "figures": [
+      {
+        "id": "bandeau-association",
+        "box": [
+          0.125,
+          0.808,
+          0.85,
+          0.842
+        ],
+        "width": 1116,
+        "height": 85,
+        "web": "/illustrationes/a38/bandeau-association.webp",
+        "alt": "Bandeau del anuncie del Association Cosmoglotta",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n038_jan-feb/Kosmoglott-Cosmoglotta_%281927%29_n038_jan-feb.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "ratio": 1.644711,
+    "source": "/facsimiles/a38.pdf#page=16",
+    "figures": []
+  }
+]

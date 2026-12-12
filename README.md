@@ -12,6 +12,8 @@ node scripts/serve.mjs 8314
 
 Ouvrir [Cosmoglotta en local](http://127.0.0.1:8314/). Le serveur écoute sur la boucle locale.
 
+Le menu `Tema` des numéros propose la lecture continue, les pages de l’original et le cabinet nocturne. En mode paginé, les illustrations reprennent leurs coordonnées sur le scan et le texte reste sélectionnable. La composition du texte s’adapte à la largeur d’écran et certains débuts de page restent calés sur le paragraphe le plus proche. Le choix du thème est mémorisé par le navigateur. Les extraits de recherche ouvrent l’occurrence correspondante et la surlignent dans le numéro.
+
 ## Construire
 
 La compilation utilise Node.js, npm et PHP 8.3 ou ultérieur avec `fileinfo`, `gd` et `mbstring`. Sur Windows, `PHP_BIN` peut contenir le chemin de `php.exe`. Le script vérifie le SHA-256 du PHAR de Cecil 9.38.0 et le télécharge si nécessaire. Pagefind 1.6.0 est verrouillé par npm.
@@ -34,6 +36,7 @@ Les transcriptions préparées et les médias Web figurent dans le dépôt. La c
 | `illustrations/originales/` | Recadrages PNG issus des scans, sans colorisation |
 | `static/illustrationes/` | Recadrages WebP et légendes associées via le catalogue |
 | `static/facsimiles/` | PDF d’Internet Archive et vues Web issues de l’API IIIF |
+| `static/pagines/` | Dimensions des pages et coordonnées des images pour la lecture paginée |
 | `pages/numeros/` | Éditions Markdown par série, année et numéro, avec composants HTML |
 | `data/`, `CATALOGUE.json` | Inventaires générés pour Twig et le suivi |
 | `layouts/`, `static/css/`, `static/js/` | Modèles Twig et interface en Interlingue |
@@ -48,7 +51,7 @@ npm run build
 python scripts/validate.py
 ```
 
-Les scripts réutilisent les téléchargements vérifiés. Les annotations sont rattachées à l’empreinte du HTML éditorial d’origine. Les positions des figures sont des indices de blocs et les recadrages sont exprimés relativement aux dimensions de la page. Pour modifier un texte durablement, adapter les annotations et documenter la justification. L’import conserve les Markdown retouchés qui diffèrent de leur dernière génération enregistrée.
+Les scripts réutilisent les téléchargements vérifiés. Les annotations sont rattachées à l’empreinte du HTML éditorial d’origine. Les positions des figures sont des indices de blocs et les recadrages sont exprimés relativement aux dimensions de la page. Les masques éventuels retirent du WebP les fragments voisins tout en gardant le PNG d’origine. La commande `python scripts/restore_images.py b1` régénère un seul numéro. Pour modifier un texte durablement, adapter les annotations et documenter la justification. L’import conserve les Markdown retouchés qui diffèrent de leur dernière génération enregistrée.
 
 Pour les tests navigateur, installer Playwright et Chromium ou fournir `PLAYWRIGHT_MODULE` et `CHROMIUM_BIN`. Une fois le serveur local lancé, `node scripts/test_browser.mjs` écrit les captures et le résultat des contrôles dans `verification/local/`.
 

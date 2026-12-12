@@ -37,14 +37,45 @@ async function search(page, query, expected) {
   await page.locator('#q').fill(query);
   await page.getByRole('button', { name: 'Serchar' }).click();
   if (expected) {
-    const resultLink = page.locator(`#search-results a[href="${expected}"]`);
+    const resultLink = page.locator(`#search-results a[href^="${expected}?trova="]`).first();
     await resultLink.waitFor();
-    assert.ok(await page.locator('#search-results mark').count());
+    const word = await resultLink.locator('mark').textContent();
+    const address = await resultLink.getAttribute('href');
     await resultLink.click();
-    await page.waitForURL(new URL(expected, baseURL).href);
+    await page.waitForURL(new URL(address, baseURL).href);
+    const match = page.locator('#occurrence-trovat');
+    await match.waitFor();
+    assert.ok(word.startsWith(await match.textContent()));
+    await page.waitForFunction(() => document.activeElement?.id === 'occurrence-trovat');
+    assert.ok(await match.evaluate(element => {
+      const box = element.getBoundingClientRect();
+      return box.bottom > 0 && box.top < innerHeight;
+    }));
   } else {
     await page.getByText('Null resultate.', { exact: true }).waitFor();
   }
+}
+
+async function checkNoOverlap(sheet) {
+  const overlap = await sheet.evaluate(element => {
+    const pictures = [...element.querySelectorAll('.print-illustration')]
+      .map(figure => figure.getBoundingClientRect());
+    const walker = document.createTreeWalker(element.querySelector('.print-flow'), NodeFilter.SHOW_TEXT);
+    for (let text; text = walker.nextNode();) {
+      if (!text.data.trim()) continue;
+      const range = document.createRange();
+      range.selectNodeContents(text);
+      for (const rect of range.getClientRects()) {
+        if (pictures.some(picture =>
+          Math.min(picture.right, rect.right) - Math.max(picture.left, rect.left) > 2 &&
+          Math.min(picture.bottom, rect.bottom) - Math.max(picture.top, rect.top) > 2)) {
+          return text.data.trim().slice(0, 60);
+        }
+      }
+    }
+    return null;
+  });
+  assert.equal(overlap, null, `Texte sur une illustration de ${await sheet.getAttribute('id')}`);
 }
 
 try {
@@ -72,6 +103,7 @@ try {
     assert.equal(await cards.first().getAttribute('data-number'), '1');
     await page.locator('[name=ordine]').selectOption('series');
     assert.equal(await cards.last().getAttribute('data-series'), 'B');
+    let printedPages = 0;
     for (const [index, issue] of catalogue.entries()) {
       await load(page, issue.path);
       assert.equal(await page.locator('.review-article').count(), issue.sections);
@@ -84,10 +116,7 @@ try {
       const hash = await toc.getAttribute('href');
       await toc.click();
       assert.equal(new URL(page.url()).hash, hash);
-      const next = page.locator(`${hash} nav a`).last();
-      const nextHash = await next.getAttribute('href');
-      await next.click();
-      assert.equal(new URL(page.url()).hash, nextHash);
+      assert.equal(await page.locator('.article-nav').count(), 0);
       await page.locator('.page-index summary').click();
       const printed = page.locator('.page-index a').last();
       const pageHash = await printed.getAttribute('href');
@@ -108,6 +137,62 @@ try {
         await page.locator('[rel=next]').click();
         await page.waitForURL(new URL(catalogue[index + 1].path, baseURL).href);
       }
+      await load(page, issue.path + '?tema=original');
+      const chooser = page.locator('select.print-jump');
+      await chooser.waitFor();
+      const first = issue.page_markers[0];
+      const last = issue.page_markers.at(-1);
+      assert.equal(await chooser.inputValue(), String(first));
+      assert.equal(await page.locator('[data-print-direction="-1"]').isDisabled(), true);
+      const response = await context.request.get(`/pagines/${issue.id}.json`);
+      const frames = await response.json();
+      assert.equal(frames.length, issue.page_markers.length);
+      printedPages += frames.length;
+      for (const frame of frames) {
+        await chooser.selectOption(String(frame.page));
+        const sheet = page.locator(`#p-${frame.page}.print-sheet`);
+        assert.equal(await page.locator('.print-sheet').count(), 1);
+        assert.equal(await sheet.locator('.print-illustration').count(), frame.figures.length);
+        assert.ok((await sheet.locator('.print-flow').textContent()).trim().length);
+        for (const figure of frame.figures) {
+          const measurements = await sheet.locator(`#${figure.id}`).evaluate(async element => {
+            const image = element.querySelector('img');
+            await image.decode();
+            const box = element.getBoundingClientRect();
+            const canvas = element.parentElement.getBoundingClientRect();
+            return { x: (box.x - canvas.x) / canvas.width, y: (box.y - canvas.y) / canvas.width };
+          });
+          assert.ok(Math.abs(measurements.x - figure.box[0]) < .003);
+          assert.ok(Math.abs(measurements.y - figure.box[1] * frame.ratio) < .003);
+        }
+        if (frame.figures.length) await checkNoOverlap(sheet);
+      }
+      assert.equal(await chooser.inputValue(), String(last));
+      assert.equal(await page.locator('[data-print-direction="1"]').isDisabled(), true);
+      await page.locator('[data-print-direction="-1"]').click();
+      assert.equal(await chooser.inputValue(), String(issue.page_markers.at(-2)));
+      await page.locator('[data-print-direction="1"]').click();
+      assert.equal(await chooser.inputValue(), String(last));
+      if (profile === 'ordinateur' && issue.id === 'a100') {
+        await chooser.selectOption('11');
+        await page.locator('.print-controls').evaluate(element => element.scrollIntoView());
+        await page.screenshot({path: `${screenshots}/a100-pages-originales.png`});
+      }
+      if (profile === 'ordinateur' && issue.id === 'b1') {
+        await chooser.selectOption('3');
+        await page.locator('.print-controls').evaluate(element => element.scrollIntoView());
+        await page.screenshot({path: `${screenshots}/b1-insignes.png`});
+      }
+      await page.locator('.theme-choice').selectOption('gabinete');
+      assert.equal(await page.locator('html').getAttribute('data-reading-theme'), 'gabinete');
+      assert.equal(await page.locator('.transcription:visible').count(), 1);
+      if (profile === 'ordinateur' && issue.id === 'a158') {
+        await page.evaluate(() => window.scrollTo(0, 0));
+        await page.screenshot({path: `${screenshots}/a158-gabinete-nocturn.png`});
+      }
+      await page.reload({waitUntil:'networkidle'});
+      assert.equal(await page.locator('.theme-choice').inputValue(), 'gabinete');
+      await page.locator('.theme-choice').selectOption('continu');
     }
     const queries = [
       ['transtemporanes', catalogue[0].path], ['wapiti', catalogue[1].path],
@@ -118,8 +203,11 @@ try {
       await load(page, '/sercha/');
       await search(page, query, expected);
     }
+    await load(page, catalogue[1].path + '?tema=original&trova=compatre&occ=2#art-93');
+    assert.equal(await page.locator('#p-11 #occurrence-trovat').textContent(), 'compatre');
     await load(page, '/verification-inconnue/', 404);
-    result.push({ profile, editions: catalogue.length, facsimiles: catalogue.length, recherches: queries.length });
+    result.push({ profile, editions: catalogue.length, facsimiles: catalogue.length,
+      pagesOriginales: printedPages, recherches: queries.length });
     await context.close();
   }
   assert.deepEqual(errors, []);

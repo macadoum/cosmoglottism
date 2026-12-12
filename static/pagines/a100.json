@@ -1,0 +1,261 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.475827,
+    "source": "/facsimiles/a100.pdf#page=1",
+    "figures": [
+      {
+        "id": "cignes",
+        "box": [
+          0.078,
+          0.055,
+          0.916,
+          0.536
+        ],
+        "width": 988,
+        "height": 837,
+        "web": "/illustrationes/a100/cignes.webp",
+        "alt": "Gravura de un cigne e su yun avies sur li unesim págine",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.470291,
+    "source": "/facsimiles/a100.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.477041,
+    "source": "/facsimiles/a100.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.464241,
+    "source": "/facsimiles/a100.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.469027,
+    "source": "/facsimiles/a100.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.468514,
+    "source": "/facsimiles/a100.pdf#page=6",
+    "figures": [
+      {
+        "id": "folies",
+        "box": [
+          0.596,
+          0.658,
+          0.894,
+          0.933
+        ],
+        "width": 355,
+        "height": 481,
+        "web": "/illustrationes/a100/folies.webp",
+        "alt": "Ram con folies e fructes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "page": 7,
+    "ratio": 1.47765,
+    "source": "/facsimiles/a100.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.469105,
+    "source": "/facsimiles/a100.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.469697,
+    "source": "/facsimiles/a100.pdf#page=9",
+    "figures": [
+      {
+        "id": "skiator",
+        "box": [
+          0.077,
+          0.3,
+          0.332,
+          0.565
+        ],
+        "width": 303,
+        "height": 462,
+        "web": "/illustrationes/a100/skiator.webp",
+        "alt": "Skiator con du bastones",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "ratio": 1.463079,
+    "source": "/facsimiles/a100.pdf#page=10",
+    "figures": [
+      {
+        "id": "marionettes-1",
+        "box": [
+          0.359,
+          0.112,
+          0.907,
+          0.344
+        ],
+        "width": 657,
+        "height": 407,
+        "web": "/illustrationes/a100/marionettes-1.webp",
+        "alt": "Marionettes e manu del marionettist",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=10"
+      },
+      {
+        "id": "marionettes-2",
+        "box": [
+          0.075,
+          0.368,
+          0.621,
+          0.599
+        ],
+        "width": 655,
+        "height": 406,
+        "web": "/illustrationes/a100/marionettes-2.webp",
+        "alt": "Personages del teatre de marionettes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=10"
+      },
+      {
+        "id": "marionettes-3",
+        "box": [
+          0.362,
+          0.619,
+          0.905,
+          0.852
+        ],
+        "width": 651,
+        "height": 408,
+        "web": "/illustrationes/a100/marionettes-3.webp",
+        "alt": "Spectatores avan li teatre de marionettes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "page": 11,
+    "ratio": 1.473952,
+    "source": "/facsimiles/a100.pdf#page=11",
+    "figures": [
+      {
+        "id": "cunicul",
+        "box": [
+          0.502,
+          0.17,
+          0.924,
+          0.472
+        ],
+        "width": 498,
+        "height": 525,
+        "web": "/illustrationes/a100/cunicul.webp",
+        "alt": "Li Cunicul con su tambur",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "page": 12,
+    "ratio": 1.468514,
+    "source": "/facsimiles/a100.pdf#page=12",
+    "figures": [
+      {
+        "id": "balen-elefant",
+        "box": [
+          0.027,
+          0.43,
+          0.972,
+          0.711
+        ],
+        "width": 1126,
+        "height": 492,
+        "web": "/illustrationes/a100/balen-elefant.webp",
+        "alt": "Li Balen e li Elefant tira li sam cord",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "ratio": 1.475222,
+    "source": "/facsimiles/a100.pdf#page=13",
+    "figures": [
+      {
+        "id": "epifanie",
+        "box": [
+          0.399,
+          0.067,
+          0.885,
+          0.511
+        ],
+        "width": 574,
+        "height": 773,
+        "web": "/illustrationes/a100/epifanie.webp",
+        "alt": "Li assedie del dom in li die del Epifanie",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "ratio": 1.474619,
+    "source": "/facsimiles/a100.pdf#page=14",
+    "figures": [
+      {
+        "id": "wapiti",
+        "box": [
+          0.09,
+          0.552,
+          0.554,
+          0.765
+        ],
+        "width": 549,
+        "height": 371,
+        "web": "/illustrationes/a100/wapiti.webp",
+        "alt": "Wapiti con grand cornes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=14"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "ratio": 1.474619,
+    "source": "/facsimiles/a100.pdf#page=15",
+    "figures": [
+      {
+        "id": "urs-piscator",
+        "box": [
+          0.383,
+          0.107,
+          0.905,
+          0.333
+        ],
+        "width": 617,
+        "height": 393,
+        "web": "/illustrationes/a100/urs-piscator.webp",
+        "alt": "Urs pescante in li rivere",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n100_jan-feb/Kosmoglott-Cosmoglotta_%281935%29_n100_jan-feb.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "ratio": 1.472152,
+    "source": "/facsimiles/a100.pdf#page=16",
+    "figures": []
+  }
+]

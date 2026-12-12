@@ -28,3 +28,10 @@ La vérification reproductible compare le texte HTML de Cecil au texte éditoria
 La compilation produit 14 fichiers HTML et Pagefind indexe quatre éditions. Le contrôle automatique valide 515 liens et références locales. Les vérifications navigateur couvrent trois tailles émulées dans Chromium, le filtrage, le tri, les sommaires, la navigation, les fac-similés, les résultats de recherche et la page d’erreur. Les captures des ouvertures d’édition sont disponibles pour ordinateur et téléphone.
 
 Le travail reste local. La clarification des droits de réutilisation et la validation de la présentation précèdent l’ouverture publique.
+
+## Ajustements de lecture
+
+- Les coupes autour du lapin, des insignes du bulletin B 1 et de la grille d’A 158 ont été reprises sur les scans. Les masques des écussons gardent le cadrage d’origine et retirent les lettres voisines du WebP. Les vignettes de l’accueil affichent les illustrations en entier.
+- Pagefind repère les numéros pertinents. Chaque extrait conduit à son occurrence dans le texte sélectionnable, la surligne et la place dans la fenêtre de lecture. Le sommaire sert à naviguer entre les articles.
+- Le menu de lecture ajoute une vue paginée et un cabinet nocturne. Les coordonnées des illustrations sont tirées des scans. Le texte est recomposé autour des illustrations et les débuts de page approximatifs restent signalés dans le catalogue. Le thème paginé couvre les 56 pages des éditions transcrites. Le supplément d’A 38 est accessible par le fac-similé.
+- Les trois profils Chromium ont parcouru les 56 pages et vérifié la position des images ainsi que l’absence de chevauchement avec le texte. Les essais ont également vérifié le surlignage au point d’arrivée, les changements de thème, le retour aux fac-similés et la recherche sans résultat.

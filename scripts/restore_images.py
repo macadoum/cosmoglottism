@@ -1,12 +1,13 @@
 """Crop documented scan regions and build local facsimile pages."""
 
+import argparse
 import io
 import json
 import shutil
 from functools import lru_cache
 
 import pypdfium2 as pdfium
-from PIL import Image, ImageOps
+from PIL import Image, ImageDraw, ImageOps
 
 from fetch_sources import CACHE, ROOT, canvases, painting
 
@@ -51,7 +52,13 @@ def write_facsimile(issue, edition_path, entries):
 
 def restore(issue, specifications):
     identifier = issue["id"]
-    entries, assets, sources = [], [], {}
+    entries, assets, sources, print_pages = [], [], {}, []
+    if "pdf" in issue:
+        with pdfium.PdfDocument(CACHE / identifier / "facsimile.pdf") as document:
+            for page in range(1, issue["pages"] + 1):
+                width, height = document.get_page_size(page - 1)
+                print_pages.append({"page": page, "ratio": round(height / width, 6),
+                                    "source": f'/facsimiles/{identifier}.pdf#page={page}'})
     if "iiif" in issue:
         manifest = json.loads((CACHE / identifier / "iiif.json").read_bytes())
         for canvas in canvases(manifest, issue["iiif_pages"]):
@@ -64,6 +71,8 @@ def restore(issue, specifications):
             save(ROOT / "static" / relative, image_bytes(preview, "WEBP", quality=86, method=5))
             entries.append({"page": page, "file": f"/{relative}", "source": painting_url,
                             "width": preview.width, "height": preview.height})
+            print_pages.append({"page": page, "ratio": round(original.height / original.width, 6),
+                                "source": f'/facsimile/{identifier}/#scan-{page}'})
             sources[page] = painting_url
     for spec in specifications:
         page = spec.get("view", spec["page"])
@@ -71,11 +80,20 @@ def restore(issue, specifications):
         left, top, right, bottom = spec["box"]
         if not (0 <= left < right <= 1 and 0 <= top < bottom <= 1):
             raise ValueError(f"{identifier} : recadrage hors de la page {page}")
-        crop = image.crop((round(left * image.width), round(top * image.height),
-                           round(right * image.width), round(bottom * image.height)))
+        crop_x, crop_y = round(left * image.width), round(top * image.height)
+        crop = image.crop((crop_x, crop_y, round(right * image.width), round(bottom * image.height)))
         stem = spec["id"]
         original = ROOT / f"illustrations/originales/{identifier}/{stem}.png"
         save(original, image_bytes(crop, "PNG", optimize=True))
+        if spec.get("isolate") or spec.get("ellipses"):
+            alpha = Image.new("L", crop.size, 0)
+            mask = ImageDraw.Draw(alpha)
+            for kind, draw in (("isolate", mask.rectangle), ("ellipses", mask.ellipse)):
+                for x1, y1, x2, y2 in spec.get(kind, []):
+                    draw((round(x1 * image.width) - crop_x, round(y1 * image.height) - crop_y,
+                          round(x2 * image.width) - crop_x, round(y2 * image.height) - crop_y), fill=255)
+            crop = crop.convert("RGBA")
+            crop.putalpha(alpha)
         crop.thumbnail((1320, 1600), Image.Resampling.LANCZOS)
         relative = f"illustrationes/{identifier}/{stem}.webp"
         save(ROOT / "static" / relative, image_bytes(crop, "WEBP", quality=91, method=6))
@@ -85,13 +103,26 @@ def restore(issue, specifications):
                            original=original.relative_to(ROOT).as_posix()))
     record = json.dumps(assets, ensure_ascii=False, indent=2) + "\n"
     save(ROOT / f"data/illustrations/{identifier}.json", record.encode())
+    for frame in print_pages:
+        frame["figures"] = [
+            {name: asset[name] for name in ("id", "box", "width", "height", "web", "alt", "source")}
+            for asset in assets if asset.get("view", asset["page"]) == frame["page"]
+        ]
+    record = json.dumps(print_pages, ensure_ascii=False, indent=2) + "\n"
+    save(ROOT / f"static/pagines/{identifier}.json", record.encode())
     edition = f'/numeros/{issue["series"].lower()}/{issue["year"]}/{issue["number"]:03}/'
     write_facsimile(issue, edition, entries)
     print(f"{identifier}: {len(assets)} éléments graphiques, {issue['views']} vues")
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("ids", nargs="*")
+    selected = set(cli.parse_args().ids)
     issues = json.loads((ROOT / "sources/pilotes.json").read_bytes())
     specifications = json.loads((ROOT / "sources/illustrations.json").read_bytes())
+    if selected - specifications.keys():
+        cli.error("Numéro inconnu")
     for issue in issues:
-        restore(issue, specifications[issue["id"]])
+        if not selected or issue["id"] in selected:
+            restore(issue, specifications[issue["id"]])

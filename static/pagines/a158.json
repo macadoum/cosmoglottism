@@ -1,0 +1,116 @@
+[
+  {
+    "page": 113,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-113",
+    "figures": [
+      {
+        "id": "bandeau-interlingue-union",
+        "box": [
+          0.027,
+          0.025,
+          0.898,
+          0.302
+        ],
+        "width": 1277,
+        "height": 569,
+        "web": "/illustrationes/a158/bandeau-interlingue-union.webp",
+        "alt": "Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4ncGcnoHqf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 114,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-114",
+    "figures": []
+  },
+  {
+    "page": 115,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-115",
+    "figures": []
+  },
+  {
+    "page": 116,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-116",
+    "figures": []
+  },
+  {
+    "page": 117,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-117",
+    "figures": []
+  },
+  {
+    "page": 118,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-118",
+    "figures": []
+  },
+  {
+    "page": 119,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-119",
+    "figures": []
+  },
+  {
+    "page": 120,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-120",
+    "figures": []
+  },
+  {
+    "page": 121,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-121",
+    "figures": []
+  },
+  {
+    "page": 122,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-122",
+    "figures": []
+  },
+  {
+    "page": 123,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-123",
+    "figures": []
+  },
+  {
+    "page": 124,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-124",
+    "figures": []
+  },
+  {
+    "page": 125,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-125",
+    "figures": [
+      {
+        "id": "cruce-parol",
+        "box": [
+          0.027,
+          0.322,
+          0.529,
+          0.681
+        ],
+        "width": 736,
+        "height": 737,
+        "web": "/illustrationes/a158/cruce-parol.webp",
+        "alt": "Grille completat del cruce-parol del númere 157",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4ncmj3wSeq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 126,
+    "ratio": 1.399455,
+    "source": "/facsimile/a158/#scan-126",
+    "figures": []
+  }
+]

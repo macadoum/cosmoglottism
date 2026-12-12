@@ -59,6 +59,7 @@ def main():
              for path in SITE.rglob("*.html")}
     catalogue = json.loads((ROOT / "CATALOGUE.json").read_bytes())
     counts = []
+    printed_pages = 0
     for issue in catalogue:
         path, _ = local_path("/", issue["path"])
         tree = pages[path]
@@ -76,9 +77,26 @@ def main():
             item.drop_tree()
         assert key(normalized(edition.text_content())) == issue["text_sha256"], f"Écart du texte HTML : {path}"
         manifest_path = ROOT / "data/illustrations" / f'{issue["id"]}.json'
-        for asset in json.loads(manifest_path.read_bytes()):
+        assets = json.loads(manifest_path.read_bytes())
+        for asset in assets:
             assert asset["source"].startswith("https://"), asset
             assert (ROOT / asset["original"]).is_file(), asset
+        layout = json.loads((SITE / "pagines" / f'{issue["id"]}.json').read_bytes())
+        assert [leaf["page"] for leaf in layout] == issue["page_markers"], path
+        printed_pages += len(layout)
+        printed_figures = []
+        for leaf in layout:
+            target, fragment = local_path(issue["path"], leaf["source"])
+            assert target.is_file() and (target not in pages or fragment in pages[target].xpath("//@id")), leaf
+            assert 0 < leaf["ratio"] < 3, leaf
+            for figure in leaf["figures"]:
+                image, _ = local_path(issue["path"], figure["web"])
+                x1, y1, x2, y2 = figure["box"]
+                assert image.is_file() and 0 <= x1 < x2 <= 1 and 0 <= y1 < y2 <= 1, figure
+                printed_figures.append(figure["id"])
+        expected_figures = [asset["id"] for asset in assets
+                            if asset.get("view", asset["page"]) in issue["page_markers"]]
+        assert sorted(printed_figures) == sorted(expected_figures), path
         counts.append({"numero": issue["title"], "mots": issue["words"],
                        "articles": len(toc), "illustrations": len(figures),
                        "reperes": len(issue["page_markers"])})
@@ -91,7 +109,8 @@ def main():
     assert (SITE / "pagefind/pagefind.js").is_file(), "Pagefind absent"
     assert hashlib.sha256((ROOT / "CATALOGUE.json").read_bytes()).digest() == hashlib.sha256(
         (ROOT / "data/catalogue.json").read_bytes()).digest()
-    print(json.dumps({"html": len(pages), "liens_locaux": links, "numeros": counts}, ensure_ascii=False, indent=2))
+    print(json.dumps({"html": len(pages), "liens_locaux": links, "pages_originales": printed_pages,
+                      "numeros": counts}, ensure_ascii=False, indent=2))
 
 
 if __name__ == "__main__":

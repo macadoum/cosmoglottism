@@ -130,8 +130,8 @@ def asciidoc_table(raw):
 
 def marker(issue, label):
     page = escape(str(label))
-    return (f'<span class="page-marker" id="p-{page}" data-edition="true" data-pagefind-ignore="all" '
-            f'aria-label="Págine {page}"><a href="#p-{page}">p. {page}</a></span>')
+    return (f'<div class="page-marker" id="p-{page}" data-edition="true" data-pagefind-ignore="all" '
+            f'aria-label="Págine {page}"><a href="#p-{page}">p. {page}</a></div>')
 
 
 def figure(asset):
@@ -176,7 +176,6 @@ def issue_content(issue, raw, annotations, assets):
         nonlocal section_open
         identity = f"art-{index}"
         if section_open:
-            output.append(f'<div class="article-nav-slot" data-article="{len(toc) - 1}" data-edition="true"></div>')
             output.append("</section>")
         section_open = True
         output.append(f'<section markdown="1" class="review-article" id="{identity}" aria-labelledby="{identity}-title">')
@@ -277,17 +276,7 @@ def issue_content(issue, raw, annotations, assets):
     if note_texts:
         raise ValueError(f'{issue["id"]}: notes sans point d’insertion')
     if section_open:
-        output.extend([f'<div class="article-nav-slot" data-article="{len(toc) - 1}" data-edition="true"></div>', "</section>"])
-    for i, entry in enumerate(toc):
-        nav = []
-        if i:
-            nav.append(f'<a href="#{toc[i - 1]["id"]}">← Articul precedent</a>')
-        if i + 1 < len(toc):
-            nav.append(f'<a href="#{toc[i + 1]["id"]}">Secuent articul →</a>')
-        before = f'<div class="article-nav-slot" data-article="{i}" data-edition="true"></div>'
-        after = (f'<nav class="article-nav" data-edition="true" data-pagefind-ignore="all" '
-                 f'aria-label="Navigation inter articules">{"".join(nav)}</nav>')
-        output[output.index(before)] = after
+        output.append("</section>")
     rendered = '<div class="transcription" data-pagefind-body>\n' + "\n".join(output) + "\n</div>"
     parsed = html.fragment_fromstring(rendered)
     for item in parsed.xpath(".//*[@data-edition='true']"):

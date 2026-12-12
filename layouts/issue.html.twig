@@ -2,7 +2,7 @@
 {% set collection = site.data.catalogue %}
 {% set issue = collection|filter(n => n.id == page.issue_id)|first %}
 {% block body_class %}issue-page {{ issue.style }}{% endblock %}
-{% block head %}<script defer src="/js/issue.js"></script>{% endblock %}
+{% block head %}<script type="module" src="/js/issue.js"></script>{% endblock %}
 {% block main %}
 <main id="contenete" class="frame">
   <nav class="crumb" aria-label="Positional navigation"><a href="/#numeros">Archives</a><span aria-hidden="true">/</span><span>{{ issue.year }}</span></nav>
@@ -30,7 +30,15 @@
       <nav class="reading-modes" aria-label="Modes de letura">
         <a href="#edition" aria-current="true">Edition digital</a>
         <a href="{{ issue.facsimile_path|default(issue.scan) }}">Facsimile <span aria-hidden="true">↗</span></a>
+        <label class="theme-menu" hidden>Tema
+          <select class="theme-choice">
+            <option value="continu">Letura continuat</option>
+            <option value="original">Págines del original</option>
+            <option value="gabinete">Gabinete nocturn</option>
+          </select>
+        </label>
       </nav>
+      <p class="theme-status" role="status" hidden></p>
       {% if issue.notice|default %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
       <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
            data-series="{{ issue.series }}" data-year="{{ issue.year }}"
@@ -43,6 +51,16 @@
         </figure>
         {% endif %}
         {{ page.content|raw }}
+        <div class="print-reader" data-pages="/pagines/{{ issue.id }}.json" hidden>
+          <nav class="print-controls" aria-label="Navigation inter págines">
+            <button type="button" data-print-direction="-1" aria-label="Págine precedent">← <span>Precedent</span></button>
+            <label>Págine <select class="print-jump"></select></label>
+            <span class="print-current" aria-live="polite"></span>
+            <button type="button" data-print-direction="1" aria-label="Págine secuent"><span>Secuent</span> →</button>
+            <a class="print-scan" href="{{ issue.facsimile_path }}">Scan original</a>
+          </nav>
+          <div class="print-canvas"></div>
+        </div>
       </div>
       <aside class="references">
         <h2>Fontes</h2>

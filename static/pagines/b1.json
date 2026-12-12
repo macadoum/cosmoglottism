@@ -1,0 +1,177 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-1",
+    "figures": [
+      {
+        "id": "bandeau-informationes",
+        "box": [
+          0.073,
+          0.054,
+          0.986,
+          0.151
+        ],
+        "width": 1320,
+        "height": 200,
+        "web": "/illustrationes/b1/bandeau-informationes.webp",
+        "alt": "Bandeau dessinat del unesim númere de Cosmoglotta-Informationes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-3",
+    "figures": [
+      {
+        "id": "insigne-berggren",
+        "box": [
+          0.824,
+          0.088,
+          0.964,
+          0.159
+        ],
+        "width": 296,
+        "height": 215,
+        "web": "/illustrationes/b1/insigne-berggren.webp",
+        "alt": "Un circul con un linea undat",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHs8ttA9/full/max/0/default.jpg"
+      },
+      {
+        "id": "insignes-de-wahl",
+        "box": [
+          0.185,
+          0.16,
+          0.814,
+          0.299
+        ],
+        "width": 1320,
+        "height": 418,
+        "web": "/illustrationes/b1/insignes-de-wahl.webp",
+        "alt": "Tri monogrammas circulari proposit de Edgar de Wahl",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHs8ttA9/full/max/0/default.jpg"
+      },
+      {
+        "id": "insigne-akerman",
+        "box": [
+          0.752,
+          0.36,
+          0.97,
+          0.499
+        ],
+        "width": 461,
+        "height": 421,
+        "web": "/illustrationes/b1/insigne-akerman.webp",
+        "alt": "Stelle de quin puntes con li litteres LI e OCC",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHs8ttA9/full/max/0/default.jpg"
+      },
+      {
+        "id": "insignes-haller",
+        "box": [
+          0.058,
+          0.628,
+          0.246,
+          0.999
+        ],
+        "width": 397,
+        "height": 1124,
+        "web": "/illustrationes/b1/insignes-haller.webp",
+        "alt": "Quar insignes circulari de Ferd. Haller",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHs8ttA9/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-4",
+    "figures": [
+      {
+        "id": "insignes-varela",
+        "box": [
+          0.596,
+          0.104,
+          0.916,
+          0.201
+        ],
+        "width": 677,
+        "height": 294,
+        "web": "/illustrationes/b1/insignes-varela.webp",
+        "alt": "Du insignes circulari de Varela con li parol Occidental",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHygRiJR/full/max/0/default.jpg"
+      },
+      {
+        "id": "insignes-weinberg",
+        "box": [
+          0.058,
+          0.25,
+          0.479,
+          0.353
+        ],
+        "width": 889,
+        "height": 312,
+        "web": "/illustrationes/b1/insignes-weinberg.webp",
+        "alt": "Du arcuettes del projecte de Weinberg",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHygRiJR/full/max/0/default.jpg"
+      },
+      {
+        "id": "insignes-weinberg-monogrammas",
+        "box": [
+          0.584,
+          0.234,
+          0.936,
+          0.34
+        ],
+        "width": 744,
+        "height": 321,
+        "web": "/illustrationes/b1/insignes-weinberg-monogrammas.webp",
+        "alt": "Du variantes del arc con monogramma",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kQHygRiJR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.433507,
+    "source": "/facsimile/b1/#scan-10",
+    "figures": []
+  }
+]
