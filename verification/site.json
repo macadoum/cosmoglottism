@@ -1,0 +1,34 @@
+{
+  "html": 14,
+  "liens_locaux": 515,
+  "numeros": [
+    {
+      "numero": "Cosmoglotta A 38",
+      "mots": 6947,
+      "articles": 16,
+      "illustrations": 3,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 100",
+      "mots": 6406,
+      "articles": 17,
+      "illustrations": 11,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta B 1",
+      "mots": 5533,
+      "articles": 16,
+      "illustrations": 8,
+      "reperes": 10
+    },
+    {
+      "numero": "Cosmoglotta A 158",
+      "mots": 6697,
+      "articles": 14,
+      "illustrations": 2,
+      "reperes": 14
+    }
+  ]
+}

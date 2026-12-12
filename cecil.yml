@@ -1,0 +1,29 @@
+title: Cosmoglotta
+baseline: Archives del revúe
+description: "Edition digital del archives de Cosmoglotta in Occidental-Interlingue."
+baseurl: http://127.0.0.1:8314/
+canonicalurl: false
+language: ie
+languages:
+  - code: ie
+    name: Interlingue
+    locale: ie
+timezone: Europe/Paris
+taxonomies: []
+pages:
+  frontmatter: yaml
+  pagination:
+    enabled: false
+  generators:
+    enabled: false
+output:
+  dir: _site
+data:
+  ext: [json]
+layouts:
+  autoescape: html
+  images:
+    responsive: false
+    lazy: false
+optimize:
+  enabled: false

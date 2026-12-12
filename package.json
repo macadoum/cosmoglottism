@@ -1,0 +1,11 @@
+{
+  "name": "cosmoglotta-archives",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0"
+  }
+}

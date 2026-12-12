@@ -1,0 +1,53 @@
+{% extends 'base.html.twig' %}
+{% set collection = site.data.catalogue %}
+{% block body_class %}archive-page{% endblock %}
+{% block head %}<script defer src="/js/archive.js"></script>{% endblock %}
+{% block main %}
+<main id="contenete" class="frame">
+  <section class="archive-intro">
+    <div class="intro-copy">
+      <p class="eyebrow">Jurnal in Occidental-Interlingue</p>
+      <h1>Archives de<br>Cosmoglotta</h1>
+      <p class="lede">Leer li númeres del revúe con lor illustrationes original o consultar li facsimiles.</p>
+      <a class="primary-link" href="#numeros">Consultar li archives <span aria-hidden="true">↓</span></a>
+    </div>
+    {% set feature = collection|filter(n => n.id == 'a100')|first %}
+    {% if feature.cover %}
+      <figure class="feature">
+        <a href="{{ feature.path }}" aria-label="Leer Cosmoglotta A 100">
+          <img src="/illustrationes/{{ feature.id }}/{{ feature.cover.id }}.webp"
+               alt="{{ feature.cover.alt }}" width="{{ feature.cover.width }}" height="{{ feature.cover.height }}">
+        </a>
+        <figcaption><a href="{{ feature.path }}">Serie A · Nr 100</a><span>{{ feature.period }}</span></figcaption>
+      </figure>
+    {% endif %}
+  </section>
+  <section id="numeros" class="catalogue" aria-labelledby="catalogue-title">
+    <div class="catalogue-head">
+      <h2 id="catalogue-title">Númeres</h2>
+      <form class="catalogue-controls" hidden aria-label="Ordinar e filtrar li númeres">
+        <label>Serie <select name="serie"><option value="">Omni</option><option>A</option><option>B</option></select></label>
+        <label>Annu <select name="annu"><option value="">Omni</option>{% for year in collection|map(n => n.year)|reduce((years, year) => year in years ? years : years|merge([year]), []) %}<option>{{ year }}</option>{% endfor %}</select></label>
+        <label>Órdine <select name="ordine"><option value="date">Cronologic</option><option value="series">Per serie</option><option value="number">Per númere</option></select></label>
+      </form>
+    </div>
+    <p class="no-results" role="status" hidden>Null númere por ti selection.</p>
+    <ol class="issue-list">
+      {% for issue in collection %}
+      <li data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-number="{{ issue.number }}" data-date="{{ issue.date }}">
+        <a class="archive-item" href="{{ issue.path }}">
+          <div class="item-image {{ issue.style }}">
+            {% if issue.cover %}
+              <img src="/illustrationes/{{ issue.id }}/{{ issue.cover.id }}.webp"
+                   alt="{{ issue.cover.alt }}" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" loading="lazy">
+            {% endif %}
+          </div>
+          <h3>{{ issue.title }}</h3>
+          <p>{{ issue.period }}</p>
+        </a>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+</main>
+{% endblock %}

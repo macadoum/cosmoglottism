@@ -9,3 +9,22 @@ Les deux catalogues ANNO ont renvoyé un écran de vérification Turnstile aux c
 Git, Node 22, PHP 8.4.25 avec les extensions Cecil, Python avec lxml et Pillow, Poppler et Chromium ont été localisés. Cecil 9.38.0 a été téléchargé et la somme SHA-256 officielle vérifiée. Le thème KBooks a été examiné dans le dépôt local en lecture seule au commit `edab71f`, après une réponse 404 du dépôt distant. Le sommaire natif, la navigation précédente/suivante et la typographie du lecteur sont adaptés au projet.
 
 L’ÖNB précise les conditions d’usage des fichiers web et la nécessité de vérifier les droits de tiers. Les notices Internet Archive examinées n’indiquent pas de licence. La validation publique des droits reste ouverte.
+
+## Restauration et vérification — 12 décembre 2026
+
+L’API IIIF publique de l’ÖNB a fourni les vues qui manquaient après le premier contrôle. Les dix vues de B 1 incluent le bulletin de Prague. La vue suivante commence au nº 2. Le volume de 1950 situe A 158 entre les pages imprimées 113 et 126.
+
+| Numéro | Texte | Pages examinées | Éléments graphiques intégrés | Limites éditoriales |
+|---|---|---:|---:|---|
+| A 38 | HTML importé, parallèle Occidental et Esperanto, deux notes liées | 16 + 8 | 3 | Les huit pages du supplément nº 7 sont en fac-similé. Leur transcription reste à trouver. |
+| A 100 | HTML importé, trois écarts confirmés et corrigés | 16 | 11 | Les différences d’orthographe entre transcription et impression restent à relever mot à mot. |
+| B 1 | HTML importé, tableau des souscripteurs restructuré, annexe de Prague incluse | 10 | 8 | Plusieurs propositions d’insignes sont conservées dans des groupes tels qu’imprimés. |
+| A 158 | HTML PBworks importé, repères aux débuts des pages imprimées | 14 | 2 | La grille des solutions du nº 157 a été rétablie avec son image originale. |
+
+Les 64 vues ont été examinées pour contrôler l’identité du numéro, les limites des cahiers, la mise en page et les éléments graphiques. Les points d’insertion ont été comparés aux scans. Les repères des textes qui démarrent en milieu de paragraphe indiquent le bloc le plus proche. Se reporter au catalogue pour les changements confirmés et les empreintes des transcriptions.
+
+La vérification reproductible compare le texte HTML de Cecil au texte éditorial préparé et contrôle l’ordre des articles, les sommaires, les médias, les ancres, les liens internes et l’index Pagefind. La collation avec les originaux a porté sur la structure, les illustrations et les écarts décrits dans le catalogue. Une collation intégrale des variantes orthographiques n’a pas été réalisée.
+
+La compilation produit 14 fichiers HTML et Pagefind indexe quatre éditions. Le contrôle automatique valide 515 liens et références locales. Les vérifications navigateur couvrent trois tailles émulées dans Chromium, le filtrage, le tri, les sommaires, la navigation, les fac-similés, les résultats de recherche et la page d’erreur. Les captures des ouvertures d’édition sont disponibles pour ordinateur et téléphone.
+
+Le travail reste local. La clarification des droits de réutilisation et la validation de la présentation précèdent l’ouverture publique.

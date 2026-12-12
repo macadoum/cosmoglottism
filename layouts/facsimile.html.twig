@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+{% block main %}
+<main id="contenete" class="frame facsimile">
+  <nav class="crumb" aria-label="Positional navigation"><a href="/#numeros">Archives</a><span aria-hidden="true">/</span><a href="{{ page.edition }}">Edition digital</a></nav>
+  <h1>{{ page.title }}</h1>
+  <p><a href="{{ page.source }}">{{ page.provider }}</a>{% if page.pdf|default %} · <a href="{{ page.pdf }}">PDF</a>{% endif %}</p>
+  {% if page.pdf|default %}
+    <object class="pdf-reader" data="{{ page.pdf }}" type="application/pdf" aria-label="{{ page.title }}">
+      <p><a href="{{ page.pdf }}">Aperter li PDF</a></p>
+    </object>
+  {% else %}
+    <nav class="scan-index" aria-label="Págines original">
+      {% for scan in page.scans %}<a href="#scan-{{ scan.page }}">{{ scan.page }}</a>{% endfor %}
+    </nav>
+    <div class="scan-pages">
+      {% for scan in page.scans %}
+        <figure id="scan-{{ scan.page }}">
+          <a href="{{ scan.source }}"><img src="{{ scan.file }}" width="{{ scan.width }}" height="{{ scan.height }}" loading="lazy" alt="Facsimile, págine {{ scan.page }}"></a>
+          <figcaption>Págine {{ scan.page }}</figcaption>
+        </figure>
+      {% endfor %}
+    </div>
+  {% endif %}
+</main>
+{% endblock %}

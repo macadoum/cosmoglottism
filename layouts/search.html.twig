@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+{% block body_class %}search-page{% endblock %}
+{% block head %}<script type="module" src="/js/search.js"></script>{% endblock %}
+{% block main %}
+<main id="contenete" class="frame search">
+  <h1>Sercha in li archives</h1>
+  <form role="search" class="search-form">
+    <label for="q">Parol o frase</label>
+    <input type="search" name="q" id="q" required maxlength="250">
+    <button type="submit">Serchar</button>
+  </form>
+  <p id="search-status" role="status"></p>
+  <ol id="search-results"></ol>
+  <noscript><p>Activa JavaScript por serchar in li textus.</p></noscript>
+</main>
+{% endblock %}

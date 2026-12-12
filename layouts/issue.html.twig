@@ -1,0 +1,67 @@
+{% extends 'base.html.twig' %}
+{% set collection = site.data.catalogue %}
+{% set issue = collection|filter(n => n.id == page.issue_id)|first %}
+{% block body_class %}issue-page {{ issue.style }}{% endblock %}
+{% block head %}<script defer src="/js/issue.js"></script>{% endblock %}
+{% block main %}
+<main id="contenete" class="frame">
+  <nav class="crumb" aria-label="Positional navigation"><a href="/#numeros">Archives</a><span aria-hidden="true">/</span><span>{{ issue.year }}</span></nav>
+  <header class="issue-masthead">
+    <p class="issue-label">Serie {{ issue.series }} <span aria-hidden="true">·</span> Nr {{ issue.number }}</p>
+    <h1>{{ issue.edition }}</h1>
+    <div class="issue-deck"><p>{{ issue.period }}</p><p>{{ issue.pages }} págines</p></div>
+  </header>
+  <div class="issue-body">
+    <aside class="issue-side">
+      <details class="contents" open>
+        <summary>Contenete</summary>
+        <nav aria-label="Contenete del númere">
+          <ol>{% for entry in page.toc_entries %}<li><a href="#{{ entry.id }}">{{ entry.title }}</a></li>{% endfor %}</ol>
+        </nav>
+      </details>
+      {% if page.printed_pages %}
+        <details class="page-index">
+          <summary>Págines original</summary>
+          <nav aria-label="Págines original">{% for number in page.printed_pages %}<a href="#p-{{ number }}">{{ number }}</a>{% endfor %}</nav>
+        </details>
+      {% endif %}
+    </aside>
+    <div class="reading">
+      <nav class="reading-modes" aria-label="Modes de letura">
+        <a href="#edition" aria-current="true">Edition digital</a>
+        <a href="{{ issue.facsimile_path|default(issue.scan) }}">Facsimile <span aria-hidden="true">↗</span></a>
+      </nav>
+      {% if issue.notice|default %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
+      <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
+           data-series="{{ issue.series }}" data-year="{{ issue.year }}"
+           data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">
+        {% if issue.cover %}
+        <figure class="lead-figure" data-pagefind-ignore="all">
+          <img src="/illustrationes/{{ issue.id }}/{{ issue.cover.id }}.webp"
+               width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" alt="{{ issue.cover.alt }}">
+          <figcaption><a href="{{ issue.cover.source }}">Original · p. {{ issue.cover.page }}</a></figcaption>
+        </figure>
+        {% endif %}
+        {{ page.content|raw }}
+      </div>
+      <aside class="references">
+        <h2>Fontes</h2>
+        <a href="{{ issue.transcript }}">Transcription</a>
+        <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
+        {% if issue.iiif|default %}<a href="{{ issue.iiif }}">Manifest IIIF</a>{% endif %}
+        {% if issue.pdf|default %}<a href="{{ issue.pdf }}">PDF del fonte</a>{% endif %}
+      </aside>
+    </div>
+  </div>
+  <nav class="issue-navigation" aria-label="Navigation inter númeres">
+    {% for entry in collection %}
+      {% if entry.id == issue.id %}
+        {% set previous = loop.first ? null : collection[loop.index0 - 1] %}
+        {% set next = loop.last ? null : collection[loop.index0 + 1] %}
+        <div>{% if previous %}<a rel="prev" href="{{ previous.path }}"><span>← Precedent</span>{{ previous.title }}</a>{% endif %}</div>
+        <div>{% if next %}<a rel="next" href="{{ next.path }}"><span>Secuent →</span>{{ next.title }}</a>{% endif %}</div>
+      {% endif %}
+    {% endfor %}
+  </nav>
+</main>
+{% endblock %}

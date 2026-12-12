@@ -1,0 +1,55 @@
+# Cosmoglotta — Archives numériques
+
+Édition pilote des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient A 38, A 100, B 1 et A 158. Les fac-similés se consultent depuis les éditions HTML.
+
+## Consulter la version locale
+
+Le dossier `_site` contient le site statique construit. Depuis la racine du projet, servir ce dossier en HTTP pour utiliser aussi la recherche.
+
+```powershell
+node scripts/serve.mjs 8314
+```
+
+Ouvrir [Cosmoglotta en local](http://127.0.0.1:8314/). Le serveur écoute sur la boucle locale.
+
+## Construire
+
+La compilation utilise Node.js, npm et PHP 8.3 ou ultérieur avec `fileinfo`, `gd` et `mbstring`. Sur Windows, `PHP_BIN` peut contenir le chemin de `php.exe`. Le script vérifie le SHA-256 du PHAR de Cecil 9.38.0 et le télécharge si nécessaire. Pagefind 1.6.0 est verrouillé par npm.
+
+```powershell
+npm ci
+npm run build
+```
+
+Les transcriptions préparées et les médias Web figurent dans le dépôt. La compilation ordinaire utilise ces fichiers. Le cache des sources et les recadrages originaux sont conservés dans le dossier local et dans la sauvegarde. Netlify utilise la même commande de compilation et le répertoire `_site`. La préparation Netlify a été vérifiée localement. Toute publication reste soumise à la validation de la présentation et à la clarification des droits.
+
+## Restaurer et documenter un numéro
+
+| Fichier ou dossier | Rôle |
+|---|---|
+| `sources/pilotes.json` | Identités, références bibliographiques et URL des sources |
+| `sources/cache/` | Copies HTML, PDF, manifestes IIIF et vues JPEG |
+| `sources/annotations/` | Sections, repères, corrections vérifiées et réserves |
+| `sources/illustrations.json` | Recadrages normalisés et positions dans les transcriptions |
+| `illustrations/originales/` | Recadrages PNG issus des scans, sans colorisation |
+| `static/illustrationes/` | Recadrages WebP et légendes associées via le catalogue |
+| `static/facsimiles/` | PDF d’Internet Archive et vues Web issues de l’API IIIF |
+| `pages/numeros/` | Éditions Markdown par série, année et numéro, avec composants HTML |
+| `data/`, `CATALOGUE.json` | Inventaires générés pour Twig et le suivi |
+| `layouts/`, `static/css/`, `static/js/` | Modèles Twig et interface en Interlingue |
+
+```powershell
+python -m pip install -r requirements.txt
+python scripts/fetch_sources.py
+python scripts/restore_images.py
+python scripts/import_editions.py
+python scripts/import_editions.py --check
+npm run build
+python scripts/validate.py
+```
+
+Les scripts réutilisent les téléchargements vérifiés. Les annotations sont rattachées à l’empreinte du HTML éditorial d’origine. Les positions des figures sont des indices de blocs et les recadrages sont exprimés relativement aux dimensions de la page. Pour modifier un texte durablement, adapter les annotations et documenter la justification. L’import conserve les Markdown retouchés qui diffèrent de leur dernière génération enregistrée.
+
+Pour les tests navigateur, installer Playwright et Chromium ou fournir `PLAYWRIGHT_MODULE` et `CHROMIUM_BIN`. Une fois le serveur local lancé, `node scripts/test_browser.mjs` écrit les captures et le résultat des contrôles dans `verification/local/`.
+
+Lire [le suivi](PROGRESS.md) pour les limites de la restauration et [les sources](SOURCES.md) pour la provenance et les conditions de réutilisation.
