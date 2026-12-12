@@ -48,6 +48,12 @@ async function search(page, query, expected) {
     await match.waitFor();
     assert.ok(word.startsWith(await match.textContent()));
     await page.waitForFunction(() => document.activeElement?.id === 'occurrence-trovat');
+    await page.locator('.historical-figure img').evaluateAll(async images => {
+      await Promise.all(images.map(image => {
+        image.loading = 'eager';
+        return image.decode();
+      }));
+    });
     await page.waitForFunction(() => {
       const element = document.getElementById('occurrence-trovat');
       const box = element.getBoundingClientRect();

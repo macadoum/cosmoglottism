@@ -116,7 +116,7 @@ figcaption { line-height: 1.35; }
 .page-marker a { text-decoration: none; }
 .page-marker:target, .review-article:target h2 { text-decoration: underline; text-decoration-color: var(--rule); }
 .historical-figure { margin: 1.15em auto; width: min(100%, 34rem); text-align: center; }
-.historical-figure img { margin-inline: auto; max-height: 30rem; width: auto; object-fit: contain; mix-blend-mode: multiply; }
+.historical-figure img { margin-inline: auto; max-height: 30rem; object-fit: contain; mix-blend-mode: multiply; }
 .table-scroll { overflow: auto; margin-block: .7em; }
 .transcription table { border-collapse: collapse; width: 100%; font-size: .92em; }
 .transcription th, .transcription td { text-align: start; border-bottom: 1px solid var(--soft-rule); padding: .32rem .5rem; }
