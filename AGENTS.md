@@ -8,4 +8,4 @@
 - Réserver les fichiers générés aux scripts et intégrer les corrections en amont. L’import signale les fichiers modifiés à la main.
 - Appliquer la règle typographique commune du README. Réserver les mises en relief du corps aux marques présentes dans la transcription ou attestées au fac-similé.
 - En fin d’intervention, compiler Cecil puis Pagefind, vérifier les ancres, les médias et le texte construit. Vérifier également l’affichage étroit, le sommaire et la recherche.
-- Le dépôt KBooks sert de référence en lecture seule. La publication sur un dépôt distant ou sur Netlify attend la validation du rendu et des droits de réutilisation.
+- Le dépôt KBooks sert de référence en lecture seule. Conserver les crédits et vérifier les conditions de réutilisation de toute nouvelle source avant de l’ajouter au site public.

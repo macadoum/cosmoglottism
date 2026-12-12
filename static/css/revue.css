@@ -50,8 +50,9 @@ h1, h2, h3 { line-height: 1.13; }
 .site-header nav a { color: var(--ink); font-weight: 650; text-decoration: none; }
 .site-header nav a:hover, .site-header nav a[aria-current] { color: var(--accent); text-decoration: underline; }
 .site-footer { margin-top: 4rem; border-top: 1px solid var(--soft-rule); }
-.footer-inner { padding-block: 1.5rem; color: var(--muted); font-size: .95rem; }
+.footer-inner { flex-wrap: wrap; padding-block: 1.5rem; color: var(--muted); font-size: .95rem; }
 .footer-inner a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.footer-inner .cecil-credit { color: var(--muted); font: .78rem var(--sans); text-decoration: underline; }
 .archive-intro { display: grid; grid-template-columns: 1.12fr .88fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; padding: 3.8rem 0 3.3rem; }
 .eyebrow { color: var(--accent); font-weight: 700; text-transform: uppercase; }
 .archive-intro h1 { font-size: clamp(3.2rem, 7vw, 6.25rem); letter-spacing: -.071em; line-height: .96; margin: .7rem 0 1.05rem; }
