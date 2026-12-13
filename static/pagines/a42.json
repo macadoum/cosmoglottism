@@ -1,0 +1,113 @@
+[
+  {
+    "page": 77,
+    "ratio": 1.637228,
+    "source": "/facsimiles/a42.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.065,
+          0.056,
+          0.965,
+          0.306
+        ],
+        "width": 993,
+        "height": 452,
+        "web": "/illustrationes/a42/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, septembre–octobre 1927",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n042_sep-okt/Kosmoglott-Cosmoglotta_%281927%29_n042_sep-okt.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "ratio": 1.632075,
+    "source": "/facsimiles/a42.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.626846,
+    "source": "/facsimiles/a42.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.638211,
+    "source": "/facsimiles/a42.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.639077,
+    "source": "/facsimiles/a42.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.621333,
+    "source": "/facsimiles/a42.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.633784,
+    "source": "/facsimiles/a42.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.610818,
+    "source": "/facsimiles/a42.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.632928,
+    "source": "/facsimiles/a42.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.627346,
+    "source": "/facsimiles/a42.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a42.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.615385,
+    "source": "/facsimiles/a42.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.636856,
+    "source": "/facsimiles/a42.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.626005,
+    "source": "/facsimiles/a42.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a42.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 92,
+    "ratio": 1.618351,
+    "source": "/facsimiles/a42.pdf#page=16",
+    "figures": []
+  }
+]

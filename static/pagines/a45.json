@@ -1,0 +1,113 @@
+[
+  {
+    "page": 21,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a45.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.036,
+          0.073,
+          0.93,
+          0.314
+        ],
+        "width": 1320,
+        "height": 586,
+        "web": "/illustrationes/a45/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, februar 1928",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n045_feb/Kosmoglott-Cosmoglotta_%281928%29_n045_feb.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "ratio": 1.625245,
+    "source": "/facsimiles/a45.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a45.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.621595,
+    "source": "/facsimiles/a45.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.644711,
+    "source": "/facsimiles/a45.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.639604,
+    "source": "/facsimiles/a45.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a45.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.631631,
+    "source": "/facsimiles/a45.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.631527,
+    "source": "/facsimiles/a45.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.640594,
+    "source": "/facsimiles/a45.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.638889,
+    "source": "/facsimiles/a45.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.641865,
+    "source": "/facsimiles/a45.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 33,
+    "ratio": 1.629302,
+    "source": "/facsimiles/a45.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.647705,
+    "source": "/facsimiles/a45.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.625245,
+    "source": "/facsimiles/a45.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.643496,
+    "source": "/facsimiles/a45.pdf#page=16",
+    "figures": []
+  }
+]

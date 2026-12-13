@@ -1,0 +1,38 @@
+{
+  "sha256": "cd4e7de19dd059e57378b1da80297e939006e1bbc65d7d5a0802025dd5309eab",
+  "markers": {
+    "1": 1,
+    "15": 2,
+    "22": 3,
+    "36": 4,
+    "39": 5,
+    "42": 6,
+    "47": 7,
+    "53": 8,
+    "58": 9,
+    "60": 10,
+    "64": 11,
+    "66": 12,
+    "73": 13,
+    "84": 14,
+    "91": 15,
+    "102": 16,
+    "109": 17,
+    "121": 18,
+    "130": 19,
+    "163": 20
+  },
+  "inline_notes": true,
+  "omit": [132],
+  "footnotes": [
+    {"call": 133, "after": 145, "id": "nota-litteratura", "pattern": "footnote:\\[\\{pednote8035\\}\\]", "text_block": 132, "prefix": ":pednote8035:"},
+    {"call": 137, "id": "nota-litteratura", "pattern": "footnote:\\[\\{pednote8035\\}\\]", "reference_only": true},
+    {"call": 144, "id": "nota-litteratura", "pattern": "footnote:\\[\\{pednote8035\\}\\]", "reference_only": true}
+  ],
+  "scans": "20 vues examinées",
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a44/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  }
+}

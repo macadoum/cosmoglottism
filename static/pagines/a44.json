@@ -1,0 +1,137 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a44.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.035,
+          0.068,
+          0.929,
+          0.304
+        ],
+        "width": 1320,
+        "height": 573,
+        "web": "/illustrationes/a44/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, januar 1928",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n044_jan/Kosmoglott-Cosmoglotta_%281928%29_n044_jan.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.627451,
+    "source": "/facsimiles/a44.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a44.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.622678,
+    "source": "/facsimiles/a44.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.638256,
+    "source": "/facsimiles/a44.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.627451,
+    "source": "/facsimiles/a44.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a44.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.624878,
+    "source": "/facsimiles/a44.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a44.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.628684,
+    "source": "/facsimiles/a44.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.644711,
+    "source": "/facsimiles/a44.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.624266,
+    "source": "/facsimiles/a44.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a44.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.616505,
+    "source": "/facsimiles/a44.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.640516,
+    "source": "/facsimiles/a44.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.618677,
+    "source": "/facsimiles/a44.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 17,
+    "ratio": 1.638889,
+    "source": "/facsimiles/a44.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 18,
+    "ratio": 1.624266,
+    "source": "/facsimiles/a44.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a44.pdf#page=19",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.633761,
+    "source": "/facsimiles/a44.pdf#page=20",
+    "figures": []
+  }
+]

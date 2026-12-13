@@ -1,0 +1,43 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 77,
+    "box": [
+      0.065,
+      0.056,
+      0.965,
+      0.306
+    ],
+    "alt": "Bandeau original de Cosmoglotta, septembre–octobre 1927",
+    "issue": "a42",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n042_sep-okt/Kosmoglott-Cosmoglotta_%281927%29_n042_sep-okt.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 993,
+    "height": 452,
+    "web": "/illustrationes/a42/bandeau.webp",
+    "original": "illustrations/originales/a42/bandeau.png"
+  },
+  {
+    "id": "bandeau-suplement",
+    "role": "illustration",
+    "page": 33,
+    "view": 17,
+    "after": 140,
+    "box": [
+      0.021,
+      0.09,
+      0.875,
+      0.364
+    ],
+    "alt": "Bandeau del Supplement al Cosmoglotta, númere 10",
+    "caption": "Supplement al Cosmoglotta · Nr 10",
+    "issue": "a42",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n042_sep-okt/Kosmoglott-Cosmoglotta_%281927%29_n042_sep-okt.pdf#page=17",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1283,
+    "height": 691,
+    "web": "/illustrationes/a42/bandeau-suplement.webp",
+    "original": "illustrations/originales/a42/bandeau-suplement.png"
+  }
+]

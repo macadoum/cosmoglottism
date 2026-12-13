@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.032,
+      0.02,
+      0.923,
+      0.267
+    ],
+    "alt": "Bandeau original de Cosmoglotta, julí–august 1927",
+    "issue": "a41",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n041_jul-aug/Kosmoglott-Cosmoglotta_%281927%29_n041_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 591,
+    "web": "/illustrationes/a41/bandeau.webp",
+    "original": "illustrations/originales/a41/bandeau.png"
+  }
+]

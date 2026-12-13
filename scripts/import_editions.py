@@ -21,6 +21,7 @@ ATTRIBUTION = re.compile(r"\((?:Secun|Ex|Adaptat|Traductet)\s+.{3,170}\)", re.IG
 DIVIDER = re.compile(r"(?:[-–—]\s*){4,}")
 DASH_LINE = re.compile(r"^[-–—][ \u00a0]+\S")
 TRAILING_SIGNATURE = re.compile(rf"(.+?)([ \u00a0]{{2,}})({INITIALS})", re.DOTALL)
+INLINE_NOTE = re.compile(r"footnote:\[([^\[\]]+)\]")
 
 
 def json_file(path):
@@ -173,6 +174,39 @@ def style_paragraph(block, value):
             etree.SubElement(block, "span", {"class": "edition-signature"}).text = signature[3]
 
 
+def inline_notes(block, index):
+    notes = []
+    for part in list(block.iter()):
+        for attribute in ("text", "tail"):
+            if part is block and attribute == "tail":
+                continue
+            text = getattr(part, attribute) or ""
+            matches = list(INLINE_NOTE.finditer(text))
+            if not matches:
+                continue
+            setattr(part, attribute, text[:matches[0].start()])
+            previous = part
+            for position, match in enumerate(matches):
+                identifier = f"nota-{index}-{len(notes) + 1}"
+                reference = etree.Element("sup", {"id": f"{identifier}-ref", "data-edition": "true"})
+                etree.SubElement(reference, "a", {"href": f"#{identifier}", "role": "doc-noteref"}).text = "*"
+                if position == 0 and attribute == "text":
+                    part.insert(0, reference)
+                else:
+                    previous.addnext(reference)
+                previous = reference
+                end = matches[position + 1].start() if position + 1 < len(matches) else len(text)
+                reference.tail = text[match.end():end]
+                notes.append((identifier, normalized(match[1])))
+    return notes
+
+
+def append_note(output, expected, identifier, content):
+    output.append(f'<aside class="footnote" id="{identifier}" role="doc-footnote">{escape(content)} '
+                  f'<a data-edition="true" href="#{identifier}-ref" aria-label="Retornar al textu">↩</a></aside>')
+    expected.append(content)
+
+
 def issue_content(issue, raw, annotations, assets):
     blocks = source_blocks(issue, raw)
     fixed = annotations.get("sha256")
@@ -181,6 +215,7 @@ def issue_content(issue, raw, annotations, assets):
     headings = {int(i): h for i, h in annotations.get("headings", {}).items()}
     inserted = {int(i): value for i, value in annotations.get("insert_before", {}).items()}
     replacements = {int(i): pair for i, pair in annotations.get("replace", {}).items()}
+    symbols = annotations.get("symbols", {})
     omitted = set(annotations.get("omit", []))
     verse = set(annotations.get("verse", []))
     esperanto = set(annotations.get("esperanto", []))
@@ -229,7 +264,21 @@ def issue_content(issue, raw, annotations, assets):
             block.text = pattern.sub(after, block.text, count=1)
         if index in esperanto:
             block.set("lang", "eo")
+        if symbols:
+            for part in block.iter():
+                for attribute in ("text", "tail"):
+                    content = getattr(part, attribute)
+                    if content:
+                        for literal, symbol in symbols.items():
+                            content = content.replace(literal, symbol)
+                        setattr(part, attribute, content)
         original_editorial = block.text_content()
+        inline = []
+        if annotations.get("inline_notes") and index not in note_calls:
+            inline = inline_notes(block, index)
+            if len(inline) != len(INLINE_NOTE.findall(original_editorial)):
+                raise ValueError(f'{issue["id"]}: note inline mal formée au bloc {index}')
+            original_editorial = INLINE_NOTE.sub("", original_editorial)
         if index in note_calls:
             note = note_calls[index]
             candidates = [(part, attr, match) for part in block.iter() for attr in ("text", "tail")
@@ -238,13 +287,17 @@ def issue_content(issue, raw, annotations, assets):
             if len(candidates) != 1:
                 raise ValueError(f'{issue["id"]}: appel de note ambigu au bloc {index}')
             part, attr, match = candidates[0]
-            text = (relevant_text(source_by_index[note["text_block"]]).removeprefix(note["prefix"]).strip()
-                    if "text_block" in note else normalized(match[1]))
-            note_texts[note["after"]] = (note["id"], text)
+            reference = f'{note["id"]}-ref'
+            if note.get("reference_only"):
+                reference += f"-{index}"
+            else:
+                text = (relevant_text(source_by_index[note["text_block"]]).removeprefix(note["prefix"]).strip()
+                        if "text_block" in note else normalized(match[1]))
+                note_texts[note["after"]] = (note["id"], text)
             old = getattr(part, attr)
             before, after = old[:match.start()].rstrip(), old[match.end():]
             setattr(part, attr, before)
-            sup = etree.Element("sup", {"id": f'{note["id"]}-ref', "data-edition": "true"})
+            sup = etree.Element("sup", {"id": reference, "data-edition": "true"})
             etree.SubElement(sup, "a", {"href": f'#{note["id"]}', "role": "doc-noteref"}).text = "*"
             if attr == "text":
                 part.insert(0, sup)
@@ -306,11 +359,11 @@ def issue_content(issue, raw, annotations, assets):
         output.append(serialize(block))
         expected.append(editorial)
         output.extend(figure(asset) for asset in after_assets.get(index, []))
+        for identifier, content in inline:
+            append_note(output, expected, identifier, content)
         if index in note_texts:
             note_id, note_text = note_texts.pop(index)
-            output.append(f'<aside class="footnote" id="{note_id}" role="doc-footnote">{escape(note_text)} '
-                          f'<a data-edition="true" href="#{note_id}-ref" aria-label="Retornar al textu">↩</a></aside>')
-            expected.append(note_text)
+            append_note(output, expected, note_id, note_text)
         if parallel and index == parallel[1]:
             output.append("</div>")
     unused = (set(headings) | set(pages) | set(after_assets) | set(inserted) | set(replacements) | omitted | verse) - validated_blocks
@@ -332,6 +385,8 @@ def issue_content(issue, raw, annotations, assets):
     markdown = '<div markdown="1" class="transcription" data-pagefind-body>\n\n' + "\n\n".join(
         markdown_blocks.get(i, part) for i, part in enumerate(output)
     ) + "\n\n</div>"
+    if annotations.get("scan_order"):
+        printed.sort()
     return markdown, toc, printed, expected_text
 
 

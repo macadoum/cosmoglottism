@@ -1,6 +1,6 @@
 # Cosmoglotta — Archives numériques
 
-Édition numérique des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient A 38, A 39, A 100, A 101, A 158, B 1, B 2 et B 3. Les fac-similés se consultent depuis les éditions HTML.
+Édition numérique des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient A 38 à A 45, A 100, A 101, A 158 et B 1 à B 3. Les fac-similés se consultent depuis les éditions HTML.
 
 [Consulter l’édition en ligne](https://cosmoglottism.netlify.app/).
 
@@ -20,7 +20,7 @@ Le menu `Letura` des numéros propose la lecture continue, les pages de l’orig
 
 Les trois modes composent le texte en Georgia, avec Source Serif Pro comme police de repli. La lecture continue et le cabinet nocturne limitent la largeur de la colonne. Dans les pages de l’original, le retrait de première ligne marque les paragraphes. La taille et l’interligne restent lisibles sur écran étroit.
 
-Le gras distingue les titres et les mises en relief déjà présentes dans la transcription. Les lignes introduites par un tiret simple ont un retrait suspendu. Les signatures et mentions de provenance reconnues sont en italique. Les suites de tirets qui servent de séparateurs deviennent des filets. Ces règles sont appliquées à l’import et par la feuille de style commune aux huit numéros. Le texte éditorial conserve son empreinte.
+Le gras distingue les titres et les mises en relief déjà présentes dans la transcription. Les lignes introduites par un tiret simple ont un retrait suspendu. Les signatures et mentions de provenance reconnues sont en italique. Les suites de tirets qui servent de séparateurs deviennent des filets. Ces règles sont appliquées à l’import et par la feuille de style commune. Le texte éditorial conserve son empreinte.
 
 Le sommaire indique l’article en cours. En mode paginé, le sélecteur, les flèches et l’accès au scan de la page sont regroupés dans la barre de lecture. Le fac-similé du numéro complet est aussi accessible avec les sources.
 

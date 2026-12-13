@@ -97,6 +97,9 @@ try {
       }
     });
     await load(page, '/');
+    const credit = page.locator('.footer-inner > :first-child');
+    assert.equal(await credit.textContent(), 'Creat con Cecil');
+    assert.equal(await credit.getAttribute('href'), 'https://cecil.app/');
     const cards = page.locator('.issue-list li:visible');
     assert.equal(await cards.count(), catalogue.length);
     if (profile === 'ordinateur') await page.screenshot({path: `${screenshots}/accueil.png`});
@@ -241,6 +244,8 @@ try {
       ['mimeografat', 'b1'], ['alfabet Braille', 'a158'],
       ['Saareeste', 'a39'], ['automatisme', 'a101'],
       ['Segerstähl', 'b2'], ['Leipziger Allerlei', 'b3'],
+      ['Monario', 'a40'], ['Grabowski', 'a41'], ['Rosselló', 'a42'],
+      ['mollat', 'a43'], ['Asakawa', 'a44'], ['Aristippos', 'a45'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

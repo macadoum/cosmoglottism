@@ -52,3 +52,7 @@ La compilation locale produit 22 fichiers HTML. Le contrôle automatique valide 
 ## Refonte du lecteur
 
 La page 121 d’A 158 a servi à définir la règle typographique commune. Le lecteur distingue les titres, le corps du texte, les filets, les répliques et les signatures. Les empreintes des textes importés restent les mêmes. Le sommaire suit l’article en cours et la barre de lecture regroupe la pagination et l’accès au scan correspondant.
+
+## Numéros A 40 à A 45
+
+L’extension du 13 décembre 2026 ajoute les six numéros de mai 1927 à février 1928, soit 114 pages en lecture paginée et 158 vues de fac-similé. Elle rétablit les notes encodées dans les transcriptions et le parallèle espéranto–occidental d’A 42. Les suppléments nº 9 à nº 11 sont consultables dans les PDF. Le fac-similé d’A 41 ne contient pas le portrait signalé dans la transcription.

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.035,
+      0.068,
+      0.929,
+      0.304
+    ],
+    "alt": "Bandeau original de Cosmoglotta, januar 1928",
+    "issue": "a44",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n044_jan/Kosmoglott-Cosmoglotta_%281928%29_n044_jan.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 573,
+    "web": "/illustrationes/a44/bandeau.webp",
+    "original": "illustrations/originales/a44/bandeau.png"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "sha256": "b073dd5615fcfc0bff3f7a8cec6af8b084ca0d0ff22ad72437256128d880fb4f",
+  "markers": {
+    "1": 93,
+    "13": 94,
+    "17": 95,
+    "24": 96,
+    "41": 97,
+    "51": 98,
+    "56": 99,
+    "62": 100,
+    "69": 101,
+    "78": 102,
+    "86": 103,
+    "92": 104,
+    "97": 105,
+    "117": 106,
+    "124": 107,
+    "127": 108
+  },
+  "inline_notes": true,
+  "scans": "28 vues examinées",
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "omit": [
+    37,
+    38
+  ],
+  "symbols": {
+    "pass:p[ +]": " "
+  },
+  "footnotes": [
+    {
+      "call": 39,
+      "after": 39,
+      "id": "nota-mi-mu",
+      "pattern": "footnote:\\[\\{footnote6386\\}\\]",
+      "text_block": 37,
+      "prefix": ":footnote6386:"
+    }
+  ],
+  "metadata": {
+    "facsimile_path": "/facsimile/a43/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Supplément nº 11, p. 49–60, disponible en fac-similé sans transcription dans la source utilisée."
+    ]
+  }
+}

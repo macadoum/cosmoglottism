@@ -1,0 +1,227 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.617104,
+    "source": "/facsimiles/a41.pdf#page=1",
+    "label": 49,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.032,
+          0.02,
+          0.923,
+          0.267
+        ],
+        "width": 1320,
+        "height": 591,
+        "web": "/illustrationes/a41/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, julí–august 1927",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n041_jul-aug/Kosmoglott-Cosmoglotta_%281927%29_n041_jul-aug.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.629921,
+    "source": "/facsimiles/a41.pdf#page=2",
+    "label": 50,
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.636634,
+    "source": "/facsimiles/a41.pdf#page=3",
+    "label": 51,
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.628684,
+    "source": "/facsimiles/a41.pdf#page=4",
+    "label": 52,
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.614937,
+    "source": "/facsimiles/a41.pdf#page=5",
+    "label": 53,
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.635644,
+    "source": "/facsimiles/a41.pdf#page=6",
+    "label": 54,
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a41.pdf#page=7",
+    "label": 55,
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.618677,
+    "source": "/facsimiles/a41.pdf#page=8",
+    "label": 56,
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.640516,
+    "source": "/facsimiles/a41.pdf#page=9",
+    "label": 57,
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.628937,
+    "source": "/facsimiles/a41.pdf#page=10",
+    "label": 58,
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.620858,
+    "source": "/facsimiles/a41.pdf#page=11",
+    "label": 59,
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.644711,
+    "source": "/facsimiles/a41.pdf#page=12",
+    "label": 60,
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.616202,
+    "source": "/facsimiles/a41.pdf#page=13",
+    "label": 61,
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.639077,
+    "source": "/facsimiles/a41.pdf#page=14",
+    "label": 62,
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.633784,
+    "source": "/facsimiles/a41.pdf#page=15",
+    "label": 63,
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.622995,
+    "source": "/facsimiles/a41.pdf#page=16",
+    "label": 64,
+    "figures": []
+  },
+  {
+    "page": 17,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a41.pdf#page=17",
+    "label": 65,
+    "figures": []
+  },
+  {
+    "page": 18,
+    "ratio": 1.631225,
+    "source": "/facsimiles/a41.pdf#page=18",
+    "label": 66,
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.614058,
+    "source": "/facsimiles/a41.pdf#page=19",
+    "label": "Covriment III",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.622995,
+    "source": "/facsimiles/a41.pdf#page=20",
+    "label": 67,
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a41.pdf#page=21",
+    "label": 68,
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.625167,
+    "source": "/facsimiles/a41.pdf#page=22",
+    "label": 69,
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a41.pdf#page=23",
+    "label": 70,
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a41.pdf#page=24",
+    "label": 71,
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.621333,
+    "source": "/facsimiles/a41.pdf#page=25",
+    "label": 72,
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.621333,
+    "source": "/facsimiles/a41.pdf#page=26",
+    "label": 73,
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a41.pdf#page=27",
+    "label": 74,
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.635995,
+    "source": "/facsimiles/a41.pdf#page=28",
+    "label": 75,
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.630728,
+    "source": "/facsimiles/a41.pdf#page=29",
+    "label": 76,
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.619174,
+    "source": "/facsimiles/a41.pdf#page=30",
+    "label": "Covriment IV",
+    "figures": []
+  }
+]

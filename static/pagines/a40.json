@@ -1,0 +1,113 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.627451,
+    "source": "/facsimiles/a40.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.018,
+          0.052,
+          0.907,
+          0.295
+        ],
+        "width": 1320,
+        "height": 588,
+        "web": "/illustrationes/a40/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, may–junio 1927",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1927_n040_maj-jun/Kosmoglott-Cosmoglotta_%281927%29_n040_maj-jun.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.631631,
+    "source": "/facsimiles/a40.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.638971,
+    "source": "/facsimiles/a40.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.633235,
+    "source": "/facsimiles/a40.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.63215,
+    "source": "/facsimiles/a40.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.636723,
+    "source": "/facsimiles/a40.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.63215,
+    "source": "/facsimiles/a40.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.627202,
+    "source": "/facsimiles/a40.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.633761,
+    "source": "/facsimiles/a40.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.623782,
+    "source": "/facsimiles/a40.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.633136,
+    "source": "/facsimiles/a40.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.617248,
+    "source": "/facsimiles/a40.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.646354,
+    "source": "/facsimiles/a40.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.615907,
+    "source": "/facsimiles/a40.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.636634,
+    "source": "/facsimiles/a40.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.627085,
+    "source": "/facsimiles/a40.pdf#page=16",
+    "figures": []
+  }
+]

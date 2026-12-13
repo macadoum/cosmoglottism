@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 21,
+    "box": [
+      0.036,
+      0.073,
+      0.93,
+      0.314
+    ],
+    "alt": "Bandeau original de Cosmoglotta, februar 1928",
+    "issue": "a45",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n045_feb/Kosmoglott-Cosmoglotta_%281928%29_n045_feb.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 586,
+    "web": "/illustrationes/a45/bandeau.webp",
+    "original": "illustrations/originales/a45/bandeau.png"
+  }
+]

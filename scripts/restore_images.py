@@ -61,6 +61,8 @@ def restore(issue, specifications):
                 width, height = document.get_page_size(view - 1)
                 print_pages.append({"page": page, "ratio": round(height / width, 6),
                                     "source": f'/facsimiles/{identifier}.pdf#page={view}'})
+                if str(page) in issue.get("page_labels", {}):
+                    print_pages[-1]["label"] = issue["page_labels"][str(page)]
     if "iiif" in issue:
         manifest = json.loads((CACHE / identifier / "iiif.json").read_bytes())
         for canvas in canvases(manifest, issue["iiif_pages"]):

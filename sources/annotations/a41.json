@@ -1,0 +1,52 @@
+{
+  "sha256": "131ce8fa47f6719b6da0f0c9e80684e5d270eaa5af8ef6fdb2f9e9642ebaf6ac",
+  "markers": {
+    "1": 1,
+    "16": 2,
+    "175": 3,
+    "187": 4,
+    "194": 5,
+    "199": 6,
+    "204": 7,
+    "205": 8,
+    "206": 9,
+    "208": 10,
+    "212": 11,
+    "217": 12,
+    "219": 13,
+    "225": 14,
+    "229": 15,
+    "234": 16,
+    "240": 17,
+    "245": 18,
+    "141": 19,
+    "255": 20,
+    "263": 21,
+    "270": 22,
+    "279": 23,
+    "285": 24,
+    "291": 25,
+    "301": 26,
+    "307": 27,
+    "315": 28,
+    "324": 29,
+    "336": 30
+  },
+  "inline_notes": true,
+  "scans": "30 vues examinées",
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scan_order": true,
+  "omit": [
+    140
+  ],
+  "symbols": {
+    "{plus}": "+"
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a41/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe. Le feuillet de couverture III est conservé à son emplacement dans chaque source.",
+    "missing": [
+      "Le portrait d’Edgar de Wahl signalé dans la transcription manque dans le PDF utilisé."
+    ]
+  }
+}
