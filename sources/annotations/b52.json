@@ -1,0 +1,50 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 121,
+    "622": 122,
+    "623": 123,
+    "19": 124,
+    "625": 125,
+    "27": 126,
+    "627": 127,
+    "628": 128,
+    "47": 129,
+    "54": 130,
+    "63": 131,
+    "70": 132
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 622,
+      "starts_with": "exceptet\nti de lor victores. Un"
+    },
+    {
+      "block": 15,
+      "next_block": 623,
+      "starts_with": "del elementes international va sol contentar"
+    },
+    {
+      "block": 22,
+      "next_block": 625,
+      "starts_with": "mersí al genial ovre de Ogden"
+    },
+    {
+      "block": 39,
+      "next_block": 627,
+      "starts_with": "del\nmigrator escuta in li al"
+    },
+    {
+      "block": 40,
+      "next_block": 628,
+      "starts_with": "devastationes per lavinas e irruptiones per"
+    }
+  ],
+  "scans": "Vues 121–132 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b52/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

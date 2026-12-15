@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 37,
+    "box": [
+      0.055,
+      0.046,
+      0.865,
+      0.234
+    ],
+    "alt": "Cosmoglotta, série B, nº 57, april 1944",
+    "issue": "b57",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kRnxqFgK7/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1155,
+    "height": 391,
+    "web": "/illustrationes/b57/bandeau.webp",
+    "original": "illustrations/originales/b57/bandeau.png"
+  }
+]

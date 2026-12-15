@@ -1,7 +1,7 @@
 {
-  "html": 180,
-  "liens_locaux": 7569,
-  "pages_originales": 1311,
+  "html": 220,
+  "liens_locaux": 9183,
+  "pages_originales": 1551,
   "numeros": [
     {
       "numero": "Cosmoglotta A 38",
@@ -602,6 +602,146 @@
       "numero": "Cosmoglotta B 45",
       "mots": 3321,
       "articles": 7,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 46",
+      "mots": 3387,
+      "articles": 5,
+      "illustrations": 3,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 47",
+      "mots": 3447,
+      "articles": 5,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 48",
+      "mots": 3574,
+      "articles": 5,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 49",
+      "mots": 3301,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 50",
+      "mots": 3413,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 51",
+      "mots": 3233,
+      "articles": 9,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 52",
+      "mots": 3471,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 53",
+      "mots": 3272,
+      "articles": 17,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 54",
+      "mots": 3384,
+      "articles": 6,
+      "illustrations": 3,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 55",
+      "mots": 3415,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 56",
+      "mots": 3427,
+      "articles": 9,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 57",
+      "mots": 3431,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 58",
+      "mots": 3414,
+      "articles": 11,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 59",
+      "mots": 3463,
+      "articles": 6,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 60",
+      "mots": 3630,
+      "articles": 5,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 61",
+      "mots": 3607,
+      "articles": 9,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 62",
+      "mots": 3583,
+      "articles": 8,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 63",
+      "mots": 3377,
+      "articles": 12,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 64",
+      "mots": 3273,
+      "articles": 9,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 65",
+      "mots": 3324,
+      "articles": 17,
       "illustrations": 1,
       "reperes": 12
     },

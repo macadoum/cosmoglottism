@@ -1,0 +1,45 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 1,
+    "502": 2,
+    "16": 3,
+    "504": 4,
+    "28": 5,
+    "35": 6,
+    "507": 7,
+    "43": 8,
+    "44": 9,
+    "47": 10,
+    "511": 11,
+    "55": 12
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 502,
+      "starts_with": "Ido e Occidental apu li original"
+    },
+    {
+      "block": 17,
+      "next_block": 504,
+      "starts_with": "vivent, li al tri projectes sta"
+    },
+    {
+      "block": 39,
+      "next_block": 507,
+      "starts_with": "mund-lingue\ne monstra per bon"
+    },
+    {
+      "block": 49,
+      "next_block": 511,
+      "starts_with": "íncorectmen; it\nvell dever leer se"
+    }
+  ],
+  "scans": "Vues 1–12 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b54/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

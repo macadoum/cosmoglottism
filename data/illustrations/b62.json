@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 97,
+    "box": [
+      0.052,
+      0.041,
+      0.88,
+      0.239
+    ],
+    "alt": "Cosmoglotta, série B, nº 62, septembre 1944",
+    "issue": "b62",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kUnFsidUq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1201,
+    "height": 420,
+    "web": "/illustrationes/b62/bandeau.webp",
+    "original": "illustrations/originales/b62/bandeau.png"
+  },
+  {
+    "id": "sillabes",
+    "role": "illustration",
+    "page": 97,
+    "box": [
+      0.045,
+      0.583,
+      0.954,
+      0.762
+    ],
+    "alt": "Répartition des mots par nombre de syllabes dans cinq langues",
+    "after": 15,
+    "issue": "b62",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kUnFsidUq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1318,
+    "height": 379,
+    "web": "/illustrationes/b62/sillabes.webp",
+    "original": "illustrations/originales/b62/sillabes.png"
+  }
+]

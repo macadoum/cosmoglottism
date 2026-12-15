@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 49,
+    "box": [
+      0.058,
+      0.026,
+      0.851,
+      0.219
+    ],
+    "alt": "Cosmoglotta, série B, nº 58, may 1944",
+    "issue": "b58",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1150,
+    "height": 409,
+    "web": "/illustrationes/b58/bandeau.webp",
+    "original": "illustrations/originales/b58/bandeau.png"
+  }
+]

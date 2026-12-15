@@ -1,0 +1,119 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.494483,
+    "source": "/facsimile/b46/#scan-49",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.08,
+          0.029,
+          0.884,
+          0.193
+        ],
+        "width": 1166,
+        "height": 355,
+        "web": "/illustrationes/b46/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 46, may 1943",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.493103,
+    "source": "/facsimile/b46/#scan-50",
+    "figures": [
+      {
+        "id": "lexico-basic-english",
+        "box": [
+          0.088,
+          0.78,
+          0.951,
+          0.946
+        ],
+        "width": 1251,
+        "height": 359,
+        "web": "/illustrationes/b46/lexico-basic-english.webp",
+        "alt": "Premiers exemples de définitions en Basic English",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kSmwNgrNR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "ratio": 1.494483,
+    "source": "/facsimile/b46/#scan-51",
+    "figures": [
+      {
+        "id": "lexico-basic-english-secun",
+        "box": [
+          0.098,
+          0.013,
+          0.936,
+          0.502
+        ],
+        "width": 1215,
+        "height": 1060,
+        "web": "/illustrationes/b46/lexico-basic-english-secun.webp",
+        "alt": "Suite du tableau de définitions en Basic English",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kSn3vDgWh/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 52,
+    "ratio": 1.493103,
+    "source": "/facsimile/b46/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.494483,
+    "source": "/facsimile/b46/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.493103,
+    "source": "/facsimile/b46/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.494483,
+    "source": "/facsimile/b46/#scan-55",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.493103,
+    "source": "/facsimile/b46/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.494483,
+    "source": "/facsimile/b46/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.493103,
+    "source": "/facsimile/b46/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.494483,
+    "source": "/facsimile/b46/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.493103,
+    "source": "/facsimile/b46/#scan-60",
+    "figures": []
+  }
+]

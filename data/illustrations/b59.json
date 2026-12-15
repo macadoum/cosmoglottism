@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 61,
+    "box": [
+      0.069,
+      0.029,
+      0.881,
+      0.224
+    ],
+    "alt": "Cosmoglotta, série B, nº 59, junio 1944",
+    "issue": "b59",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kTGw6JB3K/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1177,
+    "height": 414,
+    "web": "/illustrationes/b59/bandeau.webp",
+    "original": "illustrations/originales/b59/bandeau.png"
+  },
+  {
+    "id": "prefixes",
+    "role": "illustration",
+    "page": 66,
+    "box": [
+      0.174,
+      0.374,
+      0.938,
+      0.491
+    ],
+    "alt": "Tableau comparatif de la formation des préfixes",
+    "after": 29,
+    "issue": "b59",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kTHVoxKkh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1087,
+    "height": 244,
+    "web": "/illustrationes/b59/prefixes.webp",
+    "original": "illustrations/originales/b59/prefixes.png"
+  }
+]

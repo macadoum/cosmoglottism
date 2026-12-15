@@ -468,6 +468,72 @@
   "b45": [
     {"id": "bandeau", "role": "cover", "page": 37, "box": [0.066, 0.071, 0.913, 0.238], "alt": "Cosmoglotta, série B, nº 45, april 1943"}
   ],
+  "b46": [
+    {"id": "bandeau", "role": "cover", "page": 49, "box": [0.08, 0.029, 0.884, 0.193], "alt": "Cosmoglotta, série B, nº 46, may 1943"},
+    {"id": "lexico-basic-english", "role": "illustration", "page": 50, "box": [0.088, 0.78, 0.951, 0.946], "alt": "Premiers exemples de définitions en Basic English", "after": 13},
+    {"id": "lexico-basic-english-secun", "role": "illustration", "page": 51, "box": [0.098, 0.013, 0.936, 0.502], "alt": "Suite du tableau de définitions en Basic English", "after": 28}
+  ],
+  "b47": [
+    {"id": "bandeau", "role": "cover", "page": 61, "box": [0.081, 0.028, 0.891, 0.197], "alt": "Cosmoglotta, série B, nº 47, junio 1943"}
+  ],
+  "b48": [
+    {"id": "bandeau", "role": "cover", "page": 73, "box": [0.103, 0.046, 0.928, 0.207], "alt": "Cosmoglotta, série B, nº 48, julí 1943"}
+  ],
+  "b49": [
+    {"id": "bandeau", "role": "cover", "page": 85, "box": [0.075, 0.044, 0.914, 0.199], "alt": "Cosmoglotta, série B, nº 49, august 1943"}
+  ],
+  "b50": [
+    {"id": "bandeau", "role": "cover", "page": 97, "box": [0.094, 0.045, 0.926, 0.206], "alt": "Cosmoglotta, série B, nº 50, septembre 1943"}
+  ],
+  "b51": [
+    {"id": "bandeau", "role": "cover", "page": 109, "box": [0.115, 0.054, 0.959, 0.229], "alt": "Cosmoglotta, série B, nº 51, octobre 1943"}
+  ],
+  "b52": [
+    {"id": "bandeau", "role": "cover", "page": 121, "box": [0.099, 0.01, 0.923, 0.18], "alt": "Cosmoglotta, série B, nº 52, novembre 1943"}
+  ],
+  "b53": [
+    {"id": "bandeau", "role": "cover", "page": 133, "box": [0.077, 0.042, 0.925, 0.202], "alt": "Cosmoglotta, série B, nº 53, decembre 1943"}
+  ],
+  "b54": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.043, 0.032, 0.837, 0.215], "alt": "Cosmoglotta, série B, nº 54, januar 1944"},
+    {"id": "tampon", "role": "illustration", "page": 2, "box": [0, 0.063, 0.133, 0.178], "alt": "Tampon circulaire dans la marge du fac-similé", "after": 9, "ellipses": [[0, 0.064, 0.128, 0.176]]},
+    {"id": "academie", "role": "illustration", "page": 4, "box": [0.075, 0.743, 0.963, 0.853], "alt": "Liste des membres de l’Académie intérimaire", "after": 26}
+  ],
+  "b55": [
+    {"id": "bandeau", "role": "cover", "page": 13, "box": [0.101, 0.039, 0.922, 0.213], "alt": "Cosmoglotta, série B, nº 55, februar 1944"}
+  ],
+  "b56": [
+    {"id": "bandeau", "role": "cover", "page": 25, "box": [0.087, 0.04, 0.914, 0.222], "alt": "Cosmoglotta, série B, nº 56, marte 1944"}
+  ],
+  "b57": [
+    {"id": "bandeau", "role": "cover", "page": 37, "box": [0.055, 0.046, 0.865, 0.234], "alt": "Cosmoglotta, série B, nº 57, april 1944"}
+  ],
+  "b58": [
+    {"id": "bandeau", "role": "cover", "page": 49, "box": [0.058, 0.026, 0.851, 0.219], "alt": "Cosmoglotta, série B, nº 58, may 1944"}
+  ],
+  "b59": [
+    {"id": "bandeau", "role": "cover", "page": 61, "box": [0.069, 0.029, 0.881, 0.224], "alt": "Cosmoglotta, série B, nº 59, junio 1944"},
+    {"id": "prefixes", "role": "illustration", "page": 66, "box": [0.174, 0.374, 0.938, 0.491], "alt": "Tableau comparatif de la formation des préfixes", "after": 29}
+  ],
+  "b60": [
+    {"id": "bandeau", "role": "cover", "page": 73, "box": [0.067, 0.023, 0.898, 0.216], "alt": "Cosmoglotta, série B, nº 60, julí 1944"}
+  ],
+  "b61": [
+    {"id": "bandeau", "role": "cover", "page": 85, "box": [0.044, 0.03, 0.855, 0.219], "alt": "Cosmoglotta, série B, nº 61, august 1944"}
+  ],
+  "b62": [
+    {"id": "bandeau", "role": "cover", "page": 97, "box": [0.052, 0.041, 0.88, 0.239], "alt": "Cosmoglotta, série B, nº 62, septembre 1944"},
+    {"id": "sillabes", "role": "illustration", "page": 97, "box": [0.045, 0.583, 0.954, 0.762], "alt": "Répartition des mots par nombre de syllabes dans cinq langues", "after": 15}
+  ],
+  "b63": [
+    {"id": "bandeau", "role": "cover", "page": 109, "box": [0.062, 0.037, 0.863, 0.232], "alt": "Cosmoglotta, série B, nº 63, octobre 1944"}
+  ],
+  "b64": [
+    {"id": "bandeau", "role": "cover", "page": 121, "box": [0.075, 0.03, 0.906, 0.219], "alt": "Cosmoglotta, série B, nº 64, novembre 1944"}
+  ],
+  "b65": [
+    {"id": "bandeau", "role": "cover", "page": 133, "box": [0.104, 0.02, 0.931, 0.21], "alt": "Cosmoglotta, série B, nº 65, decembre 1944"}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

@@ -1,0 +1,45 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 37,
+    "538": 38,
+    "12": 39,
+    "540": 40,
+    "18": 41,
+    "542": 42,
+    "24": 43,
+    "29": 44,
+    "545": 45,
+    "37": 46,
+    "48": 47,
+    "58": 48
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 538,
+      "starts_with": "neutral\nmedie de intercomprension por li"
+    },
+    {
+      "block": 15,
+      "next_block": 540,
+      "starts_with": "vor onclo Eduard\nde America ha"
+    },
+    {
+      "block": 21,
+      "next_block": 542,
+      "starts_with": "li lingue original contenta se facilmen"
+    },
+    {
+      "block": 30,
+      "next_block": 545,
+      "starts_with": "lingues\nvivent, vell far un exception"
+    }
+  ],
+  "scans": "Vues 37–48 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b57/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

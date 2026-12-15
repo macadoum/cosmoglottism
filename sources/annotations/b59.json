@@ -1,0 +1,66 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 61,
+    "13": 62,
+    "563": 63,
+    "564": 64,
+    "565": 65,
+    "566": 66,
+    "32": 67,
+    "568": 68,
+    "569": 69,
+    "570": 70,
+    "38": 71,
+    "49": 72
+  },
+  "page_splits": [
+    {
+      "block": 14,
+      "next_block": 563,
+      "starts_with": "li conosset drama -ita = -ata; ili"
+    },
+    {
+      "block": 15,
+      "next_block": 564,
+      "starts_with": "ínpossibilitá\ndefender coses índefensibil, francmen aconosse"
+    },
+    {
+      "block": 18,
+      "next_block": 565,
+      "starts_with": "possibil\ntrovar un tal. In omni"
+    },
+    {
+      "block": 22,
+      "next_block": 566,
+      "starts_with": "egalmen justificabil de teoric vis-punctu"
+    },
+    {
+      "block": 34,
+      "next_block": 568,
+      "starts_with": "futuri\nmanuales e por li redactional"
+    },
+    {
+      "block": 35,
+      "next_block": 569,
+      "starts_with": "protestationes ex li ranges del «fidelaloj"
+    },
+    {
+      "block": 37,
+      "next_block": 570,
+      "starts_with": "familie de lingues. Noi deve por"
+    }
+  ],
+  "scans": "Vues 61–72 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b59/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "61": [
+      "[quote, Homero]",
+      "Homero"
+    ]
+  }
+}

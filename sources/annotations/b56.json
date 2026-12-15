@@ -1,0 +1,70 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 25,
+    "526": 26,
+    "527": 27,
+    "528": 28,
+    "529": 29,
+    "18": 30,
+    "531": 31,
+    "532": 32,
+    "533": 33,
+    "534": 34,
+    "535": 35,
+    "42": 36
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 526,
+      "starts_with": "representantes\ndel lingue-scientie, queles considerat"
+    },
+    {
+      "block": 10,
+      "next_block": 527,
+      "starts_with": "noi\ndebi to al grand prestigie"
+    },
+    {
+      "block": 11,
+      "next_block": 528,
+      "starts_with": "li position quam impartial e objectiv"
+    },
+    {
+      "block": 14,
+      "next_block": 529,
+      "starts_with": "simplic e regulari schema e creante"
+    },
+    {
+      "block": 21,
+      "next_block": 531,
+      "starts_with": "Esperanto,\nma crede que ili ne"
+    },
+    {
+      "block": 22,
+      "next_block": 532,
+      "starts_with": "unsere\nshulda (feltrita), wi wir fergewe"
+    },
+    {
+      "block": 25,
+      "next_block": 533,
+      "starts_with": "Naturalmen li argumentation de ti jurnal"
+    },
+    {
+      "block": 29,
+      "next_block": 534,
+      "starts_with": "Anglés por li san scope. No"
+    },
+    {
+      "block": 34,
+      "next_block": 535,
+      "starts_with": "ni hispan. In response a omni"
+    }
+  ],
+  "scans": "Vues 25–36 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b56/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

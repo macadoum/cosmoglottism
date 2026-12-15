@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 121,
+    "box": [
+      0.099,
+      0.01,
+      0.923,
+      0.18
+    ],
+    "alt": "Cosmoglotta, série B, nº 52, novembre 1943",
+    "issue": "b52",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4ncmGsp85j/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1194,
+    "height": 368,
+    "web": "/illustrationes/b52/bandeau.webp",
+    "original": "illustrations/originales/b52/bandeau.png"
+  }
+]

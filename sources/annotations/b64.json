@@ -1,0 +1,35 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 121,
+    "622": 122,
+    "15": 123,
+    "624": 124,
+    "32": 125,
+    "40": 126,
+    "48": 127,
+    "59": 128,
+    "68": 129,
+    "78": 130,
+    "85": 131,
+    "92": 132
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 622,
+      "starts_with": "linguistic principie es fundat ti etiquettation"
+    },
+    {
+      "block": 23,
+      "next_block": 624,
+      "starts_with": "publica un págine extraet de Cosmoglotta"
+    }
+  ],
+  "scans": "Vues 121–132 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b64/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

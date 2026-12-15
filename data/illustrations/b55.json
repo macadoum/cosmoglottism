@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 13,
+    "box": [
+      0.101,
+      0.039,
+      0.922,
+      0.213
+    ],
+    "alt": "Cosmoglotta, série B, nº 55, februar 1944",
+    "issue": "b55",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kQnkJyNgm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1191,
+    "height": 369,
+    "web": "/illustrationes/b55/bandeau.webp",
+    "original": "illustrations/originales/b55/bandeau.png"
+  }
+]

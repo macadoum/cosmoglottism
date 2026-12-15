@@ -1,0 +1,65 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 73,
+    "574": 74,
+    "575": 75,
+    "576": 76,
+    "577": 77,
+    "578": 78,
+    "21": 79,
+    "580": 80,
+    "581": 81,
+    "28": 82,
+    "583": 83,
+    "42": 84
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 574,
+      "starts_with": "verd es anc li agres u"
+    },
+    {
+      "block": 10,
+      "next_block": 575,
+      "starts_with": "que un fort storm regna in"
+    },
+    {
+      "block": 12,
+      "next_block": 576,
+      "starts_with": "súper li aqua, li sucusses cessa"
+    },
+    {
+      "block": 16,
+      "next_block": 577,
+      "starts_with": "ne posse esser atinget\ncaus nebul"
+    },
+    {
+      "block": 19,
+      "next_block": 578,
+      "starts_with": "vicinitá\nde Sevenoaks noi intra in"
+    },
+    {
+      "block": 24,
+      "next_block": 580,
+      "starts_with": "S-R-B significa\n«sorbir, trincar"
+    },
+    {
+      "block": 25,
+      "next_block": 581,
+      "starts_with": "clobb,\nhellebarde), KLOPP-el (Battente) etc"
+    },
+    {
+      "block": 35,
+      "next_block": 583,
+      "starts_with": "chascun, escutat atentivmen, ma ne dit"
+    }
+  ],
+  "scans": "Vues 73–84 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b48/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

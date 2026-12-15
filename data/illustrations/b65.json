@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 133,
+    "box": [
+      0.104,
+      0.02,
+      0.931,
+      0.21
+    ],
+    "alt": "Cosmoglotta, série B, nº 65, decembre 1944",
+    "issue": "b65",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4ndGP8xGtu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1199,
+    "height": 403,
+    "web": "/illustrationes/b65/bandeau.webp",
+    "original": "illustrations/originales/b65/bandeau.png"
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "page": 85,
+    "ratio": 1.494483,
+    "source": "/facsimile/b49/#scan-85",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.075,
+          0.044,
+          0.914,
+          0.199
+        ],
+        "width": 1216,
+        "height": 336,
+        "web": "/illustrationes/b49/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 49, august 1943",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kUH9caUff/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 86,
+    "ratio": 1.493103,
+    "source": "/facsimile/b49/#scan-86",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.49415,
+    "source": "/facsimile/b49/#scan-87",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.493103,
+    "source": "/facsimile/b49/#scan-88",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.494483,
+    "source": "/facsimile/b49/#scan-89",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.492774,
+    "source": "/facsimile/b49/#scan-90",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.49415,
+    "source": "/facsimile/b49/#scan-91",
+    "figures": []
+  },
+  {
+    "page": 92,
+    "ratio": 1.493103,
+    "source": "/facsimile/b49/#scan-92",
+    "figures": []
+  },
+  {
+    "page": 93,
+    "ratio": 1.494483,
+    "source": "/facsimile/b49/#scan-93",
+    "figures": []
+  },
+  {
+    "page": 94,
+    "ratio": 1.492774,
+    "source": "/facsimile/b49/#scan-94",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.494167,
+    "source": "/facsimile/b49/#scan-95",
+    "figures": []
+  },
+  {
+    "page": 96,
+    "ratio": 1.493103,
+    "source": "/facsimile/b49/#scan-96",
+    "figures": []
+  }
+]

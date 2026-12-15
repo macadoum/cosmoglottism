@@ -88,3 +88,7 @@ Les quinze fascicules d’avril 1938 à janvier 1942 ajoutent 203 pages en lectu
 ## Numéros B 31 à B 45
 
 Les fascicules de février 1942 à avril 1943 ajoutent 180 pages en lecture paginée et 180 vues en fac-similé. Les schémas étymologiques du B 35, les tableaux statistiques suisses du B 34 et les exemples de calcul du B 43 conservent leur disposition dans les recadrages des scans. Certains débuts de page ont été calés sur le bloc de texte le plus proche.
+
+## Numéros B 46 à B 65
+
+Les fascicules de mai 1943 à décembre 1944 ajoutent 240 pages en lecture paginée et 240 vues en fac-similé. Les recadrages restituent les tableaux de définitions du B 46, la liste des membres de l’Académie intérimaire du B 54 et les tableaux linguistiques des B 59 et B 62. Certains débuts de page ont été calés sur le bloc de texte le plus proche.

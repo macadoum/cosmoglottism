@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 85,
+    "box": [
+      0.044,
+      0.03,
+      0.855,
+      0.219
+    ],
+    "alt": "Cosmoglotta, série B, nº 61, august 1944",
+    "issue": "b61",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kUH9caUff/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 973,
+    "height": 331,
+    "web": "/illustrationes/b61/bandeau.webp",
+    "original": "illustrations/originales/b61/bandeau.png"
+  }
+]

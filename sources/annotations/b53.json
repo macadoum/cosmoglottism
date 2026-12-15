@@ -1,0 +1,40 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 133,
+    "634": 134,
+    "15": 135,
+    "21": 136,
+    "26": 137,
+    "638": 138,
+    "639": 139,
+    "43": 140,
+    "48": 141,
+    "59": 142,
+    "71": 143,
+    "77": 144
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 634,
+      "starts_with": "ductores del movement lor desir vider"
+    },
+    {
+      "block": 35,
+      "next_block": 638,
+      "starts_with": "solution del litigie. Li director del"
+    },
+    {
+      "block": 40,
+      "next_block": 639,
+      "starts_with": "rey\nSalomo. In plu in li"
+    }
+  ],
+  "scans": "Vues 133–144 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b53/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

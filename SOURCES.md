@@ -14,6 +14,7 @@
 - B 14 et B 15 reprennent les transcriptions d’Occidental-lang.com. Le bandeau du B 15 donne le nº 15 (1) et porte la marque de février 1938. [B 14](https://occidental-lang.com/cosmoglotta/nro/B-014.html), [B 15](https://occidental-lang.com/cosmoglotta/nro/B-015.html).
 - B 16 à B 30 suivent les transcriptions d’Occidental-lang.com parues d’avril 1938 à janvier 1942. Les bandeaux de B 26 et B 27 indiquent tous deux septembre 1941. Les bandeaux de novembre et décembre donnent les numéros 28 (3) et 29 (4). [Plan de parution](https://occidental-lang.com/cosmoglotta/planDeAparition.html), [B 16](https://occidental-lang.com/cosmoglotta/nro/B-016.html), [B 30](https://occidental-lang.com/cosmoglotta/nro/B-030.html).
 - B 31 à B 45 suivent les transcriptions d’Occidental-lang.com. Les numéros B 31 à B 41 ont une page individuelle. Les quatre fascicules de 1943 sont extraits à partir de leur titre dans le recueil commun. [B 31](https://occidental-lang.com/cosmoglotta/nro/B-031.html), [B 41](https://occidental-lang.com/cosmoglotta/nro/B-041.html), [recueil à partir de B 42](https://occidental-lang.com/cosmoglotta/nro/theRest.html).
+- B 46 à B 65 sont extraits du même recueil. Chaque transcription est délimitée par le titre de son fascicule. Les bandeaux imprimés restituent « Nró 49 » et « Serie B » dans B 49 et B 58. [Recueil des transcriptions](https://occidental-lang.com/cosmoglotta/nro/theRest.html).
 - La page d’accueil d’Occidental-lang.com indique que l’orthographe des transcriptions a été actualisée. Son dépôt public n’expose pas de licence via le point d’accès GitHub consulté. PBworks affiche une mention d’usage non commercial. La republication des transcriptions et les droits des textes originaux demandent une vérification par contributeur ou titulaire. [Occidental-lang.com](https://occidental-lang.com/), [dépôt des transcriptions](https://github.com/occidental-lang/cosmoglotta), [index PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage).
 
 ## Fac-similés
@@ -32,6 +33,8 @@
 | B 30 | Pages 1 à 12 du [volume de 1942](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6B). |
 | B 31 à B 41 | Pages 13 à 144 du [volume de 1942](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6B), par fascicules de douze pages. |
 | B 42 à B 45 | Pages 1 à 48 du [volume de 1943](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6C), par fascicules de douze pages. |
+| B 46 à B 53 | Pages 49 à 144 du [volume de 1943](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6C), par fascicules de douze pages. |
+| B 54 à B 65 | Pages 1 à 144 du [volume de 1944](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6D), par fascicules de douze pages. |
 
 Les prospectus sans date restent consultables dans les recueils de la bibliothèque. Leur rattachement à un fascicule précis reste à établir. [Recueil de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A62), [recueil de 1939](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A68).
 

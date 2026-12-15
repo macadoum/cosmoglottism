@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 49,
+    "box": [
+      0.08,
+      0.029,
+      0.884,
+      0.193
+    ],
+    "alt": "Cosmoglotta, série B, nº 46, may 1943",
+    "issue": "b46",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1166,
+    "height": 355,
+    "web": "/illustrationes/b46/bandeau.webp",
+    "original": "illustrations/originales/b46/bandeau.png"
+  },
+  {
+    "id": "lexico-basic-english",
+    "role": "illustration",
+    "page": 50,
+    "box": [
+      0.088,
+      0.78,
+      0.951,
+      0.946
+    ],
+    "alt": "Premiers exemples de définitions en Basic English",
+    "after": 13,
+    "issue": "b46",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kSmwNgrNR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1251,
+    "height": 359,
+    "web": "/illustrationes/b46/lexico-basic-english.webp",
+    "original": "illustrations/originales/b46/lexico-basic-english.png"
+  },
+  {
+    "id": "lexico-basic-english-secun",
+    "role": "illustration",
+    "page": 51,
+    "box": [
+      0.098,
+      0.013,
+      0.936,
+      0.502
+    ],
+    "alt": "Suite du tableau de définitions en Basic English",
+    "after": 28,
+    "issue": "b46",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kSn3vDgWh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1215,
+    "height": 1060,
+    "web": "/illustrationes/b46/lexico-basic-english-secun.webp",
+    "original": "illustrations/originales/b46/lexico-basic-english-secun.png"
+  }
+]

@@ -1,6 +1,6 @@
 # Cosmoglotta — Archives numériques
 
-Édition numérique des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient A 38 à A 56 (dont le fascicule double A 51–52), A 84, A 87, A 97 à A 117, A 158 et B 1 à B 45. Les fac-similés se consultent depuis les éditions HTML.
+Édition numérique des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient A 38 à A 56 (dont le fascicule double A 51–52), A 84, A 87, A 97 à A 117, A 158 et B 1 à B 65. Les fac-similés se consultent depuis les éditions HTML.
 
 [Consulter l’édition en ligne](https://cosmoglottism.netlify.app/).
 

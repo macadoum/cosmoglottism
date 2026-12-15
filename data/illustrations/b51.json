@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 109,
+    "box": [
+      0.115,
+      0.054,
+      0.959,
+      0.229
+    ],
+    "alt": "Cosmoglotta, série B, nº 51, octobre 1943",
+    "issue": "b51",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4nbnQsunAh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1226,
+    "height": 380,
+    "web": "/illustrationes/b51/bandeau.webp",
+    "original": "illustrations/originales/b51/bandeau.png"
+  }
+]

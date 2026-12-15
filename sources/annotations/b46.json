@@ -1,0 +1,43 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 49,
+    "7": 50,
+    "14": 51,
+    "35": 52,
+    "553": 53,
+    "554": 54,
+    "44": 55,
+    "45": 56,
+    "557": 57,
+    "52": 58,
+    "59": 59,
+    "62": 60
+  },
+  "page_splits": [
+    {
+      "block": 39,
+      "next_block": 553,
+      "starts_with": "paroles composit\nche queles li summa"
+    },
+    {
+      "block": 41,
+      "next_block": 554,
+      "starts_with": "expresser\nomnicos per 850 paroles es"
+    },
+    {
+      "block": 46,
+      "next_block": 557,
+      "starts_with": "paroles. Li economie de témpor es"
+    }
+  ],
+  "scans": "Vues 49–60 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b46/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "symbols": {
+    "::": " —"
+  }
+}

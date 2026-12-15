@@ -1,0 +1,89 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 97,
+    "598": 98,
+    "599": 99,
+    "600": 100,
+    "601": 101,
+    "602": 102,
+    "603": 103,
+    "604": 104,
+    "605": 105,
+    "606": 106,
+    "607": 107,
+    "57": 108
+  },
+  "page_splits": [
+    {
+      "block": 7,
+      "next_block": 598,
+      "starts_with": "special comité de expertes por examinar"
+    },
+    {
+      "block": 9,
+      "next_block": 599,
+      "starts_with": "aprender por omni popules del terre"
+    },
+    {
+      "block": 14,
+      "next_block": 600,
+      "starts_with": "li yunes ne have tro mult"
+    },
+    {
+      "block": 25,
+      "next_block": 601,
+      "starts_with": "lucte desde li comensa del institution"
+    },
+    {
+      "block": 26,
+      "next_block": 602,
+      "starts_with": "un\nland u li concernet lingue"
+    },
+    {
+      "block": 28,
+      "next_block": 603,
+      "starts_with": "preponderantie íncompatibil con li principie del"
+    },
+    {
+      "block": 32,
+      "next_block": 604,
+      "starts_with": "de Dr. Arnold Wadler «Der Turm"
+    },
+    {
+      "block": 38,
+      "next_block": 605,
+      "starts_with": "Copenhagen\ne finalmen electet domicilie in"
+    },
+    {
+      "block": 45,
+      "next_block": 606,
+      "starts_with": "ti metalles anc es presc ínlimitat"
+    },
+    {
+      "block": 48,
+      "next_block": 607,
+      "starts_with": "destructer\nli tot sistema. Null altri"
+    }
+  ],
+  "scans": "Vues 97–108 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b50/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "12": [
+      "[quote, \"Pág. 300, 3)\"]",
+      "Pág. 300, 3)"
+    ],
+    "16": [
+      "[quote, \"Pág. 302, 3)\"]",
+      "Pág. 302, 3)"
+    ],
+    "21": [
+      "[quote, \"Pág. 213, 3)\"]",
+      "Pág. 213, 3)"
+    ]
+  }
+}

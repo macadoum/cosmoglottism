@@ -1,0 +1,119 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.043,
+          0.032,
+          0.837,
+          0.215
+        ],
+        "width": 1152,
+        "height": 388,
+        "web": "/illustrationes/b54/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 54, januar 1944",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-2",
+    "figures": [
+      {
+        "id": "tampon",
+        "box": [
+          0,
+          0.063,
+          0.133,
+          0.178
+        ],
+        "width": 193,
+        "height": 244,
+        "web": "/illustrationes/b54/tampon.webp",
+        "alt": "Tampon circulaire dans la marge du fac-similé",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kQHkbN41s/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-4",
+    "figures": [
+      {
+        "id": "academie",
+        "box": [
+          0.075,
+          0.743,
+          0.963,
+          0.853
+        ],
+        "width": 1287,
+        "height": 234,
+        "web": "/illustrationes/b54/academie.webp",
+        "alt": "Liste des membres de l’Académie intérimaire",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kQHygRiJR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.463809,
+    "source": "/facsimile/b54/#scan-8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.464138,
+    "source": "/facsimile/b54/#scan-12",
+    "figures": []
+  }
+]

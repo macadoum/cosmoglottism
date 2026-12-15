@@ -1,0 +1,104 @@
+[
+  {
+    "page": 61,
+    "ratio": 1.462069,
+    "source": "/facsimile/b59/#scan-61",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.069,
+          0.029,
+          0.881,
+          0.224
+        ],
+        "width": 1177,
+        "height": 414,
+        "web": "/illustrationes/b59/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 59, junio 1944",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kTGw6JB3K/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "ratio": 1.464138,
+    "source": "/facsimile/b59/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.462069,
+    "source": "/facsimile/b59/#scan-63",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.464138,
+    "source": "/facsimile/b59/#scan-64",
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.462069,
+    "source": "/facsimile/b59/#scan-65",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.463809,
+    "source": "/facsimile/b59/#scan-66",
+    "figures": [
+      {
+        "id": "prefixes",
+        "box": [
+          0.174,
+          0.374,
+          0.938,
+          0.491
+        ],
+        "width": 1087,
+        "height": 244,
+        "web": "/illustrationes/b59/prefixes.webp",
+        "alt": "Tableau comparatif de la formation des préfixes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kTHVoxKkh/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 67,
+    "ratio": 1.462069,
+    "source": "/facsimile/b59/#scan-67",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.464138,
+    "source": "/facsimile/b59/#scan-68",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.462069,
+    "source": "/facsimile/b59/#scan-69",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.463809,
+    "source": "/facsimile/b59/#scan-70",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.461754,
+    "source": "/facsimile/b59/#scan-71",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.4625,
+    "source": "/facsimile/b59/#scan-72",
+    "figures": []
+  }
+]

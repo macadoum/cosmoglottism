@@ -288,6 +288,13 @@ try {
       ['hipernutrition', 'b37'], ['virilitá', 'b38'], ['ciclope', 'b39'],
       ['radioestesie', 'b40'], ['gardarobe', 'b41'], ['ossette', 'b42'],
       ['samaritano', 'b43'], ['Standardisation', 'b44'], ['scarmuche', 'b45'],
+      ['bizarritás', 'b46'], ['matrimonial', 'b47'], ['aeroplan', 'b48'],
+      ['Idonia', 'b49'], ['diamante', 'b50'], ['Piaget', 'b51'],
+      ['defensive', 'b52'], ['Termocolores', 'b53'], ['retrospective', 'b54'],
+      ['Marcas', 'b55'], ['Debrunner', 'b56'], ['utopie', 'b57'],
+      ['Saltsjoebaden', 'b58'], ['pedagogos', 'b59'], ['Ascon', 'b60'],
+      ['Lamothe', 'b61'], ['Jumbo', 'b62'], ['Polifem', 'b63'],
+      ['squale', 'b64'], ['Plagiat', 'b65'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

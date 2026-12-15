@@ -1,0 +1,55 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 109,
+    "610": 110,
+    "611": 111,
+    "612": 112,
+    "13": 113,
+    "20": 114,
+    "615": 115,
+    "28": 116,
+    "617": 117,
+    "618": 118,
+    "41": 119,
+    "50": 120
+  },
+  "page_splits": [
+    {
+      "block": 6,
+      "next_block": 610,
+      "starts_with": "representantes por li special materies a"
+    },
+    {
+      "block": 8,
+      "next_block": 611,
+      "starts_with": "public\ninstruction de omni landes exter"
+    },
+    {
+      "block": 9,
+      "next_block": 612,
+      "starts_with": "situation\neducational-professional in li landes"
+    },
+    {
+      "block": 22,
+      "next_block": 615,
+      "starts_with": "quo es fals —; ma to es"
+    },
+    {
+      "block": 28,
+      "next_block": 617,
+      "starts_with": "traduction german del sub-titul. Mem"
+    },
+    {
+      "block": 35,
+      "next_block": 618,
+      "starts_with": "excerptes de jurnales\nrelatent li un"
+    }
+  ],
+  "scans": "Vues 109–120 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b51/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

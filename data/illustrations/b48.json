@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 73,
+    "box": [
+      0.103,
+      0.046,
+      0.928,
+      0.207
+    ],
+    "alt": "Cosmoglotta, série B, nº 48, julí 1943",
+    "issue": "b48",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kTn3MSKrV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1198,
+    "height": 349,
+    "web": "/illustrationes/b48/bandeau.webp",
+    "original": "illustrations/originales/b48/bandeau.png"
+  }
+]

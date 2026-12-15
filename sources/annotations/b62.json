@@ -1,0 +1,40 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 97,
+    "17": 98,
+    "26": 99,
+    "30": 100,
+    "601": 101,
+    "33": 102,
+    "603": 103,
+    "36": 104,
+    "605": 105,
+    "39": 106,
+    "42": 107,
+    "52": 108
+  },
+  "page_splits": [
+    {
+      "block": 31,
+      "next_block": 601,
+      "starts_with": "li dominia del scrition li stenografie"
+    },
+    {
+      "block": 34,
+      "next_block": 603,
+      "starts_with": "Anglosaxones o altri nationes fa con"
+    },
+    {
+      "block": 37,
+      "next_block": 605,
+      "starts_with": "ne es tuchat, nam tal constructiones"
+    }
+  ],
+  "scans": "Vues 97–108 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b62/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

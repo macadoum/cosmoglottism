@@ -1,0 +1,65 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 73,
+    "574": 74,
+    "575": 75,
+    "576": 76,
+    "577": 77,
+    "17": 78,
+    "579": 79,
+    "580": 80,
+    "22": 81,
+    "582": 82,
+    "27": 83,
+    "584": 84
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 574,
+      "starts_with": "ne plu quam li publication pri"
+    },
+    {
+      "block": 10,
+      "next_block": 575,
+      "starts_with": "ínsuficentie\nde ti traduction pruva necós"
+    },
+    {
+      "block": 13,
+      "next_block": 576,
+      "starts_with": "de un cert specie de anglés"
+    },
+    {
+      "block": 14,
+      "next_block": 577,
+      "starts_with": "avantages\nmaterial tre important per li"
+    },
+    {
+      "block": 18,
+      "next_block": 579,
+      "starts_with": "Noi\nanc ha leet, in un"
+    },
+    {
+      "block": 19,
+      "next_block": 580,
+      "starts_with": "Basic anglés es destinat in prim"
+    },
+    {
+      "block": 25,
+      "next_block": 582,
+      "starts_with": "precipue\nal turistes viageant in foren"
+    },
+    {
+      "block": 29,
+      "next_block": 584,
+      "starts_with": "conosse\nsuficentmen li altri sistemas. Li"
+    }
+  ],
+  "scans": "Vues 73–84 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b60/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

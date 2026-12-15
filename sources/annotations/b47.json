@@ -1,0 +1,50 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 61,
+    "562": 62,
+    "563": 63,
+    "13": 64,
+    "14": 65,
+    "566": 66,
+    "20": 67,
+    "568": 68,
+    "27": 69,
+    "570": 70,
+    "36": 71,
+    "43": 72
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 562,
+      "starts_with": "industrie. Ma it es evident que"
+    },
+    {
+      "block": 11,
+      "next_block": 563,
+      "starts_with": "plu simplic por explicar li poc"
+    },
+    {
+      "block": 15,
+      "next_block": 566,
+      "starts_with": "se\nconvenentmen. Si li vocabularium es"
+    },
+    {
+      "block": 24,
+      "next_block": 568,
+      "starts_with": "pri\nhasard, si on considera li"
+    },
+    {
+      "block": 28,
+      "next_block": 570,
+      "starts_with": "e che li Arabos li novilune"
+    }
+  ],
+  "scans": "Vues 61–72 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b47/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

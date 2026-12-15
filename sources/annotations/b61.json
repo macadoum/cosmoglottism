@@ -1,0 +1,81 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 85,
+    "586": 86,
+    "23": 87,
+    "588": 88,
+    "589": 89,
+    "590": 90,
+    "591": 91,
+    "592": 92,
+    "593": 93,
+    "594": 94,
+    "595": 95,
+    "596": 96
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 586,
+      "starts_with": "lingues,\nma a un special schema"
+    },
+    {
+      "block": 26,
+      "next_block": 588,
+      "starts_with": "six paroles vice un sol? Esque"
+    },
+    {
+      "block": 27,
+      "next_block": 589,
+      "starts_with": "lettre\nvu fat li petition de"
+    },
+    {
+      "block": 29,
+      "next_block": 590,
+      "starts_with": "it li vocabul 'printat'; noi posse"
+    },
+    {
+      "block": 30,
+      "next_block": 591,
+      "starts_with": "del\nortografie vell esser desirabil mem"
+    },
+    {
+      "block": 31,
+      "next_block": 592,
+      "starts_with": "solmen quande noi comparat it con"
+    },
+    {
+      "block": 32,
+      "next_block": 593,
+      "starts_with": "solmen plu tard aprende que on"
+    },
+    {
+      "block": 33,
+      "next_block": 594,
+      "starts_with": "Basic-paroles\ncon prefixes o sufixes"
+    },
+    {
+      "block": 38,
+      "next_block": 595,
+      "starts_with": "dies --\nma li altri landes vide"
+    },
+    {
+      "block": 42,
+      "next_block": 596,
+      "starts_with": "lingue national literari, un altri pri"
+    }
+  ],
+  "scans": "Vues 85–96 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b61/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "19": [
+      "[quote, Lamothe le Vayer]",
+      "Lamothe le Vayer"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 109,
+    "610": 110,
+    "611": 111,
+    "19": 112,
+    "613": 113,
+    "614": 114,
+    "32": 115,
+    "36": 116,
+    "617": 117,
+    "618": 118,
+    "65": 119,
+    "76": 120
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 610,
+      "starts_with": "in ti land (anc in Tchecoslovacia"
+    },
+    {
+      "block": 13,
+      "next_block": 611,
+      "starts_with": "circulare\nes nu atraet sur nor"
+    },
+    {
+      "block": 25,
+      "next_block": 613,
+      "starts_with": "durant\ncurt témpor in li celebri"
+    },
+    {
+      "block": 29,
+      "next_block": 614,
+      "starts_with": "un Esperantist\nrespondet in li numeró"
+    },
+    {
+      "block": 39,
+      "next_block": 617,
+      "starts_with": "sam success altri experimentes ye altri"
+    },
+    {
+      "block": 48,
+      "next_block": 618,
+      "starts_with": "don de hospedalitá quel tu desira"
+    }
+  ],
+  "scans": "Vues 109–120 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b63/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

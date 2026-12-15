@@ -1,0 +1,103 @@
+[
+  {
+    "page": 97,
+    "ratio": 1.462069,
+    "source": "/facsimile/b62/#scan-97",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.052,
+          0.041,
+          0.88,
+          0.239
+        ],
+        "width": 1201,
+        "height": 420,
+        "web": "/illustrationes/b62/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 62, septembre 1944",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kUnFsidUq/full/max/0/default.jpg"
+      },
+      {
+        "id": "sillabes",
+        "box": [
+          0.045,
+          0.583,
+          0.954,
+          0.762
+        ],
+        "width": 1318,
+        "height": 379,
+        "web": "/illustrationes/b62/sillabes.webp",
+        "alt": "Répartition des mots par nombre de syllabes dans cinq langues",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kUnFsidUq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 98,
+    "ratio": 1.462069,
+    "source": "/facsimile/b62/#scan-98",
+    "figures": []
+  },
+  {
+    "page": 99,
+    "ratio": 1.4625,
+    "source": "/facsimile/b62/#scan-99",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.462403,
+    "source": "/facsimile/b62/#scan-100",
+    "figures": []
+  },
+  {
+    "page": 101,
+    "ratio": 1.462403,
+    "source": "/facsimile/b62/#scan-101",
+    "figures": []
+  },
+  {
+    "page": 102,
+    "ratio": 1.462403,
+    "source": "/facsimile/b62/#scan-102",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.462069,
+    "source": "/facsimile/b62/#scan-103",
+    "figures": []
+  },
+  {
+    "page": 104,
+    "ratio": 1.462069,
+    "source": "/facsimile/b62/#scan-104",
+    "figures": []
+  },
+  {
+    "page": 105,
+    "ratio": 1.4625,
+    "source": "/facsimile/b62/#scan-105",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.462069,
+    "source": "/facsimile/b62/#scan-106",
+    "figures": []
+  },
+  {
+    "page": 107,
+    "ratio": 1.462403,
+    "source": "/facsimile/b62/#scan-107",
+    "figures": []
+  },
+  {
+    "page": 108,
+    "ratio": 1.462069,
+    "source": "/facsimile/b62/#scan-108",
+    "figures": []
+  }
+]

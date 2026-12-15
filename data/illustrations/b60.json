@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 73,
+    "box": [
+      0.067,
+      0.023,
+      0.898,
+      0.216
+    ],
+    "alt": "Cosmoglotta, série B, nº 60, julí 1944",
+    "issue": "b60",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4kTn3MSKrV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1205,
+    "height": 409,
+    "web": "/illustrationes/b60/bandeau.webp",
+    "original": "illustrations/originales/b60/bandeau.png"
+  }
+]

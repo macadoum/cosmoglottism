@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 121,
+    "box": [
+      0.075,
+      0.03,
+      0.906,
+      0.219
+    ],
+    "alt": "Cosmoglotta, série B, nº 64, novembre 1944",
+    "issue": "b64",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6D/uk4nGb4ncmGsp85j/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1205,
+    "height": 400,
+    "web": "/illustrationes/b64/bandeau.webp",
+    "original": "illustrations/originales/b64/bandeau.png"
+  }
+]

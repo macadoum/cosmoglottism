@@ -1,0 +1,71 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 49,
+    "550": 50,
+    "15": 51,
+    "552": 52,
+    "553": 53,
+    "25": 54,
+    "555": 55,
+    "556": 56,
+    "557": 57,
+    "56": 58,
+    "67": 59,
+    "76": 60
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 550,
+      "starts_with": "VIII/nr.58\n(marte 1929).]. Omni"
+    },
+    {
+      "block": 19,
+      "next_block": 552,
+      "starts_with": "aglomerates\nde protones e electrones. Li"
+    },
+    {
+      "block": 22,
+      "next_block": 553,
+      "starts_with": "si)bil\nsembla esser constituet, li"
+    },
+    {
+      "block": 36,
+      "next_block": 555,
+      "starts_with": "chimeric u, forsan, it ne fure"
+    },
+    {
+      "block": 42,
+      "next_block": 556,
+      "starts_with": "lesiones, quo vell esser fatal por"
+    },
+    {
+      "block": 48,
+      "next_block": 557,
+      "starts_with": "sedent avan li flamme plicat per"
+    }
+  ],
+  "scans": "Vues 49–60 du manifeste ÖNB 13191A6D.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b58/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche.",
+    "verified_edits": [
+      "p. 49 : le bandeau imprime « Serie B ».",
+      "p. 54 : les vers reprennent les retours à la ligne de la transcription."
+    ]
+  },
+  "replace": {
+    "5": [
+      "Seri. B",
+      "Serie B"
+    ]
+  },
+  "omit": [
+    26
+  ],
+  "verse": [
+    28
+  ]
+}
