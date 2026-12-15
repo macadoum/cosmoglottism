@@ -1,0 +1,43 @@
+{
+  "sha256": "f7c5440928b64ec1e1a4a16dadb876c402e73c4cbdb7376ccb280614b259bbab",
+  "markers": {
+    "1": 73,
+    "8": 74,
+    "15": 75,
+    "30": 76,
+    "36": 77,
+    "49": 78,
+    "57": 79,
+    "67": 80,
+    "81": 81,
+    "92": 82,
+    "101": 83,
+    "113": 84
+  },
+  "page_splits": [],
+  "scans": "Vues 73–84 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b36/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche.",
+    "verified_edits": [
+      "p. 80 : les vers attribués à Ménandre reprennent les retours à la ligne de la transcription."
+    ]
+  },
+  "replace": {
+    "45": [
+      "[quote, \"N. Erdélyi, Voglans\"]",
+      "N. Erdélyi, Voglans"
+    ],
+    "62": [
+      "[quote, \"A. Aldwinckle (Nice)\"]",
+      "A. Aldwinckle (Nice)"
+    ]
+  },
+  "omit": [
+    69
+  ],
+  "verse": [
+    71
+  ]
+}

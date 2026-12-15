@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 85,
+    "box": [
+      0.084,
+      0.0,
+      0.942,
+      0.166
+    ],
+    "alt": "Cosmoglotta, série B, nº 37, august 1942",
+    "issue": "b37",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kUH9caUff/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1244,
+    "height": 360,
+    "web": "/illustrationes/b37/bandeau.webp",
+    "original": "illustrations/originales/b37/bandeau.png"
+  },
+  {
+    "id": "precie-lehrgang",
+    "role": "illustration",
+    "page": 96,
+    "box": [
+      0.028,
+      0.208,
+      0.925,
+      0.653
+    ],
+    "alt": "Tableau des prix du manuel d’Occidental d’Alphonse Matejka",
+    "after": 121,
+    "issue": "b37",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kUn9LBoLZ/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1300,
+    "height": 964,
+    "web": "/illustrationes/b37/precie-lehrgang.webp",
+    "original": "illustrations/originales/b37/precie-lehrgang.png"
+  }
+]

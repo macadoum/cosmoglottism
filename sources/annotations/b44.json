@@ -1,0 +1,56 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 25,
+    "526": 26,
+    "527": 27,
+    "21": 28,
+    "529": 29,
+    "530": 30,
+    "31": 31,
+    "38": 32,
+    "51": 33,
+    "62": 34,
+    "535": 35,
+    "79": 36
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 526,
+      "starts_with": "facil errar! On conosse tro mult"
+    },
+    {
+      "block": 14,
+      "next_block": 527,
+      "starts_with": "It va esser sempre plu bon"
+    },
+    {
+      "block": 23,
+      "next_block": 529,
+      "starts_with": "solsticie de hiverne (22 decembre). Poy"
+    },
+    {
+      "block": 25,
+      "next_block": 530,
+      "starts_with": "resta ínvisibil til li 9 januar"
+    },
+    {
+      "block": 74,
+      "next_block": 535,
+      "starts_with": "chancelant árbor. Ma su vigore es"
+    }
+  ],
+  "scans": "Vues 25–36 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b44/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "88": [
+      "[quote, H. Hesse]",
+      "H. Hesse"
+    ]
+  }
+}

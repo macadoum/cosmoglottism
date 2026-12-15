@@ -1,0 +1,51 @@
+{
+  "sha256": "832e07a4b1699319cce8bdfc479b7731085c63a691adaba59371c250d1f02f7d",
+  "markers": {
+    "1": 109,
+    "11": 110,
+    "611": 111,
+    "612": 112,
+    "613": 113,
+    "614": 114,
+    "37": 115,
+    "45": 116,
+    "53": 117,
+    "62": 118,
+    "71": 119,
+    "81": 120
+  },
+  "page_splits": [
+    {
+      "block": 17,
+      "next_block": 611,
+      "starts_with": "pedes. Esque\ntal cavalles es trovabil"
+    },
+    {
+      "block": 21,
+      "next_block": 612,
+      "starts_with": "del inregularitás\nexistent in li vivent"
+    },
+    {
+      "block": 24,
+      "next_block": 613,
+      "starts_with": "Faludi. «Minta» \nmult pleset le, pro"
+    },
+    {
+      "block": 28,
+      "next_block": 614,
+      "starts_with": "Svedia e Norvegia. On forma con"
+    }
+  ],
+  "scans": "Vues 109–120 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b39/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "35": [
+      "[quote, Nik Yushmanov]",
+      "Nik Yushmanov"
+    ]
+  }
+}

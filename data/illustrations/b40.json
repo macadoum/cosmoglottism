@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 121,
+    "box": [
+      0.068,
+      0.011,
+      0.923,
+      0.182
+    ],
+    "alt": "Cosmoglotta, série B, nº 40, novembre 1942",
+    "issue": "b40",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4ncmGsp85j/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1239,
+    "height": 363,
+    "web": "/illustrationes/b40/bandeau.webp",
+    "original": "illustrations/originales/b40/bandeau.png"
+  }
+]

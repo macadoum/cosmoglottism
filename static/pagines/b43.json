@@ -1,0 +1,118 @@
+[
+  {
+    "page": 13,
+    "ratio": 1.494483,
+    "source": "/facsimile/b43/#scan-13",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.059,
+          0.028,
+          0.914,
+          0.188
+        ],
+        "width": 1239,
+        "height": 346,
+        "web": "/illustrationes/b43/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 43, februar 1943",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kQnkJyNgm/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "ratio": 1.493103,
+    "source": "/facsimile/b43/#scan-14",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.49415,
+    "source": "/facsimile/b43/#scan-15",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.492774,
+    "source": "/facsimile/b43/#scan-16",
+    "figures": []
+  },
+  {
+    "page": 17,
+    "ratio": 1.494483,
+    "source": "/facsimile/b43/#scan-17",
+    "figures": []
+  },
+  {
+    "page": 18,
+    "ratio": 1.493103,
+    "source": "/facsimile/b43/#scan-18",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.494167,
+    "source": "/facsimile/b43/#scan-19",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.493103,
+    "source": "/facsimile/b43/#scan-20",
+    "figures": [
+      {
+        "id": "calculation-comercial",
+        "box": [
+          0.105,
+          0.267,
+          0.913,
+          0.391
+        ],
+        "width": 1172,
+        "height": 269,
+        "web": "/illustrationes/b43/calculation-comercial.webp",
+        "alt": "Premier exemple de calcul commercial",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kRHHrTNnZ/full/max/0/default.jpg"
+      },
+      {
+        "id": "calculation-comercial-rabatte",
+        "box": [
+          0.113,
+          0.671,
+          0.919,
+          0.795
+        ],
+        "width": 1169,
+        "height": 268,
+        "web": "/illustrationes/b43/calculation-comercial-rabatte.webp",
+        "alt": "Deuxième exemple de calcul commercial avec remise",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kRHHrTNnZ/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 21,
+    "ratio": 1.49415,
+    "source": "/facsimile/b43/#scan-21",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.493103,
+    "source": "/facsimile/b43/#scan-22",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.49415,
+    "source": "/facsimile/b43/#scan-23",
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.493103,
+    "source": "/facsimile/b43/#scan-24",
+    "figures": []
+  }
+]

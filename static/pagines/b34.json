@@ -1,0 +1,119 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-49",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.083,
+          0.0,
+          0.952,
+          0.18
+        ],
+        "width": 1260,
+        "height": 390,
+        "web": "/illustrationes/b34/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 34, may 1942",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-50",
+    "figures": [
+      {
+        "id": "climat",
+        "box": [
+          0.045,
+          0.508,
+          0.941,
+          0.917
+        ],
+        "width": 1299,
+        "height": 886,
+        "web": "/illustrationes/b34/climat.webp",
+        "alt": "Tableaux climatiques de la Suisse",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kSmwNgrNR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "ratio": 1.494729,
+    "source": "/facsimile/b34/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-52",
+    "figures": [
+      {
+        "id": "services",
+        "box": [
+          0.025,
+          0.002,
+          0.925,
+          0.417
+        ],
+        "width": 1305,
+        "height": 900,
+        "web": "/illustrationes/b34/services.webp",
+        "alt": "Tableau des services postaux, télégraphiques et téléphoniques",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kSnATkWey/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 53,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.495,
+    "source": "/facsimile/b34/#scan-55",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.494729,
+    "source": "/facsimile/b34/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.494729,
+    "source": "/facsimile/b34/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.494483,
+    "source": "/facsimile/b34/#scan-60",
+    "figures": []
+  }
+]

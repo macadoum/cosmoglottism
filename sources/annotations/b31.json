@@ -1,0 +1,46 @@
+{
+  "sha256": "db62acaf6f664496287eb014398490b3631a37597349553b37626a0539f43752",
+  "markers": {
+    "1": 13,
+    "514": 14,
+    "25": 15,
+    "29": 16,
+    "33": 17,
+    "518": 18,
+    "42": 19,
+    "45": 20,
+    "521": 21,
+    "58": 22,
+    "68": 23,
+    "76": 24
+  },
+  "page_splits": [
+    {
+      "block": 7,
+      "next_block": 514,
+      "starts_with": "se opiner\nque sol un lingue"
+    },
+    {
+      "block": 38,
+      "next_block": 518,
+      "starts_with": "esser ne solmen un lingue expressiv"
+    },
+    {
+      "block": 48,
+      "next_block": 521,
+      "starts_with": "quam alquel lingue vivent. E nor"
+    }
+  ],
+  "scans": "Vues 13–24 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b31/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "54": [
+      "[quote, Epictete]",
+      "Epictete"
+    ]
+  }
+}

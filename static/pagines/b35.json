@@ -1,0 +1,104 @@
+[
+  {
+    "page": 61,
+    "ratio": 1.494483,
+    "source": "/facsimile/b35/#scan-61",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.082,
+          0.0,
+          0.936,
+          0.175
+        ],
+        "width": 1238,
+        "height": 379,
+        "web": "/illustrationes/b35/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 35, junio 1942",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kTGw6JB3K/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "ratio": 1.494483,
+    "source": "/facsimile/b35/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.494483,
+    "source": "/facsimile/b35/#scan-63",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.494483,
+    "source": "/facsimile/b35/#scan-64",
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.495,
+    "source": "/facsimile/b35/#scan-65",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.494483,
+    "source": "/facsimile/b35/#scan-66",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.494483,
+    "source": "/facsimile/b35/#scan-67",
+    "figures": [
+      {
+        "id": "origines",
+        "box": [
+          0.05,
+          0.004,
+          0.954,
+          0.479
+        ],
+        "width": 1311,
+        "height": 1029,
+        "web": "/illustrationes/b35/origines.webp",
+        "alt": "Schémas étymologiques de J. J. Joho",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kTHcMV9ty/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 68,
+    "ratio": 1.494729,
+    "source": "/facsimile/b35/#scan-68",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.494729,
+    "source": "/facsimile/b35/#scan-69",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.494729,
+    "source": "/facsimile/b35/#scan-70",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.494729,
+    "source": "/facsimile/b35/#scan-71",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.494483,
+    "source": "/facsimile/b35/#scan-72",
+    "figures": []
+  }
+]

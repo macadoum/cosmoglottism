@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 25,
+    "box": [
+      0.071,
+      0.052,
+      0.928,
+      0.223
+    ],
+    "alt": "Cosmoglotta, série B, nº 44, marte 1943",
+    "issue": "b44",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1243,
+    "height": 370,
+    "web": "/illustrationes/b44/bandeau.webp",
+    "original": "illustrations/originales/b44/bandeau.png"
+  }
+]

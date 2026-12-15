@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 13,
+    "box": [
+      0.059,
+      0.028,
+      0.914,
+      0.188
+    ],
+    "alt": "Cosmoglotta, série B, nº 43, februar 1943",
+    "issue": "b43",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kQnkJyNgm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1239,
+    "height": 346,
+    "web": "/illustrationes/b43/bandeau.webp",
+    "original": "illustrations/originales/b43/bandeau.png"
+  },
+  {
+    "id": "calculation-comercial",
+    "role": "illustration",
+    "page": 20,
+    "box": [
+      0.105,
+      0.267,
+      0.913,
+      0.391
+    ],
+    "alt": "Premier exemple de calcul commercial",
+    "after": 58,
+    "issue": "b43",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kRHHrTNnZ/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1172,
+    "height": 269,
+    "web": "/illustrationes/b43/calculation-comercial.webp",
+    "original": "illustrations/originales/b43/calculation-comercial.png"
+  },
+  {
+    "id": "calculation-comercial-rabatte",
+    "role": "illustration",
+    "page": 20,
+    "box": [
+      0.113,
+      0.671,
+      0.919,
+      0.795
+    ],
+    "alt": "Deuxième exemple de calcul commercial avec remise",
+    "after": 66,
+    "issue": "b43",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kRHHrTNnZ/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1169,
+    "height": 268,
+    "web": "/illustrationes/b43/calculation-comercial-rabatte.webp",
+    "original": "illustrations/originales/b43/calculation-comercial-rabatte.png"
+  }
+]

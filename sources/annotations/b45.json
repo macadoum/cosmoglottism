@@ -1,0 +1,35 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 37,
+    "9": 38,
+    "539": 39,
+    "15": 40,
+    "19": 41,
+    "26": 42,
+    "33": 43,
+    "544": 44,
+    "50": 45,
+    "59": 46,
+    "78": 47,
+    "87": 48
+  },
+  "page_splits": [
+    {
+      "block": 11,
+      "next_block": 539,
+      "starts_with": "artificialitá\ne specialmen li obligatori finale"
+    },
+    {
+      "block": 43,
+      "next_block": 544,
+      "starts_with": "denarios pesa un unitá de 450"
+    }
+  ],
+  "scans": "Vues 37–48 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b45/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

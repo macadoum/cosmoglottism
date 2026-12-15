@@ -1,7 +1,7 @@
 {
-  "html": 150,
-  "liens_locaux": 6294,
-  "pages_originales": 1131,
+  "html": 180,
+  "liens_locaux": 7569,
+  "pages_originales": 1311,
   "numeros": [
     {
       "numero": "Cosmoglotta A 38",
@@ -498,6 +498,111 @@
       "mots": 3036,
       "articles": 13,
       "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 31",
+      "mots": 3222,
+      "articles": 11,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 32",
+      "mots": 3184,
+      "articles": 10,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 33",
+      "mots": 2913,
+      "articles": 13,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 34",
+      "mots": 2991,
+      "articles": 9,
+      "illustrations": 3,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 35",
+      "mots": 3249,
+      "articles": 11,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 36",
+      "mots": 3150,
+      "articles": 14,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 37",
+      "mots": 3283,
+      "articles": 15,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 38",
+      "mots": 3321,
+      "articles": 15,
+      "illustrations": 2,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 39",
+      "mots": 3241,
+      "articles": 11,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 40",
+      "mots": 3182,
+      "articles": 15,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 41",
+      "mots": 3234,
+      "articles": 13,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 42",
+      "mots": 3408,
+      "articles": 14,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 43",
+      "mots": 3197,
+      "articles": 14,
+      "illustrations": 3,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 44",
+      "mots": 3461,
+      "articles": 13,
+      "illustrations": 1,
+      "reperes": 12
+    },
+    {
+      "numero": "Cosmoglotta B 45",
+      "mots": 3321,
+      "articles": 7,
+      "illustrations": 1,
       "reperes": 12
     },
     {

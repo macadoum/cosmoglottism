@@ -1,0 +1,53 @@
+{
+  "sha256": "a4a91265211465d20e87d0ebacf247de6a6f6ac833eb44677221c2711059de14",
+  "markers": {
+    "1": 61,
+    "562": 62,
+    "563": 63,
+    "564": 64,
+    "565": 65,
+    "566": 66,
+    "36": 67,
+    "50": 68,
+    "71": 69,
+    "74": 70,
+    "93": 71,
+    "109": 72
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 562,
+      "starts_with": "de lingues extran. Chascun lingue have"
+    },
+    {
+      "block": 12,
+      "next_block": 563,
+      "starts_with": "vocales\nun plu grand importantie quam"
+    },
+    {
+      "block": 21,
+      "next_block": 564,
+      "starts_with": "quel vell posser servir quam base"
+    },
+    {
+      "block": 24,
+      "next_block": 565,
+      "starts_with": "in li pronunciation del vocales; quam"
+    },
+    {
+      "block": 27,
+      "next_block": 566,
+      "starts_with": "particularitás\nfonetic a evitar (por ex"
+    }
+  ],
+  "scans": "Vues 61–72 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b35/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche.",
+    "verified_edits": [
+      "p. 67 : les schémas de J. J. Joho conservent les embranchements imprimés."
+    ]
+  }
+}

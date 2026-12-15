@@ -1,0 +1,66 @@
+{
+  "sha256": "c9d3469fedc5ebab12efe612cd9838eae47b009cfef9e769bca0da978b134a3e",
+  "markers": {
+    "1": 85,
+    "586": 86,
+    "43": 87,
+    "588": 88,
+    "55": 89,
+    "61": 90,
+    "74": 91,
+    "592": 92,
+    "84": 93,
+    "89": 94,
+    "99": 95,
+    "105": 96
+  },
+  "page_splits": [
+    {
+      "block": 13,
+      "next_block": 586,
+      "starts_with": "témpor un duesim libre a ti"
+    },
+    {
+      "block": 49,
+      "next_block": 588,
+      "starts_with": "de\nnor max nobil fructes per"
+    },
+    {
+      "block": 76,
+      "next_block": 592,
+      "starts_with": "Sedang\ne consentit anc ceder ti"
+    }
+  ],
+  "scans": "Vues 85–96 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b37/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "23": [
+      "[quote, E. Naville]",
+      "E. Naville"
+    ],
+    "27": [
+      "[quote, Goethe]",
+      "Goethe"
+    ],
+    "31": [
+      "[quote, Ciceron]",
+      "Ciceron"
+    ],
+    "35": [
+      "[quote, Ch.  Secretan]",
+      "Ch.  Secretan"
+    ],
+    "39": [
+      "[quote, Wagner]",
+      "Wagner"
+    ],
+    "70": [
+      "[quote Dr. med. Erwin Liek]",
+      "Dr. med. Erwin Liek"
+    ]
+  }
+}

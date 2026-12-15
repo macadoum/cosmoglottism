@@ -1,0 +1,55 @@
+{
+  "sha256": "c87fc46e824d6c77f07ace8e59009aa6ed168a2b413e05a863aa80294066e924",
+  "markers": {
+    "1": 133,
+    "634": 134,
+    "635": 135,
+    "25": 136,
+    "637": 137,
+    "638": 138,
+    "35": 139,
+    "640": 140,
+    "46": 141,
+    "55": 142,
+    "643": 143,
+    "75": 144
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 634,
+      "starts_with": "in altri lingues national si il"
+    },
+    {
+      "block": 20,
+      "next_block": 635,
+      "starts_with": "finales\n(-em-eso, -eso, -oz-eso"
+    },
+    {
+      "block": 29,
+      "next_block": 637,
+      "starts_with": "li amfibies. Ci li diferenties inter"
+    },
+    {
+      "block": 31,
+      "next_block": 638,
+      "starts_with": "sur terre. On ha constatat que"
+    },
+    {
+      "block": 39,
+      "next_block": 640,
+      "starts_with": "extendet\nlor manus por prender li"
+    },
+    {
+      "block": 65,
+      "next_block": 643,
+      "starts_with": "desapari presc completmen e\nye 90"
+    }
+  ],
+  "scans": "Vues 133–144 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b41/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

@@ -283,6 +283,11 @@ try {
       ['Propaganda-lettres', 'b22'], ['superflú', 'b23'], ['Autonomie', 'b24'],
       ['Bunker', 'b25'], ['modellic', 'b26'], ['Caruso', 'b27'],
       ['SCOED', 'b28'], ['Gilbert', 'b29'], ['monetari', 'b30'],
+      ['Auvergne', 'b31'], ['Beaumarchais', 'b32'], ['Voltaire', 'b33'],
+      ['Haldin', 'b34'], ['surprisant', 'b35'], ['Picchi', 'b36'],
+      ['hipernutrition', 'b37'], ['virilitá', 'b38'], ['ciclope', 'b39'],
+      ['radioestesie', 'b40'], ['gardarobe', 'b41'], ['ossette', 'b42'],
+      ['samaritano', 'b43'], ['Standardisation', 'b44'], ['scarmuche', 'b45'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

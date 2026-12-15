@@ -1,0 +1,51 @@
+{
+  "sha256": "6b7c9de8fd07668568dccf593a8f3b22b044817c0a317ac748d962d4abf0b58c",
+  "markers": {
+    "1": 37,
+    "538": 38,
+    "539": 39,
+    "540": 40,
+    "30": 41,
+    "542": 42,
+    "39": 43,
+    "48": 44,
+    "79": 45,
+    "94": 46,
+    "109": 47,
+    "125": 48
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 538,
+      "starts_with": "Ili desira per to augmentar li"
+    },
+    {
+      "block": 12,
+      "next_block": 539,
+      "starts_with": "eliminar\ncert desfacilitás in scrition e"
+    },
+    {
+      "block": 15,
+      "next_block": 540,
+      "starts_with": "a noi mundlinguistes li ínmutabil leges"
+    },
+    {
+      "block": 34,
+      "next_block": 542,
+      "starts_with": "pri «Die neue Schweiz der Hochwege"
+    }
+  ],
+  "scans": "Vues 37–48 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b33/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "26": [
+      "[quote, Gozian]",
+      "Gozian"
+    ]
+  }
+}

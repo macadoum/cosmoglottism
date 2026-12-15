@@ -1,0 +1,50 @@
+{
+  "sha256": "e64fef554dec50f26a38641ec78c77180a289939e664999b2e558f2a14e35af9",
+  "markers": {
+    "1": 25,
+    "526": 26,
+    "527": 27,
+    "22": 28,
+    "529": 29,
+    "35": 30,
+    "38": 31,
+    "44": 32,
+    "51": 33,
+    "87": 34,
+    "103": 35,
+    "113": 36
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 526,
+      "starts_with": "present\nperiode mersí a su grand"
+    },
+    {
+      "block": 18,
+      "next_block": 527,
+      "starts_with": "propri potentie de persuasion. Sr. Hamburger"
+    },
+    {
+      "block": 30,
+      "next_block": 529,
+      "starts_with": "sempre\nun quantitá ínvariabil e índependent"
+    }
+  ],
+  "scans": "Vues 25–36 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b32/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "79": [
+      "[quote, Beaumarchais]",
+      "Beaumarchais"
+    ],
+    "83": [
+      "[quote, Burke]",
+      "Burke"
+    ]
+  }
+}

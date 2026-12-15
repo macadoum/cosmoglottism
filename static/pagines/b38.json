@@ -1,0 +1,104 @@
+[
+  {
+    "page": 97,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-97",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.077,
+          0.002,
+          0.943,
+          0.184
+        ],
+        "width": 1255,
+        "height": 395,
+        "web": "/illustrationes/b38/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 38, septembre 1942",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kUnFsidUq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 98,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-98",
+    "figures": []
+  },
+  {
+    "page": 99,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-99",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-100",
+    "figures": []
+  },
+  {
+    "page": 101,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-101",
+    "figures": []
+  },
+  {
+    "page": 102,
+    "ratio": 1.494729,
+    "source": "/facsimile/b38/#scan-102",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.494729,
+    "source": "/facsimile/b38/#scan-103",
+    "figures": []
+  },
+  {
+    "page": 104,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-104",
+    "figures": []
+  },
+  {
+    "page": 105,
+    "ratio": 1.495,
+    "source": "/facsimile/b38/#scan-105",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-106",
+    "figures": [
+      {
+        "id": "resultates",
+        "box": [
+          0.031,
+          0.411,
+          0.89,
+          0.592
+        ],
+        "width": 1245,
+        "height": 392,
+        "web": "/illustrationes/b38/resultates.webp",
+        "alt": "Résultats du concours de traduction",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4nbn5FKHjs/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 107,
+    "ratio": 1.494483,
+    "source": "/facsimile/b38/#scan-107",
+    "figures": []
+  },
+  {
+    "page": 108,
+    "ratio": 1.463868,
+    "source": "/facsimile/b38/#scan-108",
+    "figures": []
+  }
+]

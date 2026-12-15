@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 73,
+    "box": [
+      0.071,
+      0.0,
+      0.934,
+      0.174
+    ],
+    "alt": "Cosmoglotta, série B, nº 36, julí 1942",
+    "issue": "b36",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kTn3MSKrV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1228,
+    "height": 370,
+    "web": "/illustrationes/b36/bandeau.webp",
+    "original": "illustrations/originales/b36/bandeau.png"
+  }
+]

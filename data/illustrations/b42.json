@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.083,
+      0.045,
+      0.93,
+      0.213
+    ],
+    "alt": "Cosmoglotta, série B, nº 42, januar 1943",
+    "issue": "b42",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6C/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1228,
+    "height": 364,
+    "web": "/illustrationes/b42/bandeau.webp",
+    "original": "illustrations/originales/b42/bandeau.png"
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 25,
+    "box": [
+      0.103,
+      0.011,
+      0.957,
+      0.181
+    ],
+    "alt": "Cosmoglotta, série B, nº 32, marte 1942",
+    "issue": "b32",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1239,
+    "height": 361,
+    "web": "/illustrationes/b32/bandeau.webp",
+    "original": "illustrations/originales/b32/bandeau.png"
+  },
+  {
+    "id": "modern-occidental",
+    "role": "illustration",
+    "page": 33,
+    "box": [
+      0.054,
+      0.012,
+      0.909,
+      0.612
+    ],
+    "alt": "Tableau comparatif des formes anciennes et modernes en Occidental",
+    "after": 74,
+    "issue": "b32",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kRnWf8Mk1/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1240,
+    "height": 1272,
+    "web": "/illustrationes/b32/modern-occidental.webp",
+    "original": "illustrations/originales/b32/modern-occidental.png"
+  }
+]

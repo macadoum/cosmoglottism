@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 37,
+    "box": [
+      0.035,
+      0.007,
+      0.898,
+      0.167
+    ],
+    "alt": "Cosmoglotta, série B, nº 33, april 1942",
+    "issue": "b33",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kRnxqFgK7/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1251,
+    "height": 339,
+    "web": "/illustrationes/b33/bandeau.webp",
+    "original": "illustrations/originales/b33/bandeau.png"
+  },
+  {
+    "id": "armea-terminaro",
+    "role": "illustration",
+    "page": 44,
+    "box": [
+      0.053,
+      0.202,
+      0.91,
+      0.884
+    ],
+    "alt": "Tableau du vocabulaire militaire en espéranto et en occidental",
+    "after": 78,
+    "issue": "b33",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kSHWNjgQu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1028,
+    "height": 1224,
+    "web": "/illustrationes/b33/armea-terminaro.webp",
+    "original": "illustrations/originales/b33/armea-terminaro.png"
+  }
+]

@@ -413,6 +413,61 @@
     {"id": "bandeau", "role": "cover", "page": 1, "alt": "Cosmoglotta, série B, nº 30, januar 1942", "box": [0.045, 0.0, 0.91, 0.167]},
     {"id": "scoed", "role": "illustration", "page": 1, "box": [0.064, 0.807, 0.888, 0.961], "alt": "Marque de la société coopérative SCOED", "after": 11}
   ],
+  "b31": [
+    {"id": "bandeau", "role": "cover", "page": 13, "box": [0.056, 0.009, 0.882, 0.186], "alt": "Cosmoglotta, série B, nº 31, februar 1942"},
+    {"id": "scoed", "role": "illustration", "page": 13, "box": [0.052, 0.819, 0.872, 0.978], "alt": "Annonce de la société coopérative SCOED", "after": 24}
+  ],
+  "b32": [
+    {"id": "bandeau", "role": "cover", "page": 25, "box": [0.103, 0.011, 0.957, 0.181], "alt": "Cosmoglotta, série B, nº 32, marte 1942"},
+    {"id": "modern-occidental", "role": "illustration", "page": 33, "box": [0.054, 0.012, 0.909, 0.612], "alt": "Tableau comparatif des formes anciennes et modernes en Occidental", "after": 74}
+  ],
+  "b33": [
+    {"id": "bandeau", "role": "cover", "page": 37, "box": [0.035, 0.007, 0.898, 0.167], "alt": "Cosmoglotta, série B, nº 33, april 1942"},
+    {"id": "armea-terminaro", "role": "illustration", "page": 44, "box": [0.053, 0.202, 0.91, 0.884], "alt": "Tableau du vocabulaire militaire en espéranto et en occidental", "after": 78}
+  ],
+  "b34": [
+    {"id": "bandeau", "role": "cover", "page": 49, "box": [0.083, 0.0, 0.952, 0.18], "alt": "Cosmoglotta, série B, nº 34, may 1942"},
+    {"id": "climat", "role": "illustration", "page": 50, "box": [0.045, 0.508, 0.941, 0.917], "alt": "Tableaux climatiques de la Suisse", "after": 38},
+    {"id": "services", "role": "illustration", "page": 52, "box": [0.025, 0.002, 0.925, 0.417], "alt": "Tableau des services postaux, télégraphiques et téléphoniques", "after": 95}
+  ],
+  "b35": [
+    {"id": "bandeau", "role": "cover", "page": 61, "box": [0.082, 0.0, 0.936, 0.175], "alt": "Cosmoglotta, série B, nº 35, junio 1942"},
+    {"id": "origines", "role": "illustration", "page": 67, "box": [0.05, 0.004, 0.954, 0.479], "alt": "Schémas étymologiques de J. J. Joho", "after": 44}
+  ],
+  "b36": [
+    {"id": "bandeau", "role": "cover", "page": 73, "box": [0.071, 0.0, 0.934, 0.174], "alt": "Cosmoglotta, série B, nº 36, julí 1942"}
+  ],
+  "b37": [
+    {"id": "bandeau", "role": "cover", "page": 85, "box": [0.084, 0.0, 0.942, 0.166], "alt": "Cosmoglotta, série B, nº 37, august 1942"},
+    {"id": "precie-lehrgang", "role": "illustration", "page": 96, "box": [0.028, 0.208, 0.925, 0.653], "alt": "Tableau des prix du manuel d’Occidental d’Alphonse Matejka", "after": 121}
+  ],
+  "b38": [
+    {"id": "bandeau", "role": "cover", "page": 97, "box": [0.077, 0.002, 0.943, 0.184], "alt": "Cosmoglotta, série B, nº 38, septembre 1942"},
+    {"id": "resultates", "role": "illustration", "page": 106, "box": [0.031, 0.411, 0.89, 0.592], "alt": "Résultats du concours de traduction", "after": 66}
+  ],
+  "b39": [
+    {"id": "bandeau", "role": "cover", "page": 109, "box": [0.067, 0.014, 0.93, 0.189], "alt": "Cosmoglotta, série B, nº 39, octobre 1942"}
+  ],
+  "b40": [
+    {"id": "bandeau", "role": "cover", "page": 121, "box": [0.068, 0.011, 0.923, 0.182], "alt": "Cosmoglotta, série B, nº 40, novembre 1942"}
+  ],
+  "b41": [
+    {"id": "bandeau", "role": "cover", "page": 133, "box": [0.105, 0.001, 0.97, 0.165], "alt": "Cosmoglotta, série B, nº 41, decembre 1942"}
+  ],
+  "b42": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.083, 0.045, 0.93, 0.213], "alt": "Cosmoglotta, série B, nº 42, januar 1943"}
+  ],
+  "b43": [
+    {"id": "bandeau", "role": "cover", "page": 13, "box": [0.059, 0.028, 0.914, 0.188], "alt": "Cosmoglotta, série B, nº 43, februar 1943"},
+    {"id": "calculation-comercial", "role": "illustration", "page": 20, "box": [0.105, 0.267, 0.913, 0.391], "alt": "Premier exemple de calcul commercial", "after": 58},
+    {"id": "calculation-comercial-rabatte", "role": "illustration", "page": 20, "box": [0.113, 0.671, 0.919, 0.795], "alt": "Deuxième exemple de calcul commercial avec remise", "after": 66}
+  ],
+  "b44": [
+    {"id": "bandeau", "role": "cover", "page": 25, "box": [0.071, 0.052, 0.928, 0.223], "alt": "Cosmoglotta, série B, nº 44, marte 1943"}
+  ],
+  "b45": [
+    {"id": "bandeau", "role": "cover", "page": 37, "box": [0.066, 0.071, 0.913, 0.238], "alt": "Cosmoglotta, série B, nº 45, april 1943"}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

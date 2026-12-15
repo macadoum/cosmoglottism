@@ -42,12 +42,20 @@ def serialize(element):
 
 def markdown_paragraph(element):
     text = re.sub(r"[\r\n\t ]+", " ", (element.text or "")).strip(" ")
-    text = text.replace("&", "&amp;")
-    return re.sub(r"([\\`*_{}\[\]()#+.!|<>-])", r"\\\1", text)
+    text = escape(text, quote=False)
+    return re.sub(r"([\\`*_{}\[\]()#+.!|-])", r"\\\1", text)
 
 
 def relevant_text(block):
     return normalized(block.text_content())
+
+
+def issue_heading(issue, container):
+    matching = [block for block in container
+                if block.tag == "h1" and issue["identity"] in relevant_text(block)]
+    if len(matching) != 1:
+        raise ValueError(f'{issue["id"]}: titre de numéro absent ou répété')
+    return matching[0]
 
 
 def source_blocks(issue, raw):
@@ -58,10 +66,7 @@ def source_blocks(issue, raw):
     container = candidates[0]
     expected = issue["identity"]
     if issue.get("heading_xpath"):
-        matching = [b for b in container if b.tag == "h1" and expected in relevant_text(b)]
-        if len(matching) != 1:
-            raise ValueError(f'{issue["id"]}: titre de numéro absent ou répété')
-        start = container.index(matching[0])
+        start = container.index(issue_heading(issue, container))
         end = next((i for i in range(start + 1, len(container))
                     if container[i].tag == "h1"), len(container))
         return [(i - start, container[i]) for i in range(start + 1, end)]
@@ -74,7 +79,11 @@ def bibliography_entry(issue, bibliography, raw):
     rows = [link for link in bibliography.xpath("//main//table//a[@href]")
             if urljoin(BIBLIOGRAPHY, link.get("href")) == issue["transcript"]]
     root = html.fromstring(raw, parser=html.HTMLParser(encoding="utf-8"))
-    title = normalized(root.xpath("string(//main/h1 | //h1[@class='pagetitle box'])"))
+    if issue.get("heading_xpath"):
+        container, = root.xpath(issue["selector"])
+        title = relevant_text(issue_heading(issue, container))
+    else:
+        title = normalized(root.xpath("string(//main/h1 | //h1[@class='pagetitle box'])"))
     if len(rows) == 1:
         return {"source": BIBLIOGRAPHY, "notice": relevant_text(rows[0].getparent()),
                 "titre_transcription": title}

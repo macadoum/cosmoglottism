@@ -1,0 +1,60 @@
+{
+  "sha256": "46375d6094b16d2aa98e8408e150e47fd29e02ee7c232e628adec8872a7ec9c6",
+  "markers": {
+    "1": 121,
+    "8": 122,
+    "623": 123,
+    "25": 124,
+    "625": 125,
+    "45": 126,
+    "627": 127,
+    "628": 128,
+    "61": 129,
+    "71": 130,
+    "631": 131,
+    "91": 132
+  },
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 623,
+      "starts_with": "quam\nun extraordinari pedagogo. Manca nos"
+    },
+    {
+      "block": 33,
+      "next_block": 625,
+      "starts_with": "glacie,\ntis del parfúm, tis del"
+    },
+    {
+      "block": 47,
+      "next_block": 627,
+      "starts_with": "esser\nrecomendabil. Si anc til nu"
+    },
+    {
+      "block": 49,
+      "next_block": 628,
+      "starts_with": "in vitamines del fructes e legumes"
+    },
+    {
+      "block": 79,
+      "next_block": 631,
+      "starts_with": "vu va posser, in li nocte"
+    }
+  ],
+  "scans": "Vues 121–132 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b40/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  },
+  "replace": {
+    "16": [
+      "[quote, \"Dr. F. Mascanzoni (Bari)\"]",
+      "Dr. F. Mascanzoni (Bari)"
+    ],
+    "21": [
+      "[quote, \"E. Clerc\"]",
+      "E. Clerc"
+    ]
+  }
+}

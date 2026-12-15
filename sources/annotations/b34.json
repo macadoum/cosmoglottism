@@ -1,0 +1,45 @@
+{
+  "sha256": "af9fe8c85f9204f9adaf7b778c505f836b86a794444860ab088de268797d7882",
+  "markers": {
+    "1": 49,
+    "550": 50,
+    "39": 51,
+    "79": 52,
+    "105": 53,
+    "554": 54,
+    "555": 55,
+    "124": 56,
+    "557": 57,
+    "138": 58,
+    "153": 59,
+    "160": 60
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 550,
+      "starts_with": "Gär. Quant sr. de Wahl self"
+    },
+    {
+      "block": 113,
+      "next_block": 554,
+      "starts_with": "del cité Chur (Coire, Coira), li"
+    },
+    {
+      "block": 117,
+      "next_block": 555,
+      "starts_with": "Scoleros parlant\nromanch posse comprender «Mireio"
+    },
+    {
+      "block": 132,
+      "next_block": 557,
+      "starts_with": "es admirabil,\nper quant habilitá e"
+    }
+  ],
+  "scans": "Vues 49–60 du manifeste ÖNB 13191A6B.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b34/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

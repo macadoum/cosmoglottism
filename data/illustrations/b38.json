@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 97,
+    "box": [
+      0.077,
+      0.002,
+      0.943,
+      0.184
+    ],
+    "alt": "Cosmoglotta, série B, nº 38, septembre 1942",
+    "issue": "b38",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kUnFsidUq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1255,
+    "height": 395,
+    "web": "/illustrationes/b38/bandeau.webp",
+    "original": "illustrations/originales/b38/bandeau.png"
+  },
+  {
+    "id": "resultates",
+    "role": "illustration",
+    "page": 106,
+    "box": [
+      0.031,
+      0.411,
+      0.89,
+      0.592
+    ],
+    "alt": "Résultats du concours de traduction",
+    "after": 66,
+    "issue": "b38",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4nbn5FKHjs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1245,
+    "height": 392,
+    "web": "/illustrationes/b38/resultates.webp",
+    "original": "illustrations/originales/b38/resultates.png"
+  }
+]

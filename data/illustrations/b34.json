@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 49,
+    "box": [
+      0.083,
+      0.0,
+      0.952,
+      0.18
+    ],
+    "alt": "Cosmoglotta, série B, nº 34, may 1942",
+    "issue": "b34",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1260,
+    "height": 390,
+    "web": "/illustrationes/b34/bandeau.webp",
+    "original": "illustrations/originales/b34/bandeau.png"
+  },
+  {
+    "id": "climat",
+    "role": "illustration",
+    "page": 50,
+    "box": [
+      0.045,
+      0.508,
+      0.941,
+      0.917
+    ],
+    "alt": "Tableaux climatiques de la Suisse",
+    "after": 38,
+    "issue": "b34",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kSmwNgrNR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1299,
+    "height": 886,
+    "web": "/illustrationes/b34/climat.webp",
+    "original": "illustrations/originales/b34/climat.png"
+  },
+  {
+    "id": "services",
+    "role": "illustration",
+    "page": 52,
+    "box": [
+      0.025,
+      0.002,
+      0.925,
+      0.417
+    ],
+    "alt": "Tableau des services postaux, télégraphiques et téléphoniques",
+    "after": 95,
+    "issue": "b34",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kSnATkWey/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1305,
+    "height": 900,
+    "web": "/illustrationes/b34/services.webp",
+    "original": "illustrations/originales/b34/services.png"
+  }
+]

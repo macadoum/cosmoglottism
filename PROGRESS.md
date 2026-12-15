@@ -84,3 +84,7 @@ Les fascicules de décembre 1937 et février 1938 ajoutent 31 pages en lecture p
 ## Numéros B 16 à B 30
 
 Les quinze fascicules d’avril 1938 à janvier 1942 ajoutent 203 pages en lecture paginée et 210 vues en fac-similé. Les huit pages de *Conversationes inter instructores* accompagnent le B 16. Six couvertures issues de recueils séparés et l’index de 1938 complètent les fac-similés. Les schémas de B 18 et B 24 sont recadrés sur les originaux. Les variantes de numérotation des B 20 et B 21 et les corrections des B 28 et B 29 sont consignées dans les annotations. Les repères des continuations et des listes suivent parfois le bloc le plus proche.
+
+## Numéros B 31 à B 45
+
+Les fascicules de février 1942 à avril 1943 ajoutent 180 pages en lecture paginée et 180 vues en fac-similé. Les schémas étymologiques du B 35, les tableaux statistiques suisses du B 34 et les exemples de calcul du B 43 conservent leur disposition dans les recadrages des scans. Certains débuts de page ont été calés sur le bloc de texte le plus proche.

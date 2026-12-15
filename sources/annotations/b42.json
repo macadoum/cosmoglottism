@@ -1,0 +1,45 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 1,
+    "502": 2,
+    "13": 3,
+    "25": 4,
+    "33": 5,
+    "506": 6,
+    "507": 7,
+    "48": 8,
+    "509": 9,
+    "59": 10,
+    "70": 11,
+    "80": 12
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 502,
+      "starts_with": "ne desira amusar se con un"
+    },
+    {
+      "block": 38,
+      "next_block": 506,
+      "starts_with": "regularimen\nlettres ex landes neutral e"
+    },
+    {
+      "block": 42,
+      "next_block": 507,
+      "starts_with": "incontrat\nRose avan li fontane, ma"
+    },
+    {
+      "block": 52,
+      "next_block": 509,
+      "starts_with": "in chascun numeró li adresses del"
+    }
+  ],
+  "scans": "Vues 1–12 du manifeste ÖNB 13191A6C.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b42/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche."
+  }
+}

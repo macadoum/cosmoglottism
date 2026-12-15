@@ -1,0 +1,104 @@
+[
+  {
+    "page": 25,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-25",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.103,
+          0.011,
+          0.957,
+          0.181
+        ],
+        "width": 1239,
+        "height": 361,
+        "web": "/illustrationes/b32/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 32, marte 1942",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kRHra7XVw/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "ratio": 1.46069,
+    "source": "/facsimile/b32/#scan-26",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-27",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-28",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-29",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-30",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-31",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-32",
+    "figures": []
+  },
+  {
+    "page": 33,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-33",
+    "figures": [
+      {
+        "id": "modern-occidental",
+        "box": [
+          0.054,
+          0.012,
+          0.909,
+          0.612
+        ],
+        "width": 1240,
+        "height": 1272,
+        "web": "/illustrationes/b32/modern-occidental.webp",
+        "alt": "Tableau comparatif des formes anciennes et modernes en Occidental",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kRnWf8Mk1/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-34",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-35",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.462069,
+    "source": "/facsimile/b32/#scan-36",
+    "figures": []
+  }
+]
