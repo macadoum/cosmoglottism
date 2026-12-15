@@ -1,0 +1,41 @@
+{
+  "sha256": "15c65f66b7f29730df72d31b1e1cc8a9b0efb7fb01f9e86ccc9b62f69002e737",
+  "markers": {
+    "1": 181,
+    "201": 182,
+    "202": 183,
+    "203": 184,
+    "20": 185,
+    "25": 186,
+    "30": 187,
+    "34": 188,
+    "38": 189,
+    "51": 190,
+    "57": 191,
+    "60": 192,
+    "65": 193,
+    "68": 194,
+    "85": 195,
+    "99": 196,
+    "110": 197,
+    "118": 198,
+    "125": 199,
+    "134": 200,
+    "140": 201,
+    "149": 202,
+    "164": 203,
+    "179": 204
+  },
+  "page_splits": [
+    {"block": 11, "next_block": 201, "starts_with": "Membres extraordinari posse devenir"},
+    {"block": 15, "next_block": 202, "starts_with": "per\nvotation scritiv o"},
+    {"block": 202, "next_block": 203, "starts_with": "ne ha decidet\nin li sam votation"}
+  ],
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a55/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "scans": "24 vues examinées"
+}

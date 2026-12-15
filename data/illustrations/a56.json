@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.001,
+      0.003,
+      0.998,
+      0.985
+    ],
+    "alt": "Couverture originale de janvier 1929, avec titre dessiné et personnage tenant un faisceau",
+    "issue": "a56",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n056_jan/Kosmoglott-Cosmoglotta_%281929%29_n056_jan.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1137,
+    "height": 1600,
+    "web": "/illustrationes/a56/covriment.webp",
+    "original": "illustrations/originales/a56/covriment.png"
+  }
+]

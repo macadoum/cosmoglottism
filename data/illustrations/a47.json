@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 53,
+    "box": [
+      0.042,
+      0.073,
+      0.923,
+      0.312
+    ],
+    "alt": "Bandeau original de Cosmoglotta, april 1928",
+    "issue": "a47",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n047_apr/Kosmoglott-Cosmoglotta_%281928%29_n047_apr.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 587,
+    "web": "/illustrationes/a47/bandeau.webp",
+    "original": "illustrations/originales/a47/bandeau.png"
+  },
+  {
+    "id": "emblema-occidental",
+    "role": "illustration",
+    "page": 68,
+    "after": 103,
+    "box": [
+      0.092,
+      0.491,
+      0.3,
+      0.616
+    ],
+    "alt": "Globe portant l’inscription LINGUE OCCIDENTAL INTERNATIONAL",
+    "caption": "Occidental-emblema proposit de Marius den Outer",
+    "issue": "a47",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n047_apr/Kosmoglott-Cosmoglotta_%281928%29_n047_apr.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 229,
+    "height": 226,
+    "web": "/illustrationes/a47/emblema-occidental.webp",
+    "original": "illustrations/originales/a47/emblema-occidental.png"
+  }
+]

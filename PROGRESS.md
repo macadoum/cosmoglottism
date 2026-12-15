@@ -56,3 +56,7 @@ La page 121 d’A 158 a servi à définir la règle typographique commune. Le le
 ## Numéros A 40 à A 45
 
 L’extension du 13 décembre 2026 ajoute les six numéros de mai 1927 à février 1928, soit 114 pages en lecture paginée et 158 vues de fac-similé. Elle rétablit les notes encodées dans les transcriptions et le parallèle espéranto–occidental d’A 42. Les suppléments nº 9 à nº 11 sont consultables dans les PDF. Le fac-similé d’A 41 ne contient pas le portrait signalé dans la transcription.
+
+## Numéros A 46 à A 56
+
+L’extension du 15 décembre 2026 ajoute dix fascicules de mars 1928 à janvier 1929, dont le double numéro A 51–52. Elle apporte 194 pages en lecture paginée et 200 vues de fac-similé. L’emblème d’Occidental a été recadré à la page 68 d’A 47. La couverture d’A 56 et les cinq autres vues sans transcription restent dans le fac-similé complet. Les deux feuillets d’*Opiniones* d’A 56 sont également disponibles en lecture paginée.

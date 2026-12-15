@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 69,
+    "box": [
+      0.041,
+      0.073,
+      0.928,
+      0.317
+    ],
+    "alt": "Bandeau original de Cosmoglotta, mai 1928",
+    "issue": "a48",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n048_maj/Kosmoglott-Cosmoglotta_%281928%29_n048_maj.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 974,
+    "height": 441,
+    "web": "/illustrationes/a48/bandeau.webp",
+    "original": "illustrations/originales/a48/bandeau.png"
+  }
+]

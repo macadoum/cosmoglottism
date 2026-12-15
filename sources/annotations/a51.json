@@ -1,0 +1,36 @@
+{
+  "sha256": "d50ae5216c8048194c10589ce5aa13f338ef91739ce7beb4cd973347dd6634a7",
+  "markers": {
+    "1": 117,
+    "14": 118,
+    "21": 119,
+    "29": 120,
+    "34": 121,
+    "40": 122,
+    "49": 123,
+    "59": 124,
+    "67": 125,
+    "74": 126,
+    "79": 127,
+    "85": 128,
+    "89": 129,
+    "91": 130,
+    "96": 131,
+    "98": 132,
+    "102": 133,
+    "104": 134,
+    "111": 135,
+    "122": 136,
+    "128": 137,
+    "134": 138,
+    "141": 139,
+    "151": 140
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a51/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "scans": "24 vues examinées"
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "page": 53,
+    "ratio": 1.637624,
+    "source": "/facsimiles/a47.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.042,
+          0.073,
+          0.923,
+          0.312
+        ],
+        "width": 1320,
+        "height": 587,
+        "web": "/illustrationes/a47/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, april 1928",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n047_apr/Kosmoglott-Cosmoglotta_%281928%29_n047_apr.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "ratio": 1.636723,
+    "source": "/facsimiles/a47.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.635375,
+    "source": "/facsimiles/a47.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.649351,
+    "source": "/facsimiles/a47.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.638256,
+    "source": "/facsimiles/a47.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.636723,
+    "source": "/facsimiles/a47.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.633136,
+    "source": "/facsimiles/a47.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.638971,
+    "source": "/facsimiles/a47.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.635995,
+    "source": "/facsimiles/a47.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.630376,
+    "source": "/facsimiles/a47.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.632075,
+    "source": "/facsimiles/a47.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a47.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.639077,
+    "source": "/facsimiles/a47.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.629032,
+    "source": "/facsimiles/a47.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.627346,
+    "source": "/facsimiles/a47.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a47.pdf#page=16",
+    "figures": [
+      {
+        "id": "emblema-occidental",
+        "box": [
+          0.092,
+          0.491,
+          0.3,
+          0.616
+        ],
+        "width": 229,
+        "height": 226,
+        "web": "/illustrationes/a47/emblema-occidental.webp",
+        "alt": "Globe portant l’inscription LINGUE OCCIDENTAL INTERNATIONAL",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n047_apr/Kosmoglott-Cosmoglotta_%281928%29_n047_apr.pdf#page=16"
+      }
+    ]
+  }
+]

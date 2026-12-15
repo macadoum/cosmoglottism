@@ -1,0 +1,49 @@
+{
+  "sha256": "462e3a03047cee72f4eb4cffc82e1512b87f01f73f8a418b94a9edb4b2eebef1",
+  "markers": {
+    "1": 1,
+    "7": 2,
+    "12": 3,
+    "19": 4,
+    "24": 5,
+    "28": 6,
+    "34": 7,
+    "36": 8,
+    "38": 9,
+    "41": 10,
+    "49": 11,
+    "52": 12,
+    "58": 13,
+    "64": 14,
+    "69": 15,
+    "76": 16,
+    "84": 17,
+    "93": 18,
+    "99": 19,
+    "105": 20,
+    "109": 21,
+    "114": 22,
+    "118": 23,
+    "123": 24,
+    "133": 25,
+    "140": 26
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a56/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les vues 2 à 4 et 31 à 32 du PDF ne figurent pas dans la transcription utilisée.",
+      "Les deux feuillets non numérotés d’Opiniones suivent la page 24 et sont disponibles en lecture paginée."
+    ]
+  },
+  "join_inline_note": [
+    58
+  ],
+  "symbols": {
+    "footnote:li:[": "footnote:[",
+    "pass:p[ +]": ""
+  },
+  "scans": "32 vues examinées"
+}

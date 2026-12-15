@@ -1,0 +1,113 @@
+[
+  {
+    "page": 69,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a48.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.041,
+          0.073,
+          0.928,
+          0.317
+        ],
+        "width": 974,
+        "height": 441,
+        "web": "/illustrationes/a48/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, mai 1928",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n048_maj/Kosmoglott-Cosmoglotta_%281928%29_n048_maj.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 70,
+    "ratio": 1.619174,
+    "source": "/facsimiles/a48.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a48.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.615385,
+    "source": "/facsimiles/a48.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.636856,
+    "source": "/facsimiles/a48.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a48.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.635135,
+    "source": "/facsimiles/a48.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.626005,
+    "source": "/facsimiles/a48.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.632075,
+    "source": "/facsimiles/a48.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a48.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a48.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.633784,
+    "source": "/facsimiles/a48.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.625167,
+    "source": "/facsimiles/a48.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a48.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.629879,
+    "source": "/facsimiles/a48.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a48.pdf#page=16",
+    "figures": []
+  }
+]

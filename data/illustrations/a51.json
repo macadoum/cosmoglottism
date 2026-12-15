@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 117,
+    "box": [
+      0.048,
+      0.061,
+      0.929,
+      0.299
+    ],
+    "alt": "Bandeau original de Cosmoglotta, august–septembre 1928",
+    "issue": "a51",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n051-052_aug-sep/Kosmoglott-Cosmoglotta_%281928%29_n051-052_aug-sep.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 981,
+    "height": 432,
+    "web": "/illustrationes/a51/bandeau.webp",
+    "original": "illustrations/originales/a51/bandeau.png"
+  }
+]

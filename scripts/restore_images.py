@@ -36,7 +36,7 @@ def save(path, data):
 
 def write_facsimile(issue, edition_path, entries):
     identifier = issue["id"]
-    front = {"title": f'Facsimile · Cosmoglotta {issue["series"]} {issue["number"]}',
+    front = {"title": f'Facsimile · Cosmoglotta {issue["series"]} {issue.get("number_label", issue["number"])}',
              "layout": "facsimile", "edition": edition_path, "source": issue["scan"],
              "provider": issue["scan_provider"]}
     if "pdf" in issue:
@@ -55,8 +55,9 @@ def restore(issue, specifications):
     entries, assets, sources, print_pages, scan_views = [], [], {}, [], {}
     if "pdf" in issue:
         with pdfium.PdfDocument(CACHE / identifier / "facsimile.pdf") as document:
-            for view in range(1, issue["pages"] + 1):
-                page = issue.get("pdf_print_start", 1) + view - 1
+            for position in range(issue["pages"]):
+                view = issue.get("pdf_first_view", 1) + position
+                page = issue.get("pdf_print_start", 1) + position
                 scan_views[page] = view
                 width, height = document.get_page_size(view - 1)
                 print_pages.append({"page": page, "ratio": round(height / width, 6),

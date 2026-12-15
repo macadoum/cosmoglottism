@@ -1,0 +1,28 @@
+{
+  "sha256": "d9c64f4f3f792466ed28d4feec8d905f802baefabd6c1e4083e8a410fd85f235",
+  "markers": {
+    "1": 101,
+    "13": 102,
+    "20": 103,
+    "24": 104,
+    "31": 105,
+    "36": 106,
+    "41": 107,
+    "44": 108,
+    "51": 109,
+    "63": 110,
+    "72": 111,
+    "83": 112,
+    "88": 113,
+    "93": 114,
+    "99": 115,
+    "103": 116
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a50/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "scans": "16 vues examinées"
+}

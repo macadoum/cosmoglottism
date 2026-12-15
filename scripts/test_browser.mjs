@@ -117,6 +117,7 @@ try {
     let printedPages = 0;
     for (const [index, issue] of catalogue.entries()) {
       await load(page, issue.path);
+      if (issue.number_label) assert.ok((await page.locator('h1').textContent()).includes(issue.number_label));
       assert.equal(await page.locator('.review-article').count(), issue.sections);
       assert.equal(await page.locator('.page-marker[id]').count(), issue.page_markers.length);
       const natural = await page.locator('.lead-figure img').evaluate(img => img.naturalWidth);
@@ -246,6 +247,9 @@ try {
       ['Segerstähl', 'b2'], ['Leipziger Allerlei', 'b3'],
       ['Monario', 'a40'], ['Grabowski', 'a41'], ['Rosselló', 'a42'],
       ['mollat', 'a43'], ['Asakawa', 'a44'], ['Aristippos', 'a45'],
+      ['ultravioletti', 'a46'], ['naufrageant', 'a47'], ['Mundlingues', 'a48'],
+      ['Kuechenmeister', 'a49'], ['scrimachine', 'a50'], ['Obliviates', 'a51'],
+      ['Aristipp', 'a53'], ['triplic', 'a54'], ['Ibsen', 'a55'], ['Ossiannilsson', 'a56'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

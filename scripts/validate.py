@@ -97,7 +97,8 @@ def main():
         expected_figures = [asset["id"] for asset in assets
                             if asset["page"] in issue["page_markers"]
                             and ("view" not in asset
-                                 or asset["view"] == (asset["page"] - issue.get("pdf_print_start", 1) + 1
+                                 or asset["view"] == (asset["page"] - issue.get("pdf_print_start", 1)
+                                                      + issue.get("pdf_first_view", 1)
                                                       if issue.get("pdf") else asset["page"]))]
         assert sorted(printed_figures) == sorted(expected_figures), path
         counts.append({"numero": issue["title"], "mots": issue["words"],

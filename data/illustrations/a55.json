@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 181,
+    "box": [
+      0.016,
+      0.067,
+      0.904,
+      0.312
+    ],
+    "alt": "Bandeau original de Cosmoglotta, decembre 1928",
+    "issue": "a55",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n055_dec/Kosmoglott-Cosmoglotta_%281928%29_n055_dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 975,
+    "height": 443,
+    "web": "/illustrationes/a55/bandeau.webp",
+    "original": "illustrations/originales/a55/bandeau.png"
+  }
+]

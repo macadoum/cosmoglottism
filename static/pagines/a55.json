@@ -1,0 +1,161 @@
+[
+  {
+    "page": 181,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a55.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.016,
+          0.067,
+          0.904,
+          0.312
+        ],
+        "width": 975,
+        "height": 443,
+        "web": "/illustrationes/a55/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta, decembre 1928",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n055_dec/Kosmoglott-Cosmoglotta_%281928%29_n055_dec.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 182,
+    "ratio": 1.626005,
+    "source": "/facsimiles/a55.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 183,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a55.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 184,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a55.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 185,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a55.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 186,
+    "ratio": 1.629879,
+    "source": "/facsimiles/a55.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 187,
+    "ratio": 1.639077,
+    "source": "/facsimiles/a55.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 188,
+    "ratio": 1.623829,
+    "source": "/facsimiles/a55.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 189,
+    "ratio": 1.635135,
+    "source": "/facsimiles/a55.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 190,
+    "ratio": 1.639077,
+    "source": "/facsimiles/a55.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 191,
+    "ratio": 1.635135,
+    "source": "/facsimiles/a55.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 192,
+    "ratio": 1.646175,
+    "source": "/facsimiles/a55.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 193,
+    "ratio": 1.621333,
+    "source": "/facsimiles/a55.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 194,
+    "ratio": 1.639077,
+    "source": "/facsimiles/a55.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 195,
+    "ratio": 1.638211,
+    "source": "/facsimiles/a55.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 196,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a55.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 197,
+    "ratio": 1.629032,
+    "source": "/facsimiles/a55.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 198,
+    "ratio": 1.632075,
+    "source": "/facsimiles/a55.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 199,
+    "ratio": 1.631225,
+    "source": "/facsimiles/a55.pdf#page=19",
+    "figures": []
+  },
+  {
+    "page": 200,
+    "ratio": 1.635995,
+    "source": "/facsimiles/a55.pdf#page=20",
+    "figures": []
+  },
+  {
+    "page": 201,
+    "ratio": 1.626005,
+    "source": "/facsimiles/a55.pdf#page=21",
+    "figures": []
+  },
+  {
+    "page": 202,
+    "ratio": 1.631225,
+    "source": "/facsimiles/a55.pdf#page=22",
+    "figures": []
+  },
+  {
+    "page": 203,
+    "ratio": 1.643929,
+    "source": "/facsimiles/a55.pdf#page=23",
+    "figures": []
+  },
+  {
+    "page": 204,
+    "ratio": 1.625167,
+    "source": "/facsimiles/a55.pdf#page=24",
+    "figures": []
+  }
+]

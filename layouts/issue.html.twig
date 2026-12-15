@@ -6,7 +6,7 @@
 {% block main %}
 <main id="contenete" class="frame">
   <header class="issue-masthead">
-    <h1>Serie {{ issue.series }} <span aria-hidden="true">·</span> Nr {{ issue.number }}</h1>
+    <h1>Serie {{ issue.series }} <span aria-hidden="true">·</span> Nr {{ issue.number_label|default(issue.number) }}</h1>
     <div class="issue-deck">
       {% if issue.edition != 'Cosmoglotta' %}<p>{{ issue.edition }}</p>{% endif %}
       <p>{{ issue.period }}</p>
@@ -55,7 +55,7 @@
         <figure class="lead-figure" data-pagefind-ignore="all">
           <img src="/illustrationes/{{ issue.id }}/{{ issue.cover.id }}.webp"
                width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" alt="{{ issue.cover.alt }}">
-          <figcaption><a href="{{ issue.cover.source }}">Original · p. {{ issue.cover.page }}</a></figcaption>
+          <figcaption><a href="{{ issue.cover.source }}">Original · {{ issue.cover.label|default('p. ' ~ issue.cover.page) }}</a></figcaption>
         </figure>
         {% endif %}
         {{ page.content|raw }}

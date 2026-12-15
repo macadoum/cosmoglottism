@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 101,
+    "box": [
+      0.048,
+      0.077,
+      0.934,
+      0.326
+    ],
+    "alt": "Bandeau original de Cosmoglotta, julí 1928",
+    "issue": "a50",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n050_jul/Kosmoglott-Cosmoglotta_%281928%29_n050_jul.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 973,
+    "height": 450,
+    "web": "/illustrationes/a50/bandeau.webp",
+    "original": "illustrations/originales/a50/bandeau.png"
+  }
+]

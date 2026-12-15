@@ -1,0 +1,40 @@
+{
+  "sha256": "1a0d94a108be5b7109aa34579490e4e2132caaa72ac08e3913d7e36be7896885",
+  "markers": {
+    "1": 53,
+    "201": 54,
+    "202": 55,
+    "15": 56,
+    "18": 57,
+    "21": 58,
+    "27": 59,
+    "34": 60,
+    "41": 61,
+    "47": 62,
+    "52": 63,
+    "58": 64,
+    "73": 65,
+    "81": 66,
+    "88": 67,
+    "101": 68
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "metadata": {
+    "facsimile_path": "/facsimile/a47/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "page_splits": [
+    {
+      "block": 11,
+      "next_block": 201,
+      "starts_with": "un creation genial. It es diffuset"
+    },
+    {
+      "block": 201,
+      "next_block": 202,
+      "starts_with": "Esperanto, diente que Esperantistes"
+    }
+  ],
+  "scans": "16 vues examinées"
+}

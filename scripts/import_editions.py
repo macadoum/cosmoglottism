@@ -207,11 +207,66 @@ def append_note(output, expected, identifier, content):
     expected.append(content)
 
 
+def restore_alphabetic_lists(block):
+    for node in [block, *block.iterdescendants("p")]:
+        if len(node) or not node.text or "\n[loweralpha]\n.. " not in node.text:
+            continue
+        lead, items = node.text.split("\n[loweralpha]\n", 1)
+        node.text = lead.strip() if lead.strip() != "--" else None
+        ordered = html.Element("ol", type="a")
+        ordered.text = "\n"
+        for item in re.split(r"(?:^|\n)\.\. ", items)[1:]:
+            entry = etree.SubElement(ordered, "li")
+            entry.text, entry.tail = item.strip(), "\n"
+        if node.tag == "h2":
+            block = ordered
+        else:
+            node.addnext(ordered)
+    if block.tag == "ol" and block.xpath(".//ol"):
+        # Le conteneur évite que Cecil interprète la fin d’une sous-liste comme celle du bloc.
+        container = html.Element("div")
+        container.append(block)
+        return container
+    return block
+
+
 def issue_content(issue, raw, annotations, assets):
     blocks = source_blocks(issue, raw)
     fixed = annotations.get("sha256")
     if fixed and fixed != hashlib.sha256(raw).hexdigest():
         raise ValueError(f'{issue["id"]}: les annotations nécessitent la transcription validée')
+    # Une liste mal rendue par la source HTML peut couper une note inline en deux blocs.
+    for index in annotations.get("join_inline_note", []):
+        position = next(i for i, (number, _) in enumerate(blocks) if number == index)
+        paragraph, following = blocks[position][1], blocks[position + 1][1]
+        items = following.xpath("./li")
+        if (paragraph.tag != "p" or len(paragraph) or following.tag != "ol"
+                or len(items) != 1 or len(items[0])):
+            raise ValueError(f'{issue["id"]}: structure inattendue pour la note au bloc {index}')
+        joined = deepcopy(paragraph)
+        joined.text = paragraph.text + "\n" + items[0].text
+        blocks[position] = (index, joined)
+        del blocks[position + 1]
+    for split in annotations.get("page_splits", []):
+        index, next_index = split["block"], split["next_block"]
+        position = next(i for i, (number, _) in enumerate(blocks) if number == index)
+        base = blocks[position][1]
+        prefix = split["starts_with"]
+        if any(number == next_index for number, _ in blocks):
+            raise ValueError(f'{issue["id"]}: coupure de page ambiguë au bloc {index}')
+        if base.tag == "ol":
+            boundary, = [i for i, item in enumerate(base) if relevant_text(item).startswith(prefix)]
+            continuation = html.Element("ol", start=str(int(base.get("start", "1")) + boundary))
+            continuation.text = "\n"
+            continuation.extend(list(base)[boundary:])
+        elif base.tag == "p" and not len(base) and base.text.count(prefix) == 1:
+            before, prefix, after = base.text.partition(prefix)
+            base.text = before.rstrip()
+            continuation = html.Element("p")
+            continuation.text = prefix + after
+        else:
+            raise ValueError(f'{issue["id"]}: coupure de page ambiguë au bloc {index}')
+        blocks.insert(position + 1, (next_index, continuation))
     headings = {int(i): h for i, h in annotations.get("headings", {}).items()}
     inserted = {int(i): value for i, value in annotations.get("insert_before", {}).items()}
     replacements = {int(i): pair for i, pair in annotations.get("replace", {}).items()}
@@ -253,6 +308,8 @@ def issue_content(issue, raw, annotations, assets):
         if original.tag == "div" and not value:
             continue
         block = clean(original, issue)
+        if "[loweralpha]" in value:
+            block = restore_alphabetic_lists(block)
         validated_blocks.add(index)
         if index in omitted:
             continue
@@ -434,7 +491,7 @@ def main(check):
         }
         slug = f'{issue["series"].lower()}/{issue["year"]}/{issue["number"]:03}'
         path = f'/numeros/{slug}/'
-        title = f'Cosmoglotta {issue["series"]} {issue["number"]}'
+        title = f'Cosmoglotta {issue["series"]} {issue.get("number_label", issue["number"])}'
         cover = next((a for a in assets if a["role"] == "cover"), None)
         status = {"transcription": "importée", "collation": annotations.get("collation", "à compléter"),
                   "scans": annotations.get("scans", "à vérifier")}

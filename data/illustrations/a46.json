@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 37,
+    "box": [
+      0.038,
+      0.074,
+      0.925,
+      0.317
+    ],
+    "alt": "Bandeau original de Cosmoglotta, marte 1928",
+    "issue": "a46",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n046_mar/Kosmoglott-Cosmoglotta_%281928%29_n046_mar.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 596,
+    "web": "/illustrationes/a46/bandeau.webp",
+    "original": "illustrations/originales/a46/bandeau.png"
+  }
+]

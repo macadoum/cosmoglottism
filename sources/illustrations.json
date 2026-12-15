@@ -29,6 +29,37 @@
   "a45": [
     {"id": "bandeau", "role": "cover", "page": 21, "box": [0.036, 0.073, 0.93, 0.314], "alt": "Bandeau original de Cosmoglotta, februar 1928"}
   ],
+  "a46": [
+    {"id": "bandeau", "role": "cover", "page": 37, "box": [0.038, 0.074, 0.925, 0.317], "alt": "Bandeau original de Cosmoglotta, marte 1928"}
+  ],
+  "a47": [
+    {"id": "bandeau", "role": "cover", "page": 53, "box": [0.042, 0.073, 0.923, 0.312], "alt": "Bandeau original de Cosmoglotta, april 1928"},
+    {"id": "emblema-occidental", "role": "illustration", "page": 68, "after": 103, "box": [0.092, 0.491, 0.3, 0.616], "alt": "Globe portant l’inscription LINGUE OCCIDENTAL INTERNATIONAL", "caption": "Occidental-emblema proposit de Marius den Outer"}
+  ],
+  "a48": [
+    {"id": "bandeau", "role": "cover", "page": 69, "box": [0.041, 0.073, 0.928, 0.317], "alt": "Bandeau original de Cosmoglotta, mai 1928"}
+  ],
+  "a49": [
+    {"id": "bandeau", "role": "cover", "page": 85, "box": [0.041, 0.07, 0.931, 0.315], "alt": "Bandeau original de Cosmoglotta, junio 1928"}
+  ],
+  "a50": [
+    {"id": "bandeau", "role": "cover", "page": 101, "box": [0.048, 0.077, 0.934, 0.326], "alt": "Bandeau original de Cosmoglotta, julí 1928"}
+  ],
+  "a51": [
+    {"id": "bandeau", "role": "cover", "page": 117, "box": [0.048, 0.061, 0.929, 0.299], "alt": "Bandeau original de Cosmoglotta, august–septembre 1928"}
+  ],
+  "a53": [
+    {"id": "bandeau", "role": "cover", "page": 141, "box": [0.039, 0.074, 0.929, 0.313], "alt": "Bandeau original de Cosmoglotta, octobre 1928"}
+  ],
+  "a54": [
+    {"id": "bandeau", "role": "cover", "page": 165, "box": [0.044, 0.065, 0.93, 0.305], "alt": "Bandeau original de Cosmoglotta, novembre 1928"}
+  ],
+  "a55": [
+    {"id": "bandeau", "role": "cover", "page": 181, "box": [0.016, 0.067, 0.904, 0.312], "alt": "Bandeau original de Cosmoglotta, decembre 1928"}
+  ],
+  "a56": [
+    {"id": "covriment", "role": "cover", "page": 1, "view": 1, "label": "Covriment", "box": [0.001, 0.003, 0.998, 0.985], "alt": "Couverture originale de janvier 1929, avec titre dessiné et personnage tenant un faisceau"}
+  ],
   "a100": [
     {"id":"cignes","role":"cover","page":1,"box":[0.078,0.055,0.916,0.536],"alt":"Gravura de un cigne e su yun avies sur li unesim págine"},
     {"id":"folies","role":"illustration","page":6,"after":56,"box":[0.596,0.658,0.894,0.933],"alt":"Ram con folies e fructes"},

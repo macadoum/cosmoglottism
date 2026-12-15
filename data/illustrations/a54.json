@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 165,
+    "box": [
+      0.044,
+      0.065,
+      0.93,
+      0.305
+    ],
+    "alt": "Bandeau original de Cosmoglotta, novembre 1928",
+    "issue": "a54",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n054_nov/Kosmoglott-Cosmoglotta_%281928%29_n054_nov.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 975,
+    "height": 433,
+    "web": "/illustrationes/a54/bandeau.webp",
+    "original": "illustrations/originales/a54/bandeau.png"
+  }
+]

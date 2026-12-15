@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 85,
+    "box": [
+      0.041,
+      0.07,
+      0.931,
+      0.315
+    ],
+    "alt": "Bandeau original de Cosmoglotta, junio 1928",
+    "issue": "a49",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1928_n049_jun/Kosmoglott-Cosmoglotta_%281928%29_n049_jun.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 977,
+    "height": 443,
+    "web": "/illustrationes/a49/bandeau.webp",
+    "original": "illustrations/originales/a49/bandeau.png"
+  }
+]
