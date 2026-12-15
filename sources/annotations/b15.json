@@ -1,0 +1,79 @@
+{
+  "sha256": "eea2d6a059c5737eaa4bd51c6e146a6b9bf6af35a94c8f78610314bd6b0ea387",
+  "markers": {
+    "1": 1,
+    "502": 2,
+    "23": 3,
+    "48": 4,
+    "58": 5,
+    "69": 6,
+    "79": 7,
+    "91": 8,
+    "509": 9,
+    "107": 10,
+    "511": 11,
+    "119": 12,
+    "135": 13,
+    "514": 14,
+    "153": 15,
+    "516": 16
+  },
+  "page_splits": [
+    {
+      "block": 16,
+      "next_block": 502,
+      "starts_with": "comerciante quel persuade"
+    },
+    {
+      "block": 97,
+      "next_block": 509,
+      "starts_with": "epocas: colaboration ye Volapük"
+    },
+    {
+      "block": 114,
+      "next_block": 511,
+      "starts_with": "es presc sempre li consequentie"
+    },
+    {
+      "block": 142,
+      "next_block": 514,
+      "starts_with": "ha opinet que noi deve acter"
+    },
+    {
+      "block": 160,
+      "next_block": 516,
+      "starts_with": "lu sam o adminim"
+    }
+  ],
+  "scans": "Vues 1–16 du manifeste ÖNB 13191A65.",
+  "collation": "Structure et repères comparés aux scans. Les repères de certaines continuations suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b15/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand le début de page traverse une liste ou un mot.",
+    "verified_edits": [
+      "p. 1 : le bandeau imprime le nº 15 (1). Le mois de février est marqué sur le scan.",
+      "p. 4 : le prénom de Meredith Knox Gardner a été rétabli d’après le scan."
+    ]
+  },
+  "replace": {
+    "1": [
+      "feb 1938 -- Nró 16 (1)",
+      "Februar 1938 -- Nró 15 (1)"
+    ],
+    "48": [
+      "Neredith Knox Gardner",
+      "Meredith Knox Gardner"
+    ]
+  },
+  "headings": {
+    "48": 2,
+    "59": 2,
+    "91": 2
+  },
+  "omit": [
+    10
+  ],
+  "verse": [
+    12
+  ]
+}

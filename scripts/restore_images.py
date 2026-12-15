@@ -70,6 +70,7 @@ def restore(issue, specifications):
                 if str(page) in issue.get("page_labels", {}):
                     print_pages[-1]["label"] = issue["page_labels"][str(page)]
     if "iiif" in issue:
+        scan_only = set(issue.get("iiif_scan_only", []))
         for page, canvas in iiif_views(issue, CACHE / identifier):
             painting_url = painting(canvas)["id"]
             original = source_view(identifier, page, False)
@@ -77,14 +78,18 @@ def restore(issue, specifications):
             preview.thumbnail((1160, 1700), Image.Resampling.LANCZOS)
             relative = f"facsimiles/{identifier}/p{page:03}.webp"
             save(ROOT / "static" / relative, image_bytes(preview, "WEBP", quality=86, method=5))
-            entries.append({"page": page, "file": f"/{relative}", "source": painting_url,
-                            "width": preview.width, "height": preview.height})
-            print_pages.append({"page": page, "ratio": round(original.height / original.width, 6),
-                                "source": f'/facsimile/{identifier}/#scan-{page}'})
-            if str(page) in issue.get("page_labels", {}):
-                label = issue["page_labels"][str(page)]
-                entries[-1]["label"] = label
-                print_pages[-1]["label"] = label
+            label = issue.get("page_labels", {}).get(str(page))
+            entry = {"page": page, "file": f"/{relative}", "source": painting_url,
+                     "width": preview.width, "height": preview.height}
+            if label is not None:
+                entry["label"] = label
+            entries.append(entry)
+            if page not in scan_only:
+                frame = {"page": page, "ratio": round(original.height / original.width, 6),
+                         "source": f'/facsimile/{identifier}/#scan-{page}'}
+                if label is not None:
+                    frame["label"] = label
+                print_pages.append(frame)
             sources[page] = painting_url
             scan_views[page] = page
     for spec in specifications:

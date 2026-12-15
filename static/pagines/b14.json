@@ -1,0 +1,195 @@
+[
+  {
+    "page": 93,
+    "ratio": 1.462069,
+    "source": "/facsimile/b14/#scan-93",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.085,
+          0.055,
+          0.907,
+          0.21
+        ],
+        "width": 1192,
+        "height": 328,
+        "web": "/illustrationes/b14/bandeau.webp",
+        "alt": "Bandeau de Cosmoglotta de décembre 1937",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmohbJuj/full/max/0/default.jpg"
+      },
+      {
+        "id": "triumf-marcha",
+        "box": [
+          0.084,
+          0.225,
+          0.911,
+          0.941
+        ],
+        "width": 1199,
+        "height": 1518,
+        "web": "/illustrationes/b14/triumf-marcha.webp",
+        "alt": "Partition de la marche du mouvement occidentaliste",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmohbJuj/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 94,
+    "ratio": 1.463809,
+    "source": "/facsimile/b14/#scan-94",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.462069,
+    "source": "/facsimile/b14/#scan-95",
+    "figures": []
+  },
+  {
+    "page": 96,
+    "ratio": 1.464138,
+    "source": "/facsimile/b14/#scan-96",
+    "figures": []
+  },
+  {
+    "page": 97,
+    "ratio": 1.462403,
+    "source": "/facsimile/b14/#scan-97",
+    "figures": []
+  },
+  {
+    "page": 98,
+    "ratio": 1.464138,
+    "source": "/facsimile/b14/#scan-98",
+    "figures": []
+  },
+  {
+    "page": 99,
+    "ratio": 1.462403,
+    "source": "/facsimile/b14/#scan-99",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.463809,
+    "source": "/facsimile/b14/#scan-100",
+    "figures": []
+  },
+  {
+    "page": 101,
+    "ratio": 1.462069,
+    "source": "/facsimile/b14/#scan-101",
+    "figures": []
+  },
+  {
+    "page": 102,
+    "ratio": 1.463793,
+    "source": "/facsimile/b14/#scan-102",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.462403,
+    "source": "/facsimile/b14/#scan-103",
+    "figures": [
+      {
+        "id": "augmentation",
+        "box": [
+          0.112,
+          0.035,
+          0.95,
+          0.354
+        ],
+        "width": 1193,
+        "height": 664,
+        "web": "/illustrationes/b14/augmentation.webp",
+        "alt": "Encadré sur le prix des abonnements en 1938",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbmjcioK3/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 104,
+    "ratio": 1.463809,
+    "source": "/facsimile/b14/#scan-104",
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.058,
+          0.039,
+          0.861,
+          0.119
+        ],
+        "width": 1142,
+        "height": 167,
+        "web": "/illustrationes/b14/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbmrAFdTK/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 105,
+    "ratio": 1.462069,
+    "source": "/facsimile/b14/#scan-105",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.463809,
+    "source": "/facsimile/b14/#scan-106",
+    "figures": [
+      {
+        "id": "termometre",
+        "box": [
+          0.002,
+          0.405,
+          0.101,
+          0.982
+        ],
+        "width": 141,
+        "height": 1202,
+        "web": "/illustrationes/b14/termometre.webp",
+        "alt": "Thermomètre des dons pour la propagande",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbn5FKHjs/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 107,
+    "ratio": 1.462069,
+    "source": "/facsimile/b14/#scan-107",
+    "figures": [
+      {
+        "id": "solemni-paroles",
+        "box": [
+          0.175,
+          0.117,
+          0.914,
+          0.536
+        ],
+        "width": 857,
+        "height": 711,
+        "web": "/illustrationes/b14/solemni-paroles.webp",
+        "alt": "Poème imprimé en miroir sur deux colonnes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbnBnr7t9/full/max/0/default.jpg"
+      },
+      {
+        "id": "precie-colectiones",
+        "box": [
+          0.136,
+          0.591,
+          0.94,
+          0.692
+        ],
+        "width": 932,
+        "height": 172,
+        "web": "/illustrationes/b14/precie-colectiones.webp",
+        "alt": "Tableau des prix des collections annuelles",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbnBnr7t9/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

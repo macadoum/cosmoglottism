@@ -313,6 +313,22 @@
     {"id": "cronica", "role": "illustration", "page": 90, "after": 130, "box": [0.094, 0.602, 0.885, 0.684], "alt": "Bandeau de la chronique"},
     {"id": "occidental-insigne", "role": "illustration", "page": 92, "after": 158, "box": [0.132, 0.876, 0.321, 0.981], "alt": "Deux vues de l’insigne métallique d’Occidental"}
   ],
+  "b14": [
+    {"id": "bandeau", "role": "cover", "page": 93, "box": [0.085, 0.055, 0.907, 0.21], "alt": "Bandeau de Cosmoglotta de décembre 1937"},
+    {"id": "triumf-marcha", "role": "illustration", "page": 93, "box": [0.084, 0.225, 0.911, 0.941], "alt": "Partition de la marche du mouvement occidentaliste", "after": 4},
+    {"id": "augmentation", "role": "illustration", "page": 103, "box": [0.112, 0.035, 0.95, 0.354], "alt": "Encadré sur le prix des abonnements en 1938", "after": 80},
+    {"id": "cronica", "role": "illustration", "page": 104, "box": [0.058, 0.039, 0.861, 0.119], "alt": "Bandeau de la chronique", "after": 88},
+    {"id": "termometre", "role": "illustration", "page": 106, "box": [0.002, 0.405, 0.101, 0.982], "alt": "Thermomètre des dons pour la propagande", "after": 109},
+    {"id": "solemni-paroles", "role": "illustration", "page": 107, "box": [0.175, 0.117, 0.914, 0.536], "alt": "Poème imprimé en miroir sur deux colonnes", "after": 111},
+    {"id": "precie-colectiones", "role": "illustration", "page": 107, "box": [0.136, 0.591, 0.94, 0.692], "alt": "Tableau des prix des collections annuelles", "after": 112}
+  ],
+  "b15": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.153, 0.018, 0.977, 0.174], "alt": "Bandeau de Cosmoglotta avec le numéro 15 et la date de février"},
+    {"id": "cronica", "role": "illustration", "page": 12, "box": [0.046, 0.031, 0.913, 0.113], "alt": "Bandeau de la chronique", "after": 119},
+    {"id": "paper-corb", "role": "illustration", "page": 15, "box": [0.049, 0.032, 0.894, 0.111], "alt": "Bandeau Ex li paper-corb", "after": 153},
+    {"id": "insigne", "role": "illustration", "page": 16, "box": [0.761, 0.25, 0.9, 0.355], "alt": "Insigne à tilde dans un cercle", "after": 164},
+    {"id": "termometre", "role": "illustration", "page": 16, "box": [0.053, 0.145, 0.132, 0.744], "alt": "Thermomètre du fonds de propagande", "after": 166}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

@@ -155,6 +155,9 @@ try {
         if (issue.id === 'b4') {
           assert.equal(await page.locator('.scan-pages a[href*="13191A5C"]').count(), 4);
         }
+        if (issue.id === 'b14') {
+          assert.equal(await page.locator('#scan-108 a[href*="13191A5E"]').count(), 1);
+        }
       }
       await page.getByRole('link', {name: 'Edition digital'}).click();
       await page.waitForURL(new URL(issue.path, baseURL).href);
@@ -266,6 +269,7 @@ try {
       ['Poujet', 'b4'], ['Apostrofat', 'b5'], ['Directives', 'b6'], ['Collinson', 'b7'],
       ['ínaudibil', 'b8'], ['Quarfood', 'b9'], ['Descartes', 'b10'], ['Katzenberger', 'b11'],
       ['Bevilacqua', 'b12'], ['Gonzague', 'b13'],
+      ['Morloe', 'b14'], ['Peruzzi', 'b15'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

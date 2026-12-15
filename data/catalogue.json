@@ -4751,6 +4751,214 @@
     "words": 7390
   },
   {
+    "id": "b14",
+    "series": "B",
+    "year": 1937,
+    "number": 14,
+    "date": "1937-12-01",
+    "period": "Decembre 1937",
+    "edition": "Cosmoglotta",
+    "style": "bulletin",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/B-014.html",
+    "notice": "Li índex alfabetic de 1937 (p. 108) es disponibil in li facsimile.",
+    "scan": "https://data.onb.ac.at/rep/13191A5F",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5F",
+    "iiif_annex": {
+      "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5E",
+      "offset": 107
+    },
+    "iiif_pages": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "iiif_scan_only": [
+      108
+    ],
+    "page_labels": {
+      "108": "Índex alfabetic · p. 108"
+    },
+    "pages": 15,
+    "views": 16,
+    "facsimile_path": "/facsimile/b14/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand le début de page traverse une liste ou un mot.",
+    "verified_edits": [
+      "p. 102 : l’ordre des suites de Martin Joos et de Cinta Ro suit le fac-similé.",
+      "p. 107 : les quatre lignes de prix laissées sans chiffres dans la transcription sont reproduites en image."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "B14",
+      "titre_transcription": "Cosmoglotta B 14 (dec 1937)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta B 14",
+    "path": "/numeros/b/1937/014/",
+    "status": {
+      "transcription": "importée",
+      "collation": "Structure et repères comparés aux scans. Les repères de certaines continuations suivent le bloc le plus proche.",
+      "scans": "Vues 93–107 du manifeste ÖNB 13191A5F. L’index annuel, page 108, est conservé en fac-similé depuis ÖNB 13191A5E."
+    },
+    "cover": {
+      "id": "bandeau",
+      "role": "cover",
+      "page": 93,
+      "box": [
+        0.085,
+        0.055,
+        0.907,
+        0.21
+      ],
+      "alt": "Bandeau de Cosmoglotta de décembre 1937",
+      "issue": "b14",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmohbJuj/full/max/0/default.jpg",
+      "source_credit": "ANNO / Österreichische Nationalbibliothek",
+      "width": 1192,
+      "height": 328,
+      "web": "/illustrationes/b14/bandeau.webp",
+      "original": "illustrations/originales/b14/bandeau.png"
+    },
+    "sections": 11,
+    "page_markers": [
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107
+    ],
+    "illustrations": 7,
+    "source_sha256": "92c5736db61d03d6e24d4651efd2007341d30e4413272cb4ac997989159b0ec0",
+    "text_sha256": "7db04780fcca1e5486953c08d8abef19227080590061bf600791428eb20fd5ed",
+    "words": 6737
+  },
+  {
+    "id": "b15",
+    "series": "B",
+    "year": 1938,
+    "number": 15,
+    "date": "1938-02-01",
+    "period": "Februar 1938",
+    "edition": "Cosmoglotta",
+    "style": "bulletin",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/B-015.html",
+    "scan": "https://data.onb.ac.at/rep/13191A65",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A65",
+    "iiif_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "pages": 16,
+    "views": 16,
+    "facsimile_path": "/facsimile/b15/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand le début de page traverse une liste ou un mot.",
+    "verified_edits": [
+      "p. 1 : le bandeau imprime le nº 15 (1). Le mois de février est marqué sur le scan.",
+      "p. 4 : le prénom de Meredith Knox Gardner a été rétabli d’après le scan."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "B15",
+      "titre_transcription": "Cosmoglotta B 15 (feb 1938)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta B 15",
+    "path": "/numeros/b/1938/015/",
+    "status": {
+      "transcription": "importée",
+      "collation": "Structure et repères comparés aux scans. Les repères de certaines continuations suivent le bloc le plus proche.",
+      "scans": "Vues 1–16 du manifeste ÖNB 13191A65."
+    },
+    "cover": {
+      "id": "bandeau",
+      "role": "cover",
+      "page": 1,
+      "box": [
+        0.153,
+        0.018,
+        0.977,
+        0.174
+      ],
+      "alt": "Bandeau de Cosmoglotta avec le numéro 15 et la date de février",
+      "issue": "b15",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A65/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+      "source_credit": "ANNO / Österreichische Nationalbibliothek",
+      "width": 1172,
+      "height": 325,
+      "web": "/illustrationes/b15/bandeau.webp",
+      "original": "illustrations/originales/b15/bandeau.png"
+    },
+    "sections": 12,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "illustrations": 5,
+    "source_sha256": "eea2d6a059c5737eaa4bd51c6e146a6b9bf6af35a94c8f78610314bd6b0ea387",
+    "text_sha256": "6d38902d722cd969a4f5a96943310a96163d2b6c8b054f8b67cab41a4fc81622",
+    "words": 7191
+  },
+  {
     "id": "a158",
     "series": "A",
     "year": 1950,

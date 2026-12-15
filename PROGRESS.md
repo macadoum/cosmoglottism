@@ -76,3 +76,7 @@ L’extension complète la suite de fascicules A 97 à A 117 et ajoute 95 pages 
 ## Numéros B 4 à B 13
 
 Les dix fascicules parus d’octobre 1935 à octobre 1937 ajoutent 152 vues en fac-similé et autant de pages en lecture paginée. Les bulletins de Prague et la revue pédagogique sont rattachés au B 4. Le dessin coté de l’insigne d’Occidental, les bons de l’Institute Occidental et les bandeaux des chroniques ont été recadrés sur les scans. Le tableau des dimensions du B 5 est lisible dans le fac-similé et dans son recadrage. Quand une page commence au milieu d’un mot ou d’une liste, le repère suit le mot entier ou le bloc de texte le plus proche.
+
+## Numéros B 14 et B 15
+
+Les fascicules de décembre 1937 et février 1938 ajoutent 31 pages en lecture paginée et 32 vues en fac-similé. L’index alphabétique de 1937, imprimé page 108, est accessible avec les scans du B 14. La partition en couverture du B 14, son poème imprimé en miroir et les prix des collections peuvent être lus dans leurs recadrages. L’ordre des suites à la page 102 suit le fac-similé. Le bandeau du B 15 donne le numéro 15 (1) et la page 4 permet de rétablir le prénom de Meredith Knox Gardner.

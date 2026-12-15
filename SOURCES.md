@@ -11,6 +11,7 @@
 - A 111 et A 113 à A 117 suivent les transcriptions d’Occidental-lang.com. Les couvertures d’A 113 et d’A 114 donnent le numéro du fascicule utilisé au catalogue. [A 111](https://occidental-lang.com/cosmoglotta/nro/111.html), [A 113](https://occidental-lang.com/cosmoglotta/nro/113.html), [A 114](https://occidental-lang.com/cosmoglotta/nro/114.html), [A 115](https://occidental-lang.com/cosmoglotta/nro/115.html), [A 116](https://occidental-lang.com/cosmoglotta/nro/116.html), [A 117](https://occidental-lang.com/cosmoglotta/nro/117.html).
 - A 158 provient de la transcription de Dave MacLeod dans PBworks. Le nom, le mois, l’année et les fins de pages 113 à 126 concordent avec les scans de l’ÖNB. [Transcription d’A 158](https://cosmoglotta.pbworks.com/w/page/132030174/Cosmoglotta%20A%20158%20%28dec%201950%29).
 - Les transcriptions de B 4 à B 13 proviennent d’Occidental-lang.com. Les volumes ANNO de 1935 à 1937 servent de référence pour les débuts de page, les bandeaux et les annexes. [Plan de parution](https://occidental-lang.com/cosmoglotta/planDeAparition.html).
+- B 14 et B 15 reprennent les transcriptions d’Occidental-lang.com. Le bandeau du B 15 donne le nº 15 (1) et porte la marque de février 1938. [B 14](https://occidental-lang.com/cosmoglotta/nro/B-014.html), [B 15](https://occidental-lang.com/cosmoglotta/nro/B-015.html).
 - La page d’accueil d’Occidental-lang.com indique que l’orthographe des transcriptions a été actualisée. Son dépôt public n’expose pas de licence via le point d’accès GitHub consulté. PBworks affiche une mention d’usage non commercial. La republication des transcriptions et les droits des textes originaux demandent une vérification par contributeur ou titulaire. [Occidental-lang.com](https://occidental-lang.com/), [dépôt des transcriptions](https://github.com/occidental-lang/cosmoglotta), [index PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage).
 
 ## Fac-similés
@@ -20,6 +21,8 @@
 | B 4 | Vues 33 à 42 du [volume de 1935](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5B), avec les bulletins de Prague nº 10 et 11. Les quatre vues de l’[annexe séparée](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5C) contiennent la revue pédagogique jointe. |
 | B 5 à B 8 | Vues 1 à 14, 15 à 28, 29 à 38 et 39 à 46 du [volume de 1936](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5D). |
 | B 9 à B 13 | Vues 1 à 16, 17 à 40, 41 à 60, 61 à 76 et 77 à 92 du [volume de 1937](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5F). |
+| B 14 | Vues 93 à 107 du [volume de 1937](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5F). L’[index alphabétique](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5E), imprimé page 108 et numérisé séparément, est inclus dans le fac-similé. |
+| B 15 | Seize vues du [premier fascicule de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A65), numérisé séparément du volume annuel. |
 
 Les crédits de ces fac-similés renvoient à [ANNO et à la Bibliothèque nationale d’Autriche](https://www.onb.ac.at/sammlungen/sammlung-fuer-plansprachen/digitale-medien/periodika).
 

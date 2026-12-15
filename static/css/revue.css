@@ -126,6 +126,7 @@ figcaption { line-height: 1.35; }
 .historical-figure figcaption a { margin-left: .55rem; }
 .edition { margin-top: .85rem; }
 .transcription, .print-flow { font-family: var(--reader-serif); overflow-wrap: break-word; }
+:is(.transcription, .print-flow) pre { white-space: pre-wrap; overflow-wrap: anywhere; }
 .transcription {
   max-width: var(--reading-width); padding: clamp(1.1rem, 3.7vw, 2.7rem);
   margin-inline: auto; border: 1px solid var(--soft-rule); border-radius: .65rem; background: var(--surface);

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 93,
+    "box": [
+      0.085,
+      0.055,
+      0.907,
+      0.21
+    ],
+    "alt": "Bandeau de Cosmoglotta de décembre 1937",
+    "issue": "b14",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmohbJuj/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1192,
+    "height": 328,
+    "web": "/illustrationes/b14/bandeau.webp",
+    "original": "illustrations/originales/b14/bandeau.png"
+  },
+  {
+    "id": "triumf-marcha",
+    "role": "illustration",
+    "page": 93,
+    "box": [
+      0.084,
+      0.225,
+      0.911,
+      0.941
+    ],
+    "alt": "Partition de la marche du mouvement occidentaliste",
+    "after": 4,
+    "issue": "b14",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmohbJuj/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1199,
+    "height": 1518,
+    "web": "/illustrationes/b14/triumf-marcha.webp",
+    "original": "illustrations/originales/b14/triumf-marcha.png"
+  },
+  {
+    "id": "augmentation",
+    "role": "illustration",
+    "page": 103,
+    "box": [
+      0.112,
+      0.035,
+      0.95,
+      0.354
+    ],
+    "alt": "Encadré sur le prix des abonnements en 1938",
+    "after": 80,
+    "issue": "b14",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbmjcioK3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1193,
+    "height": 664,
+    "web": "/illustrationes/b14/augmentation.webp",
+    "original": "illustrations/originales/b14/augmentation.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 104,
+    "box": [
+      0.058,
+      0.039,
+      0.861,
+      0.119
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 88,
+    "issue": "b14",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbmrAFdTK/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1142,
+    "height": 167,
+    "web": "/illustrationes/b14/cronica.webp",
+    "original": "illustrations/originales/b14/cronica.png"
+  },
+  {
+    "id": "termometre",
+    "role": "illustration",
+    "page": 106,
+    "box": [
+      0.002,
+      0.405,
+      0.101,
+      0.982
+    ],
+    "alt": "Thermomètre des dons pour la propagande",
+    "after": 109,
+    "issue": "b14",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbn5FKHjs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 141,
+    "height": 1202,
+    "web": "/illustrationes/b14/termometre.webp",
+    "original": "illustrations/originales/b14/termometre.png"
+  },
+  {
+    "id": "solemni-paroles",
+    "role": "illustration",
+    "page": 107,
+    "box": [
+      0.175,
+      0.117,
+      0.914,
+      0.536
+    ],
+    "alt": "Poème imprimé en miroir sur deux colonnes",
+    "after": 111,
+    "issue": "b14",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbnBnr7t9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 857,
+    "height": 711,
+    "web": "/illustrationes/b14/solemni-paroles.webp",
+    "original": "illustrations/originales/b14/solemni-paroles.png"
+  },
+  {
+    "id": "precie-colectiones",
+    "role": "illustration",
+    "page": 107,
+    "box": [
+      0.136,
+      0.591,
+      0.94,
+      0.692
+    ],
+    "alt": "Tableau des prix des collections annuelles",
+    "after": 112,
+    "issue": "b14",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4nbnBnr7t9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 932,
+    "height": 172,
+    "web": "/illustrationes/b14/precie-colectiones.webp",
+    "original": "illustrations/originales/b14/precie-colectiones.png"
+  }
+]

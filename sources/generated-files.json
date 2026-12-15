@@ -1,6 +1,6 @@
 {
-  "CATALOGUE.json": "ca3ee090490fedb437ccb28ea4fc199ab44d3184eb4fe348b407c3942aa7b464",
-  "data/catalogue.json": "ca3ee090490fedb437ccb28ea4fc199ab44d3184eb4fe348b407c3942aa7b464",
+  "CATALOGUE.json": "846607ccc8609ec842a39ade8d0f738860de95190ea6fcda86d5fe8d871d6812",
+  "data/catalogue.json": "846607ccc8609ec842a39ade8d0f738860de95190ea6fcda86d5fe8d871d6812",
   "pages/numeros/a/1927/038.md": "ad8504e5e64c61330e209f943057078271d2fb75a2e05e977718cc98113f2e44",
   "pages/numeros/a/1927/039.md": "0fba256b927b7c3ca13e3f0b3b6241cdbc8b10979da96ddffdc4ac79ce03d8e0",
   "pages/numeros/a/1927/040.md": "e2e386d20ccd0afb8a243125a07e26be712bd2cbe4d0bbcfc857ce0e2a5ff2e7",
@@ -55,5 +55,7 @@
   "pages/numeros/b/1937/010.md": "a7fce7f6bcd7334cdd838616ee296ef0c4eb834f60497fceb10abeb877232884",
   "pages/numeros/b/1937/011.md": "dc39a70f17986d768e93db8539f53ea5a52bb400e98e4fb291e32e44cb3edd32",
   "pages/numeros/b/1937/012.md": "489c31cdaba6f816c8c68cc7166375941d7f32ad2e06d519101ddbd43ce80584",
-  "pages/numeros/b/1937/013.md": "a2749e105e5804126b049c18dd772feefae3ca5bf5f943a9343fef48aba4b4ed"
+  "pages/numeros/b/1937/013.md": "a2749e105e5804126b049c18dd772feefae3ca5bf5f943a9343fef48aba4b4ed",
+  "pages/numeros/b/1937/014.md": "20d35ec06efff1cf947400545071af541c4ac36a5e4797ea78d631602ff0884e",
+  "pages/numeros/b/1938/015.md": "862d2173b9b5ba8aca1d260a787410b7df7fa804fc3a7b8d7df002cbd955eef3"
 }

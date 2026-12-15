@@ -1,7 +1,7 @@
 {
-  "html": 116,
-  "liens_locaux": 4721,
-  "pages_originales": 897,
+  "html": 120,
+  "liens_locaux": 4930,
+  "pages_originales": 928,
   "numeros": [
     {
       "numero": "Cosmoglotta A 38",
@@ -379,6 +379,20 @@
       "mots": 7390,
       "articles": 13,
       "illustrations": 3,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta B 14",
+      "mots": 6737,
+      "articles": 11,
+      "illustrations": 7,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta B 15",
+      "mots": 7191,
+      "articles": 12,
+      "illustrations": 5,
       "reperes": 16
     },
     {

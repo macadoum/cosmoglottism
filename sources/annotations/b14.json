@@ -1,0 +1,96 @@
+{
+  "sha256": "92c5736db61d03d6e24d4651efd2007341d30e4413272cb4ac997989159b0ec0",
+  "markers": {
+    "1": 93,
+    "8": 94,
+    "27": 95,
+    "596": 96,
+    "42": 97,
+    "598": 98,
+    "58": 99,
+    "600": 100,
+    "71": 101,
+    "602": 102,
+    "80": 103,
+    "88": 104,
+    "605": 105,
+    "104": 106,
+    "110": 107
+  },
+  "page_splits": [
+    {
+      "block": 35,
+      "next_block": 596,
+      "starts_with": "inter queles ún es bon"
+    },
+    {
+      "block": 51,
+      "next_block": 598,
+      "starts_with": "mundal-international, tal paroles"
+    },
+    {
+      "block": 64,
+      "next_block": 600,
+      "starts_with": "e noi Idistes crede"
+    },
+    {
+      "block": 77,
+      "next_block": 602,
+      "starts_with": "quo on posse dir in su favore"
+    },
+    {
+      "block": 99,
+      "next_block": 605,
+      "starts_with": "loc del proxim reunion"
+    },
+    {
+      "block": 39,
+      "next_block": 639,
+      "starts_with": "annus, it va har devenit"
+    },
+    {
+      "block": 69,
+      "next_block": 669,
+      "starts_with": "seriosi revúe, publica"
+    }
+  ],
+  "scans": "Vues 93–107 du manifeste ÖNB 13191A5F. L’index annuel, page 108, est conservé en fac-similé depuis ÖNB 13191A5E.",
+  "collation": "Structure et repères comparés aux scans. Les repères de certaines continuations suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b14/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand le début de page traverse une liste ou un mot.",
+    "verified_edits": [
+      "p. 102 : l’ordre des suites de Martin Joos et de Cinta Ro suit le fac-similé.",
+      "p. 107 : les quatre lignes de prix laissées sans chiffres dans la transcription sont reproduites en image."
+    ]
+  },
+  "move_before": [
+    {
+      "block": 639,
+      "before": 80
+    },
+    {
+      "block": 40,
+      "before": 80
+    },
+    {
+      "block": 41,
+      "before": 80
+    },
+    {
+      "block": 669,
+      "before": 80
+    }
+  ],
+  "insert_before": {
+    "639": "M. Joos: Li vertú de Occidental es su styl. (Continuation de p. 96)",
+    "669": "Cinta Ro: Li ecó de Cosmoglotta che nor confratres. (Continuation de p. 100)"
+  },
+  "inline_notes": true,
+  "omit": [
+    113,
+    114,
+    115,
+    116
+  ]
+}

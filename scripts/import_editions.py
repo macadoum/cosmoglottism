@@ -244,11 +244,6 @@ def issue_content(issue, raw, annotations, assets):
     fixed = annotations.get("sha256")
     if fixed and fixed != hashlib.sha256(raw).hexdigest():
         raise ValueError(f'{issue["id"]}: les annotations nécessitent la transcription validée')
-    for move in annotations.get("move_before", []):
-        source = next(i for i, (number, _) in enumerate(blocks) if number == move["block"])
-        block = blocks.pop(source)
-        destination = next(i for i, (number, _) in enumerate(blocks) if number == move["before"])
-        blocks.insert(destination, block)
     # Une liste mal rendue par la source HTML peut couper une note inline en deux blocs.
     for index in annotations.get("join_inline_note", []):
         position = next(i for i, (number, _) in enumerate(blocks) if number == index)
@@ -286,6 +281,11 @@ def issue_content(issue, raw, annotations, assets):
         else:
             raise ValueError(f'{issue["id"]}: coupure de page ambiguë au bloc {index}')
         blocks.insert(position + 1, (next_index, continuation))
+    for move in annotations.get("move_before", []):
+        source = next(i for i, (number, _) in enumerate(blocks) if number == move["block"])
+        block = blocks.pop(source)
+        destination = next(i for i, (number, _) in enumerate(blocks) if number == move["before"])
+        blocks.insert(destination, block)
     headings = {int(i): h for i, h in annotations.get("headings", {}).items()}
     paragraphs = set(annotations.get("paragraphs", []))
     inserted = {int(i): value for i, value in annotations.get("insert_before", {}).items()}
