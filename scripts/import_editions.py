@@ -112,6 +112,12 @@ def clean(block, issue):
     return node
 
 
+def scrollable_table(table):
+    wrapper = etree.Element("div", {"class": "table-scroll", "tabindex": "0", "role": "region", "aria-label": "Tabell"})
+    wrapper.append(table)
+    return wrapper
+
+
 def asciidoc_table(raw):
     lines = raw.splitlines()
     if not (lines[0].startswith("[cols=") and lines[1].strip() == "|===" and lines[-1].strip() == "|==="):
@@ -130,9 +136,7 @@ def asciidoc_table(raw):
                 cell.set("scope", "col")
             cell.text = value
             cell.tail = " "
-    wrap = etree.Element("div", {"class": "table-scroll", "tabindex": "0", "role": "region", "aria-label": "Tabell"})
-    wrap.append(table)
-    return wrap, " ".join(table.itertext())
+    return scrollable_table(table), " ".join(table.itertext())
 
 
 def marker(issue, label):
@@ -411,6 +415,8 @@ def issue_content(issue, raw, annotations, assets):
             upcoming_page = label + 1 if label < last_printed else None
         else:
             style_paragraph(block, value)
+        if block.tag == "table":
+            block = scrollable_table(block)
         if block.tag == "p" and not len(block) and not block.attrib:
             markdown_blocks[len(output)] = markdown_paragraph(block)
         output.append(serialize(block))
