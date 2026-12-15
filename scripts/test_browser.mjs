@@ -120,6 +120,10 @@ try {
       if (issue.number_label) assert.ok((await page.locator('h1').textContent()).includes(issue.number_label));
       assert.equal(await page.locator('.review-article').count(), issue.sections);
       assert.equal(await page.locator('.page-marker[id]').count(), issue.page_markers.length);
+      if (issue.id === 'b5') {
+        const accounts = page.locator('table').filter({ has: page.getByRole('columnheader', { name: 'Dan krones' }) });
+        assert.equal(await accounts.getByRole('columnheader').count(), 4);
+      }
       const natural = await page.locator('.lead-figure img').evaluate(img => img.naturalWidth);
       assert.ok(natural > 0);
       if (profile !== 'tablette') await page.screenshot({path: `${screenshots}/${issue.id}-${profile}.png`});
@@ -148,6 +152,9 @@ try {
         assert.equal(response.headers()['content-type'], 'application/pdf');
       } else {
         assert.equal(await page.locator('.scan-pages figure').count(), issue.views);
+        if (issue.id === 'b4') {
+          assert.equal(await page.locator('.scan-pages a[href*="13191A5C"]').count(), 4);
+        }
       }
       await page.getByRole('link', {name: 'Edition digital'}).click();
       await page.waitForURL(new URL(issue.path, baseURL).href);
@@ -256,6 +263,9 @@ try {
       ['Papamiento', 'a109'], ['Forel', 'a110'],
       ['batisfere', 'a111'], ['Schirrmann', 'a113'], ['Eschenasy', 'a114'],
       ['Gandria', 'a115'], ['Beaufront', 'a116'], ['Landolfe', 'a117'],
+      ['Poujet', 'b4'], ['Apostrofat', 'b5'], ['Directives', 'b6'], ['Collinson', 'b7'],
+      ['ínaudibil', 'b8'], ['Quarfood', 'b9'], ['Descartes', 'b10'], ['Katzenberger', 'b11'],
+      ['Bevilacqua', 'b12'], ['Gonzague', 'b13'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

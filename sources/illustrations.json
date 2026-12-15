@@ -264,6 +264,55 @@
     {"id": "de-wahl-1897", "role": "illustration", "page": 81, "after": 5, "box": [0.669, 0.201, 0.936, 0.463], "alt": "Portrait d’Edgar de Wahl en 1897", "caption": "E. de Wahl, yun pedagog in 1897"},
     {"id": "testament", "role": "illustration", "page": 94, "after": 188, "box": [0.091, 0.783, 0.468, 0.949], "alt": "Dessin humoristique illustrant Li testament de odie"}
   ],
+  "b4": [
+    {"id": "bandeau", "role": "cover", "page": 33, "box": [0.026, 0.0, 0.952, 0.068], "alt": "Bandeau original de Cosmoglotta B 4"},
+    {"id": "bulletin-praha", "role": "illustration", "page": 41, "after": 139, "box": [0.097, 0.073, 0.85, 0.111], "alt": "Bandeau manuscrit du bulletin de Prague"},
+    {"id": "revue-pedagogic", "role": "illustration", "page": 43, "after": 197, "box": [0.001, 0.012, 0.994, 0.089], "alt": "Bandeau de la revue pédagogique"}
+  ],
+  "b5": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.024, 0.0, 0.945, 0.06], "alt": "Bandeau original de Cosmoglotta B 5"},
+    {"id": "tilde-nidecker", "role": "illustration", "page": 10, "after": 154, "box": [0.608, 0.816, 0.802, 0.937], "isolate": [[0.610,0.816,0.767,0.888],[0.610,0.880,0.801,0.937]], "alt": "Premier emblème circulaire présenté par Nidecker"},
+    {"id": "tilde-federn", "role": "illustration", "page": 10, "after": 155, "box": [0.766, 0.765, 0.97, 0.925], "isolate": [[0.766,0.765,0.97,0.878],[0.809,0.872,0.97,0.925]], "alt": "Deuxième emblème circulaire présenté par Federn"},
+    {"id": "norme-insigne", "role": "illustration", "page": 12, "after": 179, "box": [0.063, 0.115, 0.835, 0.424], "alt": "Dessin coté de l’insigne d’Occidental"},
+    {"id": "mesures-insigne", "role": "illustration", "page": 12, "after": 185, "box": [0.105, 0.464, 0.925, 0.840], "alt": "Tableau imprimé des dimensions de l’insigne en millimètres"}
+  ],
+  "b6": [
+    {"id": "bandeau", "role": "cover", "page": 15, "box": [0.033, 0.0, 0.966, 0.072], "alt": "Bandeau original de Cosmoglotta B 6"}
+  ],
+  "b7": [
+    {"id": "bandeau", "role": "cover", "page": 29, "box": [0.047, 0.004, 0.966, 0.078], "alt": "Bandeau original de Cosmoglotta B 7"}
+  ],
+  "b8": [
+    {"id": "bandeau", "role": "cover", "page": 39, "box": [0.039, 0.048, 0.973, 0.101], "alt": "Bandeau original de Cosmoglotta B 8"},
+    {"id": "bon-institute", "role": "illustration", "page": 43, "after": 135, "box": [0.03, 0.007, 0.485, 0.235], "alt": "Reproduction du bon de l’Institute Occidental"},
+    {"id": "signatura-lagnel", "role": "illustration", "page": 43, "after": 167, "box": [0.621, 0.689, 0.884, 0.767], "alt": "Signature de Fred Lagnel"},
+    {"id": "cupon", "role": "illustration", "page": 43, "after": 170, "box": [0.579, 0.852, 0.925, 0.998], "alt": "Coupon de commande de l’Institute Occidental"}
+  ],
+  "b9": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.079, 0.032, 0.907, 0.19], "alt": "Bandeau original de Cosmoglotta B 9"},
+    {"id": "cronica", "role": "illustration", "page": 3, "after": 21, "box": [0.1, 0.023, 0.879, 0.096], "alt": "Bandeau de la chronique"},
+    {"id": "paper-corb", "role": "illustration", "page": 15, "after": 145, "box": [0.079, 0.032, 0.896, 0.098], "alt": "Bandeau Ex li paper-corb"}
+  ],
+  "b10": [
+    {"id": "bandeau", "role": "cover", "page": 17, "box": [0.062, 0.03, 0.889, 0.183], "alt": "Bandeau original de Cosmoglotta B 10"},
+    {"id": "cronica", "role": "illustration", "page": 21, "after": 33, "box": [0.093, 0.117, 0.88, 0.198], "alt": "Bandeau de la chronique"},
+    {"id": "paper-corb", "role": "illustration", "page": 39, "after": 230, "box": [0.078, 0.575, 0.895, 0.658], "alt": "Bandeau Ex li paper-corb"}
+  ],
+  "b11": [
+    {"id": "bandeau", "role": "cover", "page": 41, "box": [0.07, 0.035, 0.9, 0.19], "alt": "Bandeau original de Cosmoglotta B 11"},
+    {"id": "cronica", "role": "illustration", "page": 55, "after": 128, "box": [0.099, 0.035, 0.883, 0.102], "alt": "Bandeau de la chronique"},
+    {"id": "paper-corb", "role": "illustration", "page": 59, "after": 170, "box": [0.073, 0.023, 0.886, 0.099], "alt": "Bandeau Ex li corb et note sur le prix du papier"}
+  ],
+  "b12": [
+    {"id": "bandeau", "role": "cover", "page": 61, "box": [0.088, 0.038, 0.912, 0.193], "alt": "Bandeau original de Cosmoglotta B 12"},
+    {"id": "cronica", "role": "illustration", "page": 72, "after": 77, "box": [0.1, 0.161, 0.897, 0.232], "alt": "Bandeau de la chronique"},
+    {"id": "paper-corb", "role": "illustration", "page": 75, "after": 110, "box": [0.073, 0.492, 0.901, 0.574], "alt": "Bandeau aux lettres en miroir Ex li paper-corb"}
+  ],
+  "b13": [
+    {"id": "bandeau", "role": "cover", "page": 77, "box": [0.11, 0.024, 0.931, 0.18], "alt": "Bandeau original de Cosmoglotta B 13"},
+    {"id": "cronica", "role": "illustration", "page": 90, "after": 130, "box": [0.094, 0.602, 0.885, 0.684], "alt": "Bandeau de la chronique"},
+    {"id": "occidental-insigne", "role": "illustration", "page": 92, "after": 158, "box": [0.132, 0.876, 0.321, 0.981], "alt": "Deux vues de l’insigne métallique d’Occidental"}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

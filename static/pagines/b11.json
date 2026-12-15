@@ -1,0 +1,167 @@
+[
+  {
+    "page": 41,
+    "ratio": 1.462069,
+    "source": "/facsimile/b11/#scan-41",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.07,
+          0.035,
+          0.9,
+          0.19
+        ],
+        "width": 1203,
+        "height": 329,
+        "web": "/illustrationes/b11/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta B 11",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kSHAk9Bz5/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "ratio": 1.463809,
+    "source": "/facsimile/b11/#scan-42",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.462403,
+    "source": "/facsimile/b11/#scan-43",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.464138,
+    "source": "/facsimile/b11/#scan-44",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.462069,
+    "source": "/facsimile/b11/#scan-45",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.463809,
+    "source": "/facsimile/b11/#scan-46",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.462403,
+    "source": "/facsimile/b11/#scan-47",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.464138,
+    "source": "/facsimile/b11/#scan-48",
+    "figures": []
+  },
+  {
+    "page": 49,
+    "ratio": 1.462403,
+    "source": "/facsimile/b11/#scan-49",
+    "figures": []
+  },
+  {
+    "page": 50,
+    "ratio": 1.463793,
+    "source": "/facsimile/b11/#scan-50",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.462069,
+    "source": "/facsimile/b11/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.464138,
+    "source": "/facsimile/b11/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.462069,
+    "source": "/facsimile/b11/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.464138,
+    "source": "/facsimile/b11/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.462069,
+    "source": "/facsimile/b11/#scan-55",
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.099,
+          0.035,
+          0.883,
+          0.102
+        ],
+        "width": 1136,
+        "height": 142,
+        "web": "/illustrationes/b11/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kSnW6M15o/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "ratio": 1.464138,
+    "source": "/facsimile/b11/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.462403,
+    "source": "/facsimile/b11/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.464138,
+    "source": "/facsimile/b11/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.462069,
+    "source": "/facsimile/b11/#scan-59",
+    "figures": [
+      {
+        "id": "paper-corb",
+        "box": [
+          0.073,
+          0.023,
+          0.886,
+          0.099
+        ],
+        "width": 1179,
+        "height": 161,
+        "web": "/illustrationes/b11/paper-corb.webp",
+        "alt": "Bandeau Ex li corb et note sur le prix du papier",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kSnxGUKeu/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 60,
+    "ratio": 1.464138,
+    "source": "/facsimile/b11/#scan-60",
+    "figures": []
+  }
+]

@@ -1,0 +1,143 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.462069,
+    "source": "/facsimile/b9/#scan-1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.079,
+          0.032,
+          0.907,
+          0.19
+        ],
+        "width": 1200,
+        "height": 335,
+        "web": "/illustrationes/b9/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta B 9",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.462069,
+    "source": "/facsimile/b9/#scan-3",
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.1,
+          0.023,
+          0.879,
+          0.096
+        ],
+        "width": 1130,
+        "height": 155,
+        "web": "/illustrationes/b9/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kQHs8ttA9/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.4625,
+    "source": "/facsimile/b9/#scan-5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.462069,
+    "source": "/facsimile/b9/#scan-7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.462069,
+    "source": "/facsimile/b9/#scan-9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.462403,
+    "source": "/facsimile/b9/#scan-11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-12",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.462069,
+    "source": "/facsimile/b9/#scan-13",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-14",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.462069,
+    "source": "/facsimile/b9/#scan-15",
+    "figures": [
+      {
+        "id": "paper-corb",
+        "box": [
+          0.079,
+          0.032,
+          0.896,
+          0.098
+        ],
+        "width": 1184,
+        "height": 140,
+        "web": "/illustrationes/b9/paper-corb.webp",
+        "alt": "Bandeau Ex li paper-corb",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kQnyQ32yK/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 16,
+    "ratio": 1.464138,
+    "source": "/facsimile/b9/#scan-16",
+    "figures": []
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "sha256": "035ea2cc23ff93ca7905f70188eea099f1b57a3c377fdaf57919d06e036d073b",
+  "markers": {
+    "1": 1,
+    "10": 2,
+    "21": 3,
+    "504": 4,
+    "41": 5,
+    "48": 6,
+    "56": 7,
+    "508": 8,
+    "75": 9,
+    "82": 10,
+    "97": 11,
+    "109": 12,
+    "513": 13,
+    "130": 14,
+    "147": 15,
+    "159": 16
+  },
+  "scans": "Vues 1–16 du volume B 1937",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b9/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot."
+  },
+  "page_splits": [
+    {
+      "block": 33,
+      "next_block": 504,
+      "starts_with": "sr Federn ha decidet se consacrar"
+    },
+    {
+      "block": 63,
+      "next_block": 508,
+      "starts_with": "diferentmen un land u chascun"
+    },
+    {
+      "block": 120,
+      "next_block": 513,
+      "starts_with": "que it ne posse esser IALA self"
+    }
+  ],
+  "headings": {
+    "82": 2,
+    "151": 3
+  },
+  "replace": {
+    "151": [
+      ".Li trist ballade pri li grand chef del indianos del nordic forestes... [verse]",
+      "Li trist ballade pri li grand chef del indianos del nordic forestes..."
+    ],
+    "142": [
+      "[quote, Chinés]",
+      "Chinés"
+    ]
+  },
+  "verse": [
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "sha256": "6bf3d9f1324408fdbcc94be06b36ec2bfa005a337bcb825aeb7373e716865010",
+  "markers": {
+    "1": 17,
+    "12": 18,
+    "19": 19,
+    "520": 20,
+    "32": 21,
+    "522": 22,
+    "50": 23,
+    "67": 24,
+    "74": 25,
+    "88": 26,
+    "527": 27,
+    "528": 28,
+    "529": 29,
+    "530": 30,
+    "142": 31,
+    "532": 32,
+    "170": 33,
+    "534": 34,
+    "180": 35,
+    "190": 36,
+    "537": 37,
+    "207": 38,
+    "215": 39,
+    "540": 40
+  },
+  "scans": "Vues 17–40 du volume B 1937",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b10/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot.",
+    "verified_edits": [
+      "p. 34 : la note de F. L. et sa signature précèdent le titre de la page 35, comme dans le fac-similé. Les barres et le mot « redactional » ont été rétablis."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 26,
+      "next_block": 520,
+      "starts_with": "expresse se max bon"
+    },
+    {
+      "block": 39,
+      "next_block": 522,
+      "starts_with": "expression e semblat"
+    },
+    {
+      "block": 100,
+      "next_block": 527,
+      "starts_with": "a lingues vivent, p.ex"
+    },
+    {
+      "block": 113,
+      "next_block": 528,
+      "starts_with": "fiksa (fix), financa (financial"
+    },
+    {
+      "block": 122,
+      "next_block": 529,
+      "starts_with": "A fire, G Feuer"
+    },
+    {
+      "block": 130,
+      "next_block": 530,
+      "starts_with": "íncomprensibil: ne-tra"
+    },
+    {
+      "block": 155,
+      "next_block": 532,
+      "starts_with": "instructet person posse ja"
+    },
+    {
+      "block": 175,
+      "next_block": 534,
+      "starts_with": "dictatores\ntre enterprisasi"
+    },
+    {
+      "block": 194,
+      "next_block": 537,
+      "starts_with": "de pacibil colaboration"
+    },
+    {
+      "block": 243,
+      "next_block": 540,
+      "starts_with": "Car infantes, yo benedí vos"
+    }
+  ],
+  "replace": {
+    "215": [
+      "[quote, de Wahl]",
+      "de Wahl"
+    ],
+    "219": [
+      "[quote, Berggren]",
+      "Berggren"
+    ],
+    "223": [
+      "[quote, Dal Martello]",
+      "Dal Martello"
+    ],
+    "227": [
+      "[quote, Podobský]",
+      "Podobský"
+    ],
+    "231": [
+      "[quote, Poujet]",
+      "Poujet"
+    ],
+    "235": [
+      "[quote, Matejka]",
+      "Matejka"
+    ]
+  },
+  "move_before": [
+    {
+      "block": 182,
+      "before": 180
+    },
+    {
+      "block": 183,
+      "before": 180
+    }
+  ],
+  "omit": [
+    181
+  ],
+  "paragraphs": [
+    183
+  ],
+  "symbols": {
+    "inter \nsublineationes": "inter //, redactional sublineationes"
+  }
+}

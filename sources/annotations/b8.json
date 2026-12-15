@@ -1,0 +1,35 @@
+{
+  "sha256": "aa09065ca7a8325732ab49015e1a22f0f9b3edc021b86903953f66036fdfa1b9",
+  "markers": {
+    "1": 39,
+    "18": 40,
+    "541": 41,
+    "89": 42,
+    "128": 43,
+    "172": 44,
+    "205": 45,
+    "546": 46
+  },
+  "scans": "Vues 39–46 du volume B 1936",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b8/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot."
+  },
+  "page_splits": [
+    {
+      "block": 57,
+      "next_block": 541,
+      "starts_with": "crear cáos"
+    },
+    {
+      "block": 220,
+      "next_block": 546,
+      "starts_with": "al diploma e deve"
+    }
+  ],
+  "headings": {
+    "137": 2,
+    "169": 3
+  }
+}

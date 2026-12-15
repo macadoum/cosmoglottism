@@ -124,12 +124,15 @@ def asciidoc_table(raw):
     lines = raw.splitlines()
     if not (lines[0].startswith("[cols=") and lines[1].strip() == "|===" and lines[-1].strip() == "|==="):
         raise ValueError("Tableau AsciiDoc non reconnu")
+    columns = lines[2].strip().count("|")
+    if columns < 2:
+        raise ValueError("Tableau AsciiDoc sans colonnes")
     table = etree.Element("table")
     header = etree.SubElement(table, "thead")
     body = etree.SubElement(table, "tbody")
     for index, line in enumerate(lines[2:-1]):
         data = [cell.strip() for cell in line.strip().split("|")[1:]]
-        if len(data) != 3:
+        if len(data) != columns:
             raise ValueError(f"Tableau AsciiDoc : ligne {index + 1} non reconnue")
         row = etree.SubElement(header if index == 0 else body, "tr")
         for value in data:
@@ -241,6 +244,11 @@ def issue_content(issue, raw, annotations, assets):
     fixed = annotations.get("sha256")
     if fixed and fixed != hashlib.sha256(raw).hexdigest():
         raise ValueError(f'{issue["id"]}: les annotations nécessitent la transcription validée')
+    for move in annotations.get("move_before", []):
+        source = next(i for i, (number, _) in enumerate(blocks) if number == move["block"])
+        block = blocks.pop(source)
+        destination = next(i for i, (number, _) in enumerate(blocks) if number == move["before"])
+        blocks.insert(destination, block)
     # Une liste mal rendue par la source HTML peut couper une note inline en deux blocs.
     for index in annotations.get("join_inline_note", []):
         position = next(i for i, (number, _) in enumerate(blocks) if number == index)
@@ -279,6 +287,7 @@ def issue_content(issue, raw, annotations, assets):
             raise ValueError(f'{issue["id"]}: coupure de page ambiguë au bloc {index}')
         blocks.insert(position + 1, (next_index, continuation))
     headings = {int(i): h for i, h in annotations.get("headings", {}).items()}
+    paragraphs = set(annotations.get("paragraphs", []))
     inserted = {int(i): value for i, value in annotations.get("insert_before", {}).items()}
     replacements = {int(i): pair for i, pair in annotations.get("replace", {}).items()}
     symbols = annotations.get("symbols", {})
@@ -399,6 +408,8 @@ def issue_content(issue, raw, annotations, assets):
                 separator.tail = f"\n{line}"
         if index in headings:
             block.tag = f"h{headings[index]}"
+        elif index in paragraphs:
+            block.tag = "p"
         if block.tag == "h2":
             block.set("id", open_article(index, value))
         if index in inserted:
@@ -436,7 +447,8 @@ def issue_content(issue, raw, annotations, assets):
             append_note(output, expected, note_id, note_text)
         if parallel and index == parallel[1]:
             output.append("</div>")
-    unused = (set(headings) | set(pages) | set(after_assets) | set(inserted) | set(replacements) | omitted | verse) - validated_blocks
+    referenced = set(headings) | paragraphs | set(pages) | set(after_assets) | set(inserted) | set(replacements) | omitted | verse
+    unused = referenced - validated_blocks
     if unused:
         raise ValueError(f'{issue["id"]}: annotations sans bloc : {sorted(unused)}')
     if waiting_table is not None:

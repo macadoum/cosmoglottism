@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.079,
+      0.032,
+      0.907,
+      0.19
+    ],
+    "alt": "Bandeau original de Cosmoglotta B 9",
+    "issue": "b9",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1200,
+    "height": 335,
+    "web": "/illustrationes/b9/bandeau.webp",
+    "original": "illustrations/originales/b9/bandeau.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 3,
+    "after": 21,
+    "box": [
+      0.1,
+      0.023,
+      0.879,
+      0.096
+    ],
+    "alt": "Bandeau de la chronique",
+    "issue": "b9",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1130,
+    "height": 155,
+    "web": "/illustrationes/b9/cronica.webp",
+    "original": "illustrations/originales/b9/cronica.png"
+  },
+  {
+    "id": "paper-corb",
+    "role": "illustration",
+    "page": 15,
+    "after": 145,
+    "box": [
+      0.079,
+      0.032,
+      0.896,
+      0.098
+    ],
+    "alt": "Bandeau Ex li paper-corb",
+    "issue": "b9",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kQnyQ32yK/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1184,
+    "height": 140,
+    "web": "/illustrationes/b9/paper-corb.webp",
+    "original": "illustrations/originales/b9/paper-corb.png"
+  }
+]

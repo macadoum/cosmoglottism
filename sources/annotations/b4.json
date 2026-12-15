@@ -1,0 +1,61 @@
+{
+  "sha256": "74d6db1b3e50fbb5440d50efe8098f84559b6671cdfc6ed3a9827565e11d4b1f",
+  "markers": {
+    "1": 33,
+    "20": 34,
+    "47": 35,
+    "59": 36,
+    "75": 37,
+    "538": 38,
+    "95": 39,
+    "113": 40,
+    "139": 41,
+    "177": 42,
+    "197": 43,
+    "544": 44,
+    "245": 45,
+    "258": 46
+  },
+  "scans": "Vues 33–42 du volume B 1935 (bulletins de Prague compris), puis quatre vues du supplément pédagogique 13191A5C.",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b4/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot."
+  },
+  "page_splits": [
+    {
+      "block": 91,
+      "next_block": 538,
+      "starts_with": "mult landes, li númere de activ membres"
+    },
+    {
+      "block": 222,
+      "next_block": 544,
+      "starts_with": "vell editer ti revúe per un tome"
+    }
+  ],
+  "headings": {
+    "139": 2,
+    "143": 3,
+    "145": 3,
+    "148": 3,
+    "163": 3,
+    "172": 3,
+    "174": 3,
+    "177": 2,
+    "178": 3,
+    "180": 3,
+    "182": 3,
+    "186": 3,
+    "188": 3,
+    "190": 3,
+    "193": 3,
+    "245": 3
+  },
+  "replace": {
+    "68": [
+      "[quote, (23 nov. 1935)]",
+      "(23 nov. 1935)"
+    ]
+  }
+}

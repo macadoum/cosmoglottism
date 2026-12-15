@@ -1,6 +1,6 @@
 {
-  "CATALOGUE.json": "d7672d06728d0793b858d93bb618e2837d9e8cb98b13840269c3c225246ee28d",
-  "data/catalogue.json": "d7672d06728d0793b858d93bb618e2837d9e8cb98b13840269c3c225246ee28d",
+  "CATALOGUE.json": "ca3ee090490fedb437ccb28ea4fc199ab44d3184eb4fe348b407c3942aa7b464",
+  "data/catalogue.json": "ca3ee090490fedb437ccb28ea4fc199ab44d3184eb4fe348b407c3942aa7b464",
   "pages/numeros/a/1927/038.md": "ad8504e5e64c61330e209f943057078271d2fb75a2e05e977718cc98113f2e44",
   "pages/numeros/a/1927/039.md": "0fba256b927b7c3ca13e3f0b3b6241cdbc8b10979da96ddffdc4ac79ce03d8e0",
   "pages/numeros/a/1927/040.md": "e2e386d20ccd0afb8a243125a07e26be712bd2cbe4d0bbcfc857ce0e2a5ff2e7",
@@ -45,5 +45,15 @@
   "pages/numeros/a/1950/158.md": "8a2565c2ce16e0fd8149502a2aaf7a1d5b6b130cd64252910e797917b16eddf5",
   "pages/numeros/b/1935/001.md": "41a0081f62a350f269d12ed8cc2d3ebeb4390abedddd8e499a000d23368cef36",
   "pages/numeros/b/1935/002.md": "6005653cf208318788b06c3ed9497cae1c3df05c24cf083c02deb72dc53ebad4",
-  "pages/numeros/b/1935/003.md": "f507becd68ec73e5a1716f3ba87552b3c26ee9c388e68b26045f80eac40e67b9"
+  "pages/numeros/b/1935/003.md": "f507becd68ec73e5a1716f3ba87552b3c26ee9c388e68b26045f80eac40e67b9",
+  "pages/numeros/b/1935/004.md": "5f5296ceddeb3881a6f431b8fa86dd4011ba321fa2e18b02a8c971faa16577c7",
+  "pages/numeros/b/1936/005.md": "69c7c92cd27ec0b98eae547f0ba59d874a8d98ded07a34da192fc124e631767c",
+  "pages/numeros/b/1936/006.md": "b09470d11ebc7d1df5e2fda97513d29b70160d543ef8074d060cc872e4f466d2",
+  "pages/numeros/b/1936/007.md": "2948b7c7ec7ce5a54318d0019f5fbd0edc77eadcb0a58628d71203d23021a1d3",
+  "pages/numeros/b/1936/008.md": "e447252daeafeb7124f548f3e149e39acca208e55ceb35b9d827d92e9a909109",
+  "pages/numeros/b/1937/009.md": "a0816fbe0a84490f6fe8b38040e0d61ea115b4b09793332703c7337237924eb8",
+  "pages/numeros/b/1937/010.md": "a7fce7f6bcd7334cdd838616ee296ef0c4eb834f60497fceb10abeb877232884",
+  "pages/numeros/b/1937/011.md": "dc39a70f17986d768e93db8539f53ea5a52bb400e98e4fb291e32e44cb3edd32",
+  "pages/numeros/b/1937/012.md": "489c31cdaba6f816c8c68cc7166375941d7f32ad2e06d519101ddbd43ce80584",
+  "pages/numeros/b/1937/013.md": "a2749e105e5804126b049c18dd772feefae3ca5bf5f943a9343fef48aba4b4ed"
 }

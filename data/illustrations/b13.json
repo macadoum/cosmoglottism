@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 77,
+    "box": [
+      0.11,
+      0.024,
+      0.931,
+      0.18
+    ],
+    "alt": "Bandeau original de Cosmoglotta B 13",
+    "issue": "b13",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTnVXZeRb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1190,
+    "height": 331,
+    "web": "/illustrationes/b13/bandeau.webp",
+    "original": "illustrations/originales/b13/bandeau.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 90,
+    "after": 130,
+    "box": [
+      0.094,
+      0.602,
+      0.885,
+      0.684
+    ],
+    "alt": "Bandeau de la chronique",
+    "issue": "b13",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmU4zpUu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1147,
+    "height": 174,
+    "web": "/illustrationes/b13/cronica.webp",
+    "original": "illustrations/originales/b13/cronica.png"
+  },
+  {
+    "id": "occidental-insigne",
+    "role": "illustration",
+    "page": 92,
+    "after": 158,
+    "box": [
+      0.132,
+      0.876,
+      0.321,
+      0.981
+    ],
+    "alt": "Deux vues de l’insigne métallique d’Occidental",
+    "issue": "b13",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmhA4UmT/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 219,
+    "height": 179,
+    "web": "/illustrationes/b13/occidental-insigne.webp",
+    "original": "illustrations/originales/b13/occidental-insigne.png"
+  }
+]

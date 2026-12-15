@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 33,
+    "box": [
+      0.026,
+      0.0,
+      0.952,
+      0.068
+    ],
+    "alt": "Bandeau original de Cosmoglotta B 4",
+    "issue": "b4",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kRnWf8Mk1/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 139,
+    "web": "/illustrationes/b4/bandeau.webp",
+    "original": "illustrations/originales/b4/bandeau.png"
+  },
+  {
+    "id": "bulletin-praha",
+    "role": "illustration",
+    "page": 41,
+    "after": 139,
+    "box": [
+      0.097,
+      0.073,
+      0.85,
+      0.111
+    ],
+    "alt": "Bandeau manuscrit du bulletin de Prague",
+    "issue": "b4",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kSHAk9Bz5/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1091,
+    "height": 79,
+    "web": "/illustrationes/b4/bulletin-praha.webp",
+    "original": "illustrations/originales/b4/bulletin-praha.png"
+  },
+  {
+    "id": "revue-pedagogic",
+    "role": "illustration",
+    "page": 43,
+    "after": 197,
+    "box": [
+      0.001,
+      0.012,
+      0.994,
+      0.089
+    ],
+    "alt": "Bandeau de la revue pédagogique",
+    "issue": "b4",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5C/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 142,
+    "web": "/illustrationes/b4/revue-pedagogic.webp",
+    "original": "illustrations/originales/b4/revue-pedagogic.png"
+  }
+]

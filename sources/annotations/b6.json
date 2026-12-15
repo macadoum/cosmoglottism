@@ -1,0 +1,43 @@
+{
+  "sha256": "4215bcf152bf142a6b81ef394f5f830d4b8d2a550b6d55b0a7e26dc25d71405c",
+  "markers": {
+    "1": 15,
+    "22": 16,
+    "39": 17,
+    "518": 18,
+    "113": 19,
+    "139": 20,
+    "521": 21,
+    "189": 22,
+    "209": 23,
+    "228": 24,
+    "243": 25,
+    "263": 26,
+    "277": 27,
+    "298": 28
+  },
+  "scans": "Vues 15–28 du volume B 1936",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b6/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot."
+  },
+  "page_splits": [
+    {
+      "block": 100,
+      "next_block": 518,
+      "starts_with": "labores fat principalmen"
+    },
+    {
+      "block": 171,
+      "next_block": 521,
+      "starts_with": "presidentes\ne du revisores"
+    }
+  ],
+  "headings": {
+    "209": 2,
+    "243": 2,
+    "277": 2,
+    "298": 2
+  }
+}

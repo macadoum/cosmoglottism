@@ -1,0 +1,108 @@
+[
+  {
+    "page": 39,
+    "ratio": 1.433793,
+    "source": "/facsimile/b8/#scan-39",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.039,
+          0.048,
+          0.973,
+          0.101
+        ],
+        "width": 1320,
+        "height": 107,
+        "web": "/illustrationes/b8/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta B 8",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kRoBvKLbf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "ratio": 1.433507,
+    "source": "/facsimile/b8/#scan-40",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.433793,
+    "source": "/facsimile/b8/#scan-41",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.433793,
+    "source": "/facsimile/b8/#scan-42",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.433793,
+    "source": "/facsimile/b8/#scan-43",
+    "figures": [
+      {
+        "id": "bon-institute",
+        "box": [
+          0.03,
+          0.007,
+          0.485,
+          0.235
+        ],
+        "width": 659,
+        "height": 474,
+        "web": "/illustrationes/b8/bon-institute.webp",
+        "alt": "Reproduction du bon de l’Institute Occidental",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kSHPqCrGd/full/max/0/default.jpg"
+      },
+      {
+        "id": "signatura-lagnel",
+        "box": [
+          0.621,
+          0.689,
+          0.884,
+          0.767
+        ],
+        "width": 382,
+        "height": 163,
+        "web": "/illustrationes/b8/signatura-lagnel.webp",
+        "alt": "Signature de Fred Lagnel",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kSHPqCrGd/full/max/0/default.jpg"
+      },
+      {
+        "id": "cupon",
+        "box": [
+          0.579,
+          0.852,
+          0.925,
+          0.998
+        ],
+        "width": 501,
+        "height": 304,
+        "web": "/illustrationes/b8/cupon.webp",
+        "alt": "Coupon de commande de l’Institute Occidental",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kSHPqCrGd/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "ratio": 1.433793,
+    "source": "/facsimile/b8/#scan-44",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.433793,
+    "source": "/facsimile/b8/#scan-45",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.433793,
+    "source": "/facsimile/b8/#scan-46",
+    "figures": []
+  }
+]

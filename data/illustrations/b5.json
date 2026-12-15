@@ -1,0 +1,129 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.024,
+      0.0,
+      0.945,
+      0.06
+    ],
+    "alt": "Bandeau original de Cosmoglotta B 5",
+    "issue": "b5",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 124,
+    "web": "/illustrationes/b5/bandeau.webp",
+    "original": "illustrations/originales/b5/bandeau.png"
+  },
+  {
+    "id": "tilde-nidecker",
+    "role": "illustration",
+    "page": 10,
+    "after": 154,
+    "box": [
+      0.608,
+      0.816,
+      0.802,
+      0.937
+    ],
+    "isolate": [
+      [
+        0.61,
+        0.816,
+        0.767,
+        0.888
+      ],
+      [
+        0.61,
+        0.88,
+        0.801,
+        0.937
+      ]
+    ],
+    "alt": "Premier emblème circulaire présenté par Nidecker",
+    "issue": "b5",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kQnQgNtFw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 281,
+    "height": 252,
+    "web": "/illustrationes/b5/tilde-nidecker.webp",
+    "original": "illustrations/originales/b5/tilde-nidecker.png"
+  },
+  {
+    "id": "tilde-federn",
+    "role": "illustration",
+    "page": 10,
+    "after": 155,
+    "box": [
+      0.766,
+      0.765,
+      0.97,
+      0.925
+    ],
+    "isolate": [
+      [
+        0.766,
+        0.765,
+        0.97,
+        0.878
+      ],
+      [
+        0.809,
+        0.872,
+        0.97,
+        0.925
+      ]
+    ],
+    "alt": "Deuxième emblème circulaire présenté par Federn",
+    "issue": "b5",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kQnQgNtFw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 295,
+    "height": 333,
+    "web": "/illustrationes/b5/tilde-federn.webp",
+    "original": "illustrations/originales/b5/tilde-federn.png"
+  },
+  {
+    "id": "norme-insigne",
+    "role": "illustration",
+    "page": 12,
+    "after": 179,
+    "box": [
+      0.063,
+      0.115,
+      0.835,
+      0.424
+    ],
+    "alt": "Dessin coté de l’insigne d’Occidental",
+    "issue": "b5",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kQndmSYYV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1120,
+    "height": 642,
+    "web": "/illustrationes/b5/norme-insigne.webp",
+    "original": "illustrations/originales/b5/norme-insigne.png"
+  },
+  {
+    "id": "mesures-insigne",
+    "role": "illustration",
+    "page": 12,
+    "after": 185,
+    "box": [
+      0.105,
+      0.464,
+      0.925,
+      0.84
+    ],
+    "alt": "Tableau imprimé des dimensions de l’insigne en millimètres",
+    "issue": "b5",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kQndmSYYV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1189,
+    "height": 781,
+    "web": "/illustrationes/b5/mesures-insigne.webp",
+    "original": "illustrations/originales/b5/mesures-insigne.png"
+  }
+]

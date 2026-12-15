@@ -72,3 +72,7 @@ L’extension complète la suite de fascicules A 97 à A 110. Elle ajoute 152 pa
 ## Numéros A 111 et A 113 à A 117
 
 L’extension complète la suite de fascicules A 97 à A 117 et ajoute 95 pages en lecture paginée et 119 vues de fac-similés. Les pages de garde et les catalogues finaux sont consultables dans les PDF. La numérotation des couvertures d’A 113 et A 114 a été retenue dans le catalogue et les transcriptions. L’index annuel de 1936 est signalé dans les sources, à partir de sa numérisation distincte.
+
+## Numéros B 4 à B 13
+
+Les dix fascicules parus d’octobre 1935 à octobre 1937 ajoutent 152 vues en fac-similé et autant de pages en lecture paginée. Les bulletins de Prague et la revue pédagogique sont rattachés au B 4. Le dessin coté de l’insigne d’Occidental, les bons de l’Institute Occidental et les bandeaux des chroniques ont été recadrés sur les scans. Le tableau des dimensions du B 5 est lisible dans le fac-similé et dans son recadrage. Quand une page commence au milieu d’un mot ou d’une liste, le repère suit le mot entier ou le bloc de texte le plus proche.

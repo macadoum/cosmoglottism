@@ -1,0 +1,77 @@
+[
+  {
+    "page": 29,
+    "ratio": 1.433333,
+    "source": "/facsimile/b7/#scan-29",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.047,
+          0.004,
+          0.966,
+          0.078
+        ],
+        "width": 1103,
+        "height": 127,
+        "web": "/illustrationes/b7/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta B 7",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5D/uk4nGb4kRJJkEr53/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "ratio": 1.433793,
+    "source": "/facsimile/b7/#scan-30",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.433507,
+    "source": "/facsimile/b7/#scan-31",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.43375,
+    "source": "/facsimile/b7/#scan-32",
+    "figures": []
+  },
+  {
+    "page": 33,
+    "ratio": 1.433793,
+    "source": "/facsimile/b7/#scan-33",
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.433621,
+    "source": "/facsimile/b7/#scan-34",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.433793,
+    "source": "/facsimile/b7/#scan-35",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.433621,
+    "source": "/facsimile/b7/#scan-36",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.433507,
+    "source": "/facsimile/b7/#scan-37",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.433793,
+    "source": "/facsimile/b7/#scan-38",
+    "figures": []
+  }
+]

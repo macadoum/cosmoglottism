@@ -1,0 +1,143 @@
+[
+  {
+    "page": 77,
+    "ratio": 1.462069,
+    "source": "/facsimile/b13/#scan-77",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.11,
+          0.024,
+          0.931,
+          0.18
+        ],
+        "width": 1190,
+        "height": 331,
+        "web": "/illustrationes/b13/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta B 13",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTnVXZeRb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "ratio": 1.464138,
+    "source": "/facsimile/b13/#scan-78",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.462069,
+    "source": "/facsimile/b13/#scan-79",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.464138,
+    "source": "/facsimile/b13/#scan-80",
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.462403,
+    "source": "/facsimile/b13/#scan-81",
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.464138,
+    "source": "/facsimile/b13/#scan-82",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.462069,
+    "source": "/facsimile/b13/#scan-83",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.463793,
+    "source": "/facsimile/b13/#scan-84",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.462403,
+    "source": "/facsimile/b13/#scan-85",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.463809,
+    "source": "/facsimile/b13/#scan-86",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.462069,
+    "source": "/facsimile/b13/#scan-87",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.463793,
+    "source": "/facsimile/b13/#scan-88",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.462069,
+    "source": "/facsimile/b13/#scan-89",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.464138,
+    "source": "/facsimile/b13/#scan-90",
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.094,
+          0.602,
+          0.885,
+          0.684
+        ],
+        "width": 1147,
+        "height": 174,
+        "web": "/illustrationes/b13/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmU4zpUu/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 91,
+    "ratio": 1.462403,
+    "source": "/facsimile/b13/#scan-91",
+    "figures": []
+  },
+  {
+    "page": 92,
+    "ratio": 1.463793,
+    "source": "/facsimile/b13/#scan-92",
+    "figures": [
+      {
+        "id": "occidental-insigne",
+        "box": [
+          0.132,
+          0.876,
+          0.321,
+          0.981
+        ],
+        "width": 219,
+        "height": 179,
+        "web": "/illustrationes/b13/occidental-insigne.webp",
+        "alt": "Deux vues de l’insigne métallique d’Occidental",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kUmhA4UmT/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

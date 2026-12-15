@@ -1,0 +1,137 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-33",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.026,
+          0.0,
+          0.952,
+          0.068
+        ],
+        "width": 1320,
+        "height": 139,
+        "web": "/illustrationes/b4/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta B 4",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kRnWf8Mk1/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-34",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-35",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-36",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-37",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-38",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-39",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-40",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-41",
+    "label": "Bulletin de Praha · 10",
+    "figures": [
+      {
+        "id": "bulletin-praha",
+        "box": [
+          0.097,
+          0.073,
+          0.85,
+          0.111
+        ],
+        "width": 1091,
+        "height": 79,
+        "web": "/illustrationes/b4/bulletin-praha.webp",
+        "alt": "Bandeau manuscrit du bulletin de Prague",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5B/uk4nGb4kSHAk9Bz5/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "ratio": 1.433793,
+    "source": "/facsimile/b4/#scan-42",
+    "label": "Bulletin de Praha · 11",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.385002,
+    "source": "/facsimile/b4/#scan-43",
+    "label": "Revúe pedagogic · 1",
+    "figures": [
+      {
+        "id": "revue-pedagogic",
+        "box": [
+          0.001,
+          0.012,
+          0.994,
+          0.089
+        ],
+        "width": 1320,
+        "height": 142,
+        "web": "/illustrationes/b4/revue-pedagogic.webp",
+        "alt": "Bandeau de la revue pédagogique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5C/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "ratio": 1.433507,
+    "source": "/facsimile/b4/#scan-44",
+    "label": "Revúe pedagogic · 2",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.385002,
+    "source": "/facsimile/b4/#scan-45",
+    "label": "Revúe pedagogic · 3",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.433333,
+    "source": "/facsimile/b4/#scan-46",
+    "label": "Revúe pedagogic · 4",
+    "figures": []
+  }
+]

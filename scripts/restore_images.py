@@ -9,7 +9,7 @@ from functools import lru_cache
 import pypdfium2 as pdfium
 from PIL import Image, ImageDraw, ImageOps
 
-from fetch_sources import CACHE, ROOT, canvases, painting
+from fetch_sources import CACHE, ROOT, iiif_views, painting
 
 
 @lru_cache(maxsize=32)
@@ -70,9 +70,7 @@ def restore(issue, specifications):
                 if str(page) in issue.get("page_labels", {}):
                     print_pages[-1]["label"] = issue["page_labels"][str(page)]
     if "iiif" in issue:
-        manifest = json.loads((CACHE / identifier / "iiif.json").read_bytes())
-        for canvas in canvases(manifest, issue["iiif_pages"]):
-            page = int(canvas["label"]["none"][0])
+        for page, canvas in iiif_views(issue, CACHE / identifier):
             painting_url = painting(canvas)["id"]
             original = source_view(identifier, page, False)
             preview = original.copy()

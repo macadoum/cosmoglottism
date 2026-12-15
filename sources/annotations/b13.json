@@ -1,0 +1,82 @@
+{
+  "sha256": "99bd4abaf252638c2822d9057541710d38a0b19e8ce9ec41eed88f8d0aeaf0d6",
+  "markers": {
+    "1": 77,
+    "13": 78,
+    "18": 79,
+    "580": 80,
+    "581": 81,
+    "42": 82,
+    "46": 83,
+    "584": 84,
+    "585": 85,
+    "586": 86,
+    "102": 87,
+    "588": 88,
+    "117": 89,
+    "590": 90,
+    "134": 91,
+    "146": 92
+  },
+  "scans": "Vues 77–92 du volume B 1937",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b13/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot."
+  },
+  "page_splits": [
+    {
+      "block": 26,
+      "next_block": 580,
+      "starts_with": "patre es sempre un poc"
+    },
+    {
+      "block": 31,
+      "next_block": 581,
+      "starts_with": "litterari, noi strax publica"
+    },
+    {
+      "block": 54,
+      "next_block": 584,
+      "starts_with": "diplomatie\ne al scientie"
+    },
+    {
+      "block": 61,
+      "next_block": 585,
+      "starts_with": "de ti duesim scope"
+    },
+    {
+      "block": 83,
+      "next_block": 586,
+      "starts_with": "grammatica etc. P. ex. che vocabul"
+    },
+    {
+      "block": 109,
+      "next_block": 588,
+      "starts_with": "ili resulta extrem desfacilitá"
+    },
+    {
+      "block": 126,
+      "next_block": 590,
+      "starts_with": "consola se per li facte"
+    }
+  ],
+  "replace": {
+    "59": [
+      "[quote, \"Prof. Asakawa, Yale University, U.S.A.\"]",
+      "Prof. Asakawa, Yale University, U.S.A."
+    ],
+    "63": [
+      "[quote, Carl Segerståhl]",
+      "Carl Segerståhl"
+    ],
+    "67": [
+      "[quote, \"Ing. A. Lindström, Enskede, Svedia\"]",
+      "Ing. A. Lindström, Enskede, Svedia"
+    ],
+    "71": [
+      "[quote, \"Paul Stump, instructor, Svissia\"]",
+      "Paul Stump, instructor, Svissia"
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 61,
+    "box": [
+      0.088,
+      0.038,
+      0.912,
+      0.193
+    ],
+    "alt": "Bandeau original de Cosmoglotta B 12",
+    "issue": "b12",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTGw6JB3K/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1194,
+    "height": 328,
+    "web": "/illustrationes/b12/bandeau.webp",
+    "original": "illustrations/originales/b12/bandeau.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 72,
+    "after": 77,
+    "box": [
+      0.1,
+      0.161,
+      0.897,
+      0.232
+    ],
+    "alt": "Bandeau de la chronique",
+    "issue": "b12",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTmvouViD/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 925,
+    "height": 121,
+    "web": "/illustrationes/b12/cronica.webp",
+    "original": "illustrations/originales/b12/cronica.png"
+  },
+  {
+    "id": "paper-corb",
+    "role": "illustration",
+    "page": 75,
+    "after": 110,
+    "box": [
+      0.073,
+      0.492,
+      0.901,
+      0.574
+    ],
+    "alt": "Bandeau aux lettres en miroir Ex li paper-corb",
+    "issue": "b12",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTnGSVz93/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 960,
+    "height": 140,
+    "web": "/illustrationes/b12/paper-corb.webp",
+    "original": "illustrations/originales/b12/paper-corb.png"
+  }
+]

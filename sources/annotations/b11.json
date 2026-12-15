@@ -1,0 +1,78 @@
+{
+  "sha256": "f3aeb07b8997f964de993c76acbf9ef5c63f571469e1d18820e321a8cd5f6a08",
+  "markers": {
+    "1": 41,
+    "8": 42,
+    "14": 43,
+    "26": 44,
+    "45": 45,
+    "546": 46,
+    "58": 47,
+    "548": 48,
+    "549": 49,
+    "85": 50,
+    "90": 51,
+    "552": 52,
+    "110": 53,
+    "120": 54,
+    "128": 55,
+    "556": 56,
+    "557": 57,
+    "151": 58,
+    "170": 59,
+    "560": 60
+  },
+  "scans": "Vues 41–60 du volume B 1937",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b11/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot."
+  },
+  "page_splits": [
+    {
+      "block": 52,
+      "next_block": 546,
+      "starts_with": "ex Ido. E to es un lingue"
+    },
+    {
+      "block": 70,
+      "next_block": 548,
+      "starts_with": "election de un Director"
+    },
+    {
+      "block": 77,
+      "next_block": 549,
+      "starts_with": "de Köln ne esset nov"
+    },
+    {
+      "block": 104,
+      "next_block": 552,
+      "starts_with": "edite jubileari postmarcas"
+    },
+    {
+      "block": 138,
+      "next_block": 556,
+      "starts_with": "autores deve laborar"
+    },
+    {
+      "block": 145,
+      "next_block": 557,
+      "starts_with": "li excellent lingue auxiliari"
+    },
+    {
+      "block": 183,
+      "next_block": 560,
+      "starts_with": "de libre-staples vertical"
+    }
+  ],
+  "replace": {
+    "37": [
+      "[quote, \"J. Katzenberger, St. Louis, USA\"]",
+      "J. Katzenberger, St. Louis, USA"
+    ],
+    "41": [
+      "[quote, \"Vilém Veverka, redactor e scritor, Praha\"]",
+      "Vilém Veverka, redactor e scritor, Praha"
+    ]
+  }
+}

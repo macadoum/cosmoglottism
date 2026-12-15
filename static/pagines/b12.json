@@ -1,0 +1,143 @@
+[
+  {
+    "page": 61,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-61",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.088,
+          0.038,
+          0.912,
+          0.193
+        ],
+        "width": 1194,
+        "height": 328,
+        "web": "/illustrationes/b12/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta B 12",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTGw6JB3K/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "ratio": 1.464138,
+    "source": "/facsimile/b12/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-63",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.464138,
+    "source": "/facsimile/b12/#scan-64",
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-65",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.464138,
+    "source": "/facsimile/b12/#scan-66",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-67",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.463809,
+    "source": "/facsimile/b12/#scan-68",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-69",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.464138,
+    "source": "/facsimile/b12/#scan-70",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-71",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.463793,
+    "source": "/facsimile/b12/#scan-72",
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.1,
+          0.161,
+          0.897,
+          0.232
+        ],
+        "width": 925,
+        "height": 121,
+        "web": "/illustrationes/b12/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTmvouViD/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 73,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-73",
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.464138,
+    "source": "/facsimile/b12/#scan-74",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.462069,
+    "source": "/facsimile/b12/#scan-75",
+    "figures": [
+      {
+        "id": "paper-corb",
+        "box": [
+          0.073,
+          0.492,
+          0.901,
+          0.574
+        ],
+        "width": 960,
+        "height": 140,
+        "web": "/illustrationes/b12/paper-corb.webp",
+        "alt": "Bandeau aux lettres en miroir Ex li paper-corb",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A5F/uk4nGb4kTnGSVz93/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 76,
+    "ratio": 1.464138,
+    "source": "/facsimile/b12/#scan-76",
+    "figures": []
+  }
+]

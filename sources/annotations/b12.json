@@ -1,0 +1,64 @@
+{
+  "sha256": "80cc5cc0262505d6fb69893b0a101a7b282f865badc071547af3c0fdbacab0a4",
+  "markers": {
+    "1": 61,
+    "11": 62,
+    "17": 63,
+    "564": 64,
+    "31": 65,
+    "566": 66,
+    "42": 67,
+    "51": 68,
+    "569": 69,
+    "570": 70,
+    "67": 71,
+    "572": 72,
+    "82": 73,
+    "574": 74,
+    "575": 75,
+    "117": 76
+  },
+  "scans": "Vues 61–76 du volume B 1937",
+  "collation": "Structure et repères comparés aux scans. Les coupures de mots sont ramenées à un mot entier.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b12/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc le plus proche quand la coupure traverse une liste ou un mot."
+  },
+  "page_splits": [
+    {
+      "block": 22,
+      "next_block": 564,
+      "starts_with": "aprender Esperanto, to semblat me"
+    },
+    {
+      "block": 38,
+      "next_block": 566,
+      "starts_with": "pluri foren lingues). Ultra ti"
+    },
+    {
+      "block": 55,
+      "next_block": 569,
+      "starts_with": "lingual motives, ma que il basat"
+    },
+    {
+      "block": 60,
+      "next_block": 570,
+      "starts_with": "ili dat me, e quo es ver por me"
+    },
+    {
+      "block": 75,
+      "next_block": 572,
+      "starts_with": "sempre usat por solemni stil"
+    },
+    {
+      "block": 93,
+      "next_block": 574,
+      "starts_with": "insertet in nró 2 de 1937"
+    },
+    {
+      "block": 112,
+      "next_block": 575,
+      "starts_with": "Grisignano di Zocco"
+    }
+  ]
+}
