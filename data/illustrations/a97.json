@@ -1,0 +1,104 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 81,
+    "box": [
+      0.061,
+      0.044,
+      0.908,
+      0.153
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 97",
+    "issue": "a97",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 251,
+    "web": "/illustrationes/a97/bandeau.webp",
+    "original": "illustrations/originales/a97/bandeau.png"
+  },
+  {
+    "id": "drama",
+    "role": "illustration",
+    "page": 87,
+    "after": 52,
+    "box": [
+      0.642,
+      0.168,
+      0.891,
+      0.349
+    ],
+    "alt": "Gravure de mains agrippées au visage d’un personnage",
+    "caption": "Un drama in li station",
+    "issue": "a97",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=7",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 387,
+    "height": 417,
+    "web": "/illustrationes/a97/drama.webp",
+    "original": "illustrations/originales/a97/drama.png"
+  },
+  {
+    "id": "buc",
+    "role": "illustration",
+    "page": 91,
+    "after": 121,
+    "box": [
+      0.501,
+      0.585,
+      0.918,
+      0.805
+    ],
+    "alt": "Gravure d’un bouc et d’un homme face à face",
+    "caption": "Li buc",
+    "issue": "a97",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=11",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 648,
+    "height": 507,
+    "web": "/illustrationes/a97/buc.webp",
+    "original": "illustrations/originales/a97/buc.png"
+  },
+  {
+    "id": "animale-in-li-forest",
+    "role": "illustration",
+    "page": 92,
+    "after": 128,
+    "box": [
+      0.114,
+      0.352,
+      0.924,
+      0.771
+    ],
+    "alt": "Gravure d’un animal dans une forêt",
+    "issue": "a97",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=12",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1300,
+    "height": 982,
+    "web": "/illustrationes/a97/animale-in-li-forest.webp",
+    "original": "illustrations/originales/a97/animale-in-li-forest.png"
+  },
+  {
+    "id": "li-pace",
+    "role": "illustration",
+    "page": 93,
+    "after": 141,
+    "box": [
+      0.649,
+      0.038,
+      0.899,
+      0.209
+    ],
+    "alt": "Gravure d’une fleur pour le poème Li pace",
+    "caption": "Li pace",
+    "issue": "a97",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 388,
+    "height": 394,
+    "web": "/illustrationes/a97/li-pace.webp",
+    "original": "illustrations/originales/a97/li-pace.png"
+  }
+]

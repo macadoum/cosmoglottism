@@ -1,0 +1,173 @@
+[
+  {
+    "page": 81,
+    "ratio": 1.479846,
+    "source": "/facsimiles/a97.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.061,
+          0.044,
+          0.908,
+          0.153
+        ],
+        "width": 1320,
+        "height": 251,
+        "web": "/illustrationes/a97/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 97",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 82,
+    "ratio": 1.462043,
+    "source": "/facsimiles/a97.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.484556,
+    "source": "/facsimiles/a97.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.467422,
+    "source": "/facsimiles/a97.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a97.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.45845,
+    "source": "/facsimiles/a97.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.484556,
+    "source": "/facsimiles/a97.pdf#page=7",
+    "figures": [
+      {
+        "id": "drama",
+        "box": [
+          0.642,
+          0.168,
+          0.891,
+          0.349
+        ],
+        "width": 387,
+        "height": 417,
+        "web": "/illustrationes/a97/drama.webp",
+        "alt": "Gravure de mains agrippées au visage d’un personnage",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 88,
+    "ratio": 1.469253,
+    "source": "/facsimiles/a97.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.480806,
+    "source": "/facsimiles/a97.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.461179,
+    "source": "/facsimiles/a97.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a97.pdf#page=11",
+    "figures": [
+      {
+        "id": "buc",
+        "box": [
+          0.501,
+          0.585,
+          0.918,
+          0.805
+        ],
+        "width": 648,
+        "height": 507,
+        "web": "/illustrationes/a97/buc.webp",
+        "alt": "Gravure d’un bouc et d’un homme face à face",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "page": 92,
+    "ratio": 1.458879,
+    "source": "/facsimiles/a97.pdf#page=12",
+    "figures": [
+      {
+        "id": "animale-in-li-forest",
+        "box": [
+          0.114,
+          0.352,
+          0.924,
+          0.771
+        ],
+        "width": 1300,
+        "height": 982,
+        "web": "/illustrationes/a97/animale-in-li-forest.webp",
+        "alt": "Gravure d’un animal dans une forêt",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "page": 93,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a97.pdf#page=13",
+    "figures": [
+      {
+        "id": "li-pace",
+        "box": [
+          0.649,
+          0.038,
+          0.899,
+          0.209
+        ],
+        "width": 388,
+        "height": 394,
+        "web": "/illustrationes/a97/li-pace.webp",
+        "alt": "Gravure d’une fleur pour le poème Li pace",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n097_jul-aug/Kosmoglott-Cosmoglotta_%281934%29_n097_jul-aug.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "page": 94,
+    "ratio": 1.466981,
+    "source": "/facsimiles/a97.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a97.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 96,
+    "ratio": 1.462911,
+    "source": "/facsimiles/a97.pdf#page=16",
+    "figures": []
+  }
+]

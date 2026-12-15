@@ -1,0 +1,64 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.005,
+      0.006,
+      0.995,
+      0.999
+    ],
+    "alt": "Couverture avec un village de montagne gravé",
+    "issue": "a106",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n106_jan-feb/Kosmoglott-Cosmoglotta_%281936%29_n106_jan-feb.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1131,
+    "height": 1600,
+    "web": "/illustrationes/a106/covriment.webp",
+    "original": "illustrations/originales/a106/covriment.png"
+  },
+  {
+    "id": "edgar-de-wahl",
+    "role": "illustration",
+    "page": 2,
+    "after": 17,
+    "box": [
+      0.066,
+      0.21,
+      0.41,
+      0.591
+    ],
+    "alt": "Portrait d’Edgar de Wahl en 1935",
+    "caption": "E. de Wahl in 1935",
+    "issue": "a106",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n106_jan-feb/Kosmoglott-Cosmoglotta_%281936%29_n106_jan-feb.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 525,
+    "height": 872,
+    "web": "/illustrationes/a106/edgar-de-wahl.webp",
+    "original": "illustrations/originales/a106/edgar-de-wahl.png"
+  },
+  {
+    "id": "avies",
+    "role": "illustration",
+    "page": 16,
+    "after": 191,
+    "box": [
+      0.249,
+      0.635,
+      0.838,
+      0.914
+    ],
+    "alt": "Gravure de trois oiseaux sur l’eau",
+    "issue": "a106",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n106_jan-feb/Kosmoglott-Cosmoglotta_%281936%29_n106_jan-feb.pdf#page=18",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 910,
+    "height": 642,
+    "web": "/illustrationes/a106/avies.webp",
+    "original": "illustrations/originales/a106/avies.png"
+  }
+]

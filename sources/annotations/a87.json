@@ -1,0 +1,49 @@
+{
+  "sha256": "95316364016bb253486123a1d30967ec98617d35ca91d7da68c58b826d678516",
+  "markers": {
+    "1": 17,
+    "200": 18,
+    "15": 19,
+    "18": 20,
+    "26": 21,
+    "201": 22,
+    "202": 23,
+    "38": 24,
+    "42": 25,
+    "48": 26,
+    "55": 27,
+    "61": 28,
+    "77": 29,
+    "85": 30,
+    "91": 31,
+    "100": 32
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "16 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a87/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "headings": {
+    "3": 2,
+    "100": 2
+  },
+  "page_splits": [
+    {
+      "block": 7,
+      "next_block": 200,
+      "starts_with": "professional\nactivitás"
+    },
+    {
+      "block": 27,
+      "next_block": 201,
+      "starts_with": "Transition de adherentes"
+    },
+    {
+      "block": 32,
+      "next_block": 202,
+      "starts_with": "misser nos li adresses"
+    }
+  ]
+}

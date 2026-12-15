@@ -60,3 +60,7 @@ L’extension du 13 décembre 2026 ajoute les six numéros de mai 1927 à févri
 ## Numéros A 46 à A 56
 
 L’extension du 15 décembre 2026 ajoute dix fascicules de mars 1928 à janvier 1929, dont le double numéro A 51–52. Elle apporte 194 pages en lecture paginée et 200 vues de fac-similé. L’emblème d’Occidental a été recadré à la page 68 d’A 47. La couverture d’A 56 et les cinq autres vues sans transcription restent dans le fac-similé complet. Les deux feuillets d’*Opiniones* d’A 56 sont également disponibles en lecture paginée.
+
+## Numéros A 84, A 87, A 97, A 106 et A 112
+
+L’extension ajoute 80 pages en lecture paginée et 86 vues de fac-similé. Les fascicules de 1932 et 1933 proviennent des volumes annuels de l’ÖNB. La transcription d’A 84 reprend le numéro 5 imprimé sur son bandeau. Les pages de garde d’A 106 et A 112 et le catalogue final d’A 106 se consultent dans les PDF complets. Les poèmes conservent leurs vers et les tableaux comparatifs restent défilables sur téléphone.

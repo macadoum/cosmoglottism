@@ -1,0 +1,172 @@
+[
+  {
+    "page": 17,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-17",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.06,
+          0.048,
+          0.905,
+          0.176
+        ],
+        "width": 1091,
+        "height": 246,
+        "web": "/illustrationes/a87/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 87",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy3u3xiiGe/full/max/0/default.jpg"
+      },
+      {
+        "id": "az-ramstedt",
+        "box": [
+          0.057,
+          0.258,
+          0.294,
+          0.535
+        ],
+        "width": 306,
+        "height": 533,
+        "web": "/illustrationes/a87/az-ramstedt.webp",
+        "alt": "Portrait d’A. Z. Ramstedt",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy3u3xiiGe/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-18",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-19",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-20",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-21",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-22",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-23",
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-24",
+    "figures": [
+      {
+        "id": "h-pasma",
+        "box": [
+          0.079,
+          0.044,
+          0.532,
+          0.455
+        ],
+        "width": 586,
+        "height": 790,
+        "web": "/illustrationes/a87/h-pasma.webp",
+        "alt": "Portrait gravé de H. Pašma",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4PbWCiNS/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-25",
+    "figures": [
+      {
+        "id": "a-peipers",
+        "box": [
+          0.466,
+          0.056,
+          0.906,
+          0.477
+        ],
+        "width": 568,
+        "height": 809,
+        "web": "/illustrationes/a87/a-peipers.webp",
+        "alt": "Portrait gravé d’A. Peipers",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4Pi3jYWi/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-26",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-27",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-28",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-29",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-30",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.489543,
+    "source": "/facsimile/a87/#scan-31",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.487239,
+    "source": "/facsimile/a87/#scan-32",
+    "figures": [
+      {
+        "id": "schweiklberg",
+        "box": [
+          0.152,
+          0.096,
+          0.879,
+          0.246
+        ],
+        "width": 940,
+        "height": 288,
+        "web": "/illustrationes/a87/schweiklberg.webp",
+        "alt": "Monastère bénédictin de Schweiklberg",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4tFbDYcW/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

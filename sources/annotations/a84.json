@@ -1,0 +1,76 @@
+{
+  "sha256": "86ec0fc0a6f12f92c42dcd5c329b36987ebe85017200c664b05fdabe8c6e08f2",
+  "markers": {
+    "1": 65,
+    "200": 66,
+    "201": 67,
+    "20": 68,
+    "202": 69,
+    "203": 70,
+    "35": 71,
+    "46": 72,
+    "53": 73,
+    "58": 74,
+    "68": 75,
+    "78": 76,
+    "92": 77,
+    "109": 78,
+    "121": 79,
+    "132": 80
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "16 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a84/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "headings": {
+    "9": 2,
+    "22": 2,
+    "53": 2
+  },
+  "omit": [
+    10,
+    12,
+    14,
+    15,
+    16,
+    94,
+    95,
+    99
+  ],
+  "verse": [
+    96,
+    97,
+    98
+  ],
+  "replace": {
+    "8": [
+      "N:0 4",
+      "N:o 5"
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 17,
+      "next_block": 200,
+      "starts_with": "Svissia un de su maxim"
+    },
+    {
+      "block": 19,
+      "next_block": 201,
+      "starts_with": "ma SAPO havet li chance"
+    },
+    {
+      "block": 25,
+      "next_block": 202,
+      "starts_with": "on deve regresser del vivent"
+    },
+    {
+      "block": 26,
+      "next_block": 203,
+      "starts_with": "save quel lingue it es"
+    }
+  ]
+}

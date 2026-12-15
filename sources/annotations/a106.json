@@ -1,0 +1,53 @@
+{
+  "sha256": "c6f17406d3c84aad21b2c3819fa0cf559ce03b7e208e999819980556d197b669",
+  "markers": {
+    "1": 1,
+    "200": 2,
+    "28": 3,
+    "33": 4,
+    "42": 5,
+    "48": 6,
+    "51": 7,
+    "53": 8,
+    "74": 9,
+    "98": 10,
+    "116": 11,
+    "127": 12,
+    "151": 13,
+    "161": 14,
+    "170": 15,
+    "177": 16
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "20 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a106/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde et le catalogue final sont consultables dans le fac-similé et ne figurent pas dans la transcription utilisée."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 200,
+      "starts_with": "plar (trepin'ar), trell"
+    }
+  ],
+  "insert_before": {
+    "170": "Agitat nocte in Hotel"
+  },
+  "omit": [
+    184,
+    185,
+    187,
+    189,
+    190,
+    192
+  ],
+  "verse": [
+    186,
+    191
+  ]
+}

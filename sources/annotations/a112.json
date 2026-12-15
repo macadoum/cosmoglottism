@@ -1,0 +1,31 @@
+{
+  "sha256": "254db695bb175523b4327365ada06fdbd3e3be0a85aa580fa5efedecd20b20c4",
+  "markers": {
+    "1": 1,
+    "20": 2,
+    "31": 3,
+    "43": 4,
+    "50": 5,
+    "65": 6,
+    "85": 7,
+    "102": 8,
+    "117": 9,
+    "136": 10,
+    "158": 11,
+    "176": 12,
+    "194": 13,
+    "213": 14,
+    "224": 15,
+    "237": 16
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "18 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a112/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde sont consultables dans le fac-similé et ne figurent pas dans la transcription utilisée."
+    ]
+  }
+}

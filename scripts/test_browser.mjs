@@ -250,6 +250,7 @@ try {
       ['ultravioletti', 'a46'], ['naufrageant', 'a47'], ['Mundlingues', 'a48'],
       ['Kuechenmeister', 'a49'], ['scrimachine', 'a50'], ['Obliviates', 'a51'],
       ['Aristipp', 'a53'], ['triplic', 'a54'], ['Ibsen', 'a55'], ['Ossiannilsson', 'a56'],
+      ['Rubaiyat', 'a84'], ['Schweiklberg', 'a87'], ['Grimsel', 'a97'], ['Dewey', 'a106'], ['Kemp', 'a112'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

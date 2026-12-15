@@ -13,7 +13,7 @@ from lxml import etree, html
 
 from fetch_sources import BIBLIOGRAPHY, CACHE, ROOT
 
-ALLOWED = set("a abbr b blockquote br caption cite dd div dl dt em h2 h3 h4 h5 h6 hr i li ol p pre q s small span strong sub sup table tbody td tfoot th thead tr u ul".split())
+ALLOWED = set("a abbr b blockquote br caption cite code dd div dl dt em h2 h3 h4 h5 h6 hr i li ol p pre q s small span strong sub sup table tbody td tfoot th thead tr u ul".split())
 PAGE_END = re.compile(r"-\s*(\d+)\s*-")
 INITIALS = r"(?:[A-Z]\.\s*){2,5}"
 SIGNATURE = re.compile(rf"(?:Com\.\s*)?{INITIALS}|(?:[A-Z]\.\s*){{1,3}}[A-ZÀ-ÖØ-Þ][\w’'-]+\.?")
@@ -95,6 +95,8 @@ def clean(block, issue):
     for child in list(node.iter()):
         if child.tag not in ALLOWED:
             raise ValueError(f'{issue["id"]}: balise éditoriale à examiner : {child.tag}')
+        if child.tag == "code" and child.getparent().tag == "p":
+            child.tag = "em"
         attrs = {k: v for k, v in child.attrib.items()
                  if k in {"href", "lang", "colspan", "rowspan", "start", "scope"}}
         child.attrib.clear()

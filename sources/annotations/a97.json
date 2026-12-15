@@ -1,0 +1,57 @@
+{
+  "sha256": "1265a730166c0e5df0fc8dd57bfb8768352657a66491a815309558c192e40184",
+  "markers": {
+    "1": 81,
+    "8": 82,
+    "13": 83,
+    "24": 84,
+    "33": 85,
+    "38": 86,
+    "46": 87,
+    "64": 88,
+    "79": 89,
+    "100": 90,
+    "115": 91,
+    "123": 92,
+    "138": 93,
+    "155": 94,
+    "183": 95,
+    "206": 96
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "16 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a97/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "headings": {
+    "86": 3,
+    "94": 3
+  },
+  "symbols": {
+    ".De ú it veni...": "De ú it veni...",
+    ".Li voce de cloches": "Li voce de cloches",
+    "[verse]": ""
+  },
+  "omit": [
+    87,
+    93,
+    95,
+    99,
+    139,
+    140,
+    142
+  ],
+  "verse": [
+    88,
+    89,
+    90,
+    91,
+    92,
+    96,
+    97,
+    98,
+    141
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.50496,
+    "source": "/facsimiles/a106.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 2,
+    "ratio": 1.498035,
+    "source": "/facsimiles/a106.pdf#page=4",
+    "figures": [
+      {
+        "id": "edgar-de-wahl",
+        "box": [
+          0.066,
+          0.21,
+          0.41,
+          0.591
+        ],
+        "width": 525,
+        "height": 872,
+        "web": "/illustrationes/a106/edgar-de-wahl.webp",
+        "alt": "Portrait d’Edgar de Wahl en 1935",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n106_jan-feb/Kosmoglott-Cosmoglotta_%281936%29_n106_jan-feb.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a106.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a106.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a106.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.513487,
+    "source": "/facsimiles/a106.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.507952,
+    "source": "/facsimiles/a106.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a106.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.50446,
+    "source": "/facsimiles/a106.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.499018,
+    "source": "/facsimiles/a106.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.50396,
+    "source": "/facsimiles/a106.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.487876,
+    "source": "/facsimiles/a106.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.50496,
+    "source": "/facsimiles/a106.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.484058,
+    "source": "/facsimiles/a106.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.50496,
+    "source": "/facsimiles/a106.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.489796,
+    "source": "/facsimiles/a106.pdf#page=18",
+    "figures": [
+      {
+        "id": "avies",
+        "box": [
+          0.249,
+          0.635,
+          0.838,
+          0.914
+        ],
+        "width": 910,
+        "height": 642,
+        "web": "/illustrationes/a106/avies.webp",
+        "alt": "Gravure de trois oiseaux sur l’eau",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n106_jan-feb/Kosmoglott-Cosmoglotta_%281936%29_n106_jan-feb.pdf#page=18"
+      }
+    ]
+  }
+]

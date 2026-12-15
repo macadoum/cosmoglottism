@@ -1,0 +1,105 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 17,
+    "box": [
+      0.06,
+      0.048,
+      0.905,
+      0.176
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 87",
+    "issue": "a87",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy3u3xiiGe/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1091,
+    "height": 246,
+    "web": "/illustrationes/a87/bandeau.webp",
+    "original": "illustrations/originales/a87/bandeau.png"
+  },
+  {
+    "id": "az-ramstedt",
+    "role": "illustration",
+    "page": 17,
+    "after": 3,
+    "box": [
+      0.057,
+      0.258,
+      0.294,
+      0.535
+    ],
+    "alt": "Portrait d’A. Z. Ramstedt",
+    "caption": "A. Z. Ramstedt",
+    "issue": "a87",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy3u3xiiGe/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 306,
+    "height": 533,
+    "web": "/illustrationes/a87/az-ramstedt.webp",
+    "original": "illustrations/originales/a87/az-ramstedt.png"
+  },
+  {
+    "id": "h-pasma",
+    "role": "illustration",
+    "page": 24,
+    "after": 38,
+    "box": [
+      0.079,
+      0.044,
+      0.532,
+      0.455
+    ],
+    "alt": "Portrait gravé de H. Pašma",
+    "caption": "Linogravura de Ric Berger",
+    "issue": "a87",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4PbWCiNS/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 586,
+    "height": 790,
+    "web": "/illustrationes/a87/h-pasma.webp",
+    "original": "illustrations/originales/a87/h-pasma.png"
+  },
+  {
+    "id": "a-peipers",
+    "role": "illustration",
+    "page": 25,
+    "after": 42,
+    "box": [
+      0.466,
+      0.056,
+      0.906,
+      0.477
+    ],
+    "alt": "Portrait gravé d’A. Peipers",
+    "caption": "Linogravura de Ric Berger",
+    "issue": "a87",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4Pi3jYWi/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 568,
+    "height": 809,
+    "web": "/illustrationes/a87/a-peipers.webp",
+    "original": "illustrations/originales/a87/a-peipers.png"
+  },
+  {
+    "id": "schweiklberg",
+    "role": "illustration",
+    "page": 32,
+    "after": 100,
+    "box": [
+      0.152,
+      0.096,
+      0.879,
+      0.246
+    ],
+    "alt": "Monastère bénédictin de Schweiklberg",
+    "caption": "Monastere de Schweiklberg",
+    "issue": "a87",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4tFbDYcW/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 940,
+    "height": 288,
+    "web": "/illustrationes/a87/schweiklberg.webp",
+    "original": "illustrations/originales/a87/schweiklberg.png"
+  }
+]
