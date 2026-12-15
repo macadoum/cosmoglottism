@@ -80,3 +80,7 @@ Les dix fascicules parus d’octobre 1935 à octobre 1937 ajoutent 152 vues en f
 ## Numéros B 14 et B 15
 
 Les fascicules de décembre 1937 et février 1938 ajoutent 31 pages en lecture paginée et 32 vues en fac-similé. L’index alphabétique de 1937, imprimé page 108, est accessible avec les scans du B 14. La partition en couverture du B 14, son poème imprimé en miroir et les prix des collections peuvent être lus dans leurs recadrages. L’ordre des suites à la page 102 suit le fac-similé. Le bandeau du B 15 donne le numéro 15 (1) et la page 4 permet de rétablir le prénom de Meredith Knox Gardner.
+
+## Numéros B 16 à B 30
+
+Les quinze fascicules d’avril 1938 à janvier 1942 ajoutent 203 pages en lecture paginée et 210 vues en fac-similé. Les huit pages de *Conversationes inter instructores* accompagnent le B 16. Six couvertures issues de recueils séparés et l’index de 1938 complètent les fac-similés. Les schémas de B 18 et B 24 sont recadrés sur les originaux. Les variantes de numérotation des B 20 et B 21 et les corrections des B 28 et B 29 sont consignées dans les annotations. Les repères des continuations et des listes suivent parfois le bloc le plus proche.

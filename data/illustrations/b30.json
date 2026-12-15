@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "alt": "Cosmoglotta, série B, nº 30, januar 1942",
+    "box": [
+      0.045,
+      0.0,
+      0.91,
+      0.167
+    ],
+    "issue": "b30",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1255,
+    "height": 354,
+    "web": "/illustrationes/b30/bandeau.webp",
+    "original": "illustrations/originales/b30/bandeau.png"
+  },
+  {
+    "id": "scoed",
+    "role": "illustration",
+    "page": 1,
+    "box": [
+      0.064,
+      0.807,
+      0.888,
+      0.961
+    ],
+    "alt": "Marque de la société coopérative SCOED",
+    "after": 11,
+    "issue": "b30",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1195,
+    "height": 326,
+    "web": "/illustrationes/b30/scoed.webp",
+    "original": "illustrations/originales/b30/scoed.png"
+  }
+]

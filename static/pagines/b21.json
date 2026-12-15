@@ -1,0 +1,182 @@
+[
+  {
+    "page": 77,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-77",
+    "label": 89,
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.463809,
+    "source": "/facsimile/b21/#scan-78",
+    "label": 90,
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-79",
+    "label": 91,
+    "figures": [
+      {
+        "id": "bibliografie",
+        "box": [
+          0.109,
+          0.019,
+          0.884,
+          0.102
+        ],
+        "width": 1124,
+        "height": 176,
+        "web": "/illustrationes/b21/bibliografie.webp",
+        "alt": "Bandeau de la bibliographie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUmacXedB/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 80,
+    "ratio": 1.464138,
+    "source": "/facsimile/b21/#scan-80",
+    "label": 92,
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-81",
+    "label": 93,
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.464138,
+    "source": "/facsimile/b21/#scan-82",
+    "label": 94,
+    "figures": [
+      {
+        "id": "on-scri-nos",
+        "box": [
+          0.073,
+          0.022,
+          0.91,
+          0.106
+        ],
+        "width": 1214,
+        "height": 178,
+        "web": "/illustrationes/b21/on-scri-nos.webp",
+        "alt": "Bandeau On scri nos",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUmvF8941/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 83,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-83",
+    "label": 95,
+    "figures": [
+      {
+        "id": "ex-altri-campes",
+        "box": [
+          0.116,
+          0.305,
+          0.933,
+          0.396
+        ],
+        "width": 1185,
+        "height": 193,
+        "web": "/illustrationes/b21/ex-altri-campes.webp",
+        "alt": "Bandeau Ex altri campes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUn2neyCH/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 84,
+    "ratio": 1.464138,
+    "source": "/facsimile/b21/#scan-84",
+    "label": 96,
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-85",
+    "label": 97,
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.464167,
+    "source": "/facsimile/b21/#scan-86",
+    "label": 98,
+    "figures": [
+      {
+        "id": "lingue-vivent",
+        "box": [
+          0.071,
+          0.029,
+          0.902,
+          0.108
+        ],
+        "width": 997,
+        "height": 139,
+        "web": "/illustrationes/b21/lingue-vivent.webp",
+        "alt": "Bandeau Lingue vivent",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUnNRFTd7/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 87,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-87",
+    "label": 99,
+    "figures": [
+      {
+        "id": "rubrica-reverset",
+        "box": [
+          0.105,
+          0.025,
+          0.929,
+          0.107
+        ],
+        "width": 1195,
+        "height": 174,
+        "web": "/illustrationes/b21/rubrica-reverset.webp",
+        "alt": "Bandeau imprimé en miroir",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUnUxnHmP/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 88,
+    "ratio": 1.464138,
+    "source": "/facsimile/b21/#scan-88",
+    "label": 100,
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-89",
+    "label": 101,
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.464138,
+    "source": "/facsimile/b21/#scan-90",
+    "label": 102,
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.462069,
+    "source": "/facsimile/b21/#scan-91",
+    "label": 103,
+    "figures": []
+  }
+]

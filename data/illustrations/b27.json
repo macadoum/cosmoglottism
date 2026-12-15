@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 9,
+    "alt": "Cosmoglotta, série B, nº 27, septembre 1941",
+    "box": [
+      0.05,
+      0.0,
+      0.91,
+      0.165
+    ],
+    "issue": "b27",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6A/uk4nGb4kQJYQ5s1o/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1224,
+    "height": 343,
+    "web": "/illustrationes/b27/bandeau.webp",
+    "original": "illustrations/originales/b27/bandeau.png"
+  }
+]

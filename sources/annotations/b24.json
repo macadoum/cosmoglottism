@@ -1,0 +1,124 @@
+{
+  "sha256": "d076d766f892ffd802b5197b9e67562893e47759460bacd87e22ecca77fdbeff",
+  "markers": {
+    "1": 33,
+    "534": 34,
+    "26": 35,
+    "32": 36,
+    "537": 37,
+    "51": 38,
+    "73": 39,
+    "80": 40,
+    "82": 41,
+    "542": 42,
+    "105": 43,
+    "113": 44,
+    "57": 45,
+    "69": 46,
+    "547": 47,
+    "548": 48
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b24/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée."
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 534,
+      "starts_with": "candidates\nli max apt tipes por"
+    },
+    {
+      "block": 43,
+      "next_block": 537,
+      "starts_with": "Harlow e Rodolfo Valentino vell esser"
+    },
+    {
+      "block": 97,
+      "next_block": 542,
+      "starts_with": "regularitá. Li du notiones, secun nor"
+    },
+    {
+      "block": 127,
+      "next_block": 547,
+      "starts_with": "paroles quam regulari derivates. -- It adopte"
+    },
+    {
+      "block": 134,
+      "next_block": 548,
+      "starts_with": "e tam concis quam possibil. It"
+    }
+  ],
+  "move_before": [
+    {
+      "block": 57,
+      "before": 116
+    },
+    {
+      "block": 58,
+      "before": 116
+    },
+    {
+      "block": 59,
+      "before": 116
+    },
+    {
+      "block": 60,
+      "before": 116
+    },
+    {
+      "block": 61,
+      "before": 116
+    },
+    {
+      "block": 62,
+      "before": 116
+    },
+    {
+      "block": 63,
+      "before": 116
+    },
+    {
+      "block": 64,
+      "before": 116
+    },
+    {
+      "block": 65,
+      "before": 116
+    },
+    {
+      "block": 66,
+      "before": 116
+    },
+    {
+      "block": 67,
+      "before": 116
+    },
+    {
+      "block": 68,
+      "before": 116
+    },
+    {
+      "block": 69,
+      "before": 116
+    },
+    {
+      "block": 70,
+      "before": 116
+    },
+    {
+      "block": 71,
+      "before": 116
+    },
+    {
+      "block": 72,
+      "before": 116
+    }
+  ],
+  "omit": [
+    96,
+    98,
+    100
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "sha256": "4ae5772083e13097d0661fd3e680716c9b42fb761872f92c8571d147732b34bf",
+  "markers": {
+    "1": 17,
+    "19": 18,
+    "33": 19,
+    "37": 20,
+    "50": 21,
+    "84": 22,
+    "93": 23,
+    "524": 24,
+    "113": 25,
+    "526": 26,
+    "127": 27,
+    "139": 28,
+    "146": 29,
+    "150": 30,
+    "159": 31,
+    "166": 32
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b23/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée."
+  },
+  "page_splits": [
+    {
+      "block": 103,
+      "next_block": 524,
+      "starts_with": "in li schematic sistemas) it nu"
+    },
+    {
+      "block": 118,
+      "next_block": 526,
+      "starts_with": "state:statu; posta:posto; porta:portu"
+    }
+  ],
+  "replace": {
+    "41": [
+      ".La neige -- FF [verse]",
+      "La neige"
+    ],
+    "46": [
+      ".Li nive [verse]",
+      "Li nive"
+    ]
+  },
+  "verse": [
+    43,
+    48
+  ],
+  "headings": {
+    "41": 3,
+    "46": 3
+  }
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "page": 29,
+    "ratio": 1.462069,
+    "source": "/facsimile/b18/#scan-29",
+    "label": 41,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.107,
+          0.055,
+          0.936,
+          0.216
+        ],
+        "width": 1202,
+        "height": 341,
+        "web": "/illustrationes/b18/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 18, julí 1938",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSHAk9Bz5/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "ratio": 1.464138,
+    "source": "/facsimile/b18/#scan-30",
+    "label": 42,
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.462069,
+    "source": "/facsimile/b18/#scan-31",
+    "label": 43,
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.464138,
+    "source": "/facsimile/b18/#scan-32",
+    "label": 44,
+    "figures": [
+      {
+        "id": "on-scri-nos",
+        "box": [
+          0.102,
+          0.025,
+          0.945,
+          0.104
+        ],
+        "width": 1222,
+        "height": 168,
+        "web": "/illustrationes/b18/on-scri-nos.webp",
+        "alt": "Bandeau On scri nos",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSHWNjgQu/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 33,
+    "ratio": 1.462069,
+    "source": "/facsimile/b18/#scan-33",
+    "label": 45,
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.464138,
+    "source": "/facsimile/b18/#scan-34",
+    "label": 46,
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.462069,
+    "source": "/facsimile/b18/#scan-35",
+    "label": 47,
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.464138,
+    "source": "/facsimile/b18/#scan-36",
+    "label": 48,
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.462069,
+    "source": "/facsimile/b18/#scan-37",
+    "label": 49,
+    "figures": [
+      {
+        "id": "curva-interlinguistic",
+        "box": [
+          0.192,
+          0.206,
+          0.921,
+          0.666
+        ],
+        "width": 1057,
+        "height": 975,
+        "web": "/illustrationes/b18/curva-interlinguistic.webp",
+        "alt": "Graphique comparant des langues artificielles et naturelles",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "ratio": 1.464138,
+    "source": "/facsimile/b18/#scan-38",
+    "label": 50,
+    "figures": [
+      {
+        "id": "bibliografie",
+        "box": [
+          0.052,
+          0.044,
+          0.844,
+          0.11
+        ],
+        "width": 1149,
+        "height": 141,
+        "web": "/illustrationes/b18/bibliografie.webp",
+        "alt": "Bandeau de la bibliographie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSmwNgrNR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 39,
+    "ratio": 1.462069,
+    "source": "/facsimile/b18/#scan-39",
+    "label": 51,
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.464167,
+    "source": "/facsimile/b18/#scan-40",
+    "label": 52,
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.102,
+          0.045,
+          0.882,
+          0.109
+        ],
+        "width": 936,
+        "height": 113,
+        "web": "/illustrationes/b18/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSnATkWey/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "ratio": 1.462403,
+    "source": "/facsimile/b18/#scan-41",
+    "label": 53,
+    "figures": [
+      {
+        "id": "lingue-vivent",
+        "box": [
+          0.116,
+          0.028,
+          0.941,
+          0.098
+        ],
+        "width": 1174,
+        "height": 146,
+        "web": "/illustrationes/b18/lingue-vivent.webp",
+        "alt": "Bandeau Lingue vivent",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSnH1HLoF/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "ratio": 1.463809,
+    "source": "/facsimile/b18/#scan-42",
+    "label": 54,
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.462403,
+    "source": "/facsimile/b18/#scan-43",
+    "label": 55,
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.464138,
+    "source": "/facsimile/b18/#scan-44",
+    "label": 56,
+    "figures": [
+      {
+        "id": "insigne",
+        "box": [
+          0.175,
+          0.095,
+          0.275,
+          0.232
+        ],
+        "width": 145,
+        "height": 291,
+        "web": "/illustrationes/b18/insigne.webp",
+        "alt": "Insigne d’Occidental",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSncdsqE5/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

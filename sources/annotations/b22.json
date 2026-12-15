@@ -1,0 +1,47 @@
+{
+  "sha256": "5cc6ff49c2a8cfd23207477447385c6d3cb511bce39ca92062014e81bf226286",
+  "markers": {
+    "1": 1,
+    "10": 2,
+    "18": 3,
+    "29": 4,
+    "35": 5,
+    "506": 6,
+    "42": 7,
+    "51": 8,
+    "56": 9,
+    "59": 10,
+    "66": 11,
+    "79": 12,
+    "84": 13,
+    "99": 14,
+    "106": 15,
+    "112": 16
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b22/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée."
+  },
+  "page_splits": [
+    {
+      "block": 38,
+      "next_block": 506,
+      "starts_with": "Spíritu\nde Occidental». In summa, li"
+    }
+  ],
+  "replace": {
+    "67": [
+      "[quote, Cando Tchulpa (Br. in S.-A.)]",
+      "Cando Tchulpa (Br. in S.-A.)"
+    ],
+    "71": [
+      "[quote, Antonio Caldeire Firmino (Sardoal in Portugal)]",
+      "Antonio Caldeire Firmino (Sardoal in Portugal)"
+    ],
+    "77": [
+      "[quote, R. Chabaud (M.(C.) Francia)]",
+      "R. Chabaud (M.(C.) Francia)"
+    ]
+  }
+}

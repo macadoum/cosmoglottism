@@ -158,6 +158,14 @@ try {
         if (issue.id === 'b14') {
           assert.equal(await page.locator('#scan-108 a[href*="13191A5E"]').count(), 1);
         }
+        if (issue.id === 'b16') {
+          assert.equal(await page.locator('.scan-pages figure').last().getAttribute('id'), 'scan-108');
+          assert.equal(await page.locator('#scan-108 a[href*="13191A61"]').count(), 1);
+        }
+        if (issue.id === 'b21') {
+          assert.equal(await page.locator('#scan-203 a[href*="13191A64"]').count(), 1);
+          assert.equal(await page.locator('#scan-301 a[href*="13191A60"]').count(), 1);
+        }
       }
       await page.getByRole('link', {name: 'Edition digital'}).click();
       await page.waitForURL(new URL(issue.path, baseURL).href);
@@ -178,7 +186,7 @@ try {
       assert.equal(frames.length, issue.page_markers.length);
       printedPages += frames.length;
       for (const frame of frames) {
-        await chooser.selectOption(String(frame.page));
+        await chooser.selectOption({ value: String(frame.page) });
         const sheet = page.locator(`#p-${frame.page}.print-sheet`);
         assert.equal(await page.locator('.print-sheet').count(), 1);
         assert.equal(await page.locator('.reader-facsimile').getAttribute('href'), frame.source);
@@ -270,6 +278,11 @@ try {
       ['ínaudibil', 'b8'], ['Quarfood', 'b9'], ['Descartes', 'b10'], ['Katzenberger', 'b11'],
       ['Bevilacqua', 'b12'], ['Gonzague', 'b13'],
       ['Morloe', 'b14'], ['Peruzzi', 'b15'],
+      ['Littlewood', 'b16'], ['Rädler', 'b17'], ['Mondilingwo', 'b18'],
+      ['Lagnel', 'b19'], ['menacies', 'b20'], ['Flandria', 'b21'],
+      ['Propaganda-lettres', 'b22'], ['superflú', 'b23'], ['Autonomie', 'b24'],
+      ['Bunker', 'b25'], ['modellic', 'b26'], ['Caruso', 'b27'],
+      ['SCOED', 'b28'], ['Gilbert', 'b29'], ['monetari', 'b30'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

@@ -1,0 +1,189 @@
+[
+  {
+    "page": 61,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-61",
+    "label": 73,
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-62",
+    "label": 74,
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-63",
+    "label": 75,
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-64",
+    "label": 76,
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-65",
+    "label": 77,
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-66",
+    "label": 78,
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-67",
+    "label": 79,
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-68",
+    "label": 80,
+    "figures": [
+      {
+        "id": "on-scri-nos",
+        "box": [
+          0.066,
+          0.721,
+          0.88,
+          0.806
+        ],
+        "width": 1180,
+        "height": 180,
+        "web": "/illustrationes/b20/on-scri-nos.webp",
+        "alt": "Bandeau On scri nos",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUGatvKxH/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 69,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-69",
+    "label": 81,
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-70",
+    "label": 82,
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-71",
+    "label": 83,
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-72",
+    "label": 84,
+    "figures": [
+      {
+        "id": "lingue-vivent",
+        "box": [
+          0.054,
+          0.055,
+          0.883,
+          0.138
+        ],
+        "width": 1202,
+        "height": 176,
+        "web": "/illustrationes/b20/lingue-vivent.webp",
+        "alt": "Bandeau Lingue vivent",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUH353eXP/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 73,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-73",
+    "label": 85,
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-74",
+    "label": 86,
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.098,
+          0.041,
+          0.884,
+          0.106
+        ],
+        "width": 1140,
+        "height": 138,
+        "web": "/illustrationes/b20/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUHGA7Jow/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 75,
+    "ratio": 1.462069,
+    "source": "/facsimile/b20/#scan-75",
+    "label": 87,
+    "figures": [
+      {
+        "id": "bibliografie",
+        "box": [
+          0.081,
+          0.041,
+          0.885,
+          0.108
+        ],
+        "width": 1166,
+        "height": 142,
+        "web": "/illustrationes/b20/bibliografie.webp",
+        "alt": "Bandeau de la bibliographie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUHNhe8xD/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 76,
+    "ratio": 1.464138,
+    "source": "/facsimile/b20/#scan-76",
+    "label": 88,
+    "figures": [
+      {
+        "id": "avise",
+        "box": [
+          0.09,
+          0.05,
+          0.899,
+          0.498
+        ],
+        "width": 1174,
+        "height": 951,
+        "web": "/illustrationes/b20/avise.webp",
+        "alt": "Avis encadré de l’Institute Occidental",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUHVFAy6V/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

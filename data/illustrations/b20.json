@@ -1,0 +1,122 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 61,
+    "alt": "Cosmoglotta, série B, nº 20, octobre 1938",
+    "view": 202,
+    "box": [
+      0.018,
+      0.015,
+      0.984,
+      0.983
+    ],
+    "issue": "b20",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A64/uk4nGb4kQHkbN41s/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1092,
+    "height": 1600,
+    "web": "/illustrationes/b20/covriment.webp",
+    "original": "illustrations/originales/b20/covriment.png"
+  },
+  {
+    "id": "on-scri-nos",
+    "role": "illustration",
+    "page": 68,
+    "box": [
+      0.066,
+      0.721,
+      0.88,
+      0.806
+    ],
+    "alt": "Bandeau On scri nos",
+    "after": 568,
+    "issue": "b20",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUGatvKxH/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1180,
+    "height": 180,
+    "web": "/illustrationes/b20/on-scri-nos.webp",
+    "original": "illustrations/originales/b20/on-scri-nos.png"
+  },
+  {
+    "id": "lingue-vivent",
+    "role": "illustration",
+    "page": 72,
+    "box": [
+      0.054,
+      0.055,
+      0.883,
+      0.138
+    ],
+    "alt": "Bandeau Lingue vivent",
+    "after": 105,
+    "issue": "b20",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUH353eXP/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1202,
+    "height": 176,
+    "web": "/illustrationes/b20/lingue-vivent.webp",
+    "original": "illustrations/originales/b20/lingue-vivent.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 74,
+    "box": [
+      0.098,
+      0.041,
+      0.884,
+      0.106
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 114,
+    "issue": "b20",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUHGA7Jow/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1140,
+    "height": 138,
+    "web": "/illustrationes/b20/cronica.webp",
+    "original": "illustrations/originales/b20/cronica.png"
+  },
+  {
+    "id": "bibliografie",
+    "role": "illustration",
+    "page": 75,
+    "box": [
+      0.081,
+      0.041,
+      0.885,
+      0.108
+    ],
+    "alt": "Bandeau de la bibliographie",
+    "after": 129,
+    "issue": "b20",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUHNhe8xD/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1166,
+    "height": 142,
+    "web": "/illustrationes/b20/bibliografie.webp",
+    "original": "illustrations/originales/b20/bibliografie.png"
+  },
+  {
+    "id": "avise",
+    "role": "illustration",
+    "page": 76,
+    "box": [
+      0.09,
+      0.05,
+      0.899,
+      0.498
+    ],
+    "alt": "Avis encadré de l’Institute Occidental",
+    "after": 576,
+    "issue": "b20",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kUHVFAy6V/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1174,
+    "height": 951,
+    "web": "/illustrationes/b20/avise.webp",
+    "original": "illustrations/originales/b20/avise.png"
+  }
+]

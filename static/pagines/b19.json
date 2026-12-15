@@ -1,0 +1,159 @@
+[
+  {
+    "page": 45,
+    "ratio": 1.462069,
+    "source": "/facsimile/b19/#scan-45",
+    "label": 57,
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.464167,
+    "source": "/facsimile/b19/#scan-46",
+    "label": 58,
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.462403,
+    "source": "/facsimile/b19/#scan-47",
+    "label": 59,
+    "figures": [
+      {
+        "id": "on-scri-nos",
+        "box": [
+          0.074,
+          0.022,
+          0.9,
+          0.097
+        ],
+        "width": 1176,
+        "height": 156,
+        "web": "/illustrationes/b19/on-scri-nos.webp",
+        "alt": "Bandeau On scri nos",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSnxGUKeu/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "ratio": 1.464167,
+    "source": "/facsimile/b19/#scan-48",
+    "label": 60,
+    "figures": []
+  },
+  {
+    "page": 49,
+    "ratio": 1.462069,
+    "source": "/facsimile/b19/#scan-49",
+    "label": 61,
+    "figures": []
+  },
+  {
+    "page": 50,
+    "ratio": 1.464138,
+    "source": "/facsimile/b19/#scan-50",
+    "label": 62,
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.462403,
+    "source": "/facsimile/b19/#scan-51",
+    "label": 63,
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.464138,
+    "source": "/facsimile/b19/#scan-52",
+    "label": 64,
+    "figures": [
+      {
+        "id": "lingue-vivent",
+        "box": [
+          0.094,
+          0.031,
+          0.916,
+          0.107
+        ],
+        "width": 1192,
+        "height": 161,
+        "web": "/illustrationes/b19/lingue-vivent.webp",
+        "alt": "Bandeau Lingue vivent",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kTHGitfU9/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 53,
+    "ratio": 1.462069,
+    "source": "/facsimile/b19/#scan-53",
+    "label": 65,
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.464167,
+    "source": "/facsimile/b19/#scan-54",
+    "label": 66,
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.462403,
+    "source": "/facsimile/b19/#scan-55",
+    "label": 67,
+    "figures": [
+      {
+        "id": "ex-altri-campes",
+        "box": [
+          0.07,
+          0.024,
+          0.944,
+          0.099
+        ],
+        "width": 1243,
+        "height": 156,
+        "web": "/illustrationes/b19/ex-altri-campes.webp",
+        "alt": "Bandeau Ex altri campes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kTHcMV9ty/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "ratio": 1.464167,
+    "source": "/facsimile/b19/#scan-56",
+    "label": 68,
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.462069,
+    "source": "/facsimile/b19/#scan-57",
+    "label": 69,
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.464138,
+    "source": "/facsimile/b19/#scan-58",
+    "label": 70,
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.462403,
+    "source": "/facsimile/b19/#scan-59",
+    "label": 71,
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.463809,
+    "source": "/facsimile/b19/#scan-60",
+    "label": 72,
+    "figures": []
+  }
+]

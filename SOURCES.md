@@ -12,6 +12,7 @@
 - A 158 provient de la transcription de Dave MacLeod dans PBworks. Le nom, le mois, l’année et les fins de pages 113 à 126 concordent avec les scans de l’ÖNB. [Transcription d’A 158](https://cosmoglotta.pbworks.com/w/page/132030174/Cosmoglotta%20A%20158%20%28dec%201950%29).
 - Les transcriptions de B 4 à B 13 proviennent d’Occidental-lang.com. Les volumes ANNO de 1935 à 1937 servent de référence pour les débuts de page, les bandeaux et les annexes. [Plan de parution](https://occidental-lang.com/cosmoglotta/planDeAparition.html).
 - B 14 et B 15 reprennent les transcriptions d’Occidental-lang.com. Le bandeau du B 15 donne le nº 15 (1) et porte la marque de février 1938. [B 14](https://occidental-lang.com/cosmoglotta/nro/B-014.html), [B 15](https://occidental-lang.com/cosmoglotta/nro/B-015.html).
+- B 16 à B 30 suivent les transcriptions d’Occidental-lang.com parues d’avril 1938 à janvier 1942. Les bandeaux de B 26 et B 27 indiquent tous deux septembre 1941. Les bandeaux de novembre et décembre donnent les numéros 28 (3) et 29 (4). [Plan de parution](https://occidental-lang.com/cosmoglotta/planDeAparition.html), [B 16](https://occidental-lang.com/cosmoglotta/nro/B-016.html), [B 30](https://occidental-lang.com/cosmoglotta/nro/B-030.html).
 - La page d’accueil d’Occidental-lang.com indique que l’orthographe des transcriptions a été actualisée. Son dépôt public n’expose pas de licence via le point d’accès GitHub consulté. PBworks affiche une mention d’usage non commercial. La republication des transcriptions et les droits des textes originaux demandent une vérification par contributeur ou titulaire. [Occidental-lang.com](https://occidental-lang.com/), [dépôt des transcriptions](https://github.com/occidental-lang/cosmoglotta), [index PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage).
 
 ## Fac-similés
@@ -23,6 +24,13 @@
 | B 9 à B 13 | Vues 1 à 16, 17 à 40, 41 à 60, 61 à 76 et 77 à 92 du [volume de 1937](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5F). |
 | B 14 | Vues 93 à 107 du [volume de 1937](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5F). L’[index alphabétique](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A5E), imprimé page 108 et numérisé séparément, est inclus dans le fac-similé. |
 | B 15 | Seize vues du [premier fascicule de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A65), numérisé séparément du volume annuel. |
+| B 16 | Quatre vues du [fascicule numérisé séparément](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A66), puis vues 9 à 12 du [volume de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A61). Les huit premières vues du volume contiennent le supplément *Conversationes inter instructores*, placé après le numéro. |
+| B 17 à B 21 | Pages imprimées 25 à 40, 41 à 56, 57 à 72, 73 à 88 et 89 à 103 du [volume de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A61). Les [couvertures](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A64) de B 19 à B 21 et l’[index annuel](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A60), p. 104, sont numérisés séparément. |
+| B 22 à B 25 | Pages 1 à 16, 17 à 32, 33 à 48 et 49 à 64 du [volume de 1939](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A67). Les [couvertures](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A69) de B 22 à B 24 précèdent le texte de chaque fac-similé. |
+| B 26 à B 29 | Pages 1 à 8, 9 à 16, 17 à 24 et 25 à 32 du [volume de 1941](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6A). |
+| B 30 | Pages 1 à 12 du [volume de 1942](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6B). |
+
+Les prospectus sans date restent consultables dans les recueils de la bibliothèque. Leur rattachement à un fascicule précis reste à établir. [Recueil de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A62), [recueil de 1939](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A68).
 
 Les crédits de ces fac-similés renvoient à [ANNO et à la Bibliothèque nationale d’Autriche](https://www.onb.ac.at/sammlungen/sammlung-fuer-plansprachen/digitale-medien/periodika).
 

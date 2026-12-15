@@ -1,0 +1,51 @@
+{
+  "sha256": "936985b0d6d87e20abcc48385f0da1d8986181a10cb1a76fcbddefc9f55d297d",
+  "markers": {
+    "1": 61,
+    "15": 62,
+    "41": 63,
+    "564": 64,
+    "58": 65,
+    "66": 66,
+    "75": 67,
+    "568": 68,
+    "569": 69,
+    "97": 70,
+    "100": 71,
+    "105": 72,
+    "110": 73,
+    "114": 74,
+    "129": 75,
+    "576": 76
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b20/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "La couverture porte 20 (6) et le bandeau intérieur porte 20 (7)."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 49,
+      "next_block": 564,
+      "starts_with": "isa-r,\nsta-bil-isa-t"
+    },
+    {
+      "block": 80,
+      "next_block": 568,
+      "starts_with": "de lor adeptes («intoxicar»), durant que"
+    },
+    {
+      "block": 89,
+      "next_block": 569,
+      "starts_with": "a APIS va esser inpressat (printat"
+    },
+    {
+      "block": 130,
+      "next_block": 576,
+      "starts_with": "del tri lingues. In summa: un"
+    }
+  ]
+}

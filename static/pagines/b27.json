@@ -1,0 +1,65 @@
+[
+  {
+    "page": 9,
+    "ratio": 1.462403,
+    "source": "/facsimile/b27/#scan-9",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.05,
+          0.0,
+          0.91,
+          0.165
+        ],
+        "width": 1224,
+        "height": 343,
+        "web": "/illustrationes/b27/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 27, septembre 1941",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6A/uk4nGb4kQJYQ5s1o/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "ratio": 1.463809,
+    "source": "/facsimile/b27/#scan-10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.462069,
+    "source": "/facsimile/b27/#scan-11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.464138,
+    "source": "/facsimile/b27/#scan-12",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.462069,
+    "source": "/facsimile/b27/#scan-13",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.464138,
+    "source": "/facsimile/b27/#scan-14",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.462069,
+    "source": "/facsimile/b27/#scan-15",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.464138,
+    "source": "/facsimile/b27/#scan-16",
+    "figures": []
+  }
+]

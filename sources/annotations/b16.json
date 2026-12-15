@@ -1,0 +1,56 @@
+{
+  "sha256": "2d24f6d1f0c5ce90372cb76ab73f1451ed7f0a841a32017469b3465755aabbcb",
+  "markers": {
+    "1": 1,
+    "8": 2,
+    "19": 3,
+    "504": 4,
+    "609": 109,
+    "41": 110,
+    "49": 111,
+    "612": 112,
+    "69": 101,
+    "81": 102,
+    "91": 103,
+    "102": 104,
+    "114": 105,
+    "122": 106,
+    "607": 107,
+    "608": 108
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b16/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "Les huit pages de Conversationes inter instructores suivent le fascicule."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 26,
+      "next_block": 504,
+      "starts_with": "on audi\nit ye unesim vez"
+    },
+    {
+      "block": 34,
+      "next_block": 609,
+      "starts_with": "se audiente un cert «tip» de"
+    },
+    {
+      "block": 58,
+      "next_block": 612,
+      "starts_with": "prof. Jespersen. Li raport, signat «Samarita"
+    },
+    {
+      "block": 128,
+      "next_block": 607,
+      "starts_with": "clarmen mi pensas! Li paroles citat"
+    },
+    {
+      "block": 132,
+      "next_block": 608,
+      "starts_with": "que pluri Occidental'istes de lingue"
+    }
+  ]
+}

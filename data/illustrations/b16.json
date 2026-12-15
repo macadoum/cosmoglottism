@@ -1,0 +1,81 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "alt": "Cosmoglotta, série B, nº 16, april 1938",
+    "box": [
+      0.025,
+      0.024,
+      0.88,
+      0.18
+    ],
+    "issue": "b16",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A66/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1240,
+    "height": 331,
+    "web": "/illustrationes/b16/bandeau.webp",
+    "original": "illustrations/originales/b16/bandeau.png"
+  },
+  {
+    "id": "ex-altri-campes",
+    "role": "illustration",
+    "page": 2,
+    "box": [
+      0.068,
+      0.028,
+      0.88,
+      0.103
+    ],
+    "alt": "Bandeau Ex altri campes",
+    "after": 8,
+    "issue": "b16",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A66/uk4nGb4kQoK2dXQ9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1155,
+    "height": 157,
+    "web": "/illustrationes/b16/ex-altri-campes.webp",
+    "original": "illustrations/originales/b16/ex-altri-campes.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 111,
+    "box": [
+      0.09,
+      0.02,
+      0.885,
+      0.089
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 49,
+    "issue": "b16",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRHdV3sDP/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1153,
+    "height": 147,
+    "web": "/illustrationes/b16/cronica.webp",
+    "original": "illustrations/originales/b16/cronica.png"
+  },
+  {
+    "id": "avise",
+    "role": "illustration",
+    "page": 112,
+    "box": [
+      0.037,
+      0.72,
+      0.897,
+      0.883
+    ],
+    "alt": "Avis encadré de l’Institute Occidental",
+    "after": 612,
+    "issue": "b16",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRHk2ahMf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1247,
+    "height": 346,
+    "web": "/illustrationes/b16/avise.webp",
+    "original": "illustrations/originales/b16/avise.png"
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.462069,
+    "source": "/facsimile/b30/#scan-1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.0,
+          0.91,
+          0.167
+        ],
+        "width": 1255,
+        "height": 354,
+        "web": "/illustrationes/b30/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 30, januar 1942",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      },
+      {
+        "id": "scoed",
+        "box": [
+          0.064,
+          0.807,
+          0.888,
+          0.961
+        ],
+        "width": 1195,
+        "height": 326,
+        "web": "/illustrationes/b30/scoed.webp",
+        "alt": "Marque de la société coopérative SCOED",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6B/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.464138,
+    "source": "/facsimile/b30/#scan-2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.462069,
+    "source": "/facsimile/b30/#scan-3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.464138,
+    "source": "/facsimile/b30/#scan-4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.462069,
+    "source": "/facsimile/b30/#scan-5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.464138,
+    "source": "/facsimile/b30/#scan-6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.462069,
+    "source": "/facsimile/b30/#scan-7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.464138,
+    "source": "/facsimile/b30/#scan-8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.462069,
+    "source": "/facsimile/b30/#scan-9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.464138,
+    "source": "/facsimile/b30/#scan-10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.462069,
+    "source": "/facsimile/b30/#scan-11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.464138,
+    "source": "/facsimile/b30/#scan-12",
+    "figures": []
+  }
+]

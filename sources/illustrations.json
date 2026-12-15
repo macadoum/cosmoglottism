@@ -329,6 +329,90 @@
     {"id": "insigne", "role": "illustration", "page": 16, "box": [0.761, 0.25, 0.9, 0.355], "alt": "Insigne à tilde dans un cercle", "after": 164},
     {"id": "termometre", "role": "illustration", "page": 16, "box": [0.053, 0.145, 0.132, 0.744], "alt": "Thermomètre du fonds de propagande", "after": 166}
   ],
+  "b16": [
+    {"id": "bandeau", "role": "cover", "page": 1, "alt": "Cosmoglotta, série B, nº 16, april 1938", "box": [0.025, 0.024, 0.88, 0.18]},
+    {"id": "ex-altri-campes", "role": "illustration", "page": 2, "box": [0.068, 0.028, 0.88, 0.103], "alt": "Bandeau Ex altri campes", "after": 8},
+    {"id": "cronica", "role": "illustration", "page": 111, "box": [0.09, 0.02, 0.885, 0.089], "alt": "Bandeau de la chronique", "after": 49},
+    {"id": "avise", "role": "illustration", "page": 112, "box": [0.037, 0.72, 0.897, 0.883], "alt": "Avis encadré de l’Institute Occidental", "after": 612}
+  ],
+  "b17": [
+    {"id": "bandeau", "role": "cover", "page": 13, "alt": "Cosmoglotta, série B, nº 17, junio 1938", "box": [0.06, 0.058, 0.89, 0.208]},
+    {"id": "ex-altri-campes", "role": "illustration", "page": 17, "box": [0.09, 0.033, 0.913, 0.106], "alt": "Bandeau Ex altri campes", "after": 31},
+    {"id": "bibliografie", "role": "illustration", "page": 22, "box": [0.078, 0.047, 0.876, 0.118], "alt": "Bandeau de la bibliographie", "after": 111},
+    {"id": "cronica", "role": "illustration", "page": 23, "box": [0.052, 0.035, 0.856, 0.109], "alt": "Bandeau de la chronique", "after": 118},
+    {"id": "paper-corb", "role": "illustration", "page": 27, "box": [0.072, 0.039, 0.885, 0.112], "alt": "Bandeau Ex li paper-corb", "after": 148}
+  ],
+  "b18": [
+    {"id": "bandeau", "role": "cover", "page": 29, "alt": "Cosmoglotta, série B, nº 18, julí 1938", "box": [0.107, 0.055, 0.936, 0.216]},
+    {"id": "on-scri-nos", "role": "illustration", "page": 32, "box": [0.102, 0.025, 0.945, 0.104], "alt": "Bandeau On scri nos", "after": 73},
+    {"id": "curva-interlinguistic", "role": "illustration", "page": 37, "box": [0.192, 0.206, 0.921, 0.666], "alt": "Graphique comparant des langues artificielles et naturelles", "after": 142},
+    {"id": "bibliografie", "role": "illustration", "page": 38, "box": [0.052, 0.044, 0.844, 0.11], "alt": "Bandeau de la bibliographie", "after": 146},
+    {"id": "cronica", "role": "illustration", "page": 40, "box": [0.102, 0.045, 0.882, 0.109], "alt": "Bandeau de la chronique", "after": 155},
+    {"id": "lingue-vivent", "role": "illustration", "page": 41, "box": [0.116, 0.028, 0.941, 0.098], "alt": "Bandeau Lingue vivent", "after": 171},
+    {"id": "insigne", "role": "illustration", "page": 44, "box": [0.175, 0.095, 0.275, 0.232], "alt": "Insigne d’Occidental", "after": 187}
+  ],
+  "b19": [
+    {"id": "covriment", "role": "cover", "page": 45, "alt": "Cosmoglotta, série B, nº 19, august 1938", "view": 201, "box": [0.018, 0.015, 0.984, 0.983]},
+    {"id": "on-scri-nos", "role": "illustration", "page": 47, "box": [0.074, 0.022, 0.9, 0.097], "alt": "Bandeau On scri nos", "after": 21},
+    {"id": "lingue-vivent", "role": "illustration", "page": 52, "box": [0.094, 0.031, 0.916, 0.107], "alt": "Bandeau Lingue vivent", "after": 88},
+    {"id": "ex-altri-campes", "role": "illustration", "page": 55, "box": [0.07, 0.024, 0.944, 0.099], "alt": "Bandeau Ex altri campes", "after": 99}
+  ],
+  "b20": [
+    {"id": "covriment", "role": "cover", "page": 61, "alt": "Cosmoglotta, série B, nº 20, octobre 1938", "view": 202, "box": [0.018, 0.015, 0.984, 0.983]},
+    {"id": "on-scri-nos", "role": "illustration", "page": 68, "box": [0.066, 0.721, 0.88, 0.806], "alt": "Bandeau On scri nos", "after": 568},
+    {"id": "lingue-vivent", "role": "illustration", "page": 72, "box": [0.054, 0.055, 0.883, 0.138], "alt": "Bandeau Lingue vivent", "after": 105},
+    {"id": "cronica", "role": "illustration", "page": 74, "box": [0.098, 0.041, 0.884, 0.106], "alt": "Bandeau de la chronique", "after": 114},
+    {"id": "bibliografie", "role": "illustration", "page": 75, "box": [0.081, 0.041, 0.885, 0.108], "alt": "Bandeau de la bibliographie", "after": 129},
+    {"id": "avise", "role": "illustration", "page": 76, "box": [0.09, 0.05, 0.899, 0.498], "alt": "Avis encadré de l’Institute Occidental", "after": 576}
+  ],
+  "b21": [
+    {"id": "covriment", "role": "cover", "page": 77, "alt": "Cosmoglotta, série B, nº 21, decembre 1938", "view": 203, "box": [0.018, 0.015, 0.984, 0.983]},
+    {"id": "bibliografie", "role": "illustration", "page": 79, "box": [0.109, 0.019, 0.884, 0.102], "alt": "Bandeau de la bibliographie", "after": 22},
+    {"id": "on-scri-nos", "role": "illustration", "page": 82, "box": [0.073, 0.022, 0.91, 0.106], "alt": "Bandeau On scri nos", "after": 39},
+    {"id": "ex-altri-campes", "role": "illustration", "page": 83, "box": [0.116, 0.305, 0.933, 0.396], "alt": "Bandeau Ex altri campes", "after": 59},
+    {"id": "lingue-vivent", "role": "illustration", "page": 86, "box": [0.071, 0.029, 0.902, 0.108], "alt": "Bandeau Lingue vivent", "after": 75},
+    {"id": "rubrica-reverset", "role": "illustration", "page": 87, "box": [0.105, 0.025, 0.929, 0.107], "alt": "Bandeau imprimé en miroir", "after": 85}
+  ],
+  "b22": [
+    {"id": "covriment", "role": "cover", "page": 1, "alt": "Cosmoglotta, série B, nº 22, februar 1939", "view": 201, "box": [0.018, 0.015, 0.984, 0.983]},
+    {"id": "logicalita", "role": "illustration", "page": 10, "box": [0.062, 0.022, 0.935, 0.604], "alt": "Tableau de l’article sur la logique", "after": 59}
+  ],
+  "b23": [
+    {"id": "covriment", "role": "cover", "page": 17, "alt": "Cosmoglotta, série B, nº 23, april 1939", "view": 202, "box": [0.018, 0.015, 0.984, 0.983]},
+    {"id": "bibliografie", "role": "illustration", "page": 19, "box": [0.129, 0.032, 0.919, 0.104], "alt": "Bandeau de la bibliographie", "after": 33},
+    {"id": "ex-altri-campes", "role": "illustration", "page": 21, "box": [0.113, 0.036, 0.929, 0.108], "alt": "Bandeau Ex altri campes", "after": 50},
+    {"id": "lingue-vivent", "role": "illustration", "page": 28, "box": [0.037, 0.475, 0.911, 0.564], "alt": "Bandeau Lingue vivent", "after": 139},
+    {"id": "cronica", "role": "illustration", "page": 30, "box": [0.08, 0.044, 0.886, 0.111], "alt": "Bandeau de la chronique", "after": 150}
+  ],
+  "b24": [
+    {"id": "covriment", "role": "cover", "page": 33, "alt": "Cosmoglotta, série B, nº 24, junio 1939", "view": 203, "box": [0.018, 0.015, 0.984, 0.983]},
+    {"id": "logicalita-regularita", "role": "illustration", "page": 41, "box": [0.192, 0.785, 0.707, 0.937], "alt": "Schéma Logicalitá et Regularitá", "after": 95},
+    {"id": "regularita-autonomie", "role": "illustration", "page": 42, "box": [0.443, 0.108, 0.933, 0.216], "alt": "Schéma Regularitá et Autonomie", "after": 97},
+    {"id": "tri-notiones", "role": "illustration", "page": 42, "box": [0.224, 0.405, 0.915, 0.604], "alt": "Schéma des trois notions de logique, régularité et autonomie", "after": 99},
+    {"id": "cronica", "role": "illustration", "page": 46, "box": [0.087, 0.644, 0.898, 0.721], "alt": "Bandeau de la chronique", "after": 69}
+  ],
+  "b25": [
+    {"id": "bandeau", "role": "cover", "page": 49, "alt": "Cosmoglotta, série B, nº 25, august 1939", "box": [0.061, 0.037, 0.93, 0.108]},
+    {"id": "cronica", "role": "illustration", "page": 52, "box": [0.085, 0.048, 0.891, 0.111], "alt": "Bandeau de la chronique", "after": 17},
+    {"id": "on-scri-nos", "role": "illustration", "page": 63, "box": [0.074, 0.033, 0.931, 0.102], "alt": "Bandeau On scri nos", "after": 99},
+    {"id": "lingue-vivent", "role": "illustration", "page": 63, "box": [0.074, 0.386, 0.931, 0.456], "alt": "Bandeau Lingue vivent", "after": 108}
+  ],
+  "b26": [
+    {"id": "bandeau", "role": "cover", "page": 1, "alt": "Cosmoglotta, série B, nº 26, septembre 1941", "box": [0.05, 0.018, 0.92, 0.106]}
+  ],
+  "b27": [
+    {"id": "bandeau", "role": "cover", "page": 9, "alt": "Cosmoglotta, série B, nº 27, septembre 1941", "box": [0.05, 0.0, 0.91, 0.165]}
+  ],
+  "b28": [
+    {"id": "bandeau", "role": "cover", "page": 17, "alt": "Cosmoglotta, série B, nº 28, novembre 1941", "box": [0.02, 0.012, 0.9, 0.189]}
+  ],
+  "b29": [
+    {"id": "bandeau", "role": "cover", "page": 25, "alt": "Cosmoglotta, série B, nº 29, decembre 1941", "box": [0.045, 0.024, 0.91, 0.195]}
+  ],
+  "b30": [
+    {"id": "bandeau", "role": "cover", "page": 1, "alt": "Cosmoglotta, série B, nº 30, januar 1942", "box": [0.045, 0.0, 0.91, 0.167]},
+    {"id": "scoed", "role": "illustration", "page": 1, "box": [0.064, 0.807, 0.888, 0.961], "alt": "Marque de la société coopérative SCOED", "after": 11}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

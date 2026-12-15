@@ -1,0 +1,45 @@
+{
+  "sha256": "b5acc973273d2652fa1386f0c6e96325dbba4dccbb0f302bc3755b7dadf27da4",
+  "markers": {
+    "1": 1,
+    "12": 2,
+    "25": 3,
+    "27": 4,
+    "29": 5,
+    "53": 6,
+    "92": 7,
+    "118": 8,
+    "128": 9,
+    "134": 10,
+    "143": 11,
+    "161": 12
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b30/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée."
+  },
+  "replace": {
+    "22": [
+      "[quote, Voltaire]",
+      "Voltaire"
+    ],
+    "37": [
+      "[quote, K.J. Weber]",
+      "K.J. Weber"
+    ],
+    "41": [
+      "[quote, Bacon]",
+      "Bacon"
+    ],
+    "45": [
+      "[quote, Chesterfield]",
+      "Chesterfield"
+    ],
+    "49": [
+      "[quote, Carlyle]",
+      "Carlyle"
+    ]
+  },
+  "inline_notes": true
+}

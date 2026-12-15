@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 17,
+    "alt": "Cosmoglotta, série B, nº 28, novembre 1941",
+    "box": [
+      0.02,
+      0.012,
+      0.9,
+      0.189
+    ],
+    "issue": "b28",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6A/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1276,
+    "height": 376,
+    "web": "/illustrationes/b28/bandeau.webp",
+    "original": "illustrations/originales/b28/bandeau.png"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 25,
+    "alt": "Cosmoglotta, série B, nº 29, decembre 1941",
+    "box": [
+      0.045,
+      0.024,
+      0.91,
+      0.195
+    ],
+    "issue": "b29",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6A/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1255,
+    "height": 362,
+    "web": "/illustrationes/b29/bandeau.webp",
+    "original": "illustrations/originales/b29/bandeau.png"
+  }
+]

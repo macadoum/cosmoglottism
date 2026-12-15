@@ -1,0 +1,49 @@
+{
+  "sha256": "fb0fa79ea814424b28822ab74c923137d80615bb9b4eeaf5c203eee6469eb627",
+  "markers": {
+    "1": 25,
+    "526": 26,
+    "527": 27,
+    "528": 28,
+    "31": 29,
+    "530": 30,
+    "35": 31,
+    "47": 32
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b29/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "Le bandeau de décembre 1941 porte le nº 29 (4)."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 526,
+      "starts_with": "liberalitá il ha servit nor movement"
+    },
+    {
+      "block": 12,
+      "next_block": 527,
+      "starts_with": "per argumentes vermen convictibil e probabilmen"
+    },
+    {
+      "block": 18,
+      "next_block": 528,
+      "starts_with": "particulari\ne creant plu mult desfacilitás"
+    },
+    {
+      "block": 33,
+      "next_block": 530,
+      "starts_with": "die\ndu gruppes de productores: 1"
+    }
+  ],
+  "replace": {
+    "4": [
+      "Nró 27 (4)",
+      "Nró 29 (4)"
+    ]
+  }
+}

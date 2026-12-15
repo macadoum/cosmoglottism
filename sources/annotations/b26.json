@@ -1,0 +1,43 @@
+{
+  "sha256": "9d3872fe109777f5c2749d7c2023ec7de58a7bd9c5c0869b30d08b84c326c891",
+  "markers": {
+    "1": 1,
+    "502": 2,
+    "19": 3,
+    "504": 4,
+    "26": 5,
+    "506": 6,
+    "507": 7,
+    "44": 8
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b26/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "Le bandeau imprime Septembre 1941, comme celui du nº 27."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 502,
+      "starts_with": "viver nor revúe durant ti desfacil"
+    },
+    {
+      "block": 22,
+      "next_block": 504,
+      "starts_with": "sequer ti exemple simplificar\nanc nor"
+    },
+    {
+      "block": 29,
+      "next_block": 506,
+      "starts_with": "amusament (some light\namusement). Ci es"
+    },
+    {
+      "block": 33,
+      "next_block": 507,
+      "starts_with": "nederlandés va posser reprender lor activitá"
+    }
+  ]
+}

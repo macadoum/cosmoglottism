@@ -1,0 +1,141 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 29,
+    "alt": "Cosmoglotta, série B, nº 18, julí 1938",
+    "box": [
+      0.107,
+      0.055,
+      0.936,
+      0.216
+    ],
+    "issue": "b18",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSHAk9Bz5/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1202,
+    "height": 341,
+    "web": "/illustrationes/b18/bandeau.webp",
+    "original": "illustrations/originales/b18/bandeau.png"
+  },
+  {
+    "id": "on-scri-nos",
+    "role": "illustration",
+    "page": 32,
+    "box": [
+      0.102,
+      0.025,
+      0.945,
+      0.104
+    ],
+    "alt": "Bandeau On scri nos",
+    "after": 73,
+    "issue": "b18",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSHWNjgQu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1222,
+    "height": 168,
+    "web": "/illustrationes/b18/on-scri-nos.webp",
+    "original": "illustrations/originales/b18/on-scri-nos.png"
+  },
+  {
+    "id": "curva-interlinguistic",
+    "role": "illustration",
+    "page": 37,
+    "box": [
+      0.192,
+      0.206,
+      0.921,
+      0.666
+    ],
+    "alt": "Graphique comparant des langues artificielles et naturelles",
+    "after": 142,
+    "issue": "b18",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1057,
+    "height": 975,
+    "web": "/illustrationes/b18/curva-interlinguistic.webp",
+    "original": "illustrations/originales/b18/curva-interlinguistic.png"
+  },
+  {
+    "id": "bibliografie",
+    "role": "illustration",
+    "page": 38,
+    "box": [
+      0.052,
+      0.044,
+      0.844,
+      0.11
+    ],
+    "alt": "Bandeau de la bibliographie",
+    "after": 146,
+    "issue": "b18",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSmwNgrNR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1149,
+    "height": 141,
+    "web": "/illustrationes/b18/bibliografie.webp",
+    "original": "illustrations/originales/b18/bibliografie.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 40,
+    "box": [
+      0.102,
+      0.045,
+      0.882,
+      0.109
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 155,
+    "issue": "b18",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSnATkWey/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 936,
+    "height": 113,
+    "web": "/illustrationes/b18/cronica.webp",
+    "original": "illustrations/originales/b18/cronica.png"
+  },
+  {
+    "id": "lingue-vivent",
+    "role": "illustration",
+    "page": 41,
+    "box": [
+      0.116,
+      0.028,
+      0.941,
+      0.098
+    ],
+    "alt": "Bandeau Lingue vivent",
+    "after": 171,
+    "issue": "b18",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSnH1HLoF/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1174,
+    "height": 146,
+    "web": "/illustrationes/b18/lingue-vivent.webp",
+    "original": "illustrations/originales/b18/lingue-vivent.png"
+  },
+  {
+    "id": "insigne",
+    "role": "illustration",
+    "page": 44,
+    "box": [
+      0.175,
+      0.095,
+      0.275,
+      0.232
+    ],
+    "alt": "Insigne d’Occidental",
+    "after": 187,
+    "issue": "b18",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSncdsqE5/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 145,
+    "height": 291,
+    "web": "/illustrationes/b18/insigne.webp",
+    "original": "illustrations/originales/b18/insigne.png"
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "sha256": "19e44f6d71553cffc9b9812067fe73f24baf11f323a5e6ec9c5be74a294c5d1a",
+  "markers": {
+    "1": 13,
+    "11": 14,
+    "18": 15,
+    "25": 16,
+    "31": 17,
+    "40": 18,
+    "69": 19,
+    "35": 20,
+    "91": 21,
+    "111": 22,
+    "118": 23,
+    "130": 24,
+    "131": 25,
+    "136": 26,
+    "148": 27,
+    "156": 28
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b17/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée."
+  },
+  "move_before": [
+    {
+      "block": 35,
+      "before": 91
+    },
+    {
+      "block": 36,
+      "before": 91
+    },
+    {
+      "block": 37,
+      "before": 91
+    },
+    {
+      "block": 38,
+      "before": 91
+    },
+    {
+      "block": 39,
+      "before": 91
+    }
+  ]
+}

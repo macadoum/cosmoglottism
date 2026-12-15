@@ -1,0 +1,53 @@
+{
+  "sha256": "c291dca85b91a0285970d9f02005a45cdcc7f11715b549c0cf2ed9c14ff934be",
+  "markers": {
+    "1": 49,
+    "10": 50,
+    "551": 51,
+    "17": 52,
+    "25": 53,
+    "554": 54,
+    "45": 55,
+    "63": 56,
+    "557": 57,
+    "75": 58,
+    "83": 59,
+    "86": 60,
+    "87": 61,
+    "90": 62,
+    "99": 63,
+    "118": 64
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b25/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée."
+  },
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 551,
+      "starts_with": "pri\nping-pong (table-ténnis)! Lu"
+    },
+    {
+      "block": 31,
+      "next_block": 554,
+      "starts_with": "ti lingue adopte li international nomenclatura"
+    },
+    {
+      "block": 69,
+      "next_block": 557,
+      "starts_with": "de formules. Per to ili testimonia"
+    }
+  ],
+  "replace": {
+    "100": [
+      "[quote, \"Fratre Hildebert (Vught, Nederland)\"]",
+      "Fratre Hildebert (Vught, Nederland)"
+    ],
+    "104": [
+      "[quote, \"Gusten Jungren (San Benito, Texas, U.S.A.)\"]",
+      "Gusten Jungren (San Benito, Texas, U.S.A.)"
+    ]
+  }
+}

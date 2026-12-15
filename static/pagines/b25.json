@@ -1,0 +1,157 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.462069,
+    "source": "/facsimile/b25/#scan-49",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.061,
+          0.037,
+          0.93,
+          0.108
+        ],
+        "width": 1260,
+        "height": 151,
+        "web": "/illustrationes/b25/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 25, august 1939",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.463809,
+    "source": "/facsimile/b25/#scan-50",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.462403,
+    "source": "/facsimile/b25/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.464138,
+    "source": "/facsimile/b25/#scan-52",
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.085,
+          0.048,
+          0.891,
+          0.111
+        ],
+        "width": 1169,
+        "height": 134,
+        "web": "/illustrationes/b25/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSnATkWey/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 53,
+    "ratio": 1.4625,
+    "source": "/facsimile/b25/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.464138,
+    "source": "/facsimile/b25/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.462069,
+    "source": "/facsimile/b25/#scan-55",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.464138,
+    "source": "/facsimile/b25/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.4625,
+    "source": "/facsimile/b25/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.463809,
+    "source": "/facsimile/b25/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.462069,
+    "source": "/facsimile/b25/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.464138,
+    "source": "/facsimile/b25/#scan-60",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.462069,
+    "source": "/facsimile/b25/#scan-61",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.464138,
+    "source": "/facsimile/b25/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.462069,
+    "source": "/facsimile/b25/#scan-63",
+    "figures": [
+      {
+        "id": "on-scri-nos",
+        "box": [
+          0.074,
+          0.033,
+          0.931,
+          0.102
+        ],
+        "width": 1243,
+        "height": 146,
+        "web": "/illustrationes/b25/on-scri-nos.webp",
+        "alt": "Bandeau On scri nos",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kTHABMqKs/full/max/0/default.jpg"
+      },
+      {
+        "id": "lingue-vivent",
+        "box": [
+          0.074,
+          0.386,
+          0.931,
+          0.456
+        ],
+        "width": 1243,
+        "height": 149,
+        "web": "/illustrationes/b25/lingue-vivent.webp",
+        "alt": "Bandeau Lingue vivent",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kTHABMqKs/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 64,
+    "ratio": 1.464138,
+    "source": "/facsimile/b25/#scan-64",
+    "figures": []
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 33,
+    "alt": "Cosmoglotta, série B, nº 24, junio 1939",
+    "view": 203,
+    "box": [
+      0.018,
+      0.015,
+      0.984,
+      0.983
+    ],
+    "issue": "b24",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A69/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1092,
+    "height": 1600,
+    "web": "/illustrationes/b24/covriment.webp",
+    "original": "illustrations/originales/b24/covriment.png"
+  },
+  {
+    "id": "logicalita-regularita",
+    "role": "illustration",
+    "page": 41,
+    "box": [
+      0.192,
+      0.785,
+      0.707,
+      0.937
+    ],
+    "alt": "Schéma Logicalitá et Regularitá",
+    "after": 95,
+    "issue": "b24",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSHAk9Bz5/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 733,
+    "height": 316,
+    "web": "/illustrationes/b24/logicalita-regularita.webp",
+    "original": "illustrations/originales/b24/logicalita-regularita.png"
+  },
+  {
+    "id": "regularita-autonomie",
+    "role": "illustration",
+    "page": 42,
+    "box": [
+      0.443,
+      0.108,
+      0.933,
+      0.216
+    ],
+    "alt": "Schéma Regularitá et Autonomie",
+    "after": 97,
+    "issue": "b24",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSHHHg28M/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 711,
+    "height": 230,
+    "web": "/illustrationes/b24/regularita-autonomie.webp",
+    "original": "illustrations/originales/b24/regularita-autonomie.png"
+  },
+  {
+    "id": "tri-notiones",
+    "role": "illustration",
+    "page": 42,
+    "box": [
+      0.224,
+      0.405,
+      0.915,
+      0.604
+    ],
+    "alt": "Schéma des trois notions de logique, régularité et autonomie",
+    "after": 99,
+    "issue": "b24",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSHHHg28M/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1002,
+    "height": 422,
+    "web": "/illustrationes/b24/tri-notiones.webp",
+    "original": "illustrations/originales/b24/tri-notiones.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 46,
+    "box": [
+      0.087,
+      0.644,
+      0.898,
+      0.721
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 69,
+    "issue": "b24",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSHjToLhT/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1154,
+    "height": 161,
+    "web": "/illustrationes/b24/cronica.webp",
+    "original": "illustrations/originales/b24/cronica.png"
+  }
+]

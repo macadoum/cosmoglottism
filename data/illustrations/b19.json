@@ -1,0 +1,82 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 45,
+    "alt": "Cosmoglotta, série B, nº 19, august 1938",
+    "view": 201,
+    "box": [
+      0.018,
+      0.015,
+      0.984,
+      0.983
+    ],
+    "issue": "b19",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A64/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1092,
+    "height": 1600,
+    "web": "/illustrationes/b19/covriment.webp",
+    "original": "illustrations/originales/b19/covriment.png"
+  },
+  {
+    "id": "on-scri-nos",
+    "role": "illustration",
+    "page": 47,
+    "box": [
+      0.074,
+      0.022,
+      0.9,
+      0.097
+    ],
+    "alt": "Bandeau On scri nos",
+    "after": 21,
+    "issue": "b19",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kSnxGUKeu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1176,
+    "height": 156,
+    "web": "/illustrationes/b19/on-scri-nos.webp",
+    "original": "illustrations/originales/b19/on-scri-nos.png"
+  },
+  {
+    "id": "lingue-vivent",
+    "role": "illustration",
+    "page": 52,
+    "box": [
+      0.094,
+      0.031,
+      0.916,
+      0.107
+    ],
+    "alt": "Bandeau Lingue vivent",
+    "after": 88,
+    "issue": "b19",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kTHGitfU9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1192,
+    "height": 161,
+    "web": "/illustrationes/b19/lingue-vivent.webp",
+    "original": "illustrations/originales/b19/lingue-vivent.png"
+  },
+  {
+    "id": "ex-altri-campes",
+    "role": "illustration",
+    "page": 55,
+    "box": [
+      0.07,
+      0.024,
+      0.944,
+      0.099
+    ],
+    "alt": "Bandeau Ex altri campes",
+    "after": 99,
+    "issue": "b19",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kTHcMV9ty/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1243,
+    "height": 156,
+    "web": "/illustrationes/b19/ex-altri-campes.webp",
+    "original": "illustrations/originales/b19/ex-altri-campes.png"
+  }
+]

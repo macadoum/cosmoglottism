@@ -1,0 +1,73 @@
+{
+  "sha256": "663ae06faa9138cac04185383d34b660906d4eb78bce47b80298f1b2d3dbe7f4",
+  "markers": {
+    "1": 77,
+    "18": 78,
+    "22": 79,
+    "580": 80,
+    "581": 81,
+    "39": 82,
+    "59": 83,
+    "584": 84,
+    "585": 85,
+    "75": 86,
+    "85": 87,
+    "88": 88,
+    "92": 89,
+    "590": 90,
+    "106": 91
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b21/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "La couverture porte 21 (7) et le bandeau intérieur porte 21 (8). L’index annuel, p. 104, suit le fascicule."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 29,
+      "next_block": 580,
+      "starts_with": "preferer\npor li sens ancian li"
+    },
+    {
+      "block": 34,
+      "next_block": 581,
+      "starts_with": "li grammatica fini per un liste"
+    },
+    {
+      "block": 64,
+      "next_block": 584,
+      "starts_with": "eveniment, ma it es cert que"
+    },
+    {
+      "block": 68,
+      "next_block": 585,
+      "starts_with": "li fundamental conexiones etimologic e confirma"
+    },
+    {
+      "block": 101,
+      "next_block": 590,
+      "starts_with": "posset trovar es: p. 381: Heinrich"
+    }
+  ],
+  "replace": {
+    "41": [
+      "[quote, \"Dr A.C.F. in S. (Portugal)\"]",
+      "Dr A.C.F. in S. (Portugal)"
+    ],
+    "45": [
+      "[quote, Ralst]",
+      "Ralst"
+    ],
+    "49": [
+      "[quote, Haldin]",
+      "Haldin"
+    ],
+    "53": [
+      "[quote, H.D. Akerman]",
+      "H.D. Akerman"
+    ]
+  }
+}

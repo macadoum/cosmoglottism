@@ -1,0 +1,43 @@
+{
+  "sha256": "91f684643dacb4964f6bd5b0004cd1f0dc6976a9fad32ce2bc1841045f0d1f24",
+  "markers": {
+    "1": 9,
+    "510": 10,
+    "24": 11,
+    "31": 12,
+    "36": 13,
+    "45": 14,
+    "515": 15,
+    "60": 16
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b27/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "Le bandeau imprime Septembre 1941, comme celui du nº 26."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 510,
+      "starts_with": "altres, si ili manca de témpor"
+    },
+    {
+      "block": 51,
+      "next_block": 515,
+      "starts_with": "queles ili fa in parla e"
+    }
+  ],
+  "replace": {
+    "13": [
+      "[quote \"Ed. Bieller (Bienne), Director del «Revue International de sténographie»\"]",
+      "Ed. Bieller (Bienne), Director del «Revue International de sténographie»"
+    ],
+    "17": [
+      "[quote \"H. Björkman (Jänkisjärvi, Svedia)\"]",
+      "H. Björkman (Jänkisjärvi, Svedia)"
+    ]
+  }
+}

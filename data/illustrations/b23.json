@@ -1,0 +1,102 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "alt": "Cosmoglotta, série B, nº 23, april 1939",
+    "view": 202,
+    "box": [
+      0.018,
+      0.015,
+      0.984,
+      0.983
+    ],
+    "issue": "b23",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A69/uk4nGb4kQHkbN41s/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1091,
+    "height": 1600,
+    "web": "/illustrationes/b23/covriment.webp",
+    "original": "illustrations/originales/b23/covriment.png"
+  },
+  {
+    "id": "bibliografie",
+    "role": "illustration",
+    "page": 19,
+    "box": [
+      0.129,
+      0.032,
+      0.919,
+      0.104
+    ],
+    "alt": "Bandeau de la bibliographie",
+    "after": 33,
+    "issue": "b23",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kQoRaAMYR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1146,
+    "height": 152,
+    "web": "/illustrationes/b23/bibliografie.webp",
+    "original": "illustrations/originales/b23/bibliografie.png"
+  },
+  {
+    "id": "ex-altri-campes",
+    "role": "illustration",
+    "page": 21,
+    "box": [
+      0.113,
+      0.036,
+      0.929,
+      0.108
+    ],
+    "alt": "Bandeau Ex altri campes",
+    "after": 50,
+    "issue": "b23",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kRHQPzCvq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1183,
+    "height": 153,
+    "web": "/illustrationes/b23/ex-altri-campes.webp",
+    "original": "illustrations/originales/b23/ex-altri-campes.png"
+  },
+  {
+    "id": "lingue-vivent",
+    "role": "illustration",
+    "page": 28,
+    "box": [
+      0.037,
+      0.475,
+      0.911,
+      0.564
+    ],
+    "alt": "Bandeau Lingue vivent",
+    "after": 139,
+    "issue": "b23",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kRJCCi1vm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1267,
+    "height": 189,
+    "web": "/illustrationes/b23/lingue-vivent.webp",
+    "original": "illustrations/originales/b23/lingue-vivent.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 30,
+    "box": [
+      0.08,
+      0.044,
+      0.886,
+      0.111
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 150,
+    "issue": "b23",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kRnB2XsKB/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1147,
+    "height": 139,
+    "web": "/illustrationes/b23/cronica.webp",
+    "original": "illustrations/originales/b23/cronica.png"
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "page": 13,
+    "ratio": 1.462069,
+    "source": "/facsimile/b17/#scan-13",
+    "label": 25,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.06,
+          0.058,
+          0.89,
+          0.208
+        ],
+        "width": 1203,
+        "height": 318,
+        "web": "/illustrationes/b17/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 17, junio 1938",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRHra7XVw/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "ratio": 1.464138,
+    "source": "/facsimile/b17/#scan-14",
+    "label": 26,
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.462069,
+    "source": "/facsimile/b17/#scan-15",
+    "label": 27,
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.464138,
+    "source": "/facsimile/b17/#scan-16",
+    "label": 28,
+    "figures": []
+  },
+  {
+    "page": 17,
+    "ratio": 1.462069,
+    "source": "/facsimile/b17/#scan-17",
+    "label": 29,
+    "figures": [
+      {
+        "id": "ex-altri-campes",
+        "box": [
+          0.09,
+          0.033,
+          0.913,
+          0.106
+        ],
+        "width": 1194,
+        "height": 155,
+        "web": "/illustrationes/b17/ex-altri-campes.webp",
+        "alt": "Bandeau Ex altri campes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRJJkEr53/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.464138,
+    "source": "/facsimile/b17/#scan-18",
+    "label": 30,
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.462403,
+    "source": "/facsimile/b17/#scan-19",
+    "label": 31,
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.464138,
+    "source": "/facsimile/b17/#scan-20",
+    "label": 32,
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.462069,
+    "source": "/facsimile/b17/#scan-21",
+    "label": 33,
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.463809,
+    "source": "/facsimile/b17/#scan-22",
+    "label": 34,
+    "figures": [
+      {
+        "id": "bibliografie",
+        "box": [
+          0.078,
+          0.047,
+          0.876,
+          0.118
+        ],
+        "width": 1136,
+        "height": 148,
+        "web": "/illustrationes/b17/bibliografie.webp",
+        "alt": "Bandeau de la bibliographie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRndCfBtH/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 23,
+    "ratio": 1.462069,
+    "source": "/facsimile/b17/#scan-23",
+    "label": 35,
+    "figures": [
+      {
+        "id": "cronica",
+        "box": [
+          0.052,
+          0.035,
+          0.856,
+          0.109
+        ],
+        "width": 1166,
+        "height": 157,
+        "web": "/illustrationes/b17/cronica.webp",
+        "alt": "Bandeau de la chronique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRnjkC22Z/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "ratio": 1.463809,
+    "source": "/facsimile/b17/#scan-24",
+    "label": 36,
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.462069,
+    "source": "/facsimile/b17/#scan-25",
+    "label": 37,
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.464138,
+    "source": "/facsimile/b17/#scan-26",
+    "label": 38,
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.462069,
+    "source": "/facsimile/b17/#scan-27",
+    "label": 39,
+    "figures": [
+      {
+        "id": "paper-corb",
+        "box": [
+          0.072,
+          0.039,
+          0.885,
+          0.112
+        ],
+        "width": 1179,
+        "height": 154,
+        "web": "/illustrationes/b17/paper-corb.webp",
+        "alt": "Bandeau Ex li paper-corb",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRoBvKLbf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "ratio": 1.464138,
+    "source": "/facsimile/b17/#scan-28",
+    "label": 40,
+    "figures": []
+  }
+]

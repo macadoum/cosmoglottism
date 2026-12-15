@@ -1,0 +1,63 @@
+{
+  "sha256": "4eae23ac437846f27fe9a4fe77c489cfdfe86d5141e69d0945d0893ee52960cb",
+  "markers": {
+    "1": 17,
+    "10": 18,
+    "14": 19,
+    "520": 20,
+    "21": 21,
+    "522": 22,
+    "49": 23,
+    "70": 24
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b28/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "Le bandeau de novembre 1941 porte le nº 28 (3)."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 17,
+      "next_block": 520,
+      "starts_with": "diametre del balansuore\ne talmen compensa"
+    },
+    {
+      "block": 27,
+      "next_block": 522,
+      "starts_with": "modest intereste e li membres va"
+    }
+  ],
+  "replace": {
+    "38": [
+      "[quote, Walter Akermann]",
+      "Walter Akermann"
+    ],
+    "42": [
+      "[quote, Goethe]",
+      "Goethe"
+    ],
+    "47": [
+      "[quote, \"A. Haldin, Kvicksund, Svedia\"]",
+      "A. Haldin, Kvicksund, Svedia"
+    ],
+    "51": [
+      "[quote \"Haller, Solothurn\"]",
+      "Haller, Solothurn"
+    ],
+    "55": [
+      "[quote, \"Kitty Chanaud, Genève\"]",
+      "Kitty Chanaud, Genève"
+    ],
+    "59": [
+      "[quote, \"Lector B. Blomé, Stockholm\"]",
+      "Lector B. Blomé, Stockholm"
+    ],
+    "4": [
+      "Nró 28 (2)",
+      "Nró 28 (3)"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "sha256": "6887a7f5bed0551c0d14329c3f211c7c687cd66eef71b026c8d603c557555f1e",
+  "markers": {
+    "1": 45,
+    "546": 46,
+    "21": 47,
+    "36": 48,
+    "57": 49,
+    "550": 50,
+    "70": 51,
+    "88": 52,
+    "93": 53,
+    "98": 54,
+    "99": 55,
+    "125": 56,
+    "557": 57,
+    "144": 58,
+    "74": 59,
+    "79": 60
+  },
+  "collation": "Structure et repères comparés aux scans. Les repères des continuations et des listes peuvent suivre le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b19/",
+    "page_marker_accuracy": "Repères établis à la phrase ou au bloc. Le fac-similé conserve la pagination imprimée.",
+    "verified_edits": [
+      "Le fac-similé s’ouvre sur la couverture illustrée conservée séparément."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 13,
+      "next_block": 546,
+      "starts_with": "Nidecker,\nPášma, Pigal, Podobský, Poujet, Ramstedt"
+    },
+    {
+      "block": 65,
+      "next_block": 550,
+      "starts_with": "I. e pri su historie. To"
+    },
+    {
+      "block": 137,
+      "next_block": 557,
+      "starts_with": "superiori a su mastro, pro que"
+    }
+  ],
+  "move_before": [
+    {
+      "block": 74,
+      "before": 159
+    },
+    {
+      "block": 75,
+      "before": 159
+    },
+    {
+      "block": 76,
+      "before": 159
+    },
+    {
+      "block": 77,
+      "before": 159
+    },
+    {
+      "block": 78,
+      "before": 159
+    },
+    {
+      "block": 79,
+      "before": 159
+    },
+    {
+      "block": 80,
+      "before": 159
+    },
+    {
+      "block": 81,
+      "before": 159
+    },
+    {
+      "block": 82,
+      "before": 159
+    },
+    {
+      "block": 83,
+      "before": 159
+    },
+    {
+      "block": 84,
+      "before": 159
+    },
+    {
+      "block": 85,
+      "before": 159
+    },
+    {
+      "block": 86,
+      "before": 159
+    },
+    {
+      "block": 87,
+      "before": 159
+    }
+  ]
+}

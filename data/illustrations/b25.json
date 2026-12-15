@@ -1,0 +1,81 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 49,
+    "alt": "Cosmoglotta, série B, nº 25, august 1939",
+    "box": [
+      0.061,
+      0.037,
+      0.93,
+      0.108
+    ],
+    "issue": "b25",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1260,
+    "height": 151,
+    "web": "/illustrationes/b25/bandeau.webp",
+    "original": "illustrations/originales/b25/bandeau.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 52,
+    "box": [
+      0.085,
+      0.048,
+      0.891,
+      0.111
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 17,
+    "issue": "b25",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kSnATkWey/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1169,
+    "height": 134,
+    "web": "/illustrationes/b25/cronica.webp",
+    "original": "illustrations/originales/b25/cronica.png"
+  },
+  {
+    "id": "on-scri-nos",
+    "role": "illustration",
+    "page": 63,
+    "box": [
+      0.074,
+      0.033,
+      0.931,
+      0.102
+    ],
+    "alt": "Bandeau On scri nos",
+    "after": 99,
+    "issue": "b25",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kTHABMqKs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1243,
+    "height": 146,
+    "web": "/illustrationes/b25/on-scri-nos.webp",
+    "original": "illustrations/originales/b25/on-scri-nos.png"
+  },
+  {
+    "id": "lingue-vivent",
+    "role": "illustration",
+    "page": 63,
+    "box": [
+      0.074,
+      0.386,
+      0.931,
+      0.456
+    ],
+    "alt": "Bandeau Lingue vivent",
+    "after": 108,
+    "issue": "b25",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kTHABMqKs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1243,
+    "height": 149,
+    "web": "/illustrationes/b25/lingue-vivent.webp",
+    "original": "illustrations/originales/b25/lingue-vivent.png"
+  }
+]

@@ -47,11 +47,20 @@ def painting(canvas):
     return canvas["items"][0]["items"][0]["body"]
 
 
+def iiif_annex_files(issue, cache):
+    annexes = issue.get("iiif_annexes", [])
+    if "iiif_annex" in issue:
+        annexes = [issue["iiif_annex"], *annexes]
+    for index, annex in enumerate(annexes, 1):
+        filename = "iiif-annex.json" if index == 1 else f"iiif-annex-{index}.json"
+        yield annex, cache / filename
+
+
 def iiif_views(issue, cache):
     main = json.loads((cache / "iiif.json").read_bytes())
     by_page = {int(canvas["label"]["none"][0]): canvas for canvas in main["items"]}
-    if annex := issue.get("iiif_annex"):
-        supplement = json.loads((cache / "iiif-annex.json").read_bytes())
+    for annex, path in iiif_annex_files(issue, cache):
+        supplement = json.loads(path.read_bytes())
         annex_pages = {int(canvas["label"]["none"][0]) + annex["offset"]: canvas
                        for canvas in supplement["items"]}
         if by_page.keys() & annex_pages.keys():
@@ -69,8 +78,8 @@ def fetch_issue(issue, scans, text):
     if scans and "iiif" in issue:
         path = cache / "iiif.json"
         fetch(issue["iiif"], path, "json")
-        if annex := issue.get("iiif_annex"):
-            fetch(annex["manifest"], cache / "iiif-annex.json", "json")
+        for annex, destination in iiif_annex_files(issue, cache):
+            fetch(annex["manifest"], destination, "json")
         failures = []
         for label, canvas in iiif_views(issue, cache):
             try:

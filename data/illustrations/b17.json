@@ -1,0 +1,101 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 13,
+    "alt": "Cosmoglotta, série B, nº 17, junio 1938",
+    "box": [
+      0.06,
+      0.058,
+      0.89,
+      0.208
+    ],
+    "issue": "b17",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1203,
+    "height": 318,
+    "web": "/illustrationes/b17/bandeau.webp",
+    "original": "illustrations/originales/b17/bandeau.png"
+  },
+  {
+    "id": "ex-altri-campes",
+    "role": "illustration",
+    "page": 17,
+    "box": [
+      0.09,
+      0.033,
+      0.913,
+      0.106
+    ],
+    "alt": "Bandeau Ex altri campes",
+    "after": 31,
+    "issue": "b17",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRJJkEr53/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1194,
+    "height": 155,
+    "web": "/illustrationes/b17/ex-altri-campes.webp",
+    "original": "illustrations/originales/b17/ex-altri-campes.png"
+  },
+  {
+    "id": "bibliografie",
+    "role": "illustration",
+    "page": 22,
+    "box": [
+      0.078,
+      0.047,
+      0.876,
+      0.118
+    ],
+    "alt": "Bandeau de la bibliographie",
+    "after": 111,
+    "issue": "b17",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRndCfBtH/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1136,
+    "height": 148,
+    "web": "/illustrationes/b17/bibliografie.webp",
+    "original": "illustrations/originales/b17/bibliografie.png"
+  },
+  {
+    "id": "cronica",
+    "role": "illustration",
+    "page": 23,
+    "box": [
+      0.052,
+      0.035,
+      0.856,
+      0.109
+    ],
+    "alt": "Bandeau de la chronique",
+    "after": 118,
+    "issue": "b17",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRnjkC22Z/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1166,
+    "height": 157,
+    "web": "/illustrationes/b17/cronica.webp",
+    "original": "illustrations/originales/b17/cronica.png"
+  },
+  {
+    "id": "paper-corb",
+    "role": "illustration",
+    "page": 27,
+    "box": [
+      0.072,
+      0.039,
+      0.885,
+      0.112
+    ],
+    "alt": "Bandeau Ex li paper-corb",
+    "after": 148,
+    "issue": "b17",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A61/uk4nGb4kRoBvKLbf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1179,
+    "height": 154,
+    "web": "/illustrationes/b17/paper-corb.webp",
+    "original": "illustrations/originales/b17/paper-corb.png"
+  }
+]

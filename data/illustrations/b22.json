@@ -1,0 +1,42 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "alt": "Cosmoglotta, série B, nº 22, februar 1939",
+    "view": 201,
+    "box": [
+      0.018,
+      0.015,
+      0.984,
+      0.983
+    ],
+    "issue": "b22",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A69/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1092,
+    "height": 1600,
+    "web": "/illustrationes/b22/covriment.webp",
+    "original": "illustrations/originales/b22/covriment.png"
+  },
+  {
+    "id": "logicalita",
+    "role": "illustration",
+    "page": 10,
+    "box": [
+      0.062,
+      0.022,
+      0.935,
+      0.604
+    ],
+    "alt": "Tableau de l’article sur la logique",
+    "after": 59,
+    "issue": "b22",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A67/uk4nGb4kQnQgNtFw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1266,
+    "height": 1235,
+    "web": "/illustrationes/b22/logicalita.webp",
+    "original": "illustrations/originales/b22/logicalita.png"
+  }
+]
