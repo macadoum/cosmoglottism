@@ -1,0 +1,48 @@
+{
+  "sha256": "873a639697d61d89cefe5e4227f27dfb874071fd4299e5e239313c367488486e",
+  "markers": {
+    "1": 33,
+    "13": 34,
+    "24": 35,
+    "31": 36,
+    "42": 37,
+    "59": 38,
+    "70": 39,
+    "201": 40,
+    "99": 41,
+    "110": 42,
+    "124": 43,
+    "132": 44,
+    "137": 45,
+    "144": 46,
+    "156": 47,
+    "168": 48
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "20 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a114/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde et le catalogue final se consultent dans le fac-similé, sans transcription."
+    ],
+    "numbering": "La couverture identifie A 114. Le bandeau intérieur imprime (113). La transcription donne le numéro 114."
+  },
+  "omit": [
+    19
+  ],
+  "replace": {
+    "1": [
+      "No 3 (113)",
+      "No 3 (114)"
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 82,
+      "next_block": 201,
+      "starts_with": "crust, crumel, crumel-ette"
+    }
+  ]
+}

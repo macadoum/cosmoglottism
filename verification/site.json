@@ -1,7 +1,7 @@
 {
-  "html": 84,
-  "liens_locaux": 3248,
-  "pages_originales": 650,
+  "html": 96,
+  "liens_locaux": 3700,
+  "pages_originales": 745,
   "numeros": [
     {
       "numero": "Cosmoglotta A 38",
@@ -263,10 +263,52 @@
       "reperes": 12
     },
     {
+      "numero": "Cosmoglotta A 111",
+      "mots": 6973,
+      "articles": 10,
+      "illustrations": 5,
+      "reperes": 15
+    },
+    {
       "numero": "Cosmoglotta A 112",
       "mots": 8173,
       "articles": 10,
       "illustrations": 4,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 113",
+      "mots": 7711,
+      "articles": 14,
+      "illustrations": 3,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 114",
+      "mots": 8346,
+      "articles": 11,
+      "illustrations": 7,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 115",
+      "mots": 8592,
+      "articles": 11,
+      "illustrations": 2,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 116",
+      "mots": 13611,
+      "articles": 3,
+      "illustrations": 5,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 117",
+      "mots": 9738,
+      "articles": 12,
+      "illustrations": 3,
       "reperes": 16
     },
     {

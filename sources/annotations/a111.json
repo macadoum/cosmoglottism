@@ -1,0 +1,38 @@
+{
+  "sha256": "39be63fa66f3836f9625188ffb2f59221b6ed22cbb480292fa158d779e825faa",
+  "markers": {
+    "1": 77,
+    "11": 78,
+    "20": 79,
+    "23": 80,
+    "27": 81,
+    "201": 82,
+    "42": 83,
+    "50": 84,
+    "57": 85,
+    "66": 86,
+    "79": 87,
+    "90": 88,
+    "100": 89,
+    "111": 90,
+    "129": 91
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "19 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a111/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde et le catalogue final se consultent dans le fac-similé, sans transcription.",
+      "Le supplément Informationes et l’index annoncés sont absents du PDF du fascicule."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 36,
+      "next_block": 201,
+      "starts_with": "(pal, in-pal-ar), duktar"
+    }
+  ]
+}

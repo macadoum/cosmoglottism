@@ -1,0 +1,128 @@
+[
+  {
+    "page": 81,
+    "ratio": 1.440594,
+    "source": "/facsimiles/a117.pdf#page=3",
+    "figures": [
+      {
+        "id": "de-wahl-1897",
+        "box": [
+          0.669,
+          0.201,
+          0.936,
+          0.463
+        ],
+        "width": 323,
+        "height": 457,
+        "web": "/illustrationes/a117/de-wahl-1897.webp",
+        "alt": "Portrait d’Edgar de Wahl en 1897",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n117_sep-okt/Kosmoglott-Cosmoglotta_%281937%29_n117_sep-okt.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 82,
+    "ratio": 1.446941,
+    "source": "/facsimiles/a117.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.444583,
+    "source": "/facsimiles/a117.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.446941,
+    "source": "/facsimiles/a117.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.435961,
+    "source": "/facsimiles/a117.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a117.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.44403,
+    "source": "/facsimiles/a117.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.442236,
+    "source": "/facsimiles/a117.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.438272,
+    "source": "/facsimiles/a117.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.445137,
+    "source": "/facsimiles/a117.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.444583,
+    "source": "/facsimiles/a117.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 92,
+    "ratio": 1.440594,
+    "source": "/facsimiles/a117.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 93,
+    "ratio": 1.439356,
+    "source": "/facsimiles/a117.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 94,
+    "ratio": 1.449875,
+    "source": "/facsimiles/a117.pdf#page=16",
+    "figures": [
+      {
+        "id": "testament",
+        "box": [
+          0.091,
+          0.783,
+          0.468,
+          0.949
+        ],
+        "width": 451,
+        "height": 288,
+        "web": "/illustrationes/a117/testament.webp",
+        "alt": "Dessin humoristique illustrant Li testament de odie",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n117_sep-okt/Kosmoglott-Cosmoglotta_%281937%29_n117_sep-okt.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "page": 95,
+    "ratio": 1.44114,
+    "source": "/facsimiles/a117.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 96,
+    "ratio": 1.4475,
+    "source": "/facsimiles/a117.pdf#page=18",
+    "figures": []
+  }
+]

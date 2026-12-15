@@ -1,0 +1,113 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.446535,
+    "source": "/facsimiles/a115.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 50,
+    "ratio": 1.442365,
+    "source": "/facsimiles/a115.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a115.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.452096,
+    "source": "/facsimiles/a115.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.452096,
+    "source": "/facsimiles/a115.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.450298,
+    "source": "/facsimiles/a115.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a115.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.43695,
+    "source": "/facsimiles/a115.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.446535,
+    "source": "/facsimiles/a115.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.44335,
+    "source": "/facsimiles/a115.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a115.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.441495,
+    "source": "/facsimiles/a115.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a115.pdf#page=15",
+    "figures": [
+      {
+        "id": "vrec",
+        "box": [
+          0.502,
+          0.02,
+          0.958,
+          0.348
+        ],
+        "width": 543,
+        "height": 567,
+        "web": "/illustrationes/a115/vrec.webp",
+        "alt": "Dessin d’un navire échoué pour le récit de Maupassant",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n115_jul/Kosmoglott-Cosmoglotta_%281937%29_n115_jul.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "ratio": 1.443478,
+    "source": "/facsimiles/a115.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a115.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.438272,
+    "source": "/facsimiles/a115.pdf#page=18",
+    "figures": []
+  }
+]

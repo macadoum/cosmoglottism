@@ -1,0 +1,39 @@
+{
+  "sha256": "2eed047abf0b05545fa1eba62987529419573ae0034ab016eed561d9bed7d734",
+  "markers": {
+    "1": 17,
+    "11": 18,
+    "18": 19,
+    "29": 20,
+    "35": 21,
+    "41": 22,
+    "43": 23,
+    "59": 24,
+    "68": 25,
+    "79": 26,
+    "103": 27,
+    "201": 28,
+    "121": 29,
+    "129": 30,
+    "140": 31,
+    "148": 32
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "20 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a113/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde et le catalogue final se consultent dans le fac-similé, sans transcription."
+    ],
+    "numbering": "La couverture identifie A 113. Le bandeau intérieur imprime (112). La transcription donne le numéro 113."
+  },
+  "page_splits": [
+    {
+      "block": 109,
+      "next_block": 201,
+      "starts_with": "omnes vestit in purpur"
+    }
+  ]
+}

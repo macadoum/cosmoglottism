@@ -1,0 +1,57 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 49,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture gravée représentant Gandria",
+    "issue": "a115",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n115_jul/Kosmoglott-Cosmoglotta_%281937%29_n115_jul.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1147,
+    "height": 1600,
+    "web": "/illustrationes/a115/covriment.webp",
+    "original": "illustrations/originales/a115/covriment.png"
+  },
+  {
+    "id": "vrec",
+    "role": "illustration",
+    "page": 61,
+    "after": 98,
+    "box": [
+      0.502,
+      0.02,
+      0.958,
+      0.348
+    ],
+    "isolate": [
+      [
+        0.643,
+        0.02,
+        0.958,
+        0.079
+      ],
+      [
+        0.502,
+        0.075,
+        0.958,
+        0.348
+      ]
+    ],
+    "alt": "Dessin d’un navire échoué pour le récit de Maupassant",
+    "issue": "a115",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n115_jul/Kosmoglott-Cosmoglotta_%281937%29_n115_jul.pdf#page=15",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 543,
+    "height": 567,
+    "web": "/illustrationes/a115/vrec.webp",
+    "original": "illustrations/originales/a115/vrec.png"
+  }
+]

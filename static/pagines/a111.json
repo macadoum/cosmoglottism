@@ -1,0 +1,152 @@
+[
+  {
+    "page": 77,
+    "ratio": 1.511831,
+    "source": "/facsimiles/a111.pdf#page=3",
+    "figures": [
+      {
+        "id": "antoine-meillet",
+        "box": [
+          0.625,
+          0.242,
+          0.907,
+          0.505
+        ],
+        "width": 340,
+        "height": 479,
+        "web": "/illustrationes/a111/antoine-meillet.webp",
+        "alt": "Portrait gravé d’Antoine Meillet",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "ratio": 1.506799,
+    "source": "/facsimiles/a111.pdf#page=4",
+    "figures": [
+      {
+        "id": "vanorny",
+        "box": [
+          0.105,
+          0.648,
+          0.441,
+          0.95
+        ],
+        "width": 408,
+        "height": 553,
+        "web": "/illustrationes/a111/vanorny.webp",
+        "alt": "Gravure d’un arbre dans un paysage vallonné",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 79,
+    "ratio": 1.511831,
+    "source": "/facsimiles/a111.pdf#page=5",
+    "figures": [
+      {
+        "id": "karel-scheinpflug",
+        "box": [
+          0.078,
+          0.141,
+          0.514,
+          0.518
+        ],
+        "width": 525,
+        "height": 686,
+        "web": "/illustrationes/a111/karel-scheinpflug.webp",
+        "alt": "Portrait gravé de Karel Scheinpflug",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "page": 80,
+    "ratio": 1.490887,
+    "source": "/facsimiles/a111.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.503704,
+    "source": "/facsimiles/a111.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.50995,
+    "source": "/facsimiles/a111.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.505562,
+    "source": "/facsimiles/a111.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.495726,
+    "source": "/facsimiles/a111.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.511831,
+    "source": "/facsimiles/a111.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.505562,
+    "source": "/facsimiles/a111.pdf#page=12",
+    "figures": [
+      {
+        "id": "navigation",
+        "box": [
+          0.554,
+          0.75,
+          0.944,
+          0.966
+        ],
+        "width": 473,
+        "height": 395,
+        "web": "/illustrationes/a111/navigation.webp",
+        "alt": "Gravure d’une maison sur un rivage",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=12"
+      }
+    ]
+  },
+  {
+    "page": 87,
+    "ratio": 1.504938,
+    "source": "/facsimiles/a111.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.499387,
+    "source": "/facsimiles/a111.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.507426,
+    "source": "/facsimiles/a111.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.507426,
+    "source": "/facsimiles/a111.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.505562,
+    "source": "/facsimiles/a111.pdf#page=17",
+    "figures": []
+  }
+]

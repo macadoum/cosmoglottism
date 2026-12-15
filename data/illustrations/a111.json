@@ -1,0 +1,105 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 77,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture gravée avec un pont de pierre et des arbres",
+    "issue": "a111",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1143,
+    "height": 1600,
+    "web": "/illustrationes/a111/covriment.webp",
+    "original": "illustrations/originales/a111/covriment.png"
+  },
+  {
+    "id": "antoine-meillet",
+    "role": "illustration",
+    "page": 77,
+    "after": 5,
+    "box": [
+      0.625,
+      0.242,
+      0.907,
+      0.505
+    ],
+    "alt": "Portrait gravé d’Antoine Meillet",
+    "caption": "A. Meillet",
+    "issue": "a111",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=3",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 340,
+    "height": 479,
+    "web": "/illustrationes/a111/antoine-meillet.webp",
+    "original": "illustrations/originales/a111/antoine-meillet.png"
+  },
+  {
+    "id": "vanorny",
+    "role": "illustration",
+    "page": 78,
+    "after": 17,
+    "box": [
+      0.105,
+      0.648,
+      0.441,
+      0.95
+    ],
+    "alt": "Gravure d’un arbre dans un paysage vallonné",
+    "issue": "a111",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 408,
+    "height": 553,
+    "web": "/illustrationes/a111/vanorny.webp",
+    "original": "illustrations/originales/a111/vanorny.png"
+  },
+  {
+    "id": "karel-scheinpflug",
+    "role": "illustration",
+    "page": 79,
+    "after": 20,
+    "box": [
+      0.078,
+      0.141,
+      0.514,
+      0.518
+    ],
+    "alt": "Portrait gravé de Karel Scheinpflug",
+    "caption": "K. Scheinpflug",
+    "issue": "a111",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=5",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 525,
+    "height": 686,
+    "web": "/illustrationes/a111/karel-scheinpflug.webp",
+    "original": "illustrations/originales/a111/karel-scheinpflug.png"
+  },
+  {
+    "id": "navigation",
+    "role": "illustration",
+    "page": 86,
+    "after": 78,
+    "box": [
+      0.554,
+      0.75,
+      0.944,
+      0.966
+    ],
+    "alt": "Gravure d’une maison sur un rivage",
+    "issue": "a111",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n111_nov-dec/Kosmoglott-Cosmoglotta_%281936%29_n111_nov-dec.pdf#page=12",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 473,
+    "height": 395,
+    "web": "/illustrationes/a111/navigation.webp",
+    "original": "illustrations/originales/a111/navigation.png"
+  }
+]

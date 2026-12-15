@@ -1,0 +1,144 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 33,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture gravée avec un village dans une gorge",
+    "issue": "a114",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1148,
+    "height": 1600,
+    "web": "/illustrationes/a114/covriment.webp",
+    "original": "illustrations/originales/a114/covriment.png"
+  },
+  {
+    "id": "aurel-eschenasy",
+    "role": "illustration",
+    "page": 34,
+    "after": 21,
+    "box": [
+      0.094,
+      0.555,
+      0.332,
+      0.791
+    ],
+    "alt": "Portrait d’Aurel Eschenasy",
+    "caption": "Sr. Eschenasy",
+    "issue": "a114",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 361,
+    "height": 517,
+    "web": "/illustrationes/a114/aurel-eschenasy.webp",
+    "original": "illustrations/originales/a114/aurel-eschenasy.png"
+  },
+  {
+    "id": "cocinero",
+    "role": "illustration",
+    "page": 39,
+    "after": 70,
+    "box": [
+      0.086,
+      0.057,
+      0.262,
+      0.224
+    ],
+    "alt": "Dessin d’un serveur tenant un plateau",
+    "issue": "a114",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 265,
+    "height": 365,
+    "web": "/illustrationes/a114/cocinero.webp",
+    "original": "illustrations/originales/a114/cocinero.png"
+  },
+  {
+    "id": "plat",
+    "role": "illustration",
+    "page": 39,
+    "after": 82,
+    "box": [
+      0.577,
+      0.807,
+      0.918,
+      0.936
+    ],
+    "alt": "Dessin d’un plat garni",
+    "issue": "a114",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 512,
+    "height": 281,
+    "web": "/illustrationes/a114/plat.webp",
+    "original": "illustrations/originales/a114/plat.png"
+  },
+  {
+    "id": "leon",
+    "role": "illustration",
+    "page": 43,
+    "after": 125,
+    "box": [
+      0.609,
+      0.078,
+      0.838,
+      0.195
+    ],
+    "alt": "Dessin d’un lion couché",
+    "issue": "a114",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 344,
+    "height": 256,
+    "web": "/illustrationes/a114/leon.webp",
+    "original": "illustrations/originales/a114/leon.png"
+  },
+  {
+    "id": "tauro",
+    "role": "illustration",
+    "page": 43,
+    "after": 130,
+    "box": [
+      0.07,
+      0.79,
+      0.24,
+      0.923
+    ],
+    "alt": "Dessin d’un bovin",
+    "issue": "a114",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 255,
+    "height": 290,
+    "web": "/illustrationes/a114/tauro.webp",
+    "original": "illustrations/originales/a114/tauro.png"
+  },
+  {
+    "id": "truppe",
+    "role": "illustration",
+    "page": 44,
+    "after": 135,
+    "box": [
+      0.103,
+      0.607,
+      0.619,
+      0.882
+    ],
+    "alt": "Gravure d’un troupeau",
+    "issue": "a114",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=14",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 784,
+    "height": 604,
+    "web": "/illustrationes/a114/truppe.webp",
+    "original": "illustrations/originales/a114/truppe.png"
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a114.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.446535,
+    "source": "/facsimiles/a114.pdf#page=4",
+    "figures": [
+      {
+        "id": "aurel-eschenasy",
+        "box": [
+          0.094,
+          0.555,
+          0.332,
+          0.791
+        ],
+        "width": 361,
+        "height": 517,
+        "web": "/illustrationes/a114/aurel-eschenasy.webp",
+        "alt": "Portrait d’Aurel Eschenasy",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "ratio": 1.446977,
+    "source": "/facsimiles/a114.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.440079,
+    "source": "/facsimiles/a114.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.443787,
+    "source": "/facsimiles/a114.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.448858,
+    "source": "/facsimiles/a114.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a114.pdf#page=9",
+    "figures": [
+      {
+        "id": "cocinero",
+        "box": [
+          0.086,
+          0.057,
+          0.262,
+          0.224
+        ],
+        "width": 265,
+        "height": 365,
+        "web": "/illustrationes/a114/cocinero.webp",
+        "alt": "Dessin d’un serveur tenant un plateau",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=9"
+      },
+      {
+        "id": "plat",
+        "box": [
+          0.577,
+          0.807,
+          0.918,
+          0.936
+        ],
+        "width": 512,
+        "height": 281,
+        "web": "/illustrationes/a114/plat.webp",
+        "alt": "Dessin d’un plat garni",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "ratio": 1.441495,
+    "source": "/facsimiles/a114.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a114.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a114.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a114.pdf#page=13",
+    "figures": [
+      {
+        "id": "leon",
+        "box": [
+          0.609,
+          0.078,
+          0.838,
+          0.195
+        ],
+        "width": 344,
+        "height": 256,
+        "web": "/illustrationes/a114/leon.webp",
+        "alt": "Dessin d’un lion couché",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=13"
+      },
+      {
+        "id": "tauro",
+        "box": [
+          0.07,
+          0.79,
+          0.24,
+          0.923
+        ],
+        "width": 255,
+        "height": 290,
+        "web": "/illustrationes/a114/tauro.webp",
+        "alt": "Dessin d’un bovin",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "ratio": 1.445652,
+    "source": "/facsimiles/a114.pdf#page=14",
+    "figures": [
+      {
+        "id": "truppe",
+        "box": [
+          0.103,
+          0.607,
+          0.619,
+          0.882
+        ],
+        "width": 784,
+        "height": 604,
+        "web": "/illustrationes/a114/truppe.webp",
+        "alt": "Gravure d’un troupeau",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n114_maj-jun/Kosmoglott-Cosmoglotta_%281937%29_n114_maj-jun.pdf#page=14"
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "ratio": 1.452096,
+    "source": "/facsimiles/a114.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.446093,
+    "source": "/facsimiles/a114.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a114.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.441061,
+    "source": "/facsimiles/a114.pdf#page=18",
+    "figures": []
+  }
+]

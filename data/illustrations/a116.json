@@ -1,0 +1,107 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 65,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture gravée avec un torrent sous les arbres",
+    "issue": "a116",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1146,
+    "height": 1600,
+    "web": "/illustrationes/a116/covriment.webp",
+    "original": "illustrations/originales/a116/covriment.png"
+  },
+  {
+    "id": "zamenhof",
+    "role": "illustration",
+    "page": 66,
+    "after": 16,
+    "box": [
+      0.106,
+      0.043,
+      0.431,
+      0.34
+    ],
+    "alt": "Portrait de Ludwik Lejzer Zamenhof",
+    "caption": "Zamenhof, autor de Esperanto (1859–1917)",
+    "issue": "a116",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 387,
+    "height": 515,
+    "web": "/illustrationes/a116/zamenhof.webp",
+    "original": "illustrations/originales/a116/zamenhof.png"
+  },
+  {
+    "id": "louis-couturat",
+    "role": "illustration",
+    "page": 71,
+    "after": 87,
+    "box": [
+      0.001,
+      0.006,
+      0.292,
+      0.235
+    ],
+    "alt": "Portrait de Louis Couturat",
+    "caption": "Louis Couturat, autor de Ido, 1868–1914",
+    "issue": "a116",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 352,
+    "height": 400,
+    "web": "/illustrationes/a116/louis-couturat.webp",
+    "original": "illustrations/originales/a116/louis-couturat.png"
+  },
+  {
+    "id": "de-wahl-delegation",
+    "role": "illustration",
+    "page": 77,
+    "after": 192,
+    "box": [
+      0.662,
+      0.022,
+      0.925,
+      0.268
+    ],
+    "alt": "Portrait d’Edgar de Wahl en uniforme",
+    "caption": "E. de Wahl in li epoca del Delegation",
+    "issue": "a116",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=15",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 316,
+    "height": 427,
+    "web": "/illustrationes/a116/de-wahl-delegation.webp",
+    "original": "illustrations/originales/a116/de-wahl-delegation.png"
+  },
+  {
+    "id": "de-wahl-von-sydow",
+    "role": "illustration",
+    "page": 80,
+    "after": 241,
+    "box": [
+      0.63,
+      0.023,
+      0.948,
+      0.272
+    ],
+    "alt": "Edgar de Wahl et Carl Wilhelm von Sydow devant la Bibliothèque royale",
+    "caption": "E. de Wahl (in levul) e Prof. von Sydow avan li reyal biblioteca de Copenhag (1935)",
+    "issue": "a116",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=18",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 379,
+    "height": 431,
+    "web": "/illustrationes/a116/de-wahl-von-sydow.webp",
+    "original": "illustrations/originales/a116/de-wahl-von-sydow.png"
+  }
+]

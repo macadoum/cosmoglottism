@@ -1,0 +1,63 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture gravée avec des cervidés dans une forêt",
+    "issue": "a113",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n113_mar-apr/Kosmoglott-Cosmoglotta_%281937%29_n113_mar-apr.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1154,
+    "height": 1600,
+    "web": "/illustrationes/a113/covriment.webp",
+    "original": "illustrations/originales/a113/covriment.png"
+  },
+  {
+    "id": "ciel-clara",
+    "role": "illustration",
+    "page": 17,
+    "after": 7,
+    "box": [
+      0.554,
+      0.357,
+      0.875,
+      0.659
+    ],
+    "alt": "Dessin de bouleaux au bord de l’eau",
+    "issue": "a113",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n113_mar-apr/Kosmoglott-Cosmoglotta_%281937%29_n113_mar-apr.pdf#page=3",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 482,
+    "height": 660,
+    "web": "/illustrationes/a113/ciel-clara.webp",
+    "original": "illustrations/originales/a113/ciel-clara.png"
+  },
+  {
+    "id": "viageatores",
+    "role": "illustration",
+    "page": 27,
+    "after": 106,
+    "box": [
+      0.297,
+      0.26,
+      0.922,
+      0.432
+    ],
+    "alt": "Gravure d’un attelage et d’un chariot",
+    "issue": "a113",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n113_mar-apr/Kosmoglott-Cosmoglotta_%281937%29_n113_mar-apr.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 939,
+    "height": 375,
+    "web": "/illustrationes/a113/viageatores.webp",
+    "original": "illustrations/originales/a113/viageatores.png"
+  }
+]

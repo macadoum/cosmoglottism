@@ -1,0 +1,128 @@
+[
+  {
+    "page": 17,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a113.pdf#page=3",
+    "figures": [
+      {
+        "id": "ciel-clara",
+        "box": [
+          0.554,
+          0.357,
+          0.875,
+          0.659
+        ],
+        "width": 482,
+        "height": 660,
+        "web": "/illustrationes/a113/ciel-clara.webp",
+        "alt": "Dessin de bouleaux au bord de l’eau",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n113_mar-apr/Kosmoglott-Cosmoglotta_%281937%29_n113_mar-apr.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.431907,
+    "source": "/facsimiles/a113.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.448858,
+    "source": "/facsimiles/a113.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a113.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a113.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.447421,
+    "source": "/facsimiles/a113.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.442365,
+    "source": "/facsimiles/a113.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.452096,
+    "source": "/facsimiles/a113.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a113.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.444664,
+    "source": "/facsimiles/a113.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.453546,
+    "source": "/facsimiles/a113.pdf#page=13",
+    "figures": [
+      {
+        "id": "viageatores",
+        "box": [
+          0.297,
+          0.26,
+          0.922,
+          0.432
+        ],
+        "width": 939,
+        "height": 375,
+        "web": "/illustrationes/a113/viageatores.webp",
+        "alt": "Gravure d’un attelage et d’un chariot",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n113_mar-apr/Kosmoglott-Cosmoglotta_%281937%29_n113_mar-apr.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "page": 28,
+    "ratio": 1.445545,
+    "source": "/facsimiles/a113.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.450648,
+    "source": "/facsimiles/a113.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.444664,
+    "source": "/facsimiles/a113.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.441815,
+    "source": "/facsimiles/a113.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.447968,
+    "source": "/facsimiles/a113.pdf#page=18",
+    "figures": []
+  }
+]

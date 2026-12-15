@@ -1,0 +1,158 @@
+[
+  {
+    "page": 65,
+    "ratio": 1.435424,
+    "source": "/facsimiles/a116.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a116.pdf#page=4",
+    "figures": [
+      {
+        "id": "zamenhof",
+        "box": [
+          0.106,
+          0.043,
+          0.431,
+          0.34
+        ],
+        "width": 387,
+        "height": 515,
+        "web": "/illustrationes/a116/zamenhof.webp",
+        "alt": "Portrait de Ludwik Lejzer Zamenhof",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 67,
+    "ratio": 1.439356,
+    "source": "/facsimiles/a116.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.44403,
+    "source": "/facsimiles/a116.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.431373,
+    "source": "/facsimiles/a116.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a116.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.441687,
+    "source": "/facsimiles/a116.pdf#page=9",
+    "figures": [
+      {
+        "id": "louis-couturat",
+        "box": [
+          0.001,
+          0.006,
+          0.292,
+          0.235
+        ],
+        "width": 352,
+        "height": 400,
+        "web": "/illustrationes/a116/louis-couturat.webp",
+        "alt": "Portrait de Louis Couturat",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "page": 72,
+    "ratio": 1.451572,
+    "source": "/facsimiles/a116.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.44403,
+    "source": "/facsimiles/a116.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.451572,
+    "source": "/facsimiles/a116.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a116.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a116.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.44625,
+    "source": "/facsimiles/a116.pdf#page=15",
+    "figures": [
+      {
+        "id": "de-wahl-delegation",
+        "box": [
+          0.662,
+          0.022,
+          0.925,
+          0.268
+        ],
+        "width": 316,
+        "height": 427,
+        "web": "/illustrationes/a116/de-wahl-delegation.webp",
+        "alt": "Portrait d’Edgar de Wahl en uniforme",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a116.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.44806,
+    "source": "/facsimiles/a116.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a116.pdf#page=18",
+    "figures": [
+      {
+        "id": "de-wahl-von-sydow",
+        "box": [
+          0.63,
+          0.023,
+          0.948,
+          0.272
+        ],
+        "width": 379,
+        "height": 431,
+        "web": "/illustrationes/a116/de-wahl-von-sydow.webp",
+        "alt": "Edgar de Wahl et Carl Wilhelm von Sydow devant la Bibliothèque royale",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n116_aug/Kosmoglott-Cosmoglotta_%281937%29_n116_aug.pdf#page=18"
+      }
+    ]
+  }
+]

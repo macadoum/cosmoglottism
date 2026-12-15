@@ -227,6 +227,43 @@
     {"role": "cover", "page": 65, "id": "covriment", "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture illustrée originale de Cosmoglotta A 110"},
     {"id": "portu-de-morges", "role": "illustration", "page": 70, "after": 56, "box": [0.112, 0.589, 0.889, 0.86], "alt": "Gravure du port de Morges sur le lac Léman", "caption": "Li portu de Morges (Svissia), che li lago Leman. Morges es li natal cité de Auguste Forel."}
   ],
+  "a111": [
+    {"id": "covriment", "role": "cover", "page": 77, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture gravée avec un pont de pierre et des arbres"},
+    {"id": "antoine-meillet", "role": "illustration", "page": 77, "after": 5, "box": [0.625, 0.242, 0.907, 0.505], "alt": "Portrait gravé d’Antoine Meillet", "caption": "A. Meillet"},
+    {"id": "vanorny", "role": "illustration", "page": 78, "after": 17, "box": [0.105, 0.648, 0.441, 0.95], "alt": "Gravure d’un arbre dans un paysage vallonné"},
+    {"id": "karel-scheinpflug", "role": "illustration", "page": 79, "after": 20, "box": [0.078, 0.141, 0.514, 0.518], "alt": "Portrait gravé de Karel Scheinpflug", "caption": "K. Scheinpflug"},
+    {"id": "navigation", "role": "illustration", "page": 86, "after": 78, "box": [0.554, 0.75, 0.944, 0.966], "alt": "Gravure d’une maison sur un rivage"}
+  ],
+  "a113": [
+    {"id": "covriment", "role": "cover", "page": 17, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture gravée avec des cervidés dans une forêt"},
+    {"id": "ciel-clara", "role": "illustration", "page": 17, "after": 7, "box": [0.554, 0.357, 0.875, 0.659], "alt": "Dessin de bouleaux au bord de l’eau"},
+    {"id": "viageatores", "role": "illustration", "page": 27, "after": 106, "box": [0.297, 0.26, 0.922, 0.432], "alt": "Gravure d’un attelage et d’un chariot"}
+  ],
+  "a114": [
+    {"id": "covriment", "role": "cover", "page": 33, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture gravée avec un village dans une gorge"},
+    {"id": "aurel-eschenasy", "role": "illustration", "page": 34, "after": 21, "box": [0.094, 0.555, 0.332, 0.791], "alt": "Portrait d’Aurel Eschenasy", "caption": "Sr. Eschenasy"},
+    {"id": "cocinero", "role": "illustration", "page": 39, "after": 70, "box": [0.086, 0.057, 0.262, 0.224], "alt": "Dessin d’un serveur tenant un plateau"},
+    {"id": "plat", "role": "illustration", "page": 39, "after": 82, "box": [0.577, 0.807, 0.918, 0.936], "alt": "Dessin d’un plat garni"},
+    {"id": "leon", "role": "illustration", "page": 43, "after": 125, "box": [0.609, 0.078, 0.838, 0.195], "alt": "Dessin d’un lion couché"},
+    {"id": "tauro", "role": "illustration", "page": 43, "after": 130, "box": [0.07, 0.79, 0.24, 0.923], "alt": "Dessin d’un bovin"},
+    {"id": "truppe", "role": "illustration", "page": 44, "after": 135, "box": [0.103, 0.607, 0.619, 0.882], "alt": "Gravure d’un troupeau"}
+  ],
+  "a115": [
+    {"id": "covriment", "role": "cover", "page": 49, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture gravée représentant Gandria"},
+    {"id": "vrec", "role": "illustration", "page": 61, "after": 98, "box": [0.502, 0.02, 0.958, 0.348], "isolate": [[0.643, 0.02, 0.958, 0.079], [0.502, 0.075, 0.958, 0.348]], "alt": "Dessin d’un navire échoué pour le récit de Maupassant"}
+  ],
+  "a116": [
+    {"id": "covriment", "role": "cover", "page": 65, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture gravée avec un torrent sous les arbres"},
+    {"id": "zamenhof", "role": "illustration", "page": 66, "after": 16, "box": [0.106, 0.043, 0.431, 0.34], "alt": "Portrait de Ludwik Lejzer Zamenhof", "caption": "Zamenhof, autor de Esperanto (1859–1917)"},
+    {"id": "louis-couturat", "role": "illustration", "page": 71, "after": 87, "box": [0.001, 0.006, 0.292, 0.235], "alt": "Portrait de Louis Couturat", "caption": "Louis Couturat, autor de Ido, 1868–1914"},
+    {"id": "de-wahl-delegation", "role": "illustration", "page": 77, "after": 192, "box": [0.662, 0.022, 0.925, 0.268], "alt": "Portrait d’Edgar de Wahl en uniforme", "caption": "E. de Wahl in li epoca del Delegation"},
+    {"id": "de-wahl-von-sydow", "role": "illustration", "page": 80, "after": 241, "box": [0.63, 0.023, 0.948, 0.272], "alt": "Edgar de Wahl et Carl Wilhelm von Sydow devant la Bibliothèque royale", "caption": "E. de Wahl (in levul) e Prof. von Sydow avan li reyal biblioteca de Copenhag (1935)"}
+  ],
+  "a117": [
+    {"id": "covriment", "role": "cover", "page": 81, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture gravée avec un cavalier devant des montagnes"},
+    {"id": "de-wahl-1897", "role": "illustration", "page": 81, "after": 5, "box": [0.669, 0.201, 0.936, 0.463], "alt": "Portrait d’Edgar de Wahl en 1897", "caption": "E. de Wahl, yun pedagog in 1897"},
+    {"id": "testament", "role": "illustration", "page": 94, "after": 188, "box": [0.091, 0.783, 0.468, 0.949], "alt": "Dessin humoristique illustrant Li testament de odie"}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

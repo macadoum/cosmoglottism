@@ -1,0 +1,38 @@
+{
+  "sha256": "4f4c9e50799ed99727489de878f65702a9ed1c3d40ff1c1ab464cd9d3f183c7c",
+  "markers": {
+    "1": 49,
+    "8": 50,
+    "14": 51,
+    "19": 52,
+    "23": 53,
+    "201": 54,
+    "41": 55,
+    "55": 56,
+    "66": 57,
+    "72": 58,
+    "75": 59,
+    "86": 60,
+    "97": 61,
+    "116": 62,
+    "139": 63,
+    "160": 64
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "20 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a115/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde et le catalogue final se consultent dans le fac-similé, sans transcription."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 31,
+      "next_block": 201,
+      "starts_with": "Règles pour la mesure des débits"
+    }
+  ]
+}

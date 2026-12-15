@@ -254,6 +254,8 @@ try {
       ['Chanaud', 'a98'], ['Pampelune', 'a99'], ['cangurú', 'a102'], ['parapluvie', 'a103'],
       ['tachotype', 'a104'], ['Combalette', 'a105'], ['linoleum', 'a107'], ['Engadine', 'a108'],
       ['Papamiento', 'a109'], ['Forel', 'a110'],
+      ['batisfere', 'a111'], ['Schirrmann', 'a113'], ['Eschenasy', 'a114'],
+      ['Gandria', 'a115'], ['Beaufront', 'a116'], ['Landolfe', 'a117'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {
