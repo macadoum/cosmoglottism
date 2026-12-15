@@ -64,3 +64,7 @@ L’extension du 15 décembre 2026 ajoute dix fascicules de mars 1928 à janvier
 ## Numéros A 84, A 87, A 97, A 106 et A 112
 
 L’extension ajoute 80 pages en lecture paginée et 86 vues de fac-similé. Les fascicules de 1932 et 1933 proviennent des volumes annuels de l’ÖNB. La transcription d’A 84 reprend le numéro 5 imprimé sur son bandeau. Les pages de garde d’A 106 et A 112 et le catalogue final d’A 106 se consultent dans les PDF complets. Les poèmes conservent leurs vers et les tableaux comparatifs restent défilables sur téléphone.
+
+## Numéros A 98–99, A 102–105 et A 107–110
+
+L’extension complète la suite de fascicules A 97 à A 110. Elle ajoute 152 pages en lecture paginée et 170 vues de fac-similés. Le PDF d’A 110 conserve quatre pages sans transcription entre les pages imprimées 70 et 71. Les pages de garde des éditions de 1936 et les catalogues finaux d’A 107, A 109 et A 110 sont également consultables dans les PDF. L’annexe musicale annoncée dans A 99 ne figure pas dans l’exemplaire d’Internet Archive ni dans le volume annuel de l’ÖNB consulté.

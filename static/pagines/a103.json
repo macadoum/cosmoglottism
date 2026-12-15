@@ -1,0 +1,216 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.477041,
+    "source": "/facsimiles/a103.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.039,
+          0.035,
+          0.887,
+          0.089
+        ],
+        "width": 997,
+        "height": 94,
+        "web": "/illustrationes/a103/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 103",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=1"
+      },
+      {
+        "id": "bertil-blome",
+        "box": [
+          0.546,
+          0.143,
+          0.885,
+          0.505
+        ],
+        "width": 399,
+        "height": 629,
+        "web": "/illustrationes/a103/bertil-blome.webp",
+        "alt": "Portrait de Bertil Blomé",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=1"
+      },
+      {
+        "id": "johan-quensel",
+        "box": [
+          0.03,
+          0.555,
+          0.398,
+          0.901
+        ],
+        "width": 433,
+        "height": 601,
+        "web": "/illustrationes/a103/johan-quensel.webp",
+        "alt": "Portrait de Johan Quensel",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.457711,
+    "source": "/facsimiles/a103.pdf#page=2",
+    "figures": [
+      {
+        "id": "historie",
+        "box": [
+          0.128,
+          0.035,
+          0.516,
+          0.25
+        ],
+        "width": 468,
+        "height": 378,
+        "web": "/illustrationes/a103/historie.webp",
+        "alt": "Gravure de trois personnages en habits anciens",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=2"
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "ratio": 1.478316,
+    "source": "/facsimiles/a103.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.469697,
+    "source": "/facsimiles/a103.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.485199,
+    "source": "/facsimiles/a103.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.476433,
+    "source": "/facsimiles/a103.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.485199,
+    "source": "/facsimiles/a103.pdf#page=7",
+    "figures": [
+      {
+        "id": "ilmari-federn",
+        "box": [
+          0.047,
+          0.04,
+          0.457,
+          0.379
+        ],
+        "width": 478,
+        "height": 587,
+        "web": "/illustrationes/a103/ilmari-federn.webp",
+        "alt": "Portrait d’Ilmari Federn",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "ratio": 1.483333,
+    "source": "/facsimiles/a103.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.456468,
+    "source": "/facsimiles/a103.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.474619,
+    "source": "/facsimiles/a103.pdf#page=10",
+    "figures": [
+      {
+        "id": "louis-de-beaufront",
+        "box": [
+          0.072,
+          0.463,
+          0.409,
+          0.745
+        ],
+        "width": 398,
+        "height": 492,
+        "web": "/illustrationes/a103/louis-de-beaufront.webp",
+        "alt": "Portrait gravé de Louis de Beaufront",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "page": 59,
+    "ratio": 1.47335,
+    "source": "/facsimiles/a103.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.479592,
+    "source": "/facsimiles/a103.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.473785,
+    "source": "/facsimiles/a103.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.476145,
+    "source": "/facsimiles/a103.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.473785,
+    "source": "/facsimiles/a103.pdf#page=15",
+    "figures": [
+      {
+        "id": "parapluvie",
+        "box": [
+          0.67,
+          0.041,
+          0.886,
+          0.325
+        ],
+        "width": 340,
+        "height": 659,
+        "web": "/illustrationes/a103/parapluvie.webp",
+        "alt": "Gravure d’un parapluie fermé",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "page": 64,
+    "ratio": 1.477555,
+    "source": "/facsimiles/a103.pdf#page=16",
+    "figures": [
+      {
+        "id": "jespersen-e-de-wahl",
+        "box": [
+          0.109,
+          0.661,
+          0.442,
+          0.913
+        ],
+        "width": 523,
+        "height": 585,
+        "web": "/illustrationes/a103/jespersen-e-de-wahl.webp",
+        "alt": "Otto Jespersen et Edgar de Wahl photographiés ensemble",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=16"
+      }
+    ]
+  }
+]

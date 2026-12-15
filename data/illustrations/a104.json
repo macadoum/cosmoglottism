@@ -1,0 +1,165 @@
+[
+  {
+    "role": "cover",
+    "page": 65,
+    "id": "bandeau",
+    "box": [
+      0.061,
+      0.031,
+      0.927,
+      0.082
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 104",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 115,
+    "web": "/illustrationes/a104/bandeau.webp",
+    "original": "illustrations/originales/a104/bandeau.png"
+  },
+  {
+    "id": "cariera-comercial",
+    "role": "illustration",
+    "page": 65,
+    "after": 5,
+    "box": [
+      0.001,
+      0.162,
+      0.994,
+      0.397
+    ],
+    "alt": "Gravure de personnages faisant du commerce sur un marché",
+    "caption": "Asien",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 464,
+    "web": "/illustrationes/a104/cariera-comercial.webp",
+    "original": "illustrations/originales/a104/cariera-comercial.png"
+  },
+  {
+    "id": "ciffres-chines",
+    "role": "illustration",
+    "page": 68,
+    "after": 37,
+    "box": [
+      0.119,
+      0.244,
+      0.94,
+      0.344
+    ],
+    "alt": "Comparaison de onze chiffres chinois et de leur transcription",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1301,
+    "height": 233,
+    "web": "/illustrationes/a104/ciffres-chines.webp",
+    "original": "illustrations/originales/a104/ciffres-chines.png"
+  },
+  {
+    "id": "signes-chines",
+    "role": "illustration",
+    "page": 68,
+    "after": 39,
+    "box": [
+      0.113,
+      0.556,
+      0.949,
+      0.648
+    ],
+    "alt": "Série de signes de l’écriture chinoise numérotés",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 214,
+    "web": "/illustrationes/a104/signes-chines.webp",
+    "original": "illustrations/originales/a104/signes-chines.png"
+  },
+  {
+    "id": "den-outer",
+    "role": "illustration",
+    "page": 72,
+    "after": 101,
+    "box": [
+      0.017,
+      0.174,
+      0.99,
+      0.667
+    ],
+    "alt": "Marius den Outer et ses machines de tachytypie",
+    "caption": "Sr. den Outer in labor (Cliché Schoevers Koerier)",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=8",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 980,
+    "web": "/illustrationes/a104/den-outer.webp",
+    "original": "illustrations/originales/a104/den-outer.png"
+  },
+  {
+    "id": "tastatura",
+    "role": "illustration",
+    "page": 73,
+    "after": 105,
+    "box": [
+      0.001,
+      0.312,
+      0.536,
+      0.548
+    ],
+    "alt": "Schéma du clavier de tachytypie",
+    "caption": "Disposition del lítteres in tachytypie",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 830,
+    "height": 544,
+    "web": "/illustrationes/a104/tastatura.webp",
+    "original": "illustrations/originales/a104/tastatura.png"
+  },
+  {
+    "id": "tachytypie-exemple",
+    "role": "illustration",
+    "page": 73,
+    "after": 105,
+    "box": [
+      0.559,
+      0.318,
+      0.941,
+      0.448
+    ],
+    "alt": "Exemple d’impression de mots anglais et français en tachytypie",
+    "caption": "Exemple de printation: 3 paroles anglés e 3 paroles francés.",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 593,
+    "height": 300,
+    "web": "/illustrationes/a104/tachytypie-exemple.webp",
+    "original": "illustrations/originales/a104/tachytypie-exemple.png"
+  },
+  {
+    "id": "gerald-moore",
+    "role": "illustration",
+    "page": 80,
+    "after": 206,
+    "box": [
+      0.084,
+      0.185,
+      0.381,
+      0.452
+    ],
+    "alt": "Portrait de Gerald A. Moore",
+    "issue": "a104",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 469,
+    "height": 622,
+    "web": "/illustrationes/a104/gerald-moore.webp",
+    "original": "illustrations/originales/a104/gerald-moore.png"
+  }
+]

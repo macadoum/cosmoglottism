@@ -1,0 +1,215 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.48329,
+    "source": "/facsimiles/a102.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.065,
+          0.02,
+          0.914,
+          0.064
+        ],
+        "width": 991,
+        "height": 76,
+        "web": "/illustrationes/a102/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 102",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=1"
+      },
+      {
+        "id": "edgar-de-wahl",
+        "box": [
+          0.136,
+          0.184,
+          0.511,
+          0.562
+        ],
+        "width": 437,
+        "height": 654,
+        "web": "/illustrationes/a102/edgar-de-wahl.webp",
+        "alt": "Portrait d’Edgar de Wahl en uniforme",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.463079,
+    "source": "/facsimiles/a102.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.48329,
+    "source": "/facsimiles/a102.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.464824,
+    "source": "/facsimiles/a102.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.485199,
+    "source": "/facsimiles/a102.pdf#page=5",
+    "figures": [
+      {
+        "id": "australia",
+        "box": [
+          0.094,
+          0.035,
+          0.883,
+          0.206
+        ],
+        "width": 920,
+        "height": 296,
+        "web": "/illustrationes/a102/australia.webp",
+        "alt": "Gravure d’un groupe dans une forêt australienne",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "ratio": 1.477099,
+    "source": "/facsimiles/a102.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.481386,
+    "source": "/facsimiles/a102.pdf#page=7",
+    "figures": [
+      {
+        "id": "spiritisme",
+        "box": [
+          0.506,
+          0.026,
+          0.919,
+          0.241
+        ],
+        "width": 482,
+        "height": 372,
+        "web": "/illustrationes/a102/spiritisme.webp",
+        "alt": "Gravure d’une silhouette appuyée contre un mur",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "ratio": 1.4625,
+    "source": "/facsimiles/a102.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.472152,
+    "source": "/facsimiles/a102.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.487113,
+    "source": "/facsimiles/a102.pdf#page=10",
+    "figures": [
+      {
+        "id": "canguru",
+        "box": [
+          0.466,
+          0.024,
+          0.944,
+          0.235
+        ],
+        "width": 557,
+        "height": 365,
+        "web": "/illustrationes/a102/canguru.webp",
+        "alt": "Gravure de deux kangourous",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "ratio": 1.475827,
+    "source": "/facsimiles/a102.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.467254,
+    "source": "/facsimiles/a102.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.475827,
+    "source": "/facsimiles/a102.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.469105,
+    "source": "/facsimiles/a102.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.471483,
+    "source": "/facsimiles/a102.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.482714,
+    "source": "/facsimiles/a102.pdf#page=16",
+    "figures": [
+      {
+        "id": "ferrovia-1-2",
+        "box": [
+          0.043,
+          0.066,
+          0.967,
+          0.244
+        ],
+        "width": 1083,
+        "height": 309,
+        "web": "/illustrationes/a102/ferrovia-1-2.webp",
+        "alt": "Deux premiers dessins du centenaire du chemin de fer",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=16"
+      },
+      {
+        "id": "ferrovia-3-4",
+        "box": [
+          0.043,
+          0.346,
+          0.967,
+          0.523
+        ],
+        "width": 1083,
+        "height": 307,
+        "web": "/illustrationes/a102/ferrovia-3-4.webp",
+        "alt": "Deux dessins de la circulation des premières locomotives",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=16"
+      },
+      {
+        "id": "ferrovia-5-6",
+        "box": [
+          0.043,
+          0.653,
+          0.967,
+          0.835
+        ],
+        "width": 1083,
+        "height": 316,
+        "web": "/illustrationes/a102/ferrovia-5-6.webp",
+        "alt": "Deux dessins du train moderne et de l’intérieur d’un wagon",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=16"
+      }
+    ]
+  }
+]

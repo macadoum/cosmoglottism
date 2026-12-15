@@ -1,0 +1,38 @@
+{
+  "sha256": "a8cf6f980983577fcbbc846dc406b1c6e0ec4ac1721a6f085e57937ad7759fac",
+  "markers": {
+    "1": 33,
+    "12": 34,
+    "22": 35,
+    "38": 36,
+    "62": 37,
+    "200": 38,
+    "82": 39,
+    "96": 40,
+    "113": 41,
+    "126": 42,
+    "137": 43,
+    "142": 44,
+    "152": 45,
+    "160": 46,
+    "167": 47,
+    "176": 48
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "16 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a102/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "omit": [
+    6
+  ],
+  "page_splits": [
+    {
+      "block": 70,
+      "next_block": 200,
+      "starts_with": "ma li camp esset abandonat"
+    }
+  ]
+}

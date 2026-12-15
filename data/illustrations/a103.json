@@ -1,0 +1,161 @@
+[
+  {
+    "role": "cover",
+    "page": 49,
+    "id": "bandeau",
+    "box": [
+      0.039,
+      0.035,
+      0.887,
+      0.089
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 103",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 997,
+    "height": 94,
+    "web": "/illustrationes/a103/bandeau.webp",
+    "original": "illustrations/originales/a103/bandeau.png"
+  },
+  {
+    "id": "bertil-blome",
+    "role": "illustration",
+    "page": 49,
+    "after": 4,
+    "box": [
+      0.546,
+      0.143,
+      0.885,
+      0.505
+    ],
+    "alt": "Portrait de Bertil Blomé",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 399,
+    "height": 629,
+    "web": "/illustrationes/a103/bertil-blome.webp",
+    "original": "illustrations/originales/a103/bertil-blome.png"
+  },
+  {
+    "id": "johan-quensel",
+    "role": "illustration",
+    "page": 49,
+    "after": 7,
+    "box": [
+      0.03,
+      0.555,
+      0.398,
+      0.901
+    ],
+    "alt": "Portrait de Johan Quensel",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 433,
+    "height": 601,
+    "web": "/illustrationes/a103/johan-quensel.webp",
+    "original": "illustrations/originales/a103/johan-quensel.png"
+  },
+  {
+    "id": "historie",
+    "role": "illustration",
+    "page": 50,
+    "after": 13,
+    "box": [
+      0.128,
+      0.035,
+      0.516,
+      0.25
+    ],
+    "alt": "Gravure de trois personnages en habits anciens",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=2",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 468,
+    "height": 378,
+    "web": "/illustrationes/a103/historie.webp",
+    "original": "illustrations/originales/a103/historie.png"
+  },
+  {
+    "id": "ilmari-federn",
+    "role": "illustration",
+    "page": 55,
+    "after": 103,
+    "box": [
+      0.047,
+      0.04,
+      0.457,
+      0.379
+    ],
+    "alt": "Portrait d’Ilmari Federn",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=7",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 478,
+    "height": 587,
+    "web": "/illustrationes/a103/ilmari-federn.webp",
+    "original": "illustrations/originales/a103/ilmari-federn.png"
+  },
+  {
+    "id": "louis-de-beaufront",
+    "role": "illustration",
+    "page": 58,
+    "after": 128,
+    "box": [
+      0.072,
+      0.463,
+      0.409,
+      0.745
+    ],
+    "alt": "Portrait gravé de Louis de Beaufront",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=10",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 398,
+    "height": 492,
+    "web": "/illustrationes/a103/louis-de-beaufront.webp",
+    "original": "illustrations/originales/a103/louis-de-beaufront.png"
+  },
+  {
+    "id": "parapluvie",
+    "role": "illustration",
+    "page": 63,
+    "after": 176,
+    "box": [
+      0.67,
+      0.041,
+      0.886,
+      0.325
+    ],
+    "alt": "Gravure d’un parapluie fermé",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=15",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 340,
+    "height": 659,
+    "web": "/illustrationes/a103/parapluvie.webp",
+    "original": "illustrations/originales/a103/parapluvie.png"
+  },
+  {
+    "id": "jespersen-e-de-wahl",
+    "role": "illustration",
+    "page": 64,
+    "after": 211,
+    "box": [
+      0.109,
+      0.661,
+      0.442,
+      0.913
+    ],
+    "alt": "Otto Jespersen et Edgar de Wahl photographiés ensemble",
+    "issue": "a103",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n103_jul-aug/Kosmoglott-Cosmoglotta_%281935%29_n103_jul-aug.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 523,
+    "height": 585,
+    "web": "/illustrationes/a103/jespersen-e-de-wahl.webp",
+    "original": "illustrations/originales/a103/jespersen-e-de-wahl.png"
+  }
+]

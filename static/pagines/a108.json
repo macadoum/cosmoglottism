@@ -1,0 +1,143 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.500494,
+    "source": "/facsimiles/a108.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.506944,
+    "source": "/facsimiles/a108.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.4893,
+    "source": "/facsimiles/a108.pdf#page=5",
+    "figures": [
+      {
+        "id": "ciel-blu",
+        "box": [
+          0.598,
+          0.085,
+          0.898,
+          0.355
+        ],
+        "width": 463,
+        "height": 620,
+        "web": "/illustrationes/a108/ciel-blu.webp",
+        "alt": "Dessin d’arbres sous un ciel nuageux",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n108_maj-jun/Kosmoglott-Cosmoglotta_1936_n108_maj-jun.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a108.pdf#page=6",
+    "figures": [
+      {
+        "id": "yelb-nive",
+        "box": [
+          0.063,
+          0.061,
+          0.568,
+          0.241
+        ],
+        "width": 759,
+        "height": 409,
+        "web": "/illustrationes/a108/yelb-nive.webp",
+        "alt": "Gravure d’un paysage de neige",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n108_maj-jun/Kosmoglott-Cosmoglotta_1936_n108_maj-jun.pdf#page=6"
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "ratio": 1.487852,
+    "source": "/facsimiles/a108.pdf#page=7",
+    "figures": [
+      {
+        "id": "nubes",
+        "box": [
+          0.091,
+          0.065,
+          0.827,
+          0.644
+        ],
+        "width": 1136,
+        "height": 1330,
+        "web": "/illustrationes/a108/nubes.webp",
+        "alt": "Planches illustrant différentes formations nuageuses",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n108_maj-jun/Kosmoglott-Cosmoglotta_1936_n108_maj-jun.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 38,
+    "ratio": 1.508441,
+    "source": "/facsimiles/a108.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.496565,
+    "source": "/facsimiles/a108.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.503455,
+    "source": "/facsimiles/a108.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.499507,
+    "source": "/facsimiles/a108.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.499018,
+    "source": "/facsimiles/a108.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.499016,
+    "source": "/facsimiles/a108.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a108.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a108.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.500492,
+    "source": "/facsimiles/a108.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.499507,
+    "source": "/facsimiles/a108.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.506442,
+    "source": "/facsimiles/a108.pdf#page=18",
+    "figures": []
+  }
+]

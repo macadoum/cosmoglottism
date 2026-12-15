@@ -83,11 +83,17 @@ def main():
             assert (ROOT / asset["original"]).is_file(), asset
         layout = json.loads((SITE / "pagines" / f'{issue["id"]}.json').read_bytes())
         assert [leaf["page"] for leaf in layout] == issue["page_markers"], path
+        first_view = issue.get("pdf_first_view", 1)
+        views = issue.get("pdf_views", range(first_view, first_view + len(layout)))
+        view_by_page = {leaf["page"]: view if issue.get("pdf") else leaf["page"]
+                        for leaf, view in zip(layout, views, strict=True)}
         printed_pages += len(layout)
         printed_figures = []
         for leaf in layout:
             target, fragment = local_path(issue["path"], leaf["source"])
             assert target.is_file() and (target not in pages or fragment in pages[target].xpath("//@id")), leaf
+            if issue.get("pdf"):
+                assert fragment == f'page={view_by_page[leaf["page"]]}', leaf
             assert 0 < leaf["ratio"] < 3, leaf
             for figure in leaf["figures"]:
                 image, _ = local_path(issue["path"], figure["web"])
@@ -96,10 +102,7 @@ def main():
                 printed_figures.append(figure["id"])
         expected_figures = [asset["id"] for asset in assets
                             if asset["page"] in issue["page_markers"]
-                            and ("view" not in asset
-                                 or asset["view"] == (asset["page"] - issue.get("pdf_print_start", 1)
-                                                      + issue.get("pdf_first_view", 1)
-                                                      if issue.get("pdf") else asset["page"]))]
+                            and ("view" not in asset or asset["view"] == view_by_page[asset["page"]])]
         assert sorted(printed_figures) == sorted(expected_figures), path
         counts.append({"numero": issue["title"], "mots": issue["words"],
                        "articles": len(toc), "illustrations": len(figures),

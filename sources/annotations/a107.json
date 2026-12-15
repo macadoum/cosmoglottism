@@ -1,0 +1,31 @@
+{
+  "sha256": "c01cb45cee6cb8fb8e77977a4b28a65294b108a92331c397a55822700b73ca03",
+  "markers": {
+    "1": 17,
+    "9": 18,
+    "18": 19,
+    "32": 20,
+    "44": 21,
+    "50": 22,
+    "58": 23,
+    "65": 24,
+    "78": 25,
+    "86": 26,
+    "91": 27,
+    "100": 28,
+    "106": 29,
+    "115": 30,
+    "129": 31,
+    "133": 32
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "20 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a107/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde et le catalogue final se consultent dans le fac-similé."
+    ]
+  }
+}

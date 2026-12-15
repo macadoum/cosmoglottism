@@ -1,0 +1,164 @@
+[
+  {
+    "role": "cover",
+    "page": 17,
+    "id": "covriment",
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture illustrée originale de Cosmoglotta A 107",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1124,
+    "height": 1600,
+    "web": "/illustrationes/a107/covriment.webp",
+    "original": "illustrations/originales/a107/covriment.png"
+  },
+  {
+    "id": "aqurell",
+    "role": "illustration",
+    "page": 17,
+    "after": 6,
+    "box": [
+      0.032,
+      0.263,
+      0.917,
+      0.719
+    ],
+    "alt": "Aquarelle de Vienne par Richard Rothe",
+    "caption": "Wien · Aquarell infantin (Métode del prof. R. Rothe, Wien)",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=3",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 1028,
+    "web": "/illustrationes/a107/aqurell.webp",
+    "original": "illustrations/originales/a107/aqurell.png"
+  },
+  {
+    "id": "albertina",
+    "role": "illustration",
+    "page": 18,
+    "after": 11,
+    "box": [
+      0.135,
+      0.39,
+      0.764,
+      0.94
+    ],
+    "alt": "Reproduction d’une peinture d’enfants, musée Albertina",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 967,
+    "height": 1261,
+    "web": "/illustrationes/a107/albertina.webp",
+    "original": "illustrations/originales/a107/albertina.png"
+  },
+  {
+    "id": "gravura",
+    "role": "illustration",
+    "page": 21,
+    "after": 45,
+    "box": [
+      0.096,
+      0.243,
+      0.702,
+      0.538
+    ],
+    "alt": "Gravure sur linoléum d’un paysage au soleil couchant",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=7",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 921,
+    "height": 673,
+    "web": "/illustrationes/a107/gravura.webp",
+    "original": "illustrations/originales/a107/gravura.png"
+  },
+  {
+    "id": "ex-libris",
+    "role": "illustration",
+    "page": 23,
+    "after": 60,
+    "box": [
+      0.07,
+      0.241,
+      0.551,
+      0.623
+    ],
+    "alt": "Ex-libris Lisette Favre, décoré de fleurs",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 727,
+    "height": 869,
+    "web": "/illustrationes/a107/ex-libris.webp",
+    "original": "illustrations/originales/a107/ex-libris.png"
+  },
+  {
+    "id": "dessin-alpin",
+    "role": "illustration",
+    "page": 24,
+    "after": 77,
+    "box": [
+      0.002,
+      0.648,
+      0.974,
+      0.894
+    ],
+    "alt": "Dessin d’un traîneau dans un paysage alpin",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=10",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 505,
+    "web": "/illustrationes/a107/dessin-alpin.webp",
+    "original": "illustrations/originales/a107/dessin-alpin.png"
+  },
+  {
+    "id": "caricatura",
+    "role": "illustration",
+    "page": 25,
+    "after": 79,
+    "box": [
+      0.08,
+      0.231,
+      0.287,
+      0.38
+    ],
+    "alt": "Caricature d’un personnage au grand chapeau",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=11",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 311,
+    "height": 339,
+    "web": "/illustrationes/a107/caricatura.webp",
+    "original": "illustrations/originales/a107/caricatura.png"
+  },
+  {
+    "id": "parc-de-wien",
+    "role": "illustration",
+    "page": 28,
+    "after": 103,
+    "box": [
+      0.065,
+      0.449,
+      0.91,
+      0.867
+    ],
+    "alt": "Dessin d’un parc à Vienne en hiver",
+    "issue": "a107",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=14",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1272,
+    "height": 950,
+    "web": "/illustrationes/a107/parc-de-wien.webp",
+    "original": "illustrations/originales/a107/parc-de-wien.png"
+  }
+]

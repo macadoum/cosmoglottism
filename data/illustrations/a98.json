@@ -1,0 +1,182 @@
+[
+  {
+    "role": "cover",
+    "page": 97,
+    "id": "bandeau",
+    "box": [
+      0.07,
+      0.035,
+      0.913,
+      0.079
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 98",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1309,
+    "height": 101,
+    "web": "/illustrationes/a98/bandeau.webp",
+    "original": "illustrations/originales/a98/bandeau.png"
+  },
+  {
+    "id": "formes-del-scud",
+    "role": "illustration",
+    "page": 103,
+    "after": 57,
+    "box": [
+      0.064,
+      0.691,
+      0.899,
+      0.869
+    ],
+    "alt": "Cinq formes historiques de boucliers",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=7",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1297,
+    "height": 411,
+    "web": "/illustrationes/a98/formes-del-scud.webp",
+    "original": "illustrations/originales/a98/formes-del-scud.png"
+  },
+  {
+    "id": "chevaliero",
+    "role": "illustration",
+    "page": 104,
+    "after": 59,
+    "box": [
+      0.055,
+      0.232,
+      0.391,
+      0.547
+    ],
+    "alt": "Gravure d’un chevalier médiéval, figure 6",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=8",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 536,
+    "height": 736,
+    "web": "/illustrationes/a98/chevaliero.webp",
+    "original": "illustrations/originales/a98/chevaliero.png"
+  },
+  {
+    "id": "palezieux",
+    "role": "illustration",
+    "page": 105,
+    "after": 65,
+    "box": [
+      0.092,
+      0.021,
+      0.335,
+      0.294
+    ],
+    "alt": "Armoiries de Palézieux, figure 7",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 382,
+    "height": 633,
+    "web": "/illustrationes/a98/palezieux.webp",
+    "original": "illustrations/originales/a98/palezieux.png"
+  },
+  {
+    "id": "scudes-sviss",
+    "role": "illustration",
+    "page": 105,
+    "after": 69,
+    "box": [
+      0.058,
+      0.467,
+      0.915,
+      0.763
+    ],
+    "alt": "Armoiries de Poschiavo, Dübendorf et Männedorf",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=9",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 673,
+    "web": "/illustrationes/a98/scudes-sviss.webp",
+    "original": "illustrations/originales/a98/scudes-sviss.png"
+  },
+  {
+    "id": "avies",
+    "role": "illustration",
+    "page": 106,
+    "after": 79,
+    "box": [
+      0.101,
+      0.743,
+      0.387,
+      0.922
+    ],
+    "alt": "Gravure d’un oiseau ailes déployées",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=10",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 458,
+    "height": 419,
+    "web": "/illustrationes/a98/avies.webp",
+    "original": "illustrations/originales/a98/avies.png"
+  },
+  {
+    "id": "jean-chanaud",
+    "role": "illustration",
+    "page": 109,
+    "after": 218,
+    "box": [
+      0.069,
+      0.027,
+      0.439,
+      0.375
+    ],
+    "alt": "Portrait de Jean Chanaud",
+    "caption": "Jean Chanaud",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 576,
+    "height": 803,
+    "web": "/illustrationes/a98/jean-chanaud.webp",
+    "original": "illustrations/originales/a98/jean-chanaud.png"
+  },
+  {
+    "id": "josef-svec",
+    "role": "illustration",
+    "page": 110,
+    "after": 228,
+    "box": [
+      0.15,
+      0.032,
+      0.483,
+      0.357
+    ],
+    "alt": "Portrait de Josef Svec",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=14",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 531,
+    "height": 759,
+    "web": "/illustrationes/a98/josef-svec.webp",
+    "original": "illustrations/originales/a98/josef-svec.png"
+  },
+  {
+    "id": "sw-beer",
+    "role": "illustration",
+    "page": 110,
+    "after": 240,
+    "box": [
+      0.701,
+      0.67,
+      0.974,
+      0.928
+    ],
+    "alt": "Portrait de S. W. Beer coiffé d’un chapeau",
+    "issue": "a98",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n098_sep-okt/Kosmoglott-Cosmoglotta_%281934%29_n098_sep-okt.pdf#page=14",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 436,
+    "height": 603,
+    "web": "/illustrationes/a98/sw-beer.webp",
+    "original": "illustrations/originales/a98/sw-beer.png"
+  }
+]

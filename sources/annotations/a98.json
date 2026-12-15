@@ -1,0 +1,43 @@
+{
+  "sha256": "fa6babf1cec3a19ca1ccefdbc6cb65d5e2f426f4ac4c9b0d14b742675c2bb923",
+  "markers": {
+    "1": 97,
+    "15": 98,
+    "22": 99,
+    "27": 100,
+    "34": 101,
+    "46": 102,
+    "52": 103,
+    "301": 104,
+    "64": 105,
+    "71": 106,
+    "81": 107,
+    "154": 108,
+    "218": 109,
+    "228": 110,
+    "241": 111,
+    "260": 112
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "16 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a98/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe."
+  },
+  "omit": [
+    29,
+    30,
+    32
+  ],
+  "verse": [
+    31
+  ],
+  "page_splits": [
+    {
+      "block": 58,
+      "next_block": 301,
+      "starts_with": "deveni sovente rond"
+    }
+  ]
+}

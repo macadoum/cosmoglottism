@@ -1,0 +1,30 @@
+{
+  "sha256": "c1547a04a7ef752f294c81a2c8d775768af26052b49fabb79c8c225a4139a3a1",
+  "markers": {
+    "1": 65,
+    "14": 66,
+    "22": 67,
+    "32": 68,
+    "43": 69,
+    "52": 70,
+    "58": 71,
+    "70": 72,
+    "86": 73,
+    "94": 74,
+    "100": 75,
+    "116": 76
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "20 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a110/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "Les pages de garde, les quatre pages intercalées après la page 70 et le catalogue final figurent dans le PDF, sans transcription disponible."
+    ]
+  },
+  "omit": [
+    57
+  ]
+}

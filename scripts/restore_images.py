@@ -54,9 +54,14 @@ def restore(issue, specifications):
     identifier = issue["id"]
     entries, assets, sources, print_pages, scan_views = [], [], {}, [], {}
     if "pdf" in issue:
+        first_view = issue.get("pdf_first_view", 1)
+        views = issue.get("pdf_views", range(first_view, first_view + issue["pages"]))
+        if len(views) != issue["pages"] or sorted(set(views)) != list(views):
+            raise ValueError(f"{identifier} : liste de vues non valide")
         with pdfium.PdfDocument(CACHE / identifier / "facsimile.pdf") as document:
-            for position in range(issue["pages"]):
-                view = issue.get("pdf_first_view", 1) + position
+            if not views or not 1 <= views[0] <= views[-1] <= len(document):
+                raise ValueError(f"{identifier} : vue hors du fac-similé")
+            for position, view in enumerate(views):
                 page = issue.get("pdf_print_start", 1) + position
                 scan_views[page] = view
                 width, height = document.get_page_size(view - 1)

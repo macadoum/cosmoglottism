@@ -1,0 +1,203 @@
+[
+  {
+    "page": 17,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a107.pdf#page=3",
+    "figures": [
+      {
+        "id": "aqurell",
+        "box": [
+          0.032,
+          0.263,
+          0.917,
+          0.719
+        ],
+        "width": 1320,
+        "height": 1028,
+        "web": "/illustrationes/a107/aqurell.webp",
+        "alt": "Aquarelle de Vienne par Richard Rothe",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.491707,
+    "source": "/facsimiles/a107.pdf#page=4",
+    "figures": [
+      {
+        "id": "albertina",
+        "box": [
+          0.135,
+          0.39,
+          0.764,
+          0.94
+        ],
+        "width": 967,
+        "height": 1261,
+        "web": "/illustrationes/a107/albertina.webp",
+        "alt": "Reproduction d’une peinture d’enfants, musée Albertina",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a107.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.510469,
+    "source": "/facsimiles/a107.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.500494,
+    "source": "/facsimiles/a107.pdf#page=7",
+    "figures": [
+      {
+        "id": "gravura",
+        "box": [
+          0.096,
+          0.243,
+          0.702,
+          0.538
+        ],
+        "width": 921,
+        "height": 673,
+        "web": "/illustrationes/a107/gravura.webp",
+        "alt": "Gravure sur linoléum d’un paysage au soleil couchant",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "ratio": 1.508441,
+    "source": "/facsimiles/a107.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.506455,
+    "source": "/facsimiles/a107.pdf#page=9",
+    "figures": [
+      {
+        "id": "ex-libris",
+        "box": [
+          0.07,
+          0.241,
+          0.551,
+          0.623
+        ],
+        "width": 727,
+        "height": 869,
+        "web": "/illustrationes/a107/ex-libris.webp",
+        "alt": "Ex-libris Lisette Favre, décoré de fleurs",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a107.pdf#page=10",
+    "figures": [
+      {
+        "id": "dessin-alpin",
+        "box": [
+          0.002,
+          0.648,
+          0.974,
+          0.894
+        ],
+        "width": 1320,
+        "height": 505,
+        "web": "/illustrationes/a107/dessin-alpin.webp",
+        "alt": "Dessin d’un traîneau dans un paysage alpin",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "page": 25,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a107.pdf#page=11",
+    "figures": [
+      {
+        "id": "caricatura",
+        "box": [
+          0.08,
+          0.231,
+          0.287,
+          0.38
+        ],
+        "width": 311,
+        "height": 339,
+        "web": "/illustrationes/a107/caricatura.webp",
+        "alt": "Caricature d’un personnage au grand chapeau",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "ratio": 1.513487,
+    "source": "/facsimiles/a107.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.50998,
+    "source": "/facsimiles/a107.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.510469,
+    "source": "/facsimiles/a107.pdf#page=14",
+    "figures": [
+      {
+        "id": "parc-de-wien",
+        "box": [
+          0.065,
+          0.449,
+          0.91,
+          0.867
+        ],
+        "width": 1272,
+        "height": 950,
+        "web": "/illustrationes/a107/parc-de-wien.webp",
+        "alt": "Dessin d’un parc à Vienne en hiver",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n107_mar-apr/Kosmoglott-Cosmoglotta_%281936%29_n107_mar-apr.pdf#page=14"
+      }
+    ]
+  },
+  {
+    "page": 29,
+    "ratio": 1.50496,
+    "source": "/facsimiles/a107.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a107.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a107.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a107.pdf#page=18",
+    "figures": []
+  }
+]

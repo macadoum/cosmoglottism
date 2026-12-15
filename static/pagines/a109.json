@@ -1,0 +1,113 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.502473,
+    "source": "/facsimiles/a109.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 50,
+    "ratio": 1.507937,
+    "source": "/facsimiles/a109.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.50998,
+    "source": "/facsimiles/a109.pdf#page=5",
+    "figures": [
+      {
+        "id": "edgar-de-wahl",
+        "box": [
+          0.61,
+          0.226,
+          0.938,
+          0.487
+        ],
+        "width": 493,
+        "height": 592,
+        "web": "/illustrationes/a109/edgar-de-wahl.webp",
+        "alt": "Portrait d’Edgar de Wahl en 1935",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n109_jul-aug/Kosmoglott-Cosmoglotta_%281936%29_n109_jul-aug.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "page": 52,
+    "ratio": 1.505941,
+    "source": "/facsimiles/a109.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.5,
+    "source": "/facsimiles/a109.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.511976,
+    "source": "/facsimiles/a109.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.503462,
+    "source": "/facsimiles/a109.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.508441,
+    "source": "/facsimiles/a109.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.511489,
+    "source": "/facsimiles/a109.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.503455,
+    "source": "/facsimiles/a109.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.50998,
+    "source": "/facsimiles/a109.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.497059,
+    "source": "/facsimiles/a109.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.50995,
+    "source": "/facsimiles/a109.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.505562,
+    "source": "/facsimiles/a109.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.503704,
+    "source": "/facsimiles/a109.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.505562,
+    "source": "/facsimiles/a109.pdf#page=18",
+    "figures": []
+  }
+]

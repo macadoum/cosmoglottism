@@ -1,7 +1,7 @@
 {
-  "html": 64,
-  "liens_locaux": 2487,
-  "pages_originales": 498,
+  "html": 84,
+  "liens_locaux": 3248,
+  "pages_originales": 650,
   "numeros": [
     {
       "numero": "Cosmoglotta A 38",
@@ -151,6 +151,20 @@
       "reperes": 16
     },
     {
+      "numero": "Cosmoglotta A 98",
+      "mots": 6769,
+      "articles": 11,
+      "illustrations": 9,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 99",
+      "mots": 5991,
+      "articles": 11,
+      "illustrations": 7,
+      "reperes": 13
+    },
+    {
       "numero": "Cosmoglotta A 100",
       "mots": 6406,
       "articles": 17,
@@ -179,6 +193,13 @@
       "reperes": 14
     },
     {
+      "numero": "Cosmoglotta A 102",
+      "mots": 7593,
+      "articles": 17,
+      "illustrations": 8,
+      "reperes": 16
+    },
+    {
       "numero": "Cosmoglotta B 3",
       "mots": 5412,
       "articles": 10,
@@ -186,11 +207,60 @@
       "reperes": 8
     },
     {
+      "numero": "Cosmoglotta A 103",
+      "mots": 7516,
+      "articles": 15,
+      "illustrations": 8,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 104",
+      "mots": 6831,
+      "articles": 14,
+      "illustrations": 8,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 105",
+      "mots": 5491,
+      "articles": 20,
+      "illustrations": 9,
+      "reperes": 15
+    },
+    {
       "numero": "Cosmoglotta A 106",
       "mots": 7165,
       "articles": 13,
       "illustrations": 3,
       "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 107",
+      "mots": 6662,
+      "articles": 10,
+      "illustrations": 8,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 108",
+      "mots": 6911,
+      "articles": 6,
+      "illustrations": 4,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 109",
+      "mots": 6944,
+      "articles": 15,
+      "illustrations": 2,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 110",
+      "mots": 5499,
+      "articles": 7,
+      "illustrations": 2,
+      "reperes": 12
     },
     {
       "numero": "Cosmoglotta A 112",

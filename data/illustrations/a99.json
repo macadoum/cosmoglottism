@@ -1,0 +1,143 @@
+[
+  {
+    "role": "cover",
+    "page": 113,
+    "id": "bandeau",
+    "box": [
+      0.075,
+      0.03,
+      0.926,
+      0.45
+    ],
+    "alt": "Bandeau et photographie de l’équipe viennoise d’Occidental",
+    "label": "Equip de Vienna",
+    "issue": "a99",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 949,
+    "web": "/illustrationes/a99/bandeau.webp",
+    "original": "illustrations/originales/a99/bandeau.png"
+  },
+  {
+    "id": "edgar-de-wahl",
+    "role": "illustration",
+    "page": 117,
+    "after": 37,
+    "box": [
+      0.077,
+      0.321,
+      0.411,
+      0.586
+    ],
+    "alt": "Portrait d’Edgar de Wahl",
+    "issue": "a99",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=5",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 524,
+    "height": 614,
+    "web": "/illustrationes/a99/edgar-de-wahl.webp",
+    "original": "illustrations/originales/a99/edgar-de-wahl.png"
+  },
+  {
+    "id": "musica",
+    "role": "illustration",
+    "page": 119,
+    "after": 44,
+    "box": [
+      0.092,
+      0.037,
+      0.403,
+      0.312
+    ],
+    "alt": "Gravure d’un musicien et son instrument",
+    "issue": "a99",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=7",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 483,
+    "height": 635,
+    "web": "/illustrationes/a99/musica.webp",
+    "original": "illustrations/originales/a99/musica.png"
+  },
+  {
+    "id": "musica-populari",
+    "role": "illustration",
+    "page": 120,
+    "after": 59,
+    "box": [
+      0.131,
+      0.254,
+      0.474,
+      0.482
+    ],
+    "alt": "Gravure d’une scène de musique populaire",
+    "caption": "Musica populari!",
+    "issue": "a99",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=8",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 548,
+    "height": 532,
+    "web": "/illustrationes/a99/musica-populari.webp",
+    "original": "illustrations/originales/a99/musica-populari.png"
+  },
+  {
+    "id": "mules",
+    "role": "illustration",
+    "page": 122,
+    "after": 83,
+    "box": [
+      0.109,
+      0.182,
+      0.419,
+      0.36
+    ],
+    "alt": "Gravure d’une mule dans un champ",
+    "issue": "a99",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=10",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 503,
+    "height": 419,
+    "web": "/illustrationes/a99/mules.webp",
+    "original": "illustrations/originales/a99/mules.png"
+  },
+  {
+    "id": "zoologie",
+    "role": "illustration",
+    "page": 122,
+    "after": 88,
+    "box": [
+      0.486,
+      0.695,
+      0.953,
+      0.924
+    ],
+    "alt": "Gravure d’une chèvre et de deux enfants",
+    "issue": "a99",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=10",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 758,
+    "height": 539,
+    "web": "/illustrationes/a99/zoologie.webp",
+    "original": "illustrations/originales/a99/zoologie.png"
+  },
+  {
+    "id": "galerie",
+    "role": "illustration",
+    "page": 125,
+    "after": 126,
+    "box": [
+      0.302,
+      0.739,
+      0.718,
+      0.951
+    ],
+    "alt": "Gravure illustrant le poème de la galerie de tableaux",
+    "issue": "a99",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 647,
+    "height": 489,
+    "web": "/illustrationes/a99/galerie.webp",
+    "original": "illustrations/originales/a99/galerie.png"
+  }
+]

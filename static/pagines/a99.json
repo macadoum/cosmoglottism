@@ -1,0 +1,184 @@
+[
+  {
+    "page": 113,
+    "ratio": 1.456664,
+    "source": "/facsimiles/a99.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.075,
+          0.03,
+          0.926,
+          0.45
+        ],
+        "width": 1320,
+        "height": 949,
+        "web": "/illustrationes/a99/bandeau.webp",
+        "alt": "Bandeau et photographie de l’équipe viennoise d’Occidental",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 114,
+    "ratio": 1.454039,
+    "source": "/facsimiles/a99.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 115,
+    "ratio": 1.479386,
+    "source": "/facsimiles/a99.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 116,
+    "ratio": 1.466981,
+    "source": "/facsimiles/a99.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 117,
+    "ratio": 1.477055,
+    "source": "/facsimiles/a99.pdf#page=5",
+    "figures": [
+      {
+        "id": "edgar-de-wahl",
+        "box": [
+          0.077,
+          0.321,
+          0.411,
+          0.586
+        ],
+        "width": 524,
+        "height": 614,
+        "web": "/illustrationes/a99/edgar-de-wahl.webp",
+        "alt": "Portrait d’Edgar de Wahl",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "page": 118,
+    "ratio": 1.462043,
+    "source": "/facsimiles/a99.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 119,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a99.pdf#page=7",
+    "figures": [
+      {
+        "id": "musica",
+        "box": [
+          0.092,
+          0.037,
+          0.403,
+          0.312
+        ],
+        "width": 483,
+        "height": 635,
+        "web": "/illustrationes/a99/musica.webp",
+        "alt": "Gravure d’un musicien et son instrument",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 120,
+    "ratio": 1.464286,
+    "source": "/facsimiles/a99.pdf#page=8",
+    "figures": [
+      {
+        "id": "musica-populari",
+        "box": [
+          0.131,
+          0.254,
+          0.474,
+          0.482
+        ],
+        "width": 548,
+        "height": 532,
+        "web": "/illustrationes/a99/musica-populari.webp",
+        "alt": "Gravure d’une scène de musique populaire",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "page": 121,
+    "ratio": 1.480806,
+    "source": "/facsimiles/a99.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 122,
+    "ratio": 1.451434,
+    "source": "/facsimiles/a99.pdf#page=10",
+    "figures": [
+      {
+        "id": "mules",
+        "box": [
+          0.109,
+          0.182,
+          0.419,
+          0.36
+        ],
+        "width": 503,
+        "height": 419,
+        "web": "/illustrationes/a99/mules.webp",
+        "alt": "Gravure d’une mule dans un champ",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=10"
+      },
+      {
+        "id": "zoologie",
+        "box": [
+          0.486,
+          0.695,
+          0.953,
+          0.924
+        ],
+        "width": 758,
+        "height": 539,
+        "web": "/illustrationes/a99/zoologie.webp",
+        "alt": "Gravure d’une chèvre et de deux enfants",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "page": 123,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a99.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 124,
+    "ratio": 1.46516,
+    "source": "/facsimiles/a99.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 125,
+    "ratio": 1.484556,
+    "source": "/facsimiles/a99.pdf#page=13",
+    "figures": [
+      {
+        "id": "galerie",
+        "box": [
+          0.302,
+          0.739,
+          0.718,
+          0.951
+        ],
+        "width": 647,
+        "height": 489,
+        "web": "/illustrationes/a99/galerie.webp",
+        "alt": "Gravure illustrant le poème de la galerie de tableaux",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1934_n099_nov-dec/Kosmoglott-Cosmoglotta_%281934%29_n099_nov-dec.pdf#page=13"
+      }
+    ]
+  }
+]

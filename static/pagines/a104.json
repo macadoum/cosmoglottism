@@ -1,0 +1,215 @@
+[
+  {
+    "page": 65,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a104.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.061,
+          0.031,
+          0.927,
+          0.082
+        ],
+        "width": 1320,
+        "height": 115,
+        "web": "/illustrationes/a104/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 104",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=1"
+      },
+      {
+        "id": "cariera-comercial",
+        "box": [
+          0.001,
+          0.162,
+          0.994,
+          0.397
+        ],
+        "width": 1320,
+        "height": 464,
+        "web": "/illustrationes/a104/cariera-comercial.webp",
+        "alt": "Gravure de personnages faisant du commerce sur un marché",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 66,
+    "ratio": 1.468366,
+    "source": "/facsimiles/a104.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.477969,
+    "source": "/facsimiles/a104.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.469697,
+    "source": "/facsimiles/a104.pdf#page=4",
+    "figures": [
+      {
+        "id": "ciffres-chines",
+        "box": [
+          0.119,
+          0.244,
+          0.94,
+          0.344
+        ],
+        "width": 1301,
+        "height": 233,
+        "web": "/illustrationes/a104/ciffres-chines.webp",
+        "alt": "Comparaison de onze chiffres chinois et de leur transcription",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=4"
+      },
+      {
+        "id": "signes-chines",
+        "box": [
+          0.113,
+          0.556,
+          0.949,
+          0.648
+        ],
+        "width": 1320,
+        "height": 214,
+        "web": "/illustrationes/a104/signes-chines.webp",
+        "alt": "Série de signes de l’écriture chinoise numérotés",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 69,
+    "ratio": 1.484556,
+    "source": "/facsimiles/a104.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.4766,
+    "source": "/facsimiles/a104.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.484556,
+    "source": "/facsimiles/a104.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.464722,
+    "source": "/facsimiles/a104.pdf#page=8",
+    "figures": [
+      {
+        "id": "den-outer",
+        "box": [
+          0.017,
+          0.174,
+          0.99,
+          0.667
+        ],
+        "width": 1320,
+        "height": 980,
+        "web": "/illustrationes/a104/den-outer.webp",
+        "alt": "Marius den Outer et ses machines de tachytypie",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "page": 73,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a104.pdf#page=9",
+    "figures": [
+      {
+        "id": "tastatura",
+        "box": [
+          0.001,
+          0.312,
+          0.536,
+          0.548
+        ],
+        "width": 830,
+        "height": 544,
+        "web": "/illustrationes/a104/tastatura.webp",
+        "alt": "Schéma du clavier de tachytypie",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=9"
+      },
+      {
+        "id": "tachytypie-exemple",
+        "box": [
+          0.559,
+          0.318,
+          0.941,
+          0.448
+        ],
+        "width": 593,
+        "height": 300,
+        "web": "/illustrationes/a104/tachytypie-exemple.webp",
+        "alt": "Exemple d’impression de mots anglais et français en tachytypie",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "ratio": 1.472934,
+    "source": "/facsimiles/a104.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.4766,
+    "source": "/facsimiles/a104.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.458022,
+    "source": "/facsimiles/a104.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.481268,
+    "source": "/facsimiles/a104.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.474286,
+    "source": "/facsimiles/a104.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.477055,
+    "source": "/facsimiles/a104.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.471537,
+    "source": "/facsimiles/a104.pdf#page=16",
+    "figures": [
+      {
+        "id": "gerald-moore",
+        "box": [
+          0.084,
+          0.185,
+          0.381,
+          0.452
+        ],
+        "width": 469,
+        "height": 622,
+        "web": "/illustrationes/a104/gerald-moore.webp",
+        "alt": "Portrait de Gerald A. Moore",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n104_sep-okt/Kosmoglott-Cosmoglotta_%281935%29_n104_sep-okt.pdf#page=16"
+      }
+    ]
+  }
+]

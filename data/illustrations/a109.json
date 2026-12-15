@@ -1,0 +1,44 @@
+[
+  {
+    "role": "cover",
+    "page": 49,
+    "id": "covriment",
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture illustrée originale de Cosmoglotta A 109",
+    "issue": "a109",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n109_jul-aug/Kosmoglott-Cosmoglotta_%281936%29_n109_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1119,
+    "height": 1600,
+    "web": "/illustrationes/a109/covriment.webp",
+    "original": "illustrations/originales/a109/covriment.png"
+  },
+  {
+    "id": "edgar-de-wahl",
+    "role": "illustration",
+    "page": 51,
+    "after": 29,
+    "box": [
+      0.61,
+      0.226,
+      0.938,
+      0.487
+    ],
+    "alt": "Portrait d’Edgar de Wahl en 1935",
+    "caption": "Edgar de Wahl, 1935.",
+    "issue": "a109",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n109_jul-aug/Kosmoglott-Cosmoglotta_%281936%29_n109_jul-aug.pdf#page=5",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 493,
+    "height": 592,
+    "web": "/illustrationes/a109/edgar-de-wahl.webp",
+    "original": "illustrations/originales/a109/edgar-de-wahl.png"
+  }
+]

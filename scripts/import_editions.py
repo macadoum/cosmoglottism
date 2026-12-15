@@ -265,6 +265,11 @@ def issue_content(issue, raw, annotations, assets):
             continuation = html.Element("ol", start=str(int(base.get("start", "1")) + boundary))
             continuation.text = "\n"
             continuation.extend(list(base)[boundary:])
+        elif base.tag == "table":
+            body, = base.xpath("./tbody")
+            boundary, = [i for i, row in enumerate(body) if relevant_text(row).startswith(prefix)]
+            continuation = html.Element("table")
+            etree.SubElement(continuation, "tbody").extend(list(body)[boundary:])
         elif base.tag == "p" and not len(base) and base.text.count(prefix) == 1:
             before, prefix, after = base.text.partition(prefix)
             base.text = before.rstrip()

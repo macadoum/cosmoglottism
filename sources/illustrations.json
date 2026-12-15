@@ -142,6 +142,91 @@
     {"id": "forest", "role": "illustration", "page": 12, "after": 193, "box": [0.026, 0.587, 0.41, 0.965], "alt": "Gravure de troncs d’arbres"},
     {"id": "paisage-cronica", "role": "illustration", "page": 15, "after": 230, "box": [0.496, 0.398, 0.946, 0.581], "alt": "Paysage boisé gravé de la chronique"}
   ],
+  "a98": [
+    {"role": "cover", "page": 97, "id": "bandeau", "box": [0.07, 0.035, 0.913, 0.079], "alt": "Bandeau original de Cosmoglotta A 98"},
+    {"id": "formes-del-scud", "role": "illustration", "page": 103, "after": 57, "box": [0.064, 0.691, 0.899, 0.869], "alt": "Cinq formes historiques de boucliers"},
+    {"id": "chevaliero", "role": "illustration", "page": 104, "after": 59, "box": [0.055, 0.232, 0.391, 0.547], "alt": "Gravure d’un chevalier médiéval, figure 6"},
+    {"id": "palezieux", "role": "illustration", "page": 105, "after": 65, "box": [0.092, 0.021, 0.335, 0.294], "alt": "Armoiries de Palézieux, figure 7"},
+    {"id": "scudes-sviss", "role": "illustration", "page": 105, "after": 69, "box": [0.058, 0.467, 0.915, 0.763], "alt": "Armoiries de Poschiavo, Dübendorf et Männedorf"},
+    {"id": "avies", "role": "illustration", "page": 106, "after": 79, "box": [0.101, 0.743, 0.387, 0.922], "alt": "Gravure d’un oiseau ailes déployées"},
+    {"id": "jean-chanaud", "role": "illustration", "page": 109, "after": 218, "box": [0.069, 0.027, 0.439, 0.375], "alt": "Portrait de Jean Chanaud", "caption": "Jean Chanaud"},
+    {"id": "josef-svec", "role": "illustration", "page": 110, "after": 228, "box": [0.15, 0.032, 0.483, 0.357], "alt": "Portrait de Josef Svec"},
+    {"id": "sw-beer", "role": "illustration", "page": 110, "after": 240, "box": [0.701, 0.67, 0.974, 0.928], "alt": "Portrait de S. W. Beer coiffé d’un chapeau"}
+  ],
+  "a99": [
+    {"role": "cover", "page": 113, "id": "bandeau", "box": [0.075, 0.03, 0.926, 0.45], "alt": "Bandeau et photographie de l’équipe viennoise d’Occidental", "label": "Equip de Vienna"},
+    {"id": "edgar-de-wahl", "role": "illustration", "page": 117, "after": 37, "box": [0.077, 0.321, 0.411, 0.586], "alt": "Portrait d’Edgar de Wahl"},
+    {"id": "musica", "role": "illustration", "page": 119, "after": 44, "box": [0.092, 0.037, 0.403, 0.312], "alt": "Gravure d’un musicien et son instrument"},
+    {"id": "musica-populari", "role": "illustration", "page": 120, "after": 59, "box": [0.131, 0.254, 0.474, 0.482], "alt": "Gravure d’une scène de musique populaire", "caption": "Musica populari!"},
+    {"id": "mules", "role": "illustration", "page": 122, "after": 83, "box": [0.109, 0.182, 0.419, 0.36], "alt": "Gravure d’une mule dans un champ"},
+    {"id": "zoologie", "role": "illustration", "page": 122, "after": 88, "box": [0.486, 0.695, 0.953, 0.924], "alt": "Gravure d’une chèvre et de deux enfants"},
+    {"id": "galerie", "role": "illustration", "page": 125, "after": 126, "box": [0.302, 0.739, 0.718, 0.951], "alt": "Gravure illustrant le poème de la galerie de tableaux"}
+  ],
+  "a102": [
+    {"role": "cover", "page": 33, "id": "bandeau", "box": [0.065, 0.02, 0.914, 0.064], "alt": "Bandeau original de Cosmoglotta A 102"},
+    {"id": "edgar-de-wahl", "role": "illustration", "page": 33, "after": 5, "box": [0.136, 0.184, 0.511, 0.562], "alt": "Portrait d’Edgar de Wahl en uniforme", "caption": "E. de Wahl quande il esset oficero in li ancian russ marine ante 30 annus"},
+    {"id": "australia", "role": "illustration", "page": 37, "after": 62, "box": [0.094, 0.035, 0.883, 0.206], "alt": "Gravure d’un groupe dans une forêt australienne"},
+    {"id": "spiritisme", "role": "illustration", "page": 39, "after": 83, "box": [0.506, 0.026, 0.919, 0.241], "alt": "Gravure d’une silhouette appuyée contre un mur"},
+    {"id": "canguru", "role": "illustration", "page": 42, "after": 126, "box": [0.466, 0.024, 0.944, 0.235], "alt": "Gravure de deux kangourous"},
+    {"id": "ferrovia-1-2", "role": "illustration", "page": 48, "after": 178, "box": [0.043, 0.066, 0.967, 0.244], "alt": "Deux premiers dessins du centenaire du chemin de fer"},
+    {"id": "ferrovia-3-4", "role": "illustration", "page": 48, "after": 180, "box": [0.043, 0.346, 0.967, 0.523], "alt": "Deux dessins de la circulation des premières locomotives"},
+    {"id": "ferrovia-5-6", "role": "illustration", "page": 48, "after": 182, "box": [0.043, 0.653, 0.967, 0.835], "alt": "Deux dessins du train moderne et de l’intérieur d’un wagon"}
+  ],
+  "a103": [
+    {"role": "cover", "page": 49, "id": "bandeau", "box": [0.039, 0.035, 0.887, 0.089], "alt": "Bandeau original de Cosmoglotta A 103"},
+    {"id": "bertil-blome", "role": "illustration", "page": 49, "after": 4, "box": [0.546, 0.143, 0.885, 0.505], "alt": "Portrait de Bertil Blomé"},
+    {"id": "johan-quensel", "role": "illustration", "page": 49, "after": 7, "box": [0.03, 0.555, 0.398, 0.901], "alt": "Portrait de Johan Quensel"},
+    {"id": "historie", "role": "illustration", "page": 50, "after": 13, "box": [0.128, 0.035, 0.516, 0.25], "alt": "Gravure de trois personnages en habits anciens"},
+    {"id": "ilmari-federn", "role": "illustration", "page": 55, "after": 103, "box": [0.047, 0.04, 0.457, 0.379], "alt": "Portrait d’Ilmari Federn"},
+    {"id": "louis-de-beaufront", "role": "illustration", "page": 58, "after": 128, "box": [0.072, 0.463, 0.409, 0.745], "alt": "Portrait gravé de Louis de Beaufront"},
+    {"id": "parapluvie", "role": "illustration", "page": 63, "after": 176, "box": [0.67, 0.041, 0.886, 0.325], "alt": "Gravure d’un parapluie fermé"},
+    {"id": "jespersen-e-de-wahl", "role": "illustration", "page": 64, "after": 211, "box": [0.109, 0.661, 0.442, 0.913], "alt": "Otto Jespersen et Edgar de Wahl photographiés ensemble"}
+  ],
+  "a104": [
+    {"role": "cover", "page": 65, "id": "bandeau", "box": [0.061, 0.031, 0.927, 0.082], "alt": "Bandeau original de Cosmoglotta A 104"},
+    {"id": "cariera-comercial", "role": "illustration", "page": 65, "after": 5, "box": [0.001, 0.162, 0.994, 0.397], "alt": "Gravure de personnages faisant du commerce sur un marché", "caption": "Asien"},
+    {"id": "ciffres-chines", "role": "illustration", "page": 68, "after": 37, "box": [0.119, 0.244, 0.94, 0.344], "alt": "Comparaison de onze chiffres chinois et de leur transcription"},
+    {"id": "signes-chines", "role": "illustration", "page": 68, "after": 39, "box": [0.113, 0.556, 0.949, 0.648], "alt": "Série de signes de l’écriture chinoise numérotés"},
+    {"id": "den-outer", "role": "illustration", "page": 72, "after": 101, "box": [0.017, 0.174, 0.99, 0.667], "alt": "Marius den Outer et ses machines de tachytypie", "caption": "Sr. den Outer in labor (Cliché Schoevers Koerier)"},
+    {"id": "tastatura", "role": "illustration", "page": 73, "after": 105, "box": [0.001, 0.312, 0.536, 0.548], "alt": "Schéma du clavier de tachytypie", "caption": "Disposition del lítteres in tachytypie"},
+    {"id": "tachytypie-exemple", "role": "illustration", "page": 73, "after": 105, "box": [0.559, 0.318, 0.941, 0.448], "alt": "Exemple d’impression de mots anglais et français en tachytypie", "caption": "Exemple de printation: 3 paroles anglés e 3 paroles francés."},
+    {"id": "gerald-moore", "role": "illustration", "page": 80, "after": 206, "box": [0.084, 0.185, 0.381, 0.452], "alt": "Portrait de Gerald A. Moore"}
+  ],
+  "a105": [
+    {"role": "cover", "page": 81, "id": "bandeau", "box": [0.048, 0.052, 0.936, 0.102], "alt": "Bandeau original de Cosmoglotta A 105"},
+    {"id": "education", "role": "illustration", "page": 81, "after": 6, "box": [0.591, 0.234, 0.894, 0.418], "alt": "Dessin d’un enfant devant une cuillère de médicament"},
+    {"id": "matre-felici", "role": "illustration", "page": 83, "after": 30, "box": [0.086, 0.278, 0.957, 0.928], "alt": "Reproduction d’une œuvre de Marc Chagall, Matre felici", "caption": "Matre felici · Pictura de Marc Chagall"},
+    {"id": "matre-doloros", "role": "illustration", "page": 84, "after": 32, "box": [0.068, 0.04, 0.528, 0.442], "alt": "Portrait gravé de la mère de Violette Nozière"},
+    {"id": "henri-tanner", "role": "illustration", "page": 87, "after": 65, "box": [0.052, 0.06, 0.417, 0.331], "alt": "Portrait d’Henri Tanner", "caption": "H. Tanner"},
+    {"id": "translocation", "role": "illustration", "page": 88, "after": 80, "box": [0.035, 0.226, 0.967, 0.419], "alt": "Silhouettes de personnes et d’animaux gravissant une pente"},
+    {"id": "chalete", "role": "illustration", "page": 89, "after": 92, "box": [0.092, 0.404, 0.928, 0.835], "alt": "Gravure d’un chalet alpin enneigé"},
+    {"id": "education-familial", "role": "illustration", "page": 91, "after": 114, "box": [0.083, 0.168, 0.656, 0.453], "alt": "Dessin d’un adulte marchant avec un enfant et un chien"},
+    {"id": "jaroslav-podobsky", "role": "illustration", "page": 95, "after": 155, "box": [0.067, 0.076, 0.43, 0.366], "alt": "Portrait de Jaroslav Podobsky"}
+  ],
+  "a107": [
+    {"role": "cover", "page": 17, "id": "covriment", "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture illustrée originale de Cosmoglotta A 107"},
+    {"id": "aqurell", "role": "illustration", "page": 17, "after": 6, "box": [0.032, 0.263, 0.917, 0.719], "alt": "Aquarelle de Vienne par Richard Rothe", "caption": "Wien · Aquarell infantin (Métode del prof. R. Rothe, Wien)"},
+    {"id": "albertina", "role": "illustration", "page": 18, "after": 11, "box": [0.135, 0.39, 0.764, 0.94], "alt": "Reproduction d’une peinture d’enfants, musée Albertina"},
+    {"id": "gravura", "role": "illustration", "page": 21, "after": 45, "box": [0.096, 0.243, 0.702, 0.538], "alt": "Gravure sur linoléum d’un paysage au soleil couchant"},
+    {"id": "ex-libris", "role": "illustration", "page": 23, "after": 60, "box": [0.07, 0.241, 0.551, 0.623], "alt": "Ex-libris Lisette Favre, décoré de fleurs"},
+    {"id": "dessin-alpin", "role": "illustration", "page": 24, "after": 77, "box": [0.002, 0.648, 0.974, 0.894], "alt": "Dessin d’un traîneau dans un paysage alpin"},
+    {"id": "caricatura", "role": "illustration", "page": 25, "after": 79, "box": [0.08, 0.231, 0.287, 0.38], "alt": "Caricature d’un personnage au grand chapeau"},
+    {"id": "parc-de-wien", "role": "illustration", "page": 28, "after": 103, "box": [0.065, 0.449, 0.91, 0.867], "alt": "Dessin d’un parc à Vienne en hiver"}
+  ],
+  "a108": [
+    {"role": "cover", "page": 33, "id": "covriment", "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture illustrée originale de Cosmoglotta A 108"},
+    {"id": "ciel-blu", "role": "illustration", "page": 35, "after": 38, "box": [0.598, 0.085, 0.898, 0.355], "alt": "Dessin d’arbres sous un ciel nuageux"},
+    {"id": "yelb-nive", "role": "illustration", "page": 36, "after": 44, "box": [0.063, 0.061, 0.568, 0.241], "alt": "Gravure d’un paysage de neige"},
+    {"id": "nubes", "role": "illustration", "page": 37, "after": 54, "box": [0.091, 0.065, 0.827, 0.644], "alt": "Planches illustrant différentes formations nuageuses"}
+  ],
+  "a109": [
+    {"role": "cover", "page": 49, "id": "covriment", "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture illustrée originale de Cosmoglotta A 109"},
+    {"id": "edgar-de-wahl", "role": "illustration", "page": 51, "after": 29, "box": [0.61, 0.226, 0.938, 0.487], "alt": "Portrait d’Edgar de Wahl en 1935", "caption": "Edgar de Wahl, 1935."}
+  ],
+  "a110": [
+    {"role": "cover", "page": 65, "id": "covriment", "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.999], "alt": "Couverture illustrée originale de Cosmoglotta A 110"},
+    {"id": "portu-de-morges", "role": "illustration", "page": 70, "after": 56, "box": [0.112, 0.589, 0.889, 0.86], "alt": "Gravure du port de Morges sur le lac Léman", "caption": "Li portu de Morges (Svissia), che li lago Leman. Morges es li natal cité de Auguste Forel."}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

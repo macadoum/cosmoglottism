@@ -1,0 +1,89 @@
+[
+  {
+    "page": 65,
+    "ratio": 1.499387,
+    "source": "/facsimiles/a110.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.513716,
+    "source": "/facsimiles/a110.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.511831,
+    "source": "/facsimiles/a110.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.502463,
+    "source": "/facsimiles/a110.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.511831,
+    "source": "/facsimiles/a110.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.498775,
+    "source": "/facsimiles/a110.pdf#page=8",
+    "figures": [
+      {
+        "id": "portu-de-morges",
+        "box": [
+          0.112,
+          0.589,
+          0.889,
+          0.86
+        ],
+        "width": 951,
+        "height": 497,
+        "web": "/illustrationes/a110/portu-de-morges.webp",
+        "alt": "Gravure du port de Morges sur le lac Léman",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n110_sep-okt/Kosmoglott-Cosmoglotta_%281936%29_n110_sep-okt.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "ratio": 1.503083,
+    "source": "/facsimiles/a110.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.503695,
+    "source": "/facsimiles/a110.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.502463,
+    "source": "/facsimiles/a110.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.506799,
+    "source": "/facsimiles/a110.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.50995,
+    "source": "/facsimiles/a110.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.501229,
+    "source": "/facsimiles/a110.pdf#page=18",
+    "figures": []
+  }
+]

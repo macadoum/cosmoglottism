@@ -1,0 +1,44 @@
+[
+  {
+    "role": "cover",
+    "page": 65,
+    "id": "covriment",
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.999
+    ],
+    "alt": "Couverture illustrée originale de Cosmoglotta A 110",
+    "issue": "a110",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n110_sep-okt/Kosmoglott-Cosmoglotta_%281936%29_n110_sep-okt.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1115,
+    "height": 1600,
+    "web": "/illustrationes/a110/covriment.webp",
+    "original": "illustrations/originales/a110/covriment.png"
+  },
+  {
+    "id": "portu-de-morges",
+    "role": "illustration",
+    "page": 70,
+    "after": 56,
+    "box": [
+      0.112,
+      0.589,
+      0.889,
+      0.86
+    ],
+    "alt": "Gravure du port de Morges sur le lac Léman",
+    "caption": "Li portu de Morges (Svissia), che li lago Leman. Morges es li natal cité de Auguste Forel.",
+    "issue": "a110",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1936_n110_sep-okt/Kosmoglott-Cosmoglotta_%281936%29_n110_sep-okt.pdf#page=8",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 951,
+    "height": 497,
+    "web": "/illustrationes/a110/portu-de-morges.webp",
+    "original": "illustrations/originales/a110/portu-de-morges.png"
+  }
+]

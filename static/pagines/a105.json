@@ -1,0 +1,226 @@
+[
+  {
+    "page": 81,
+    "ratio": 1.477055,
+    "source": "/facsimiles/a105.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.048,
+          0.052,
+          0.936,
+          0.102
+        ],
+        "width": 1320,
+        "height": 109,
+        "web": "/illustrationes/a105/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 105",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=1"
+      },
+      {
+        "id": "education",
+        "box": [
+          0.591,
+          0.234,
+          0.894,
+          0.418
+        ],
+        "width": 476,
+        "height": 427,
+        "web": "/illustrationes/a105/education.webp",
+        "alt": "Dessin d’un enfant devant une cuillère de médicament",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 82,
+    "ratio": 1.467422,
+    "source": "/facsimiles/a105.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.474738,
+    "source": "/facsimiles/a105.pdf#page=3",
+    "figures": [
+      {
+        "id": "matre-felici",
+        "box": [
+          0.086,
+          0.278,
+          0.957,
+          0.928
+        ],
+        "width": 1320,
+        "height": 1453,
+        "web": "/illustrationes/a105/matre-felici.webp",
+        "alt": "Reproduction d’une œuvre de Marc Chagall, Matre felici",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 84,
+    "ratio": 1.480345,
+    "source": "/facsimiles/a105.pdf#page=4",
+    "figures": [
+      {
+        "id": "matre-doloros",
+        "box": [
+          0.068,
+          0.04,
+          0.528,
+          0.442
+        ],
+        "width": 720,
+        "height": 931,
+        "web": "/illustrationes/a105/matre-doloros.webp",
+        "alt": "Portrait gravé de la mère de Violette Nozière",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "page": 85,
+    "ratio": 1.478927,
+    "source": "/facsimiles/a105.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.478011,
+    "source": "/facsimiles/a105.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.477512,
+    "source": "/facsimiles/a105.pdf#page=7",
+    "figures": [
+      {
+        "id": "henri-tanner",
+        "box": [
+          0.052,
+          0.06,
+          0.417,
+          0.331
+        ],
+        "width": 572,
+        "height": 628,
+        "web": "/illustrationes/a105/henri-tanner.webp",
+        "alt": "Portrait d’Henri Tanner",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 88,
+    "ratio": 1.474286,
+    "source": "/facsimiles/a105.pdf#page=8",
+    "figures": [
+      {
+        "id": "translocation",
+        "box": [
+          0.035,
+          0.226,
+          0.967,
+          0.419
+        ],
+        "width": 1320,
+        "height": 403,
+        "web": "/illustrationes/a105/translocation.webp",
+        "alt": "Silhouettes de personnes et d’animaux gravissant une pente",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "page": 89,
+    "ratio": 1.477969,
+    "source": "/facsimiles/a105.pdf#page=9",
+    "figures": [
+      {
+        "id": "chalete",
+        "box": [
+          0.092,
+          0.404,
+          0.928,
+          0.835
+        ],
+        "width": 1309,
+        "height": 998,
+        "web": "/illustrationes/a105/chalete.webp",
+        "alt": "Gravure d’un chalet alpin enneigé",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=9"
+      }
+    ]
+  },
+  {
+    "page": 90,
+    "ratio": 1.475238,
+    "source": "/facsimiles/a105.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.478927,
+    "source": "/facsimiles/a105.pdf#page=11",
+    "figures": [
+      {
+        "id": "education-familial",
+        "box": [
+          0.083,
+          0.168,
+          0.656,
+          0.453
+        ],
+        "width": 897,
+        "height": 660,
+        "web": "/illustrationes/a105/education-familial.webp",
+        "alt": "Dessin d’un adulte marchant avec un enfant et un chien",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "page": 92,
+    "ratio": 1.478011,
+    "source": "/facsimiles/a105.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 93,
+    "ratio": 1.48599,
+    "source": "/facsimiles/a105.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 94,
+    "ratio": 1.472934,
+    "source": "/facsimiles/a105.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.479386,
+    "source": "/facsimiles/a105.pdf#page=15",
+    "figures": [
+      {
+        "id": "jaroslav-podobsky",
+        "box": [
+          0.067,
+          0.076,
+          0.43,
+          0.366
+        ],
+        "width": 568,
+        "height": 671,
+        "web": "/illustrationes/a105/jaroslav-podobsky.webp",
+        "alt": "Portrait de Jaroslav Podobsky",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n105_nov-dec/Kosmoglott-Cosmoglotta_%281935%29_n105_nov-dec.pdf#page=15"
+      }
+    ]
+  }
+]

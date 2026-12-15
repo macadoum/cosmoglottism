@@ -1,0 +1,162 @@
+[
+  {
+    "role": "cover",
+    "page": 33,
+    "id": "bandeau",
+    "box": [
+      0.065,
+      0.02,
+      0.914,
+      0.064
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 102",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 991,
+    "height": 76,
+    "web": "/illustrationes/a102/bandeau.webp",
+    "original": "illustrations/originales/a102/bandeau.png"
+  },
+  {
+    "id": "edgar-de-wahl",
+    "role": "illustration",
+    "page": 33,
+    "after": 5,
+    "box": [
+      0.136,
+      0.184,
+      0.511,
+      0.562
+    ],
+    "alt": "Portrait d’Edgar de Wahl en uniforme",
+    "caption": "E. de Wahl quande il esset oficero in li ancian russ marine ante 30 annus",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 437,
+    "height": 654,
+    "web": "/illustrationes/a102/edgar-de-wahl.webp",
+    "original": "illustrations/originales/a102/edgar-de-wahl.png"
+  },
+  {
+    "id": "australia",
+    "role": "illustration",
+    "page": 37,
+    "after": 62,
+    "box": [
+      0.094,
+      0.035,
+      0.883,
+      0.206
+    ],
+    "alt": "Gravure d’un groupe dans une forêt australienne",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=5",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 920,
+    "height": 296,
+    "web": "/illustrationes/a102/australia.webp",
+    "original": "illustrations/originales/a102/australia.png"
+  },
+  {
+    "id": "spiritisme",
+    "role": "illustration",
+    "page": 39,
+    "after": 83,
+    "box": [
+      0.506,
+      0.026,
+      0.919,
+      0.241
+    ],
+    "alt": "Gravure d’une silhouette appuyée contre un mur",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=7",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 482,
+    "height": 372,
+    "web": "/illustrationes/a102/spiritisme.webp",
+    "original": "illustrations/originales/a102/spiritisme.png"
+  },
+  {
+    "id": "canguru",
+    "role": "illustration",
+    "page": 42,
+    "after": 126,
+    "box": [
+      0.466,
+      0.024,
+      0.944,
+      0.235
+    ],
+    "alt": "Gravure de deux kangourous",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=10",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 557,
+    "height": 365,
+    "web": "/illustrationes/a102/canguru.webp",
+    "original": "illustrations/originales/a102/canguru.png"
+  },
+  {
+    "id": "ferrovia-1-2",
+    "role": "illustration",
+    "page": 48,
+    "after": 178,
+    "box": [
+      0.043,
+      0.066,
+      0.967,
+      0.244
+    ],
+    "alt": "Deux premiers dessins du centenaire du chemin de fer",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1083,
+    "height": 309,
+    "web": "/illustrationes/a102/ferrovia-1-2.webp",
+    "original": "illustrations/originales/a102/ferrovia-1-2.png"
+  },
+  {
+    "id": "ferrovia-3-4",
+    "role": "illustration",
+    "page": 48,
+    "after": 180,
+    "box": [
+      0.043,
+      0.346,
+      0.967,
+      0.523
+    ],
+    "alt": "Deux dessins de la circulation des premières locomotives",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1083,
+    "height": 307,
+    "web": "/illustrationes/a102/ferrovia-3-4.webp",
+    "original": "illustrations/originales/a102/ferrovia-3-4.png"
+  },
+  {
+    "id": "ferrovia-5-6",
+    "role": "illustration",
+    "page": 48,
+    "after": 182,
+    "box": [
+      0.043,
+      0.653,
+      0.967,
+      0.835
+    ],
+    "alt": "Deux dessins du train moderne et de l’intérieur d’un wagon",
+    "issue": "a102",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1935_n102_maj-jun/Kosmoglott-Cosmoglotta_1935_n102_maj-jun.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1083,
+    "height": 316,
+    "web": "/illustrationes/a102/ferrovia-5-6.webp",
+    "original": "illustrations/originales/a102/ferrovia-5-6.png"
+  }
+]

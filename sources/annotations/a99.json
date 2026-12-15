@@ -1,0 +1,51 @@
+{
+  "sha256": "1fa360d0cd6addaa389852fccd777eb72bc76f40c065b62b191203df5e4153dd",
+  "markers": {
+    "1": 113,
+    "6": 114,
+    "22": 115,
+    "30": 116,
+    "35": 117,
+    "41": 118,
+    "44": 119,
+    "53": 120,
+    "67": 121,
+    "82": 122,
+    "89": 123,
+    "95": 124,
+    "110": 125
+  },
+  "inline_notes": true,
+  "collation": "identité, pagination et graphisme contrôlés sur les scans",
+  "scans": "13 vues examinées",
+  "metadata": {
+    "facsimile_path": "/facsimile/a99/",
+    "page_marker_accuracy": "Repères au bloc de texte le plus proche lorsque la page débute en milieu de paragraphe.",
+    "missing": [
+      "L’annexe musicale annoncée ne figure pas dans l’exemplaire consulté."
+    ]
+  },
+  "omit": [
+    39,
+    60,
+    112,
+    113,
+    125
+  ],
+  "symbols": {
+    "(Image: ": ""
+  },
+  "verse": [
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124
+  ]
+}
