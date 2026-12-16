@@ -1,0 +1,40 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 109,
+    "15": 110,
+    "611": 111,
+    "28": 112,
+    "38": 113,
+    "614": 114,
+    "56": 115,
+    "68": 116,
+    "78": 117,
+    "618": 118,
+    "95": 119,
+    "106": 120
+  },
+  "page_splits": [
+    {
+      "block": 22,
+      "next_block": 611,
+      "starts_with": "queles\nin prim il desdignat e"
+    },
+    {
+      "block": 47,
+      "next_block": 614,
+      "starts_with": "ti exercir lor jures de bel"
+    },
+    {
+      "block": 88,
+      "next_block": 618,
+      "starts_with": "Ili es li restes\ndel sangue"
+    }
+  ],
+  "scans": "Vues 109–120 du manifeste ÖNB 13191A6E.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b75/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 81,
+    "17": 82,
+    "27": 83,
+    "34": 84,
+    "44": 85,
+    "51": 86,
+    "55": 87,
+    "72": 88,
+    "589": 89,
+    "94": 90,
+    "591": 91,
+    "120": 92
+  },
+  "page_splits": [
+    {
+      "block": 81,
+      "next_block": 589,
+      "starts_with": "del\ncivilisation. Li rol de ti"
+    },
+    {
+      "block": 107,
+      "next_block": 591,
+      "starts_with": "response\nde nor amico va esser"
+    }
+  ],
+  "scans": "Vues 81–92 du manifeste ÖNB 13191A6F.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b85/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination.",
+    "verified_edits": [
+      "L’exemple introduit par des signes de mise en forme est présenté en paragraphe."
+    ]
+  },
+  "replace": {
+    "83": [
+      "[quote, \"H. Aikes (Nederland)\"]",
+      "H. Aikes (Nederland)"
+    ],
+    "14": [
+      "==== Es persones",
+      "Es persones"
+    ]
+  },
+  "paragraphs": [
+    14
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 13,
+    "box": [
+      0.11,
+      0.009,
+      0.913,
+      0.211
+    ],
+    "alt": "Cosmoglotta, série B, nº 67, februar 1945",
+    "issue": "b67",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4kQnkJyNgm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 964,
+    "height": 354,
+    "web": "/illustrationes/b67/bandeau.webp",
+    "original": "illustrations/originales/b67/bandeau.png"
+  }
+]

@@ -295,6 +295,18 @@ try {
       ['Saltsjoebaden', 'b58'], ['pedagogos', 'b59'], ['Ascon', 'b60'],
       ['Lamothe', 'b61'], ['Jumbo', 'b62'], ['Polifem', 'b63'],
       ['squale', 'b64'], ['Plagiat', 'b65'],
+      ['grafologie', 'b66'], ['telegrafie', 'b67'], ['prenómines', 'b68'],
+      ['Masaryc', 'b69'], ['ukases', 'b70'], ['radiofonic', 'b71'],
+      ['Minovici', 'b72'], ['Rehabilitation de Welch', 'b73'], ['proverbies latin', 'b74'],
+      ['amnesie', 'b75'], ['Truman', 'b76'], ['Regularitá e orientales', 'b77'],
+      ['trinitari', 'b78'], ['stabil moné', 'b79'], ['Sensational nova', 'b80'],
+      ['retrovat', 'b81'], ['Incredacitá', 'b82'], ['decimal classification', 'b83'],
+      ['maritim transatlantic', 'b84'], ['chirurgos', 'b85'], ['privatives', 'b86'],
+      ['OECUMEN', 'b87'], ['Regularisation del finales', 'b88'], ['Farfarello', 'b89'],
+      ['Krakatoa', 'b90'], ['Defense del naturalitá', 'b91'], ['non-fumatores', 'b92'],
+      ['Lebesgue', 'b93'], ['Novas de nor mastro', 'b94'], ['Palladius', 'b95'],
+      ['finales verbal', 'b96'], ['verbe reflexiv', 'b97'], ['ilusiones', 'b98'],
+      ['raucitá', 'b99'],
       ['xyztrouvaillexyz', null]
     ];
     for (const [query, id] of queries) {

@@ -1,0 +1,61 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 85,
+    "16": 86,
+    "27": 87,
+    "588": 88,
+    "38": 89,
+    "42": 90,
+    "45": 91,
+    "592": 92,
+    "60": 93,
+    "74": 94,
+    "82": 95,
+    "126": 96
+  },
+  "page_splits": [
+    {
+      "block": 33,
+      "next_block": 588,
+      "starts_with": "céteri\nmentionat it in su exposite"
+    },
+    {
+      "block": 52,
+      "next_block": 592,
+      "starts_with": "ion (Li mentionat sufixe existe in"
+    }
+  ],
+  "scans": "Vues 85–96 du manifeste ÖNB 13191A6E.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b73/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  },
+  "replace": {
+    "101": [
+      "[quote, Oscar Wilde]",
+      "Oscar Wilde"
+    ],
+    "105": [
+      "[quote, Schopenhauer]",
+      "Schopenhauer"
+    ],
+    "109": [
+      "[quote, Feuerbach]",
+      "Feuerbach"
+    ],
+    "113": [
+      "[quote, Holbach]",
+      "Holbach"
+    ],
+    "117": [
+      "[quote, Voltaire]",
+      "Voltaire"
+    ],
+    "121": [
+      "[quote, Pitagoras]",
+      "Pitagoras"
+    ]
+  }
+}

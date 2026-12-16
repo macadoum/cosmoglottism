@@ -1,0 +1,33 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 37,
+    "18": 38,
+    "32": 39,
+    "39": 40,
+    "48": 41,
+    "53": 42,
+    "62": 43,
+    "71": 44,
+    "83": 45,
+    "135": 46,
+    "182": 47,
+    "196": 48
+  },
+  "page_splits": [],
+  "scans": "Vues 37–48 du manifeste ÖNB 13191A71.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b99/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination.",
+    "verified_edits": [
+      "La pagination imprimée du fascicule reprend à la p. 97."
+    ]
+  },
+  "replace": {
+    "54": [
+      "[quote ,,\"Lingua internationale, oct. 1911\"]",
+      "Lingua internationale, oct. 1911"
+    ]
+  }
+}

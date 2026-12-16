@@ -1,0 +1,40 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 23,
+    "524": 24,
+    "17": 25,
+    "22": 26,
+    "30": 27,
+    "528": 28,
+    "53": 29,
+    "63": 30,
+    "531": 31,
+    "87": 32,
+    "96": 33,
+    "105": 34
+  },
+  "page_splits": [
+    {
+      "block": 11,
+      "next_block": 524,
+      "starts_with": "limitat a 850 vocabules. Basic English"
+    },
+    {
+      "block": 40,
+      "next_block": 528,
+      "starts_with": "obtenibil in Anglia figura li standard"
+    },
+    {
+      "block": 74,
+      "next_block": 531,
+      "starts_with": "in\nfronte, marchante lentmen a con"
+    }
+  ],
+  "scans": "Vues 23–34 du manifeste ÖNB 13191A70.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b88/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

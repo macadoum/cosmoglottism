@@ -1,0 +1,75 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 47,
+    "12": 48,
+    "549": 49,
+    "33": 50,
+    "551": 51,
+    "64": 52,
+    "70": 53,
+    "84": 54,
+    "555": 55,
+    "556": 56,
+    "117": 57,
+    "130": 58
+  },
+  "page_splits": [
+    {
+      "block": 22,
+      "next_block": 549,
+      "starts_with": "for\n20 years. Ma forsan on"
+    },
+    {
+      "block": 40,
+      "next_block": 551,
+      "starts_with": "omni possibil ocasion. Ma si noi"
+    },
+    {
+      "block": 94,
+      "next_block": 555,
+      "starts_with": "labores de IALA, Sr. apotecario Rousseau"
+    },
+    {
+      "block": 103,
+      "next_block": 556,
+      "starts_with": "J. Podobsky e Li futur lingue"
+    }
+  ],
+  "scans": "Vues 47–58 du manifeste ÖNB 13191A6F.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b82/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  },
+  "replace": {
+    "47": [
+      "[quote, Fenelon]",
+      "Fenelon"
+    ],
+    "51": [
+      "[quote, V. Hugo]",
+      "V. Hugo"
+    ],
+    "55": [
+      "[quote, Shakespeare]",
+      "Shakespeare"
+    ],
+    "59": [
+      "[quote, Manzoni]",
+      "Manzoni"
+    ],
+    "115": [
+      "[quote, \"Giuseppe Fracchiolla, (Bari, Italia)\"]",
+      "Giuseppe Fracchiolla, (Bari, Italia)"
+    ],
+    "119": [
+      "[quote, \"Petro W. Dimitriew (Kula, Bulgaria)\"]",
+      "Petro W. Dimitriew (Kula, Bulgaria)"
+    ],
+    "126": [
+      "[quote, \"H. Littlewood (Newton, Anglia)\"]",
+      "H. Littlewood (Newton, Anglia)"
+    ]
+  }
+}

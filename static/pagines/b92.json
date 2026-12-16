@@ -1,0 +1,87 @@
+[
+  {
+    "page": 67,
+    "ratio": 1.462069,
+    "source": "/facsimile/b92/#scan-67",
+    "label": 73,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.103,
+          0.02,
+          0.906,
+          0.242
+        ],
+        "width": 1165,
+        "height": 471,
+        "web": "/illustrationes/b92/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 92, septembre 1947",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kTn3MSKrV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 68,
+    "ratio": 1.460351,
+    "source": "/facsimile/b92/#scan-68",
+    "label": 74,
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.462403,
+    "source": "/facsimile/b92/#scan-69",
+    "label": 75,
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.46069,
+    "source": "/facsimile/b92/#scan-70",
+    "label": 76,
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.462069,
+    "source": "/facsimile/b92/#scan-71",
+    "label": 77,
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.46069,
+    "source": "/facsimile/b92/#scan-72",
+    "label": 78,
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.462069,
+    "source": "/facsimile/b92/#scan-73",
+    "label": 79,
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.46069,
+    "source": "/facsimile/b92/#scan-74",
+    "label": 80,
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.462069,
+    "source": "/facsimile/b92/#scan-75",
+    "label": 83,
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.46069,
+    "source": "/facsimile/b92/#scan-76",
+    "label": 84,
+    "figures": []
+  }
+]

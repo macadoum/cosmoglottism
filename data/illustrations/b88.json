@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 23,
+    "box": [
+      0.06,
+      0.051,
+      0.861,
+      0.275
+    ],
+    "alt": "Cosmoglotta, série B, nº 88, marte 1947",
+    "issue": "b88",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1161,
+    "height": 475,
+    "web": "/illustrationes/b88/bandeau.webp",
+    "original": "illustrations/originales/b88/bandeau.png"
+  }
+]

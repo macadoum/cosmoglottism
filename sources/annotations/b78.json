@@ -1,0 +1,45 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 1,
+    "502": 2,
+    "503": 3,
+    "32": 4,
+    "41": 5,
+    "51": 6,
+    "61": 7,
+    "508": 8,
+    "509": 9,
+    "90": 10,
+    "101": 11,
+    "110": 12
+  },
+  "page_splits": [
+    {
+      "block": 13,
+      "next_block": 502,
+      "starts_with": "al comercialitá posse haver funest consequenties"
+    },
+    {
+      "block": 18,
+      "next_block": 503,
+      "starts_with": "curt;\nessayes in jurnales es íncomplet"
+    },
+    {
+      "block": 71,
+      "next_block": 508,
+      "starts_with": "desira «precisiones pri li exacte date"
+    },
+    {
+      "block": 80,
+      "next_block": 509,
+      "starts_with": "it esset tamen in prim loc"
+    }
+  ],
+  "scans": "Vues 1–12 du manifeste ÖNB 13191A6F.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b78/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

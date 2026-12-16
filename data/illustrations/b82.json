@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 47,
+    "box": [
+      0.081,
+      0.023,
+      0.875,
+      0.231
+    ],
+    "alt": "Cosmoglotta, série B, nº 82, julí 1946",
+    "issue": "b82",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1130,
+    "height": 433,
+    "web": "/illustrationes/b82/bandeau.webp",
+    "original": "illustrations/originales/b82/bandeau.png"
+  }
+]

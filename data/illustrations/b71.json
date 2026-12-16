@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 61,
+    "box": [
+      0.079,
+      0.036,
+      0.881,
+      0.248
+    ],
+    "alt": "Cosmoglotta, série B, nº 71, junio 1945",
+    "issue": "b71",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4kTGw6JB3K/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1162,
+    "height": 451,
+    "web": "/illustrationes/b71/bandeau.webp",
+    "original": "illustrations/originales/b71/bandeau.png"
+  }
+]

@@ -92,3 +92,9 @@ Les fascicules de février 1942 à avril 1943 ajoutent 180 pages en lecture pagi
 ## Numéros B 46 à B 65
 
 Les fascicules de mai 1943 à décembre 1944 ajoutent 240 pages en lecture paginée et 240 vues en fac-similé. Les recadrages restituent les tableaux de définitions du B 46, la liste des membres de l’Académie intérimaire du B 54 et les tableaux linguistiques des B 59 et B 62. Certains débuts de page ont été calés sur le bloc de texte le plus proche.
+
+## Numéros B 66 à B 99
+
+Les 34 fascicules de janvier 1945 à novembre 1948 ajoutent 394 vues en fac-similé. Le lecteur reprend les folios des volumes imprimés, y compris les lacunes des volumes de 1946 et 1947 et le saut à la page 97 du B 99. Les encadrés de B 80, B 81, B 83 et B 93 ont été recadrés sur leurs scans. Les repères qui traversent des tableaux et des listes suivent parfois le bloc le plus proche.
+
+Le plan de parution rétrospectif recense huit autres fascicules de février 1949 à novembre 1950. Les B 100 à B 107 ont une notice publique. Le recueil de transcriptions et les volumes numérisés vérifiés s’arrêtent au B 99. Les exemplaires imprimés des B 101, B 103, B 105 et B 107 sont signalés au catalogue de la Biblioteca Ramon Molera.

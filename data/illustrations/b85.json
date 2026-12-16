@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 81,
+    "box": [
+      0.092,
+      0.023,
+      0.897,
+      0.231
+    ],
+    "alt": "Cosmoglotta, série B, nº 85, novembre 1946",
+    "issue": "b85",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kUH9caUff/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1168,
+    "height": 441,
+    "web": "/illustrationes/b85/bandeau.webp",
+    "original": "illustrations/originales/b85/bandeau.png"
+  }
+]

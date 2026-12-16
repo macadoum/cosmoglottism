@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.104,
+      0.006,
+      0.901,
+      0.218
+    ],
+    "alt": "Cosmoglotta, série B, nº 78, januar 1946",
+    "issue": "b78",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1134,
+    "height": 442,
+    "web": "/illustrationes/b78/bandeau.webp",
+    "original": "illustrations/originales/b78/bandeau.png"
+  }
+]

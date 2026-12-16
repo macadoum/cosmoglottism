@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 101,
+    "box": [
+      0.086,
+      0.014,
+      0.891,
+      0.239
+    ],
+    "alt": "Cosmoglotta, série B, nº 95, decembre 1947",
+    "issue": "b95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4nbnQsunAh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1146,
+    "height": 468,
+    "web": "/illustrationes/b95/bandeau.webp",
+    "original": "illustrations/originales/b95/bandeau.png"
+  }
+]

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 49,
+    "box": [
+      0.057,
+      0.059,
+      0.863,
+      0.271
+    ],
+    "alt": "Cosmoglotta, série B, nº 70, may 1945",
+    "issue": "b70",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 968,
+    "height": 372,
+    "web": "/illustrationes/b70/bandeau.webp",
+    "original": "illustrations/originales/b70/bandeau.png"
+  }
+]

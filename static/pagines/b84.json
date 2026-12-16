@@ -1,0 +1,101 @@
+[
+  {
+    "page": 69,
+    "ratio": 1.462069,
+    "source": "/facsimile/b84/#scan-69",
+    "label": 73,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.107,
+          0.035,
+          0.914,
+          0.233
+        ],
+        "width": 1170,
+        "height": 420,
+        "web": "/illustrationes/b84/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 84, septembre 1946",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kTn3MSKrV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 70,
+    "ratio": 1.46069,
+    "source": "/facsimile/b84/#scan-70",
+    "label": 74,
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.462069,
+    "source": "/facsimile/b84/#scan-71",
+    "label": 75,
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.46069,
+    "source": "/facsimile/b84/#scan-72",
+    "label": 76,
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.462069,
+    "source": "/facsimile/b84/#scan-73",
+    "label": 77,
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.46069,
+    "source": "/facsimile/b84/#scan-74",
+    "label": 78,
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.462069,
+    "source": "/facsimile/b84/#scan-75",
+    "label": 79,
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.46069,
+    "source": "/facsimile/b84/#scan-76",
+    "label": 80,
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.462069,
+    "source": "/facsimile/b84/#scan-77",
+    "label": 81,
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.46069,
+    "source": "/facsimile/b84/#scan-78",
+    "label": 82,
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.462069,
+    "source": "/facsimile/b84/#scan-79",
+    "label": 83,
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.46069,
+    "source": "/facsimile/b84/#scan-80",
+    "label": 84,
+    "figures": []
+  }
+]

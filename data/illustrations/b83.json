@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 59,
+    "box": [
+      0.076,
+      0.032,
+      0.875,
+      0.239
+    ],
+    "alt": "Cosmoglotta, série B, nº 83, august 1946",
+    "issue": "b83",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kTGw6JB3K/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1159,
+    "height": 439,
+    "web": "/illustrationes/b83/bandeau.webp",
+    "original": "illustrations/originales/b83/bandeau.png"
+  },
+  {
+    "id": "abreviationes",
+    "role": "illustration",
+    "page": 63,
+    "box": [
+      0.074,
+      0.45,
+      0.921,
+      0.89
+    ],
+    "alt": "Tableau des abréviations générales et des premières catégories",
+    "after": 101,
+    "issue": "b83",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kTHcMV9ty/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1228,
+    "height": 933,
+    "web": "/illustrationes/b83/abreviationes.webp",
+    "original": "illustrations/originales/b83/abreviationes.png"
+  }
+]

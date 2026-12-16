@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 35,
+    "box": [
+      0.092,
+      0.024,
+      0.888,
+      0.226
+    ],
+    "alt": "Cosmoglotta, série B, nº 81, may 1946",
+    "issue": "b81",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kRnxqFgK7/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1133,
+    "height": 421,
+    "web": "/illustrationes/b81/bandeau.webp",
+    "original": "illustrations/originales/b81/bandeau.png"
+  },
+  {
+    "id": "prepositiones",
+    "role": "illustration",
+    "page": 36,
+    "box": [
+      0.085,
+      0.467,
+      0.94,
+      0.93
+    ],
+    "alt": "Présentation en colonnes des prépositions d’Occidental et de leurs exemples",
+    "after": 41,
+    "issue": "b81",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kRo5NnWTP/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1240,
+    "height": 981,
+    "web": "/illustrationes/b81/prepositiones.webp",
+    "original": "illustrations/originales/b81/prepositiones.png"
+  }
+]

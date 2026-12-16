@@ -1,0 +1,35 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 61,
+    "9": 62,
+    "21": 63,
+    "564": 64,
+    "39": 65,
+    "48": 66,
+    "59": 67,
+    "568": 68,
+    "74": 69,
+    "84": 70,
+    "94": 71,
+    "103": 72
+  },
+  "page_splits": [
+    {
+      "block": 29,
+      "next_block": 564,
+      "starts_with": "adaptat\nal stil de Occidental quo"
+    },
+    {
+      "block": 64,
+      "next_block": 568,
+      "starts_with": "novas queles noi va reciver, ne"
+    }
+  ],
+  "scans": "Vues 61–72 du manifeste ÖNB 13191A6E.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b71/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

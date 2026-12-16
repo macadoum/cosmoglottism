@@ -1,0 +1,116 @@
+[
+  {
+    "page": 35,
+    "ratio": 1.463809,
+    "source": "/facsimile/b81/#scan-35",
+    "label": 37,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.092,
+          0.024,
+          0.888,
+          0.226
+        ],
+        "width": 1133,
+        "height": 421,
+        "web": "/illustrationes/b81/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 81, may 1946",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kRnxqFgK7/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "ratio": 1.46069,
+    "source": "/facsimile/b81/#scan-36",
+    "label": 38,
+    "figures": [
+      {
+        "id": "prepositiones",
+        "box": [
+          0.085,
+          0.467,
+          0.94,
+          0.93
+        ],
+        "width": 1240,
+        "height": 981,
+        "web": "/illustrationes/b81/prepositiones.webp",
+        "alt": "Présentation en colonnes des prépositions d’Occidental et de leurs exemples",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kRo5NnWTP/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 37,
+    "ratio": 1.464138,
+    "source": "/facsimile/b81/#scan-37",
+    "label": 39,
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.46069,
+    "source": "/facsimile/b81/#scan-38",
+    "label": 40,
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.464138,
+    "source": "/facsimile/b81/#scan-39",
+    "label": 41,
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.46069,
+    "source": "/facsimile/b81/#scan-40",
+    "label": 42,
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.464138,
+    "source": "/facsimile/b81/#scan-41",
+    "label": 43,
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.460351,
+    "source": "/facsimile/b81/#scan-42",
+    "label": 44,
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.464138,
+    "source": "/facsimile/b81/#scan-43",
+    "label": 45,
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.46069,
+    "source": "/facsimile/b81/#scan-44",
+    "label": 46,
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.464138,
+    "source": "/facsimile/b81/#scan-45",
+    "label": 47,
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.46069,
+    "source": "/facsimile/b81/#scan-46",
+    "label": 48,
+    "figures": []
+  }
+]

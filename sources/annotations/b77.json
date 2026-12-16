@@ -1,0 +1,24 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 133,
+    "14": 134,
+    "26": 135,
+    "37": 136,
+    "49": 137,
+    "60": 138,
+    "72": 139,
+    "83": 140,
+    "96": 141,
+    "101": 142,
+    "112": 143,
+    "127": 144
+  },
+  "page_splits": [],
+  "scans": "Vues 133–144 du manifeste ÖNB 13191A6E.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b77/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

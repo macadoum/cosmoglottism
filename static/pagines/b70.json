@@ -1,0 +1,89 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.464167,
+    "source": "/facsimile/b70/#scan-49",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.057,
+          0.059,
+          0.863,
+          0.271
+        ],
+        "width": 968,
+        "height": 372,
+        "web": "/illustrationes/b70/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 70, may 1945",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.462069,
+    "source": "/facsimile/b70/#scan-50",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.464138,
+    "source": "/facsimile/b70/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.462403,
+    "source": "/facsimile/b70/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.463809,
+    "source": "/facsimile/b70/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.462069,
+    "source": "/facsimile/b70/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.464138,
+    "source": "/facsimile/b70/#scan-55",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.462069,
+    "source": "/facsimile/b70/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.464138,
+    "source": "/facsimile/b70/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.462069,
+    "source": "/facsimile/b70/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.464138,
+    "source": "/facsimile/b70/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.462069,
+    "source": "/facsimile/b70/#scan-60",
+    "figures": []
+  }
+]

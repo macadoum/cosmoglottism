@@ -1,0 +1,55 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 11,
+    "512": 12,
+    "513": 13,
+    "19": 14,
+    "27": 15,
+    "516": 16,
+    "517": 17,
+    "518": 18,
+    "61": 19,
+    "67": 20,
+    "76": 21,
+    "522": 22
+  },
+  "page_splits": [
+    {
+      "block": 10,
+      "next_block": 512,
+      "starts_with": "esser li organe\nrepresentativ del tot"
+    },
+    {
+      "block": 13,
+      "next_block": 513,
+      "starts_with": "nor\nlingue. On vell forsan posser"
+    },
+    {
+      "block": 37,
+      "next_block": 516,
+      "starts_with": "on desirat aplicar e propagar it"
+    },
+    {
+      "block": 46,
+      "next_block": 517,
+      "starts_with": "idé de restricter li vocabularium a"
+    },
+    {
+      "block": 52,
+      "next_block": 518,
+      "starts_with": "milieu (francesi), umlaut (german), gheisha (japanese"
+    },
+    {
+      "block": 85,
+      "next_block": 522,
+      "starts_with": "de fer français) Nró 74 contene"
+    }
+  ],
+  "scans": "Vues 11–22 du manifeste ÖNB 13191A70.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b87/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 1,
+    "12": 2,
+    "24": 3,
+    "33": 4,
+    "43": 5,
+    "506": 6,
+    "507": 7,
+    "67": 8,
+    "86": 9,
+    "99": 10,
+    "114": 11,
+    "130": 12
+  },
+  "page_splits": [
+    {
+      "block": 49,
+      "next_block": 506,
+      "starts_with": "restant de ti memorabil judicie: It"
+    },
+    {
+      "block": 57,
+      "next_block": 507,
+      "starts_with": "esperantic revúe\n«La Lumo», ma, adjunte"
+    }
+  ],
+  "scans": "Vues 1–12 du manifeste ÖNB 13191A71.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b96/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  },
+  "verse": [
+    70
+  ],
+  "omit": [
+    68
+  ]
+}

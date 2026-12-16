@@ -15,6 +15,8 @@
 - B 16 à B 30 suivent les transcriptions d’Occidental-lang.com parues d’avril 1938 à janvier 1942. Les bandeaux de B 26 et B 27 indiquent tous deux septembre 1941. Les bandeaux de novembre et décembre donnent les numéros 28 (3) et 29 (4). [Plan de parution](https://occidental-lang.com/cosmoglotta/planDeAparition.html), [B 16](https://occidental-lang.com/cosmoglotta/nro/B-016.html), [B 30](https://occidental-lang.com/cosmoglotta/nro/B-030.html).
 - B 31 à B 45 suivent les transcriptions d’Occidental-lang.com. Les numéros B 31 à B 41 ont une page individuelle. Les quatre fascicules de 1943 sont extraits à partir de leur titre dans le recueil commun. [B 31](https://occidental-lang.com/cosmoglotta/nro/B-031.html), [B 41](https://occidental-lang.com/cosmoglotta/nro/B-041.html), [recueil à partir de B 42](https://occidental-lang.com/cosmoglotta/nro/theRest.html).
 - B 46 à B 65 sont extraits du même recueil. Chaque transcription est délimitée par le titre de son fascicule. Les bandeaux imprimés restituent « Nró 49 » et « Serie B » dans B 49 et B 58. [Recueil des transcriptions](https://occidental-lang.com/cosmoglotta/nro/theRest.html).
+- B 66 à B 99 sont extraits du même recueil. Les limites des fascicules et les folios ont été recoupés avec les quatre volumes de l’ÖNB. [Recueil des transcriptions](https://occidental-lang.com/cosmoglotta/nro/theRest.html).
+- B 100 à B 107 sont datés d’après le plan de parution rétrospectif. La Biblioteca Ramon Molera catalogue des exemplaires imprimés de B 101, B 103, B 105 et B 107. [Plan de parution 1922–1972](https://web.archive.org/web/20210415025601/https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0g&datum=1922&page=73&size=45), [catalogue de la Biblioteca Ramon Molera](https://bibliotekomolera.org/C_ca.html).
 - La page d’accueil d’Occidental-lang.com indique que l’orthographe des transcriptions a été actualisée. Son dépôt public n’expose pas de licence via le point d’accès GitHub consulté. PBworks affiche une mention d’usage non commercial. La republication des transcriptions et les droits des textes originaux demandent une vérification par contributeur ou titulaire. [Occidental-lang.com](https://occidental-lang.com/), [dépôt des transcriptions](https://github.com/occidental-lang/cosmoglotta), [index PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage).
 
 ## Fac-similés
@@ -35,6 +37,10 @@
 | B 42 à B 45 | Pages 1 à 48 du [volume de 1943](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6C), par fascicules de douze pages. |
 | B 46 à B 53 | Pages 49 à 144 du [volume de 1943](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6C), par fascicules de douze pages. |
 | B 54 à B 65 | Pages 1 à 144 du [volume de 1944](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6D), par fascicules de douze pages. |
+| B 66 à B 77 | 144 vues du [volume de 1945](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6E), par fascicules de douze pages. |
+| B 78 à B 85 | 92 vues du [volume de 1946](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6F). Les pages imprimées 35–36 et 63–64 manquent. Le haut de la page 80 est lacunaire. |
+| B 86 à B 95 | 110 vues du [volume de 1947](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A70). Les pages imprimées 5–6, 45–46, 57–58, 81–82 et 117–118 manquent dans les scans. L’index annuel figure en page 120. |
+| B 96 à B 99 | 48 vues du [volume de 1948](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A71). Le dernier fascicule occupe les pages imprimées 97 à 108. |
 
 Les prospectus sans date restent consultables dans les recueils de la bibliothèque. Leur rattachement à un fascicule précis reste à établir. [Recueil de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A62), [recueil de 1939](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A68).
 

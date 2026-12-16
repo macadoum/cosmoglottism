@@ -1,0 +1,35 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 13,
+    "19": 14,
+    "34": 15,
+    "516": 16,
+    "55": 17,
+    "518": 18,
+    "81": 19,
+    "95": 20,
+    "106": 21,
+    "117": 22,
+    "124": 23,
+    "131": 24
+  },
+  "page_splits": [
+    {
+      "block": 42,
+      "next_block": 516,
+      "starts_with": "long in Polonia, li expression-maniere"
+    },
+    {
+      "block": 67,
+      "next_block": 518,
+      "starts_with": "e li vocabularium de Sr. Matejka"
+    }
+  ],
+  "scans": "Vues 13–24 du manifeste ÖNB 13191A71.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b97/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

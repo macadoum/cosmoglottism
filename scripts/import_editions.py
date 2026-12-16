@@ -15,6 +15,7 @@ from fetch_sources import BIBLIOGRAPHY, CACHE, ROOT
 
 ALLOWED = set("a abbr b blockquote br caption cite code dd div dl dt em h2 h3 h4 h5 h6 hr i li ol p pre q s small span strong sub sup table tbody td tfoot th thead tr u ul".split())
 PAGE_END = re.compile(r"-\s*(\d+)\s*-")
+ISSUE_HEADING = re.compile(r"^Cosmoglotta [AB] \d+ \(")
 INITIALS = r"(?:[A-Z]\.\s*){2,5}"
 SIGNATURE = re.compile(rf"(?:Com\.\s*)?{INITIALS}|(?:[A-Z]\.\s*){{1,3}}[A-ZÀ-ÖØ-Þ][\w’'-]+\.?")
 ATTRIBUTION = re.compile(r"\((?:Secun|Ex|Adaptat|Traductet)\s+.{3,170}\)", re.IGNORECASE)
@@ -67,8 +68,10 @@ def source_blocks(issue, raw):
     expected = issue["identity"]
     if issue.get("heading_xpath"):
         start = container.index(issue_heading(issue, container))
+        collected = urlsplit(issue["transcript"]).path.endswith("/theRest.html")
         end = next((i for i in range(start + 1, len(container))
-                    if container[i].tag == "h1"), len(container))
+                    if container[i].tag == "h1"
+                    and (not collected or ISSUE_HEADING.match(relevant_text(container[i])))), len(container))
         return [(i - start, container[i]) for i in range(start + 1, end)]
     if expected not in root.xpath("string(//title)"):
         raise ValueError(f'{issue["id"]}: identité PBworks inattendue')
@@ -90,8 +93,10 @@ def bibliography_entry(issue, bibliography, raw):
     return {"source": issue["transcript"], "titre_transcription": title}
 
 
-def clean(block, issue):
+def clean(block, issue, tag=None):
     node = deepcopy(block)
+    if tag:
+        node.tag = tag
     for comment in node.xpath(".//comment()"):
         parent = comment.getparent()
         if comment.tail:
@@ -336,7 +341,8 @@ def issue_content(issue, raw, annotations, assets):
             continue
         if original.tag == "div" and not value:
             continue
-        block = clean(original, issue)
+        tag = "p" if original.tag == "h1" and index in paragraphs else None
+        block = clean(original, issue, tag)
         if "[loweralpha]" in value:
             block = restore_alphabetic_lists(block)
         validated_blocks.add(index)

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 13,
+    "box": [
+      0.116,
+      0.003,
+      0.917,
+      0.231
+    ],
+    "alt": "Cosmoglotta, série B, nº 97, may 1948",
+    "issue": "b97",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A71/uk4nGb4kQnkJyNgm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1162,
+    "height": 484,
+    "web": "/illustrationes/b97/bandeau.webp",
+    "original": "illustrations/originales/b97/bandeau.png"
+  }
+]

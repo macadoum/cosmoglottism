@@ -1,0 +1,45 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 89,
+    "11": 90,
+    "14": 91,
+    "592": 92,
+    "28": 93,
+    "594": 94,
+    "46": 95,
+    "596": 96,
+    "597": 97,
+    "65": 98,
+    "77": 99,
+    "92": 100
+  },
+  "page_splits": [
+    {
+      "block": 17,
+      "next_block": 592,
+      "starts_with": "ortografie\napartene a romanic popules durante"
+    },
+    {
+      "block": 36,
+      "next_block": 594,
+      "starts_with": "esser abolit quam superflui o ínapt"
+    },
+    {
+      "block": 50,
+      "next_block": 596,
+      "starts_with": "de\nDoksy, li bell centre turistic"
+    },
+    {
+      "block": 58,
+      "next_block": 597,
+      "starts_with": "qualmen on deve pregar. In li"
+    }
+  ],
+  "scans": "Vues 89–100 du manifeste ÖNB 13191A70.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b94/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

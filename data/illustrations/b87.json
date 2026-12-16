@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 11,
+    "box": [
+      0.079,
+      0.073,
+      0.885,
+      0.295
+    ],
+    "alt": "Cosmoglotta, série B, nº 87, februar 1947",
+    "issue": "b87",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kQnkJyNgm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1147,
+    "height": 462,
+    "web": "/illustrationes/b87/bandeau.webp",
+    "original": "illustrations/originales/b87/bandeau.png"
+  }
+]

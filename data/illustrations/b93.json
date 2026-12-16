@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 77,
+    "box": [
+      0.095,
+      0.02,
+      0.902,
+      0.25
+    ],
+    "alt": "Cosmoglotta, série B, nº 93, octobre 1947",
+    "issue": "b93",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kUH9caUff/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1170,
+    "height": 488,
+    "web": "/illustrationes/b93/bandeau.webp",
+    "original": "illustrations/originales/b93/bandeau.png"
+  },
+  {
+    "id": "pronomines",
+    "role": "illustration",
+    "page": 79,
+    "box": [
+      0.08,
+      0.029,
+      0.914,
+      0.231
+    ],
+    "alt": "Tableau comparatif des pronoms proposés par Matejka, Berger et Raxworthy",
+    "after": 38,
+    "issue": "b93",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kUHNhe8xD/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1209,
+    "height": 429,
+    "web": "/illustrationes/b93/pronomines.webp",
+    "original": "illustrations/originales/b93/pronomines.png"
+  }
+]

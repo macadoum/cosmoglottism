@@ -1,0 +1,38 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 35,
+    "13": 36,
+    "43": 37,
+    "77": 38,
+    "117": 39,
+    "151": 40,
+    "189": 41,
+    "203": 42,
+    "210": 43,
+    "222": 44,
+    "234": 45,
+    "248": 46
+  },
+  "page_splits": [],
+  "scans": "Vues 35–46 du manifeste ÖNB 13191A6F.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b81/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  },
+  "replace": {
+    "177": [
+      "[quote, \"Pierre Lerond, Folligny, Francia\"]",
+      "Pierre Lerond, Folligny, Francia"
+    ],
+    "181": [
+      "[quote, \"E. Berggren, Stockholm, Svedia\"]",
+      "E. Berggren, Stockholm, Svedia"
+    ],
+    "185": [
+      "[quote, M. Martinet, Rouen, Francia]",
+      "M. Martinet, Rouen, Francia"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 109,
+    "box": [
+      0.071,
+      0.088,
+      0.881,
+      0.294
+    ],
+    "alt": "Cosmoglotta, série B, nº 75, octobre 1945",
+    "issue": "b75",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4nbnQsunAh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 972,
+    "height": 362,
+    "web": "/illustrationes/b75/bandeau.webp",
+    "original": "illustrations/originales/b75/bandeau.png"
+  }
+]

@@ -534,6 +534,112 @@
   "b65": [
     {"id": "bandeau", "role": "cover", "page": 133, "box": [0.104, 0.02, 0.931, 0.21], "alt": "Cosmoglotta, série B, nº 65, decembre 1944"}
   ],
+  "b66": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.105, 0.043, 0.903, 0.242], "alt": "Cosmoglotta, série B, nº 66, januar 1945"}
+  ],
+  "b67": [
+    {"id": "bandeau", "role": "cover", "page": 13, "box": [0.11, 0.009, 0.913, 0.211], "alt": "Cosmoglotta, série B, nº 67, februar 1945"}
+  ],
+  "b68": [
+    {"id": "bandeau", "role": "cover", "page": 25, "box": [0.092, 0.043, 0.911, 0.245], "alt": "Cosmoglotta, série B, nº 68, marte 1945"}
+  ],
+  "b69": [
+    {"id": "bandeau", "role": "cover", "page": 37, "box": [0.077, 0.036, 0.881, 0.229], "alt": "Cosmoglotta, série B, nº 69, april 1945"}
+  ],
+  "b70": [
+    {"id": "bandeau", "role": "cover", "page": 49, "box": [0.057, 0.059, 0.863, 0.271], "alt": "Cosmoglotta, série B, nº 70, may 1945"}
+  ],
+  "b71": [
+    {"id": "bandeau", "role": "cover", "page": 61, "box": [0.079, 0.036, 0.881, 0.248], "alt": "Cosmoglotta, série B, nº 71, junio 1945"}
+  ],
+  "b72": [
+    {"id": "bandeau", "role": "cover", "page": 73, "box": [0.076, 0.053, 0.885, 0.252], "alt": "Cosmoglotta, série B, nº 72, julí 1945"}
+  ],
+  "b73": [
+    {"id": "bandeau", "role": "cover", "page": 85, "box": [0.093, 0.052, 0.897, 0.254], "alt": "Cosmoglotta, série B, nº 73, august 1945"}
+  ],
+  "b74": [
+    {"id": "bandeau", "role": "cover", "page": 97, "box": [0.079, 0.084, 0.886, 0.291], "alt": "Cosmoglotta, série B, nº 74, septembre 1945"}
+  ],
+  "b75": [
+    {"id": "bandeau", "role": "cover", "page": 109, "box": [0.071, 0.088, 0.881, 0.294], "alt": "Cosmoglotta, série B, nº 75, octobre 1945"}
+  ],
+  "b76": [
+    {"id": "bandeau", "role": "cover", "page": 121, "box": [0.075, 0.1, 0.873, 0.319], "alt": "Cosmoglotta, série B, nº 76, novembre 1945"}
+  ],
+  "b77": [
+    {"id": "bandeau", "role": "cover", "page": 133, "box": [0.065, 0.047, 0.853, 0.25], "alt": "Cosmoglotta, série B, nº 77, decembre 1945"}
+  ],
+  "b78": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.104, 0.006, 0.901, 0.218], "alt": "Cosmoglotta, série B, nº 78, januar 1946"}
+  ],
+  "b79": [
+    {"id": "bandeau", "role": "cover", "page": 13, "box": [0.083, 0.03, 0.892, 0.231], "alt": "Cosmoglotta, série B, nº 79, februar 1946"}
+  ],
+  "b80": [
+    {"id": "bandeau", "role": "cover", "page": 25, "box": [0.074, 0.003, 0.878, 0.139], "alt": "Cosmoglotta, série B, nº 80, april 1946"},
+    {"id": "nova-de-wahl", "role": "illustration", "page": 25, "box": [0.065, 0.14, 0.884, 0.226], "alt": "Encadré signalant qu’Edgar de Wahl est vivant à Tallinn", "after": 4}
+  ],
+  "b81": [
+    {"id": "bandeau", "role": "cover", "page": 35, "box": [0.092, 0.024, 0.888, 0.226], "alt": "Cosmoglotta, série B, nº 81, may 1946"},
+    {"id": "prepositiones", "role": "illustration", "page": 36, "box": [0.085, 0.467, 0.94, 0.93], "alt": "Présentation en colonnes des prépositions d’Occidental et de leurs exemples", "after": 41}
+  ],
+  "b82": [
+    {"id": "bandeau", "role": "cover", "page": 47, "box": [0.081, 0.023, 0.875, 0.231], "alt": "Cosmoglotta, série B, nº 82, julí 1946"}
+  ],
+  "b83": [
+    {"id": "bandeau", "role": "cover", "page": 59, "box": [0.076, 0.032, 0.875, 0.239], "alt": "Cosmoglotta, série B, nº 83, august 1946"},
+    {"id": "abreviationes", "role": "illustration", "page": 63, "box": [0.074, 0.45, 0.921, 0.89], "alt": "Tableau des abréviations générales et des premières catégories", "after": 101}
+  ],
+  "b84": [
+    {"id": "bandeau", "role": "cover", "page": 69, "box": [0.107, 0.035, 0.914, 0.233], "alt": "Cosmoglotta, série B, nº 84, septembre 1946"}
+  ],
+  "b85": [
+    {"id": "bandeau", "role": "cover", "page": 81, "box": [0.092, 0.023, 0.897, 0.231], "alt": "Cosmoglotta, série B, nº 85, novembre 1946"}
+  ],
+  "b86": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.084, 0.022, 0.883, 0.214], "alt": "Cosmoglotta, série B, nº 86, januar 1947"}
+  ],
+  "b87": [
+    {"id": "bandeau", "role": "cover", "page": 11, "box": [0.079, 0.073, 0.885, 0.295], "alt": "Cosmoglotta, série B, nº 87, februar 1947"}
+  ],
+  "b88": [
+    {"id": "bandeau", "role": "cover", "page": 23, "box": [0.06, 0.051, 0.861, 0.275], "alt": "Cosmoglotta, série B, nº 88, marte 1947"}
+  ],
+  "b89": [
+    {"id": "bandeau", "role": "cover", "page": 35, "box": [0.112, 0.045, 0.912, 0.248], "alt": "Cosmoglotta, série B, nº 89, may 1947"}
+  ],
+  "b90": [
+    {"id": "bandeau", "role": "cover", "page": 45, "box": [0.098, 0.023, 0.895, 0.236], "alt": "Cosmoglotta, série B, nº 90, junio 1947"}
+  ],
+  "b91": [
+    {"id": "bandeau", "role": "cover", "page": 55, "box": [0.1, 0.065, 0.9, 0.296], "alt": "Cosmoglotta, série B, nº 91, julí 1947"}
+  ],
+  "b92": [
+    {"id": "bandeau", "role": "cover", "page": 67, "box": [0.103, 0.02, 0.906, 0.242], "alt": "Cosmoglotta, série B, nº 92, septembre 1947"}
+  ],
+  "b93": [
+    {"id": "bandeau", "role": "cover", "page": 77, "box": [0.095, 0.02, 0.902, 0.25], "alt": "Cosmoglotta, série B, nº 93, octobre 1947"},
+    {"id": "pronomines", "role": "illustration", "page": 79, "box": [0.08, 0.029, 0.914, 0.231], "alt": "Tableau comparatif des pronoms proposés par Matejka, Berger et Raxworthy", "after": 38}
+  ],
+  "b94": [
+    {"id": "bandeau", "role": "cover", "page": 89, "box": [0.074, 0.012, 0.88, 0.236], "alt": "Cosmoglotta, série B, nº 94, novembre 1947"}
+  ],
+  "b95": [
+    {"id": "bandeau", "role": "cover", "page": 101, "box": [0.086, 0.014, 0.891, 0.239], "alt": "Cosmoglotta, série B, nº 95, decembre 1947"}
+  ],
+  "b96": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.108, 0.019, 0.914, 0.246], "alt": "Cosmoglotta, série B, nº 96, februar 1948"}
+  ],
+  "b97": [
+    {"id": "bandeau", "role": "cover", "page": 13, "box": [0.116, 0.003, 0.917, 0.231], "alt": "Cosmoglotta, série B, nº 97, may 1948"}
+  ],
+  "b98": [
+    {"id": "bandeau", "role": "cover", "page": 25, "box": [0.105, 0.011, 0.905, 0.236], "alt": "Cosmoglotta, série B, nº 98, august 1948"}
+  ],
+  "b99": [
+    {"id": "bandeau", "role": "cover", "page": 37, "box": [0.056, 0.014, 0.866, 0.234], "alt": "Cosmoglotta, série B, nº 99, novembre 1948"}
+  ],
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}

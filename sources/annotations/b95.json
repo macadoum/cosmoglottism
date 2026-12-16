@@ -1,0 +1,49 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 101,
+    "602": 102,
+    "23": 103,
+    "36": 104,
+    "46": 105,
+    "53": 106,
+    "84": 107,
+    "95": 108,
+    "114": 109,
+    "131": 110
+  },
+  "page_splits": [
+    {
+      "block": 11,
+      "next_block": 602,
+      "starts_with": "nationes\nposse talmen monstrar al tot"
+    }
+  ],
+  "scans": "Vues 101–110 du manifeste ÖNB 13191A70.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b95/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination.",
+    "verified_edits": [
+      "Les p. 117 et 118 manquent dans les exemplaires numériques comparés. L’index annuel, p. 120, suit le fascicule."
+    ]
+  },
+  "replace": {
+    "65": [
+      "[quote, Palladius]",
+      "Palladius"
+    ],
+    "69": [
+      "[quote, La Bruyère]",
+      "La Bruyère"
+    ],
+    "73": [
+      "[quote, Machiavel]",
+      "Machiavel"
+    ],
+    "77": [
+      "[quote, Edmond Jaloux]",
+      "Edmond Jaloux"
+    ]
+  }
+}

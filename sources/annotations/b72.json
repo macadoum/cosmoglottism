@@ -1,0 +1,35 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 73,
+    "12": 74,
+    "25": 75,
+    "32": 76,
+    "577": 77,
+    "578": 78,
+    "53": 79,
+    "59": 80,
+    "68": 81,
+    "74": 82,
+    "94": 83,
+    "104": 84
+  },
+  "page_splits": [
+    {
+      "block": 36,
+      "next_block": 577,
+      "starts_with": "un alternativ\nsistema de conjugation sintactic"
+    },
+    {
+      "block": 41,
+      "next_block": 578,
+      "starts_with": "al fundamental traves del sistema, pro"
+    }
+  ],
+  "scans": "Vues 73–84 du manifeste ÖNB 13191A6E.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b72/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination."
+  }
+}

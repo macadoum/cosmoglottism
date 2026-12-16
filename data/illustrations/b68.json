@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 25,
+    "box": [
+      0.092,
+      0.043,
+      0.911,
+      0.245
+    ],
+    "alt": "Cosmoglotta, série B, nº 68, marte 1945",
+    "issue": "b68",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 983,
+    "height": 355,
+    "web": "/illustrationes/b68/bandeau.webp",
+    "original": "illustrations/originales/b68/bandeau.png"
+  }
+]

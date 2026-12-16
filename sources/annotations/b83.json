@@ -1,0 +1,36 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 59,
+    "11": 60,
+    "24": 61,
+    "41": 62,
+    "54": 63,
+    "108": 64,
+    "173": 65,
+    "566": 66,
+    "567": 67,
+    "206": 68
+  },
+  "page_splits": [
+    {
+      "block": 183,
+      "next_block": 566,
+      "starts_with": "li nó 100, e un lettre"
+    },
+    {
+      "block": 196,
+      "next_block": 567,
+      "starts_with": "2 1/2 págines esset consacrat"
+    }
+  ],
+  "scans": "Vues 59–68 du manifeste ÖNB 13191A6F.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b83/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination.",
+    "verified_edits": [
+      "Les p. 63 et 64 manquent dans les exemplaires numériques comparés."
+    ]
+  }
+}

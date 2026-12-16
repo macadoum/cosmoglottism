@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 133,
+    "box": [
+      0.065,
+      0.047,
+      0.853,
+      0.25
+    ],
+    "alt": "Cosmoglotta, série B, nº 77, decembre 1945",
+    "issue": "b77",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4ndGP8xGtu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 946,
+    "height": 356,
+    "web": "/illustrationes/b77/bandeau.webp",
+    "original": "illustrations/originales/b77/bandeau.png"
+  }
+]

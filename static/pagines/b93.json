@@ -1,0 +1,116 @@
+[
+  {
+    "page": 77,
+    "ratio": 1.462069,
+    "source": "/facsimile/b93/#scan-77",
+    "label": 85,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.095,
+          0.02,
+          0.902,
+          0.25
+        ],
+        "width": 1170,
+        "height": 488,
+        "web": "/illustrationes/b93/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 93, octobre 1947",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kUH9caUff/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "ratio": 1.46069,
+    "source": "/facsimile/b93/#scan-78",
+    "label": 86,
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.462069,
+    "source": "/facsimile/b93/#scan-79",
+    "label": 87,
+    "figures": [
+      {
+        "id": "pronomines",
+        "box": [
+          0.08,
+          0.029,
+          0.914,
+          0.231
+        ],
+        "width": 1209,
+        "height": 429,
+        "web": "/illustrationes/b93/pronomines.webp",
+        "alt": "Tableau comparatif des pronoms proposés par Matejka, Berger et Raxworthy",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kUHNhe8xD/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 80,
+    "ratio": 1.46069,
+    "source": "/facsimile/b93/#scan-80",
+    "label": 88,
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.462403,
+    "source": "/facsimile/b93/#scan-81",
+    "label": 89,
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.46069,
+    "source": "/facsimile/b93/#scan-82",
+    "label": 90,
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.462069,
+    "source": "/facsimile/b93/#scan-83",
+    "label": 91,
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.46069,
+    "source": "/facsimile/b93/#scan-84",
+    "label": 92,
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.462403,
+    "source": "/facsimile/b93/#scan-85",
+    "label": 93,
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.46069,
+    "source": "/facsimile/b93/#scan-86",
+    "label": 94,
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.462069,
+    "source": "/facsimile/b93/#scan-87",
+    "label": 95,
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.46069,
+    "source": "/facsimile/b93/#scan-88",
+    "label": 96,
+    "figures": []
+  }
+]

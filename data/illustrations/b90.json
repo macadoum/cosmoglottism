@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 45,
+    "box": [
+      0.098,
+      0.023,
+      0.895,
+      0.236
+    ],
+    "alt": "Cosmoglotta, série B, nº 90, junio 1947",
+    "issue": "b90",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1156,
+    "height": 451,
+    "web": "/illustrationes/b90/bandeau.webp",
+    "original": "illustrations/originales/b90/bandeau.png"
+  }
+]

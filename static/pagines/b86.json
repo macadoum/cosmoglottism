@@ -1,0 +1,83 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.462069,
+    "source": "/facsimile/b86/#scan-1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.084,
+          0.022,
+          0.883,
+          0.214
+        ],
+        "width": 1158,
+        "height": 407,
+        "web": "/illustrationes/b86/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 86, januar 1947",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.46069,
+    "source": "/facsimile/b86/#scan-2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.462069,
+    "source": "/facsimile/b86/#scan-3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.46069,
+    "source": "/facsimile/b86/#scan-4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.462069,
+    "source": "/facsimile/b86/#scan-5",
+    "label": 7,
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.46069,
+    "source": "/facsimile/b86/#scan-6",
+    "label": 8,
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.462069,
+    "source": "/facsimile/b86/#scan-7",
+    "label": 9,
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.46069,
+    "source": "/facsimile/b86/#scan-8",
+    "label": 10,
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.4625,
+    "source": "/facsimile/b86/#scan-9",
+    "label": 11,
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.46069,
+    "source": "/facsimile/b86/#scan-10",
+    "label": 12,
+    "figures": []
+  }
+]

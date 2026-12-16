@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 25,
+    "box": [
+      0.105,
+      0.011,
+      0.905,
+      0.236
+    ],
+    "alt": "Cosmoglotta, série B, nº 98, august 1948",
+    "issue": "b98",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A71/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1160,
+    "height": 477,
+    "web": "/illustrationes/b98/bandeau.webp",
+    "original": "illustrations/originales/b98/bandeau.png"
+  }
+]

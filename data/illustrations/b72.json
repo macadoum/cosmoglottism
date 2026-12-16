@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 73,
+    "box": [
+      0.076,
+      0.053,
+      0.885,
+      0.252
+    ],
+    "alt": "Cosmoglotta, série B, nº 72, julí 1945",
+    "issue": "b72",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4kTn3MSKrV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1173,
+    "height": 422,
+    "web": "/illustrationes/b72/bandeau.webp",
+    "original": "illustrations/originales/b72/bandeau.png"
+  }
+]

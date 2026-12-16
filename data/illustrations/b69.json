@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 37,
+    "box": [
+      0.077,
+      0.036,
+      0.881,
+      0.229
+    ],
+    "alt": "Cosmoglotta, série B, nº 69, april 1945",
+    "issue": "b69",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A6E/uk4nGb4kRnxqFgK7/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1165,
+    "height": 409,
+    "web": "/illustrationes/b69/bandeau.webp",
+    "original": "illustrations/originales/b69/bandeau.png"
+  }
+]

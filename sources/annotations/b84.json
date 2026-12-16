@@ -1,0 +1,43 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 69,
+    "570": 70,
+    "29": 71,
+    "37": 72,
+    "573": 73,
+    "574": 74,
+    "54": 75,
+    "60": 76,
+    "67": 77,
+    "90": 78,
+    "105": 79,
+    "117": 80
+  },
+  "page_splits": [
+    {
+      "block": 16,
+      "next_block": 570,
+      "starts_with": "moné»\n(yo ancor es povri). «Anglia"
+    },
+    {
+      "block": 42,
+      "next_block": 573,
+      "starts_with": "nationes,\nconfessiones\n(eclesies), inter medicos, teologos"
+    },
+    {
+      "block": 45,
+      "next_block": 574,
+      "starts_with": "international\nquel multis identificat con Esperanto"
+    }
+  ],
+  "scans": "Vues 69–80 du manifeste ÖNB 13191A6F.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b84/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination.",
+    "verified_edits": [
+      "Le haut de la p. 80 manque dans le scan et dans la transcription."
+    ]
+  }
+}

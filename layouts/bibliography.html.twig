@@ -1,0 +1,10 @@
+{% extends 'base.html.twig' %}
+{% block main %}
+<main id="contenete" class="frame">
+  <section class="catalogue">
+    <p><a href="/#numeros">← Retornar al archives</a></p>
+    <h1>{{ page.title }}</h1>
+    {{ page.content|raw }}
+  </section>
+</main>
+{% endblock %}

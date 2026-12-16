@@ -1,0 +1,102 @@
+[
+  {
+    "page": 59,
+    "ratio": 1.464138,
+    "source": "/facsimile/b83/#scan-59",
+    "label": 61,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.076,
+          0.032,
+          0.875,
+          0.239
+        ],
+        "width": 1159,
+        "height": 439,
+        "web": "/illustrationes/b83/bandeau.webp",
+        "alt": "Cosmoglotta, série B, nº 83, august 1946",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kTGw6JB3K/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 60,
+    "ratio": 1.46069,
+    "source": "/facsimile/b83/#scan-60",
+    "label": 62,
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.462069,
+    "source": "/facsimile/b83/#scan-61",
+    "label": 65,
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.46069,
+    "source": "/facsimile/b83/#scan-62",
+    "label": 66,
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.462069,
+    "source": "/facsimile/b83/#scan-63",
+    "label": 67,
+    "figures": [
+      {
+        "id": "abreviationes",
+        "box": [
+          0.074,
+          0.45,
+          0.921,
+          0.89
+        ],
+        "width": 1228,
+        "height": 933,
+        "web": "/illustrationes/b83/abreviationes.webp",
+        "alt": "Tableau des abréviations générales et des premières catégories",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A6F/uk4nGb4kTHcMV9ty/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 64,
+    "ratio": 1.460351,
+    "source": "/facsimile/b83/#scan-64",
+    "label": 68,
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.462403,
+    "source": "/facsimile/b83/#scan-65",
+    "label": 69,
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.46069,
+    "source": "/facsimile/b83/#scan-66",
+    "label": 70,
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.462069,
+    "source": "/facsimile/b83/#scan-67",
+    "label": 71,
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.46069,
+    "source": "/facsimile/b83/#scan-68",
+    "label": 72,
+    "figures": []
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "sha256": "8c433c8d18bd33f51ee15b557cf21cd862b7eb5df995ddbc38367c598d36e8e5",
+  "markers": {
+    "1": 25,
+    "526": 26,
+    "527": 27,
+    "17": 28,
+    "24": 29,
+    "34": 30,
+    "44": 31,
+    "532": 32,
+    "70": 33,
+    "85": 34
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 526,
+      "starts_with": "li influentie de Basic English esset"
+    },
+    {
+      "block": 13,
+      "next_block": 527,
+      "starts_with": "verbe» (on save que Basic English"
+    },
+    {
+      "block": 51,
+      "next_block": 532,
+      "starts_with": "supermontat\nli obstacul per un sol"
+    }
+  ],
+  "scans": "Vues 25–34 du manifeste ÖNB 13191A6F.",
+  "collation": "Structure et repères comparés aux scans. Les repères qui traversent un tableau ou une liste suivent le bloc le plus proche.",
+  "metadata": {
+    "facsimile_path": "/facsimile/b80/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination.",
+    "verified_edits": [
+      "Le texte et le fac-similé s’arrêtent à la p. 34. Les p. 35 et 36 manquent dans les exemplaires numériques comparés."
+    ]
+  }
+}

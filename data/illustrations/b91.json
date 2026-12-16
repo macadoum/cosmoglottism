@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 55,
+    "box": [
+      0.1,
+      0.065,
+      0.9,
+      0.296
+    ],
+    "alt": "Cosmoglotta, série B, nº 91, julí 1947",
+    "issue": "b91",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A70/uk4nGb4kTGw6JB3K/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1139,
+    "height": 481,
+    "web": "/illustrationes/b91/bandeau.webp",
+    "original": "illustrations/originales/b91/bandeau.png"
+  }
+]
