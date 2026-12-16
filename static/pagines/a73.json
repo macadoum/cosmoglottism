@@ -1,0 +1,137 @@
+[
+  {
+    "page": 101,
+    "ratio": 1.527886,
+    "source": "/facsimiles/a73.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.271
+        ],
+        "width": 1047,
+        "height": 382,
+        "web": "/illustrationes/a73/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta novembre–decembre 1930",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n073_nov-dec/Kosmoglott-Cosmoglotta_%281930%29_n073_nov-dec.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 102,
+    "ratio": 1.519231,
+    "source": "/facsimiles/a73.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.540789,
+    "source": "/facsimiles/a73.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 104,
+    "ratio": 1.506329,
+    "source": "/facsimiles/a73.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 105,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a73.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.514687,
+    "source": "/facsimiles/a73.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 107,
+    "ratio": 1.527202,
+    "source": "/facsimiles/a73.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 108,
+    "ratio": 1.49563,
+    "source": "/facsimiles/a73.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 109,
+    "ratio": 1.535248,
+    "source": "/facsimiles/a73.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 110,
+    "ratio": 1.516624,
+    "source": "/facsimiles/a73.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 111,
+    "ratio": 1.538765,
+    "source": "/facsimiles/a73.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 112,
+    "ratio": 1.527202,
+    "source": "/facsimiles/a73.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 113,
+    "ratio": 1.534641,
+    "source": "/facsimiles/a73.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 114,
+    "ratio": 1.532552,
+    "source": "/facsimiles/a73.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 115,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a73.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 116,
+    "ratio": 1.520566,
+    "source": "/facsimiles/a73.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 117,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a73.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 118,
+    "ratio": 1.512102,
+    "source": "/facsimiles/a73.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 119,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a73.pdf#page=19",
+    "figures": []
+  },
+  {
+    "page": 120,
+    "ratio": 1.512755,
+    "source": "/facsimiles/a73.pdf#page=20",
+    "figures": []
+  }
+]

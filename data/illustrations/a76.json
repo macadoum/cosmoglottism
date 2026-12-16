@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 33,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.294
+    ],
+    "alt": "Bandeau original de Cosmoglotta may–junio 1931",
+    "issue": "a76",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n076_maj-jun/Kosmoglott-Cosmoglotta_%281931%29_n076_maj-jun.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 530,
+    "web": "/illustrationes/a76/bandeau.webp",
+    "original": "illustrations/originales/a76/bandeau.png"
+  },
+  {
+    "id": "ovre-biblioteca",
+    "role": "illustration",
+    "page": 56,
+    "after": 187,
+    "box": [
+      0.063,
+      0.551,
+      0.941,
+      0.87
+    ],
+    "alt": "Encadré de la Bibliotheca in Occidental des éditions Ovre",
+    "issue": "a76",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n076_maj-jun/Kosmoglott-Cosmoglotta_%281931%29_n076_maj-jun.pdf#page=24",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1319,
+    "height": 745,
+    "web": "/illustrationes/a76/ovre-biblioteca.webp",
+    "original": "illustrations/originales/a76/ovre-biblioteca.png"
+  }
+]

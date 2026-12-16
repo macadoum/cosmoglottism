@@ -1,0 +1,128 @@
+[
+  {
+    "page": 149,
+    "ratio": 1.540682,
+    "source": "/facsimiles/a64.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 150,
+    "ratio": 1.536649,
+    "source": "/facsimiles/a64.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 151,
+    "ratio": 1.519231,
+    "source": "/facsimiles/a64.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 152,
+    "ratio": 1.523871,
+    "source": "/facsimiles/a64.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 153,
+    "ratio": 1.53455,
+    "source": "/facsimiles/a64.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 154,
+    "ratio": 1.533943,
+    "source": "/facsimiles/a64.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 155,
+    "ratio": 1.519897,
+    "source": "/facsimiles/a64.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 156,
+    "ratio": 1.524548,
+    "source": "/facsimiles/a64.pdf#page=10",
+    "figures": [
+      {
+        "id": "assimilation-i",
+        "box": [
+          0.075,
+          0.07,
+          0.935,
+          0.9
+        ],
+        "width": 999,
+        "height": 1469,
+        "web": "/illustrationes/a64/assimilation-i.webp",
+        "alt": "Première page du tableau d’Edgar de Wahl sur l’assimilation des préfixes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n064_sep/Kosmoglott-Cosmoglotta_%281929%29_n064_sep.pdf#page=10"
+      }
+    ]
+  },
+  {
+    "page": 157,
+    "ratio": 1.538663,
+    "source": "/facsimiles/a64.pdf#page=11",
+    "figures": [
+      {
+        "id": "assimilation-ii",
+        "box": [
+          0.076,
+          0.07,
+          0.936,
+          0.604
+        ],
+        "width": 985,
+        "height": 941,
+        "web": "/illustrationes/a64/assimilation-ii.webp",
+        "alt": "Suite du tableau d’assimilation des préfixes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n064_sep/Kosmoglott-Cosmoglotta_%281929%29_n064_sep.pdf#page=11"
+      }
+    ]
+  },
+  {
+    "page": 158,
+    "ratio": 1.535948,
+    "source": "/facsimiles/a64.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 159,
+    "ratio": 1.522523,
+    "source": "/facsimiles/a64.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 160,
+    "ratio": 1.516624,
+    "source": "/facsimiles/a64.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 161,
+    "ratio": 1.544855,
+    "source": "/facsimiles/a64.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 162,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a64.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 163,
+    "ratio": 1.532552,
+    "source": "/facsimiles/a64.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 164,
+    "ratio": 1.519897,
+    "source": "/facsimiles/a64.pdf#page=18",
+    "figures": []
+  }
+]

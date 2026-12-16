@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 17,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.294
+    ],
+    "alt": "Bandeau original de Cosmoglotta marte–april 1931",
+    "issue": "a75",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n075_mar-apr/Kosmoglott-Cosmoglotta_%281931%29_n075_mar-apr.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 534,
+    "web": "/illustrationes/a75/bandeau.webp",
+    "original": "illustrations/originales/a75/bandeau.png"
+  },
+  {
+    "id": "sven-krikortz",
+    "role": "illustration",
+    "page": 21,
+    "after": 23,
+    "box": [
+      0.079,
+      0.383,
+      0.489,
+      0.801
+    ],
+    "alt": "Portrait de Sven Erik Krikortz",
+    "issue": "a75",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n075_mar-apr/Kosmoglott-Cosmoglotta_%281931%29_n075_mar-apr.pdf#page=5",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 623,
+    "height": 982,
+    "web": "/illustrationes/a75/sven-krikortz.webp",
+    "original": "illustrations/originales/a75/sven-krikortz.png"
+  }
+]

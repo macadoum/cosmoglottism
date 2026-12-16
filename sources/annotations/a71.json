@@ -1,0 +1,68 @@
+{
+  "sha256": "032b6bea1747a53ed4dd50eb8b18aaf077ee23429d862e632d31785c0bc85273",
+  "markers": {
+    "1": 69,
+    "1002": 70,
+    "19": 71,
+    "1004": 72,
+    "1005": 73,
+    "45": 74,
+    "60": 75,
+    "65": 76,
+    "1009": 77,
+    "1010": 78,
+    "90": 79,
+    "97": 80,
+    "102": 81,
+    "1014": 82,
+    "1015": 83,
+    "118": 84
+  },
+  "inline_notes": true,
+  "scans": "16 vues examinées, pages imprimées 69–84",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a71/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 1002,
+      "starts_with": "progress. Ci e ta, on posse introducter"
+    },
+    {
+      "block": 27,
+      "next_block": 1004,
+      "starts_with": "un litt rive, ma: rivete (clove\ncon"
+    },
+    {
+      "block": 32,
+      "next_block": 1005,
+      "starts_with": "derisiun († draschun: derision), esser († essar: esser),\nimaginer"
+    },
+    {
+      "block": 75,
+      "next_block": 1009,
+      "starts_with": "sovente con efect internal: botanizar, hamstrizar,\njudeizar"
+    },
+    {
+      "block": 82,
+      "next_block": 1010,
+      "starts_with": "Svenska\nOccidental-Förlaget. Ti libre contene un"
+    },
+    {
+      "block": 105,
+      "next_block": 1014,
+      "starts_with": "li redaction del periodico refusa Esperanto pro"
+    },
+    {
+      "block": 110,
+      "next_block": 1015,
+      "starts_with": "li futur va aportar li success desirat"
+    }
+  ],
+  "symbols": {
+    "[quote, August Pauly]": "(August Pauly)"
+  }
+}

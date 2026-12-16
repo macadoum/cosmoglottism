@@ -1,0 +1,74 @@
+{
+  "sha256": "b14c497400926b213603753afb652376c467dc04b51cfc57ccf79191f7729a17",
+  "markers": {
+    "1": 17,
+    "1002": 18,
+    "1003": 19,
+    "1004": 20,
+    "1005": 21,
+    "26": 22,
+    "33": 23,
+    "1008": 24,
+    "52": 25,
+    "68": 26,
+    "76": 27,
+    "101": 28,
+    "114": 29,
+    "124": 30,
+    "1015": 31,
+    "1016": 32
+  },
+  "inline_notes": true,
+  "scans": "16 vues examinées, pages imprimées 17–32",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a75/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 1002,
+      "starts_with": "clar, ni per propaganda por\nli angles"
+    },
+    {
+      "block": 14,
+      "next_block": 1003,
+      "starts_with": "Tande un\nnon-anglese posse leer fonetic"
+    },
+    {
+      "block": 19,
+      "next_block": 1004,
+      "starts_with": "risca changear lor historic\nscrition!) Esque Anglia"
+    },
+    {
+      "block": 21,
+      "next_block": 1005,
+      "starts_with": "dat nos rapiditá, noi\nva trovar, que"
+    },
+    {
+      "block": 38,
+      "next_block": 1008,
+      "starts_with": "de vokabuls ese tre arbitrar e ne"
+    },
+    {
+      "block": 129,
+      "next_block": 1015,
+      "starts_with": "til nocte. Il ne\npossede suficent brutal"
+    },
+    {
+      "block": 133,
+      "next_block": 1016,
+      "starts_with": "ma poy on acustoma se\na ti"
+    }
+  ],
+  "headings": {
+    "23": 2
+  },
+  "omit": [
+    36
+  ],
+  "symbols": {
+    "{pednote33854}": "Li annu indica li témpore del publication del textu. Li lingues posse esser plu old, quam p. ex. tis de Lott, Molenaar, v. Wahl."
+  }
+}

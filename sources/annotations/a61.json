@@ -1,0 +1,111 @@
+{
+  "sha256": "48ed8e37622a53299b2bfc9961fc8c72be11affbbf87144019c097fa2fabdf4a",
+  "markers": {
+    "1": 101,
+    "1004": 102,
+    "17": 103,
+    "24": 104,
+    "1007": 105,
+    "1008": 106,
+    "44": 107,
+    "1010": 108,
+    "1011": 109,
+    "1012": 110,
+    "61": 111,
+    "1014": 112,
+    "1015": 113,
+    "1016": 114,
+    "74": 115,
+    "76": 116,
+    "79": 117,
+    "82": 118,
+    "86": 119,
+    "88": 120,
+    "1023": 121,
+    "1024": 122,
+    "122": 123,
+    "1026": 124
+  },
+  "inline_notes": true,
+  "scans": "26 vues examinées, pages imprimées 101–124",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a61/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 8,
+      "next_block": 1004,
+      "starts_with": "spiritual\ncongenialitá es to quo constitue li"
+    },
+    {
+      "block": 33,
+      "next_block": 1007,
+      "starts_with": "li sistema\nde Julius Lott, quel esset"
+    },
+    {
+      "block": 39,
+      "next_block": 1008,
+      "starts_with": "artificial sistema. Il demonstrat que on deve"
+    },
+    {
+      "block": 47,
+      "next_block": 1010,
+      "starts_with": "cert, que li\napostrof\nes eliminabil in"
+    },
+    {
+      "block": 50,
+      "next_block": 1011,
+      "starts_with": "developation lingual in prudent consense con omni"
+    },
+    {
+      "block": 56,
+      "next_block": 1012,
+      "starts_with": "have su límites, e li evolution del"
+    },
+    {
+      "block": 64,
+      "next_block": 1014,
+      "starts_with": "Catolic Eclesia, Classica,\nScolastica medieval e Renascentie"
+    },
+    {
+      "block": 1014,
+      "next_block": 1015,
+      "starts_with": "e exceptiones\nin li vocabulariums del artificial"
+    },
+    {
+      "block": 65,
+      "next_block": 1016,
+      "starts_with": "ortografie. In\ngeneral li brochura es un"
+    },
+    {
+      "block": 101,
+      "next_block": 1023,
+      "starts_with": "mani contrabandist\nlude solmen un role de"
+    },
+    {
+      "block": 106,
+      "next_block": 1024,
+      "starts_with": "max\nbass choc quam li cordes de"
+    },
+    {
+      "block": 132,
+      "next_block": 1026,
+      "starts_with": "remarcabil anc por li filmindustrie\neuropan. In"
+    }
+  ],
+  "verse": [
+    112,
+    116
+  ],
+  "omit": [
+    111,
+    113,
+    115,
+    117
+  ],
+  "symbols": {
+    "[verse]": ""
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "sha256": "982b3de64ebc94e88a889515c5ce0e43fe14848d93f0c639429a5f5f283c2295",
+  "markers": {
+    "1": 85,
+    "11": 86,
+    "1005": 87,
+    "24": 88,
+    "1007": 89,
+    "31": 90,
+    "40": 91,
+    "1010": 92,
+    "1011": 93,
+    "1012": 94,
+    "1013": 95,
+    "1014": 96,
+    "76": 97,
+    "1016": 98,
+    "101": 99,
+    "1018": 100
+  },
+  "inline_notes": true,
+  "scans": "18 vues examinées, pages imprimées 85–100",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a60/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 19,
+      "next_block": 1005,
+      "starts_with": "ha nascet quasi un spiritual unitá, quel"
+    },
+    {
+      "block": 26,
+      "next_block": 1007,
+      "starts_with": "constructer nov\nmund-lingues,\nqueles ne satisfá"
+    },
+    {
+      "block": 48,
+      "next_block": 1010,
+      "starts_with": "li tal-nominat\nfilm-musica -- ples atenter"
+    },
+    {
+      "block": 50,
+      "next_block": 1011,
+      "starts_with": "li\nfilm: Un totalmen ínmiscomprensibil e fort"
+    },
+    {
+      "block": 52,
+      "next_block": 1012,
+      "starts_with": "Ta in «Potemkin» li «pincenez»\ndel submerset"
+    },
+    {
+      "block": 56,
+      "next_block": 1013,
+      "starts_with": "Egalmen in Magdeburg\nquam in Orléans it"
+    },
+    {
+      "block": 63,
+      "next_block": 1014,
+      "starts_with": "il volet rapportar les quelc-cos de"
+    },
+    {
+      "block": 87,
+      "next_block": 1016,
+      "starts_with": "súper aqua e\nspectar li ciel con"
+    },
+    {
+      "block": 106,
+      "next_block": 1018,
+      "starts_with": "un personal\nafere, nam un lingue international"
+    }
+  ]
+}

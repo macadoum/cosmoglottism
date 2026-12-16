@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 25,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.271
+    ],
+    "alt": "Bandeau original de Cosmoglotta marte–april 1930",
+    "issue": "a69",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n069_mar-apr/Kosmoglott-Cosmoglotta_%281930%29_n069_mar-apr.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 484,
+    "web": "/illustrationes/a69/bandeau.webp",
+    "original": "illustrations/originales/a69/bandeau.png"
+  },
+  {
+    "id": "ideographie",
+    "role": "illustration",
+    "page": 43,
+    "after": 151,
+    "box": [
+      0.028,
+      0.685,
+      0.915,
+      0.898
+    ],
+    "alt": "Encadré pour l’Idéographie mathématique de Jacob Linzbach",
+    "issue": "a69",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n069_mar-apr/Kosmoglott-Cosmoglotta_%281930%29_n069_mar-apr.pdf#page=19",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 489,
+    "web": "/illustrationes/a69/ideographie.webp",
+    "original": "illustrations/originales/a69/ideographie.png"
+  }
+]

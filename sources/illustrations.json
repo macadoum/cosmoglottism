@@ -109,6 +109,76 @@
   "b3": [
     {"id":"bandeau-informationes","role":"cover","page":25,"box":[0.047,0.008,0.963,0.101],"alt":"Bandeau dessinat del triesim númere de Cosmoglotta-Informationes"}
   ],
+  "a57": [
+    {"id": "covriment", "role": "cover", "page": 25, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta februar 1929"}
+  ],
+  "a58": [
+    {"id": "covriment", "role": "cover", "page": 45, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta marte 1929"}
+  ],
+  "a59": [
+    {"id": "covriment", "role": "cover", "page": 61, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta april 1929"}
+  ],
+  "a60": [
+    {"id": "covriment", "role": "cover", "page": 85, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta may 1929"}
+  ],
+  "a61": [
+    {"id": "covriment", "role": "cover", "page": 101, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta junio 1929"}
+  ],
+  "a62": [
+    {"id": "covriment", "role": "cover", "page": 125, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta julí–august 1929"}
+  ],
+  "a64": [
+    {"id": "covriment", "role": "cover", "page": 149, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta septembre 1929"},
+    {"id": "assimilation-i", "role": "illustration", "page": 156, "after": 75, "box": [0.075, 0.07, 0.935, 0.9], "alt": "Première page du tableau d’Edgar de Wahl sur l’assimilation des préfixes"},
+    {"id": "assimilation-ii", "role": "illustration", "page": 157, "after": 92, "box": [0.076, 0.07, 0.936, 0.604], "alt": "Suite du tableau d’assimilation des préfixes"}
+  ],
+  "a65": [
+    {"id": "covriment", "role": "cover", "page": 165, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta octobre 1929"},
+    {"id": "consonantes", "role": "illustration", "page": 170, "after": 50, "box": [0.055, 0.131, 0.895, 0.524], "alt": "Tableau de classification des consonnes"}
+  ],
+  "a66": [
+    {"id": "covriment", "role": "cover", "page": 181, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta novembre 1929"}
+  ],
+  "a67": [
+    {"id": "covriment", "role": "cover", "page": 205, "view": 1, "label": "Covriment", "box": [0.002, 0.002, 0.998, 0.998], "alt": "Couverture illustrée de Cosmoglotta decembre 1929"}
+  ],
+  "a68": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.045, 0.055, 0.95, 0.271], "alt": "Bandeau original de Cosmoglotta januar–februar 1930"},
+    {"id": "julius-lott", "role": "illustration", "page": 13, "after": 135, "box": [0.182, 0.137, 0.786, 0.756], "alt": "Portrait de Julius Lott"}
+  ],
+  "a69": [
+    {"id": "bandeau", "role": "cover", "page": 25, "box": [0.045, 0.055, 0.95, 0.271], "alt": "Bandeau original de Cosmoglotta marte–april 1930"},
+    {"id": "ideographie", "role": "illustration", "page": 43, "after": 151, "box": [0.028, 0.685, 0.915, 0.898], "alt": "Encadré pour l’Idéographie mathématique de Jacob Linzbach"}
+  ],
+  "a70": [
+    {"id": "bandeau", "role": "cover", "page": 45, "box": [0.045, 0.055, 0.95, 0.271], "alt": "Bandeau original de Cosmoglotta may–junio 1930"},
+    {"id": "modern-scole", "role": "illustration", "page": 68, "after": 194, "box": [0.09, 0.375, 0.945, 0.745], "alt": "Annonce de la Modern Scole de Strasbourg"}
+  ],
+  "a71": [
+    {"id": "bandeau", "role": "cover", "page": 69, "box": [0.045, 0.055, 0.95, 0.271], "alt": "Bandeau original de Cosmoglotta julí–august 1930"}
+  ],
+  "a72": [
+    {"id": "bandeau", "role": "cover", "page": 85, "box": [0.045, 0.055, 0.95, 0.271], "alt": "Bandeau original de Cosmoglotta septembre–octobre 1930"},
+    {"id": "modern-scole", "role": "illustration", "page": 100, "after": 116, "box": [0.09, 0.472, 0.915, 0.821], "alt": "Annonce de la Modern Scole de Strasbourg"}
+  ],
+  "a73": [
+    {"id": "bandeau", "role": "cover", "page": 101, "box": [0.045, 0.055, 0.95, 0.271], "alt": "Bandeau original de Cosmoglotta novembre–decembre 1930"}
+  ],
+  "a74": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.045, 0.055, 0.95, 0.294], "alt": "Bandeau original de Cosmoglotta januar–februar 1931"},
+    {"id": "charade-karl-janotta", "role": "illustration", "page": 16, "after": 97, "box": [0.26, 0.196, 0.749, 0.489], "alt": "Grille de la charade croisée de Karl Janotta"}
+  ],
+  "a75": [
+    {"id": "bandeau", "role": "cover", "page": 17, "box": [0.045, 0.055, 0.95, 0.294], "alt": "Bandeau original de Cosmoglotta marte–april 1931"},
+    {"id": "sven-krikortz", "role": "illustration", "page": 21, "after": 23, "box": [0.079, 0.383, 0.489, 0.801], "alt": "Portrait de Sven Erik Krikortz"}
+  ],
+  "a76": [
+    {"id": "bandeau", "role": "cover", "page": 33, "box": [0.045, 0.055, 0.95, 0.294], "alt": "Bandeau original de Cosmoglotta may–junio 1931"},
+    {"id": "ovre-biblioteca", "role": "illustration", "page": 56, "after": 187, "box": [0.063, 0.551, 0.941, 0.87], "alt": "Encadré de la Bibliotheca in Occidental des éditions Ovre"}
+  ],
+  "a77": [
+    {"id": "bandeau", "role": "cover", "page": 57, "box": [0.072, 0.05, 0.953, 0.301], "alt": "Bandeau original de Cosmoglotta julí–august 1931"}
+  ],
   "a84": [
     {"id": "bandeau", "role": "cover", "page": 65, "box": [0.035, 0.051, 0.832, 0.35], "alt": "Bandeau original de Cosmoglotta A 84"},
     {"id": "ric-berger", "role": "illustration", "page": 65, "after": 9, "box": [0.072, 0.459, 0.341, 0.722], "alt": "Portrait de Ric Berger"},

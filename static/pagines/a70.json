@@ -1,0 +1,176 @@
+[
+  {
+    "page": 45,
+    "ratio": 1.540918,
+    "source": "/facsimiles/a70.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.271
+        ],
+        "width": 1320,
+        "height": 486,
+        "web": "/illustrationes/a70/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta may–junio 1930",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n070_maj-jun/Kosmoglott-Cosmoglotta_%281930%29_n070_maj-jun.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "ratio": 1.501912,
+    "source": "/facsimiles/a70.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.528024,
+    "source": "/facsimiles/a70.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.515034,
+    "source": "/facsimiles/a70.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 49,
+    "ratio": 1.540918,
+    "source": "/facsimiles/a70.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 50,
+    "ratio": 1.503349,
+    "source": "/facsimiles/a70.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.534653,
+    "source": "/facsimiles/a70.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.508181,
+    "source": "/facsimiles/a70.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.540918,
+    "source": "/facsimiles/a70.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.513043,
+    "source": "/facsimiles/a70.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.540918,
+    "source": "/facsimiles/a70.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.507692,
+    "source": "/facsimiles/a70.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.539382,
+    "source": "/facsimiles/a70.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.522972,
+    "source": "/facsimiles/a70.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.542458,
+    "source": "/facsimiles/a70.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.521017,
+    "source": "/facsimiles/a70.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a70.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.520566,
+    "source": "/facsimiles/a70.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.538663,
+    "source": "/facsimiles/a70.pdf#page=19",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.52652,
+    "source": "/facsimiles/a70.pdf#page=20",
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.540789,
+    "source": "/facsimiles/a70.pdf#page=21",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.521236,
+    "source": "/facsimiles/a70.pdf#page=22",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.531943,
+    "source": "/facsimiles/a70.pdf#page=23",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.52987,
+    "source": "/facsimiles/a70.pdf#page=24",
+    "figures": [
+      {
+        "id": "modern-scole",
+        "box": [
+          0.09,
+          0.375,
+          0.945,
+          0.745
+        ],
+        "width": 987,
+        "height": 653,
+        "web": "/illustrationes/a70/modern-scole.webp",
+        "alt": "Annonce de la Modern Scole de Strasbourg",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n070_maj-jun/Kosmoglott-Cosmoglotta_%281930%29_n070_maj-jun.pdf#page=24"
+      }
+    ]
+  }
+]

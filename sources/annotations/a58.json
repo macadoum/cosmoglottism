@@ -1,0 +1,82 @@
+{
+  "sha256": "be64c734fa11ff83e54a4c8797a1bf196af877cda100e972b60cac28c055b027",
+  "markers": {
+    "1": 45,
+    "11": 46,
+    "15": 47,
+    "1006": 48,
+    "1007": 49,
+    "28": 50,
+    "36": 51,
+    "1010": 52,
+    "1011": 53,
+    "1012": 54,
+    "1013": 55,
+    "1014": 56,
+    "1015": 57,
+    "1016": 58,
+    "1017": 59
+  },
+  "inline_notes": true,
+  "scans": "18 vues examinées, pages imprimées 45–59",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a58/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche.",
+    "missing": [
+      "La courte grammaire sur la couverture intérieure et le catalogue de la page imprimée 60 sont accessibles dans le fac-similé."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 16,
+      "next_block": 1006,
+      "starts_with": "har durat ancor mani secul. E li"
+    },
+    {
+      "block": 20,
+      "next_block": 1007,
+      "starts_with": "fin homes\ncultural in autodafés, e per"
+    },
+    {
+      "block": 41,
+      "next_block": 1010,
+      "starts_with": "intendante\ndel terra, yes forsan it es"
+    },
+    {
+      "block": 47,
+      "next_block": 1011,
+      "starts_with": "e ha propulset li\npiston, tande it"
+    },
+    {
+      "block": 53,
+      "next_block": 1012,
+      "starts_with": "de vivent\nplasma ex mort anorganic materie"
+    },
+    {
+      "block": 57,
+      "next_block": 1013,
+      "starts_with": "casu,\nque organic plasma cresce solmen per"
+    },
+    {
+      "block": 62,
+      "next_block": 1014,
+      "starts_with": "molecules del vapor\no del aer in"
+    },
+    {
+      "block": 71,
+      "next_block": 1015,
+      "starts_with": "per li tecnica,\nquo céterimen eveni presc"
+    },
+    {
+      "block": 76,
+      "next_block": 1016,
+      "starts_with": "témpore. Quant it va durar, til que"
+    },
+    {
+      "block": 80,
+      "next_block": 1017,
+      "starts_with": "plu grand li efecte, do anc\nli"
+    }
+  ]
+}

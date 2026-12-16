@@ -1,0 +1,74 @@
+{
+  "sha256": "66ca398b878a1fc50d7baf31726881c3e968776962ff50f5a6d506481ab7457d",
+  "markers": {
+    "1": 25,
+    "1002": 26,
+    "1003": 27,
+    "1004": 28,
+    "35": 29,
+    "44": 30,
+    "54": 31,
+    "1008": 32,
+    "1009": 33,
+    "74": 34,
+    "1011": 35,
+    "87": 36,
+    "98": 37,
+    "1014": 38,
+    "109": 39,
+    "113": 40,
+    "121": 41,
+    "129": 42,
+    "1019": 43,
+    "153": 44
+  },
+  "inline_notes": true,
+  "scans": "20 vues examinées, pages imprimées 25–44",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a69/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 14,
+      "next_block": 1002,
+      "starts_with": "annus es ne 5 vezes plu grand"
+    },
+    {
+      "block": 20,
+      "next_block": 1003,
+      "starts_with": "es un vermen grotesc\nassertion. Forsan on"
+    },
+    {
+      "block": 26,
+      "next_block": 1004,
+      "starts_with": "impartialitá, on ne posse reputar it superior"
+    },
+    {
+      "block": 57,
+      "next_block": 1008,
+      "starts_with": "por nos\nforsan posse haver in futur"
+    },
+    {
+      "block": 65,
+      "next_block": 1009,
+      "starts_with": "long e interessantissim articul de sr de"
+    },
+    {
+      "block": 79,
+      "next_block": 1011,
+      "starts_with": "del international\nOccidental-movement. In fine sr"
+    },
+    {
+      "block": 103,
+      "next_block": 1014,
+      "starts_with": "al sexu) e li\nsexu masculin; por"
+    },
+    {
+      "block": 141,
+      "next_block": 1019,
+      "starts_with": "Francia, pluri centmilles in\nRussia. Si tal"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "sha256": "19db8e1c6569d144d39f36a2226a574660ad405d2a455ae516f98a358d2ab93e",
+  "markers": {
+    "1": 85,
+    "1002": 86,
+    "15": 87,
+    "1004": 88,
+    "1005": 89,
+    "40": 90,
+    "1007": 91,
+    "55": 92,
+    "1009": 93,
+    "1010": 94,
+    "1011": 95,
+    "1012": 96,
+    "1013": 97,
+    "1014": 98,
+    "1015": 99,
+    "1016": 100
+  },
+  "inline_notes": true,
+  "scans": "16 vues examinées, pages imprimées 85–100",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a72/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 11,
+      "next_block": 1002,
+      "starts_with": "francés o german. In altri\nparte, li"
+    },
+    {
+      "block": 15,
+      "next_block": 1004,
+      "starts_with": "tal maniere que li evolution de Occidental"
+    },
+    {
+      "block": 24,
+      "next_block": 1005,
+      "starts_with": "es format per -il, ma it es"
+    },
+    {
+      "block": 51,
+      "next_block": 1007,
+      "starts_with": "figuiero (analog al formes S e F"
+    },
+    {
+      "block": 63,
+      "next_block": 1009,
+      "starts_with": "pg; 2. Die Brille (li ocle??) VIII"
+    },
+    {
+      "block": 68,
+      "next_block": 1010,
+      "starts_with": "Occidental» denov raporta pri li statistic Occidental"
+    },
+    {
+      "block": 75,
+      "next_block": 1011,
+      "starts_with": "linguistic.» On\nreproducte un textu in Occidental"
+    },
+    {
+      "block": 84,
+      "next_block": 1012,
+      "starts_with": "dangerós\nmodificar li international ortografie. Li duplic"
+    },
+    {
+      "block": 87,
+      "next_block": 1013,
+      "starts_with": "utopie. Li international relationes ha developat\nse"
+    },
+    {
+      "block": 90,
+      "next_block": 1014,
+      "starts_with": "annus. In ultra li articul contene print"
+    },
+    {
+      "block": 99,
+      "next_block": 1015,
+      "starts_with": "Occidental es ne\nsolmen bell, ma tre"
+    },
+    {
+      "block": 109,
+      "next_block": 1016,
+      "starts_with": "plu bon quam\nEsperanto ja ante Volapük"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "page": 25,
+    "ratio": 1.534517,
+    "source": "/facsimiles/a69.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.271
+        ],
+        "width": 1320,
+        "height": 484,
+        "web": "/illustrationes/a69/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta marte–april 1930",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n069_mar-apr/Kosmoglott-Cosmoglotta_%281930%29_n069_mar-apr.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 26,
+    "ratio": 1.522927,
+    "source": "/facsimiles/a69.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.53248,
+    "source": "/facsimiles/a69.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.531496,
+    "source": "/facsimiles/a69.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.536103,
+    "source": "/facsimiles/a69.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.51938,
+    "source": "/facsimiles/a69.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.54491,
+    "source": "/facsimiles/a69.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.509108,
+    "source": "/facsimiles/a69.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 33,
+    "ratio": 1.54491,
+    "source": "/facsimiles/a69.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.504306,
+    "source": "/facsimiles/a69.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.533136,
+    "source": "/facsimiles/a69.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.529528,
+    "source": "/facsimiles/a69.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.539382,
+    "source": "/facsimiles/a69.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.522461,
+    "source": "/facsimiles/a69.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.542458,
+    "source": "/facsimiles/a69.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.516004,
+    "source": "/facsimiles/a69.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.542458,
+    "source": "/facsimiles/a69.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.509143,
+    "source": "/facsimiles/a69.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.540918,
+    "source": "/facsimiles/a69.pdf#page=19",
+    "figures": [
+      {
+        "id": "ideographie",
+        "box": [
+          0.028,
+          0.685,
+          0.915,
+          0.898
+        ],
+        "width": 1320,
+        "height": 489,
+        "web": "/illustrationes/a69/ideographie.webp",
+        "alt": "Encadré pour l’Idéographie mathématique de Jacob Linzbach",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n069_mar-apr/Kosmoglott-Cosmoglotta_%281930%29_n069_mar-apr.pdf#page=19"
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "ratio": 1.506718,
+    "source": "/facsimiles/a69.pdf#page=20",
+    "figures": []
+  }
+]

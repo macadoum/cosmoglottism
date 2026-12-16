@@ -1,0 +1,68 @@
+{
+  "sha256": "966ee13f15342af991132e246d2987ceb820d5a4148c3ca7523ac72d60badcf8",
+  "markers": {
+    "1": 45,
+    "1002": 46,
+    "1003": 47,
+    "1004": 48,
+    "30": 49,
+    "35": 50,
+    "42": 51,
+    "45": 52,
+    "49": 53,
+    "57": 54,
+    "67": 55,
+    "75": 56,
+    "1013": 57,
+    "85": 58,
+    "90": 59,
+    "1016": 60,
+    "98": 61,
+    "103": 62,
+    "109": 63,
+    "114": 64,
+    "132": 65,
+    "138": 66,
+    "167": 67,
+    "1024": 68
+  },
+  "inline_notes": true,
+  "scans": "24 vues examinées, pages imprimées 45–68",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a70/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 1002,
+      "starts_with": "Hoerbiger por li futur developation del natur"
+    },
+    {
+      "block": 19,
+      "next_block": 1003,
+      "starts_with": "pur fenomenes de inertie, causat per li"
+    },
+    {
+      "block": 25,
+      "next_block": 1004,
+      "starts_with": "grand.\nErgo li medial densore\nde un"
+    },
+    {
+      "block": 79,
+      "next_block": 1013,
+      "starts_with": "on posse\ncrear, constructer e formar nov"
+    },
+    {
+      "block": 94,
+      "next_block": 1016,
+      "starts_with": "números in annu), nr 78,\ninserte li"
+    },
+    {
+      "block": 185,
+      "next_block": 1024,
+      "starts_with": "yo ha\namat, yo va amar, yo"
+    }
+  ]
+}

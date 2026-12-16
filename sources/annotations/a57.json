@@ -1,0 +1,82 @@
+{
+  "sha256": "c672456cafa05a1d94e8e4ac15cb776d504e9a31bbb0491043cc28163c8b179d",
+  "markers": {
+    "1": 25,
+    "9": 26,
+    "1005": 27,
+    "1006": 28,
+    "27": 29,
+    "1008": 30,
+    "38": 31,
+    "48": 32,
+    "53": 33,
+    "56": 34,
+    "63": 35,
+    "69": 36,
+    "1015": 37,
+    "1016": 38,
+    "84": 39,
+    "96": 40,
+    "1019": 41,
+    "111": 42,
+    "124": 43,
+    "128": 44
+  },
+  "inline_notes": true,
+  "scans": "30 vues examinées, pages imprimées 25–44",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a57/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche.",
+    "missing": [
+      "La couverture, les feuillets d’Opiniones et les documents ajoutés après la page 44 sont accessibles dans le fac-similé."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 15,
+      "next_block": 1005,
+      "starts_with": "un lingue international\ndevet esser absolutmen «sin"
+    },
+    {
+      "block": 22,
+      "next_block": 1006,
+      "starts_with": "anc li\nidé self de «adagio» es"
+    },
+    {
+      "block": 32,
+      "next_block": 1008,
+      "starts_with": "li fluentie de frances\nparlada li parol"
+    },
+    {
+      "block": 74,
+      "next_block": 1015,
+      "starts_with": "ella sempre havet grand interesse al ovre"
+    },
+    {
+      "block": 81,
+      "next_block": 1016,
+      "starts_with": "esperantistes e\nspecialmen a redactores de Esperanto"
+    },
+    {
+      "block": 99,
+      "next_block": 1019,
+      "starts_with": "sensibilitá\ne li imagination del homes de"
+    }
+  ],
+  "verse": [
+    135,
+    136,
+    137,
+    138,
+    143
+  ],
+  "omit": [
+    133,
+    134,
+    139,
+    141,
+    142,
+    144
+  ]
+}

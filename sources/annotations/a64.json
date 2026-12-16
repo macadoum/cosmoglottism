@@ -1,0 +1,55 @@
+{
+  "sha256": "dc46cf938254669e92830c2cbb119760541d887227165abc6140b3b828c3ad3d",
+  "markers": {
+    "1": 149,
+    "1004": 150,
+    "18": 151,
+    "32": 152,
+    "44": 153,
+    "1008": 154,
+    "66": 155,
+    "73": 156,
+    "92": 157,
+    "1012": 158,
+    "117": 159,
+    "123": 160,
+    "1015": 161,
+    "143": 162,
+    "1017": 163,
+    "161": 164
+  },
+  "inline_notes": true,
+  "scans": "18 vues examinées, pages imprimées 149–164",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a64/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 11,
+      "next_block": 1004,
+      "starts_with": "un\nlingue es lu essential, ma su"
+    },
+    {
+      "block": 51,
+      "next_block": 1008,
+      "starts_with": "german\ne italian, transscrition [y], p. ex"
+    },
+    {
+      "block": 106,
+      "next_block": 1012,
+      "starts_with": "form, quande\nassimilativ formes e quande li"
+    },
+    {
+      "block": 132,
+      "next_block": 1015,
+      "starts_with": "causat\nprecipue per que chascun nation vole"
+    },
+    {
+      "block": 147,
+      "next_block": 1017,
+      "starts_with": "apertet con public\nsolemnitás li 1 august"
+    }
+  ]
+}

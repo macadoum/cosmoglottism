@@ -1,0 +1,113 @@
+[
+  {
+    "page": 57,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-57",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.072,
+          0.05,
+          0.953,
+          0.301
+        ],
+        "width": 1320,
+        "height": 585,
+        "web": "/illustrationes/a77/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta julí–august 1931",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A30/uk4nGb4kSnjBQfNM/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 58,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-60",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-61",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-63",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.5575,
+    "source": "/facsimile/a77/#scan-64",
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.557707,
+    "source": "/facsimile/a77/#scan-65",
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.557931,
+    "source": "/facsimile/a77/#scan-66",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.557707,
+    "source": "/facsimile/a77/#scan-67",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.557931,
+    "source": "/facsimile/a77/#scan-68",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.557707,
+    "source": "/facsimile/a77/#scan-69",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.557931,
+    "source": "/facsimile/a77/#scan-70",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.557707,
+    "source": "/facsimile/a77/#scan-71",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.557707,
+    "source": "/facsimile/a77/#scan-72",
+    "figures": []
+  }
+]

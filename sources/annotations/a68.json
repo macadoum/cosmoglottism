@@ -1,0 +1,120 @@
+{
+  "sha256": "45a1bbc5928e2b3ae9eada1798fb295d92104f97977c43ad782b54808980d0d3",
+  "markers": {
+    "1": 1,
+    "15": 2,
+    "23": 3,
+    "29": 4,
+    "36": 5,
+    "51": 6,
+    "1007": 7,
+    "79": 8,
+    "1109": 9,
+    "108": 10,
+    "1111": 11,
+    "1012": 12,
+    "135": 13,
+    "138": 14,
+    "1015": 15,
+    "1016": 16,
+    "1017": 17,
+    "164": 18,
+    "1019": 19,
+    "181": 20,
+    "1021": 21,
+    "194": 22,
+    "203": 23,
+    "1024": 24
+  },
+  "inline_notes": true,
+  "scans": "24 vues examinées, pages imprimées 1–24",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a68/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 87,
+      "next_block": 1109,
+      "starts_with": "ha esset suficentmen discusset."
+    },
+    {
+      "block": 113,
+      "next_block": 1111,
+      "starts_with": "Omni scrites e publicationes oficial del Academie"
+    },
+    {
+      "block": 63,
+      "next_block": 1007,
+      "starts_with": "expression de su linguistic\nopiniones, quo forsan"
+    },
+    {
+      "block": 127,
+      "next_block": 1012,
+      "starts_with": "aproxima\nli L.I. al comun europan"
+    },
+    {
+      "block": 146,
+      "next_block": 1015,
+      "starts_with": "8. 1890 de\nVienna in lingue german"
+    },
+    {
+      "block": 148,
+      "next_block": 1016,
+      "starts_with": "ti\nde Lott. Il volet ye exemple"
+    },
+    {
+      "block": 153,
+      "next_block": 1017,
+      "starts_with": "duplic valor\nde «c», li duplic consonantes"
+    },
+    {
+      "block": 177,
+      "next_block": 1019,
+      "starts_with": "mi avo. Il immigrat versimil inter 1820"
+    },
+    {
+      "block": 189,
+      "next_block": 1021,
+      "starts_with": "servitude ha desaparit.\nSoldates, marineros\ne scol"
+    },
+    {
+      "block": 209,
+      "next_block": 1024,
+      "starts_with": "comensat, it deve educar li publica e"
+    }
+  ],
+  "esperanto": [
+    129,
+    130
+  ],
+  "omit": [
+    82,
+    90,
+    101,
+    116,
+    124
+  ],
+  "replace": {
+    "83": [".. pro quo", "(a) pro quo"],
+    "84": [".. pro quo", "(b) pro quo"],
+    "85": [".. quel formes", "(c) quel formes"],
+    "86": [".. quel expedientes", "(d) quel expedientes"],
+    "91": [".. per voluntari", "(a) per voluntari"],
+    "92": [".. per abonnamentes", "(b) per abonnamentes"],
+    "93": [".. per li Central", "(c) per li Central"],
+    "102": [".. decider", "(a) decider"],
+    "103": [".. dar linguistic", "(b) dar linguistic"],
+    "104": [".. dar certificates", "(c) dar certificates"],
+    "105": [".. validar", "(d) validar"],
+    "106": [".. representar", "(e) representar"],
+    "117": [".. voluntari", "(a) voluntari"],
+    "118": [".. taxas", "(b) taxas"],
+    "119": [".. subsidies", "(c) subsidies"]
+  },
+  "symbols": {
+    "{pednote1855}": "Li parte I ha aparit in li nr 41 de Cosmoglotta, quel regretabilmen ja es exhaustet. Ma in su témpore noi ha fat printes special del unesim parte, quel nov abonnates posse reciver contra ö S. \\­ 0.50. Red.",
+    "(Image de Julius Lott)": "Julius Lott"
+  }
+}

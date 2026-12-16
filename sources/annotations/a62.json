@@ -1,0 +1,114 @@
+{
+  "sha256": "33c5c181876dded8af3d764a7ed9eacf1cc87fd8121464f1ae70d967ce98464c",
+  "markers": {
+    "1": 125,
+    "1004": 126,
+    "14": 127,
+    "22": 128,
+    "30": 129,
+    "1008": 130,
+    "1009": 131,
+    "1010": 132,
+    "1011": 133,
+    "1012": 134,
+    "57": 135,
+    "66": 136,
+    "75": 137,
+    "1016": 138,
+    "1017": 139,
+    "90": 140,
+    "1019": 141,
+    "1020": 142,
+    "1021": 143,
+    "112": 144,
+    "1023": 145,
+    "1024": 146,
+    "124": 147,
+    "135": 148
+  },
+  "inline_notes": true,
+  "scans": "26 vues examinées, pages imprimées 125–148",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a62/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 1004,
+      "starts_with": "totalmen suppresset: p. ex. L flebilis devenit"
+    },
+    {
+      "block": 34,
+      "next_block": 1008,
+      "starts_with": "vell\nesser ínacustomat. (In italian existe un"
+    },
+    {
+      "block": 40,
+      "next_block": 1009,
+      "starts_with": "ne es usabil,\nproque altri verbes por"
+    },
+    {
+      "block": 43,
+      "next_block": 1010,
+      "starts_with": "objecter\ncontra ti metode. Ma divers persones"
+    },
+    {
+      "block": 47,
+      "next_block": 1011,
+      "starts_with": "Ma on ne deve obliviar que it"
+    },
+    {
+      "block": 53,
+      "next_block": 1012,
+      "starts_with": "exceptiones,\np. ex. «extinguer» e «extinction» apu"
+    },
+    {
+      "block": 81,
+      "next_block": 1016,
+      "starts_with": "on incontra\nA. Per\nto li conossor"
+    },
+    {
+      "block": 85,
+      "next_block": 1017,
+      "starts_with": "grand ters, 5:6 li\nmicri ters"
+    },
+    {
+      "block": 96,
+      "next_block": 1019,
+      "starts_with": "sub\nomni altri circumstanties e duesimmen, que"
+    },
+    {
+      "block": 101,
+      "next_block": 1020,
+      "starts_with": "un altri aspect. Forsan\nil nequande vell"
+    },
+    {
+      "block": 105,
+      "next_block": 1021,
+      "starts_with": "spruzzat ex\nli terre. Pos quelc hores"
+    },
+    {
+      "block": 114,
+      "next_block": 1023,
+      "starts_with": "quant li\ndeviationes observat concorda con li"
+    },
+    {
+      "block": 119,
+      "next_block": 1024,
+      "starts_with": "circa du\nunitás. Nam li pesa atomic"
+    }
+  ],
+  "verse": [
+    127
+  ],
+  "omit": [
+    125,
+    126,
+    128
+  ],
+  "symbols": {
+    "éteint(3)": "éteint footnote:atteint:[]"
+  }
+}

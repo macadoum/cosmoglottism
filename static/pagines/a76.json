@@ -1,0 +1,176 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.520154,
+    "source": "/facsimiles/a76.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.294
+        ],
+        "width": 1320,
+        "height": 530,
+        "web": "/illustrationes/a76/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta may–junio 1931",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n076_maj-jun/Kosmoglott-Cosmoglotta_%281931%29_n076_maj-jun.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.52759,
+    "source": "/facsimiles/a76.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.539745,
+    "source": "/facsimiles/a76.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.525097,
+    "source": "/facsimiles/a76.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.532619,
+    "source": "/facsimiles/a76.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.545455,
+    "source": "/facsimiles/a76.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a76.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.528613,
+    "source": "/facsimiles/a76.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.546443,
+    "source": "/facsimiles/a76.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.542857,
+    "source": "/facsimiles/a76.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.549058,
+    "source": "/facsimiles/a76.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.548067,
+    "source": "/facsimiles/a76.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a76.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.556444,
+    "source": "/facsimiles/a76.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.539216,
+    "source": "/facsimiles/a76.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.549603,
+    "source": "/facsimiles/a76.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 49,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a76.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 50,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a76.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.539293,
+    "source": "/facsimiles/a76.pdf#page=19",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.549603,
+    "source": "/facsimiles/a76.pdf#page=20",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.544916,
+    "source": "/facsimiles/a76.pdf#page=21",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.549603,
+    "source": "/facsimiles/a76.pdf#page=22",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.544916,
+    "source": "/facsimiles/a76.pdf#page=23",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a76.pdf#page=24",
+    "figures": [
+      {
+        "id": "ovre-biblioteca",
+        "box": [
+          0.063,
+          0.551,
+          0.941,
+          0.87
+        ],
+        "width": 1319,
+        "height": 745,
+        "web": "/illustrationes/a76/ovre-biblioteca.webp",
+        "alt": "Encadré de la Bibliotheca in Occidental des éditions Ovre",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n076_maj-jun/Kosmoglott-Cosmoglotta_%281931%29_n076_maj-jun.pdf#page=24"
+      }
+    ]
+  }
+]

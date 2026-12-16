@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 125,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.998
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta julí–august 1929",
+    "issue": "a62",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n062-063_jul-aug/Kosmoglott-Cosmoglotta_%281929%29_n062-063_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1116,
+    "height": 1600,
+    "web": "/illustrationes/a62/covriment.webp",
+    "original": "illustrations/originales/a62/covriment.png"
+  }
+]

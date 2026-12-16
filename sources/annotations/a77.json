@@ -1,0 +1,60 @@
+{
+  "sha256": "51546415e40ca32926362882c78a03649a0a0a4e81bc4c86475cced179ca89ff",
+  "markers": {
+    "1": 57,
+    "1058": 58,
+    "18": 59,
+    "20": 60,
+    "25": 61,
+    "1062": 62,
+    "1063": 63,
+    "36": 64,
+    "43": 65,
+    "52": 66,
+    "62": 67,
+    "1068": 68,
+    "82": 69,
+    "96": 70,
+    "1071": 71,
+    "1072": 72
+  },
+  "inline_notes": true,
+  "scans": "16 vues examinées, pages imprimées 57–72",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a77/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 14,
+      "next_block": 1058,
+      "starts_with": "sam\nfundamental maniere quam li\ntextu del"
+    },
+    {
+      "block": 29,
+      "next_block": 1062,
+      "starts_with": "que ti\nprocedementes in\nli locs printant"
+    },
+    {
+      "block": 32,
+      "next_block": 1063,
+      "starts_with": "corodent por\nexcavar li partes\nne printant"
+    },
+    {
+      "block": 69,
+      "next_block": 1068,
+      "starts_with": "universal per intelect e\ncrede... e demonstrat"
+    },
+    {
+      "block": 101,
+      "next_block": 1071,
+      "starts_with": "nov declaration del\nex-secretario de Societé"
+    },
+    {
+      "block": 106,
+      "next_block": 1072,
+      "starts_with": "permisse nos rectificante addir,\nque Occidental essentialmen"
+    }
+  ]
+}

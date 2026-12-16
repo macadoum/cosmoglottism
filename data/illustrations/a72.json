@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 85,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.271
+    ],
+    "alt": "Bandeau original de Cosmoglotta septembre–octobre 1930",
+    "issue": "a72",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n072_sep-okt/Kosmoglott-Cosmoglotta_%281930%29_n072_sep-okt.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1056,
+    "height": 383,
+    "web": "/illustrationes/a72/bandeau.webp",
+    "original": "illustrations/originales/a72/bandeau.png"
+  },
+  {
+    "id": "modern-scole",
+    "role": "illustration",
+    "page": 100,
+    "after": 116,
+    "box": [
+      0.09,
+      0.472,
+      0.915,
+      0.821
+    ],
+    "alt": "Annonce de la Modern Scole de Strasbourg",
+    "issue": "a72",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n072_sep-okt/Kosmoglott-Cosmoglotta_%281930%29_n072_sep-okt.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 965,
+    "height": 619,
+    "web": "/illustrationes/a72/modern-scole.webp",
+    "original": "illustrations/originales/a72/modern-scole.png"
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.524878,
+    "source": "/facsimiles/a68.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.271
+        ],
+        "width": 1320,
+        "height": 480,
+        "web": "/illustrationes/a68/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta januar–februar 1930",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n068_jan-feb/Kosmoglott-Cosmoglotta_%281930%29_n068_jan-feb.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.539148,
+    "source": "/facsimiles/a68.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.54491,
+    "source": "/facsimiles/a68.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.527397,
+    "source": "/facsimiles/a68.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.536032,
+    "source": "/facsimiles/a68.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.541833,
+    "source": "/facsimiles/a68.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.546454,
+    "source": "/facsimiles/a68.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.528431,
+    "source": "/facsimiles/a68.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.539148,
+    "source": "/facsimiles/a68.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.539683,
+    "source": "/facsimiles/a68.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.54337,
+    "source": "/facsimiles/a68.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.533005,
+    "source": "/facsimiles/a68.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.537019,
+    "source": "/facsimiles/a68.pdf#page=13",
+    "figures": [
+      {
+        "id": "julius-lott",
+        "box": [
+          0.182,
+          0.137,
+          0.786,
+          0.756
+        ],
+        "width": 918,
+        "height": 1446,
+        "web": "/illustrationes/a68/julius-lott.webp",
+        "alt": "Portrait de Julius Lott",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n068_jan-feb/Kosmoglott-Cosmoglotta_%281930%29_n068_jan-feb.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "ratio": 1.531434,
+    "source": "/facsimiles/a68.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.536032,
+    "source": "/facsimiles/a68.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.53399,
+    "source": "/facsimiles/a68.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 17,
+    "ratio": 1.529412,
+    "source": "/facsimiles/a68.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 18,
+    "ratio": 1.539683,
+    "source": "/facsimiles/a68.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.54337,
+    "source": "/facsimiles/a68.pdf#page=19",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.526419,
+    "source": "/facsimiles/a68.pdf#page=20",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.520894,
+    "source": "/facsimiles/a68.pdf#page=21",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.546454,
+    "source": "/facsimiles/a68.pdf#page=22",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.530913,
+    "source": "/facsimiles/a68.pdf#page=23",
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.515444,
+    "source": "/facsimiles/a68.pdf#page=24",
+    "figures": []
+  }
+]

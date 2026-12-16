@@ -1,0 +1,103 @@
+{
+  "sha256": "a5ab1cea09a9760c1e0e690ef0905d2fc30a1b2b4dd870d0c575dfbabfeb2014",
+  "markers": {
+    "1": 61,
+    "1004": 62,
+    "1005": 63,
+    "21": 64,
+    "27": 65,
+    "1008": 66,
+    "40": 67,
+    "46": 68,
+    "1011": 69,
+    "1012": 70,
+    "1013": 71,
+    "1014": 72,
+    "1015": 73,
+    "1016": 74,
+    "1017": 75,
+    "88": 76,
+    "95": 77,
+    "105": 78,
+    "1021": 79,
+    "119": 80,
+    "127": 81,
+    "1024": 82,
+    "139": 83,
+    "1026": 84
+  },
+  "inline_notes": true,
+  "scans": "26 vues examinées, pages imprimées 61–84",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a59/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 7,
+      "next_block": 1004,
+      "starts_with": "poc fortie, e specialmen\nin li comensa"
+    },
+    {
+      "block": 13,
+      "next_block": 1005,
+      "starts_with": "li tendenties subversiv,\nfinient in un patologic"
+    },
+    {
+      "block": 32,
+      "next_block": 1008,
+      "starts_with": "Ido.\nOccidental es strax utilisabil almen por"
+    },
+    {
+      "block": 51,
+      "next_block": 1011,
+      "starts_with": "put,\nkeep», va conceder que por non"
+    },
+    {
+      "block": 57,
+      "next_block": 1012,
+      "starts_with": "Li american film-directiones\nne posse haver"
+    },
+    {
+      "block": 62,
+      "next_block": 1013,
+      "starts_with": "del finale i del adjectiv\nes absolutmen"
+    },
+    {
+      "block": 69,
+      "next_block": 1014,
+      "starts_with": "membres del local\nsocialdemocratic yunité-club e"
+    },
+    {
+      "block": 71,
+      "next_block": 1015,
+      "starts_with": "nov lingue de\ncomunication». Li discurs esset"
+    },
+    {
+      "block": 73,
+      "next_block": 1016,
+      "starts_with": "scientistes\ncontra li scientie (curios\nepisodes ex"
+    },
+    {
+      "block": 80,
+      "next_block": 1017,
+      "starts_with": "pri li nov annu\nde Cosmoglotta con"
+    },
+    {
+      "block": 112,
+      "next_block": 1021,
+      "starts_with": "du grass\nsalsices, pendet a bass de"
+    },
+    {
+      "block": 129,
+      "next_block": 1024,
+      "starts_with": "li\nfine del ponte -- 20 pedes súper"
+    },
+    {
+      "block": 159,
+      "next_block": 1026,
+      "starts_with": "es imun\ncontra confiscationes. P. ex. un"
+    }
+  ]
+}

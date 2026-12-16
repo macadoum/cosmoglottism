@@ -1,0 +1,113 @@
+[
+  {
+    "page": 69,
+    "ratio": 1.540789,
+    "source": "/facsimiles/a71.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.271
+        ],
+        "width": 1032,
+        "height": 379,
+        "web": "/illustrationes/a71/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta julí–august 1930",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n071_jul-aug/Kosmoglott-Cosmoglotta_%281930%29_n071_jul-aug.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 70,
+    "ratio": 1.514687,
+    "source": "/facsimiles/a71.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.533246,
+    "source": "/facsimiles/a71.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.52652,
+    "source": "/facsimiles/a71.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.538663,
+    "source": "/facsimiles/a71.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.510152,
+    "source": "/facsimiles/a71.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.538765,
+    "source": "/facsimiles/a71.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.512723,
+    "source": "/facsimiles/a71.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a71.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.510801,
+    "source": "/facsimiles/a71.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a71.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.514687,
+    "source": "/facsimiles/a71.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.533246,
+    "source": "/facsimiles/a71.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.49625,
+    "source": "/facsimiles/a71.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.536649,
+    "source": "/facsimiles/a71.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.50953,
+    "source": "/facsimiles/a71.pdf#page=16",
+    "figures": []
+  }
+]

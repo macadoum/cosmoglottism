@@ -1,0 +1,113 @@
+[
+  {
+    "page": 165,
+    "ratio": 1.544855,
+    "source": "/facsimiles/a65.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 166,
+    "ratio": 1.525226,
+    "source": "/facsimiles/a65.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 167,
+    "ratio": 1.532552,
+    "source": "/facsimiles/a65.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 168,
+    "ratio": 1.520566,
+    "source": "/facsimiles/a65.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 169,
+    "ratio": 1.544855,
+    "source": "/facsimiles/a65.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 170,
+    "ratio": 1.535948,
+    "source": "/facsimiles/a65.pdf#page=8",
+    "figures": [
+      {
+        "id": "consonantes",
+        "box": [
+          0.055,
+          0.131,
+          0.895,
+          0.524
+        ],
+        "width": 964,
+        "height": 693,
+        "web": "/illustrationes/a65/consonantes.webp",
+        "alt": "Tableau de classification des consonnes",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n065_okt/Kosmoglott-Cosmoglotta_%281929%29_n065_okt.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "page": 171,
+    "ratio": 1.532552,
+    "source": "/facsimiles/a65.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 172,
+    "ratio": 1.520566,
+    "source": "/facsimiles/a65.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 173,
+    "ratio": 1.544855,
+    "source": "/facsimiles/a65.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 174,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a65.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 175,
+    "ratio": 1.538663,
+    "source": "/facsimiles/a65.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 176,
+    "ratio": 1.535248,
+    "source": "/facsimiles/a65.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 177,
+    "ratio": 1.544855,
+    "source": "/facsimiles/a65.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 178,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a65.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 179,
+    "ratio": 1.531943,
+    "source": "/facsimiles/a65.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 180,
+    "ratio": 1.530559,
+    "source": "/facsimiles/a65.pdf#page=18",
+    "figures": []
+  }
+]

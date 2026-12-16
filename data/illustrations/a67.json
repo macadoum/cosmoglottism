@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 205,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.998
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta decembre 1929",
+    "issue": "a67",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n067_dec/Kosmoglott-Cosmoglotta_%281929%29_n067_dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1068,
+    "height": 1600,
+    "web": "/illustrationes/a67/covriment.webp",
+    "original": "illustrations/originales/a67/covriment.png"
+  }
+]

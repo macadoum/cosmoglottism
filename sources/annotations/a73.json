@@ -1,0 +1,97 @@
+{
+  "sha256": "20f14b30adc8adada87c8cfcaf2090edf7fbc9d2ad6b5e211064559dfdad9063",
+  "markers": {
+    "1": 101,
+    "1002": 102,
+    "1003": 103,
+    "30": 104,
+    "31": 105,
+    "1006": 106,
+    "55": 107,
+    "1008": 108,
+    "1009": 109,
+    "84": 110,
+    "1011": 111,
+    "1012": 112,
+    "1013": 113,
+    "1014": 114,
+    "106": 115,
+    "1016": 116,
+    "1017": 117,
+    "122": 118,
+    "143": 119,
+    "1020": 120
+  },
+  "inline_notes": true,
+  "scans": "20 vues examinées, pages imprimées 101–120",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a73/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche.",
+    "missing": [
+      "Le spécimen de Die Auslese annoncé page 119 ne figure pas dans le PDF consulté."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 17,
+      "next_block": 1002,
+      "starts_with": "in li munde in summa,\nforma un"
+    },
+    {
+      "block": 20,
+      "next_block": 1003,
+      "starts_with": "Esque success in\nnegocie ha jamá esset"
+    },
+    {
+      "block": 42,
+      "next_block": 1006,
+      "starts_with": "un plen experimentation de ti\nci problema"
+    },
+    {
+      "block": 71,
+      "next_block": 1008,
+      "starts_with": "lingue quam li persones con elementari scolation"
+    },
+    {
+      "block": 79,
+      "next_block": 1009,
+      "starts_with": "quel\nes demonstrat li defectes de Esperanto"
+    },
+    {
+      "block": 86,
+      "next_block": 1011,
+      "starts_with": "li ínconciliabil extremes es\nli schematisme de"
+    },
+    {
+      "block": 92,
+      "next_block": 1012,
+      "starts_with": "solmen un lingue quel transprende omni\ninternational"
+    },
+    {
+      "block": 100,
+      "next_block": 1013,
+      "starts_with": "li majorité del cosmonautic scritores, ignora que"
+    },
+    {
+      "block": 102,
+      "next_block": 1014,
+      "starts_with": "trovar anc in chascun latin grammatica. Ergo"
+    },
+    {
+      "block": 110,
+      "next_block": 1016,
+      "starts_with": "titul\n«Esque vu ja parla Occidental?». Li"
+    },
+    {
+      "block": 116,
+      "next_block": 1017,
+      "starts_with": "etc es impossibil per ti\nscrition. Pro"
+    },
+    {
+      "block": 151,
+      "next_block": 1020,
+      "starts_with": "acceptat li\nPresidentie del Comité de financies"
+    }
+  ]
+}

@@ -22,7 +22,7 @@ ATTRIBUTION = re.compile(r"\((?:Secun|Ex|Adaptat|Traductet)\s+.{3,170}\)", re.IG
 DIVIDER = re.compile(r"(?:[-–—]\s*){4,}")
 DASH_LINE = re.compile(r"^[-–—][ \u00a0]+\S")
 TRAILING_SIGNATURE = re.compile(rf"(.+?)([ \u00a0]{{2,}})({INITIALS})", re.DOTALL)
-INLINE_NOTE = re.compile(r"footnote:\[([^\[\]]+)\]")
+INLINE_NOTE = re.compile(r"footnote:(?:(?P<name>[\w-]+):)?\[(?P<text>[^\[\]]*)\]")
 
 
 def json_file(path):
@@ -198,7 +198,21 @@ def style_paragraph(block, value):
 
 
 def inline_notes(block, index):
+    # Emphasis inside a note belongs to its plain-text body.
+    for container in list(block.iter()):
+        children = list(container)
+        if not any(child.tag in {"em", "strong"} for child in children):
+            continue
+        intervals = [match.span("text") for match in INLINE_NOTE.finditer(container.text_content())]
+        offset = len(container.text or "")
+        for child in children:
+            end = offset + len(child.text_content())
+            tail = len(child.tail or "")
+            if child.tag in {"em", "strong"} and any(start <= offset and end <= stop for start, stop in intervals):
+                child.drop_tag()
+            offset = end + tail
     notes = []
+    references = {}
     for part in list(block.iter()):
         for attribute in ("text", "tail"):
             if part is block and attribute == "tail":
@@ -210,8 +224,19 @@ def inline_notes(block, index):
             setattr(part, attribute, text[:matches[0].start()])
             previous = part
             for position, match in enumerate(matches):
-                identifier = f"nota-{index}-{len(notes) + 1}"
-                reference = etree.Element("sup", {"id": f"{identifier}-ref", "data-edition": "true"})
+                name, content = match.group("name", "text")
+                if content:
+                    identifier = f"nota-{index}-{len(notes) + 1}"
+                    attributes = {"id": f"{identifier}-ref", "data-edition": "true"}
+                    notes.append((identifier, normalized(content)))
+                    if name:
+                        references[name] = identifier
+                elif name in references:
+                    identifier = references[name]
+                    attributes = {"data-edition": "true"}
+                else:
+                    raise ValueError(f"Appel de note sans définition au bloc {index}")
+                reference = etree.Element("sup", attributes)
                 etree.SubElement(reference, "a", {"href": f"#{identifier}", "role": "doc-noteref"}).text = "*"
                 if position == 0 and attribute == "text":
                     part.insert(0, reference)
@@ -220,7 +245,6 @@ def inline_notes(block, index):
                 previous = reference
                 end = matches[position + 1].start() if position + 1 < len(matches) else len(text)
                 reference.tail = text[match.end():end]
-                notes.append((identifier, normalized(match[1])))
     return notes
 
 
@@ -368,7 +392,7 @@ def issue_content(issue, raw, annotations, assets):
         inline = []
         if annotations.get("inline_notes") and index not in note_calls:
             inline = inline_notes(block, index)
-            if len(inline) != len(INLINE_NOTE.findall(original_editorial)):
+            if len(inline) != sum(bool(match["text"]) for match in INLINE_NOTE.finditer(original_editorial)):
                 raise ValueError(f'{issue["id"]}: note inline mal formée au bloc {index}')
             original_editorial = INLINE_NOTE.sub("", original_editorial)
         if index in note_calls:

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 101,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.271
+    ],
+    "alt": "Bandeau original de Cosmoglotta novembre–decembre 1930",
+    "issue": "a73",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n073_nov-dec/Kosmoglott-Cosmoglotta_%281930%29_n073_nov-dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1047,
+    "height": 382,
+    "web": "/illustrationes/a73/bandeau.webp",
+    "original": "illustrations/originales/a73/bandeau.png"
+  }
+]

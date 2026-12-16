@@ -1,0 +1,128 @@
+[
+  {
+    "page": 85,
+    "ratio": 1.522523,
+    "source": "/facsimiles/a72.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.271
+        ],
+        "width": 1056,
+        "height": 383,
+        "web": "/illustrationes/a72/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta septembre–octobre 1930",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n072_sep-okt/Kosmoglott-Cosmoglotta_%281930%29_n072_sep-okt.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 86,
+    "ratio": 1.527202,
+    "source": "/facsimiles/a72.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.524548,
+    "source": "/facsimiles/a72.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.52652,
+    "source": "/facsimiles/a72.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.533943,
+    "source": "/facsimiles/a72.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.520566,
+    "source": "/facsimiles/a72.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.52987,
+    "source": "/facsimiles/a72.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 92,
+    "ratio": 1.506971,
+    "source": "/facsimiles/a72.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 93,
+    "ratio": 1.528571,
+    "source": "/facsimiles/a72.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 94,
+    "ratio": 1.510152,
+    "source": "/facsimiles/a72.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.531943,
+    "source": "/facsimiles/a72.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 96,
+    "ratio": 1.512102,
+    "source": "/facsimiles/a72.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 97,
+    "ratio": 1.542819,
+    "source": "/facsimiles/a72.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 98,
+    "ratio": 1.501256,
+    "source": "/facsimiles/a72.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 99,
+    "ratio": 1.532552,
+    "source": "/facsimiles/a72.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.518614,
+    "source": "/facsimiles/a72.pdf#page=16",
+    "figures": [
+      {
+        "id": "modern-scole",
+        "box": [
+          0.09,
+          0.472,
+          0.915,
+          0.821
+        ],
+        "width": 965,
+        "height": 619,
+        "web": "/illustrationes/a72/modern-scole.webp",
+        "alt": "Annonce de la Modern Scole de Strasbourg",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n072_sep-okt/Kosmoglott-Cosmoglotta_%281930%29_n072_sep-okt.pdf#page=16"
+      }
+    ]
+  }
+]

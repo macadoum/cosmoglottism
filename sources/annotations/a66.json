@@ -1,0 +1,71 @@
+{
+  "sha256": "3e2c3f99bdc0b4cfd881f26a124664f8aecf94f4f947feaee48af8da1aa845e1",
+  "markers": {
+    "1": 181,
+    "11": 182,
+    "12": 183,
+    "14": 184,
+    "16": 185,
+    "19": 186,
+    "26": 187,
+    "1010": 188,
+    "1011": 189,
+    "43": 190,
+    "1013": 191,
+    "60": 192,
+    "1015": 193,
+    "1016": 194,
+    "1017": 195,
+    "92": 196,
+    "102": 197,
+    "110": 198,
+    "121": 199,
+    "127": 200,
+    "142": 201,
+    "163": 202,
+    "171": 203,
+    "182": 204
+  },
+  "inline_notes": true,
+  "scans": "26 vues examinées, pages imprimées 181–204",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a66/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 33,
+      "next_block": 1010,
+      "starts_with": "in li\nprecedent\nstadies del evolution del"
+    },
+    {
+      "block": 38,
+      "next_block": 1011,
+      "starts_with": "LI CLASSIFICATION DEL HOMES IN\n«SUPERIORI» TIRANNES"
+    },
+    {
+      "block": 55,
+      "next_block": 1013,
+      "starts_with": "autoritá,\nautorit-ari; homanitá,\nhomanit-ari; necessitá"
+    },
+    {
+      "block": 67,
+      "next_block": 1015,
+      "starts_with": "adjunte -t;\nsi li ultim líttere es"
+    },
+    {
+      "block": 78,
+      "next_block": 1016,
+      "starts_with": "signification ne passiv,\nma sovente reflexiv: polir"
+    },
+    {
+      "block": 82,
+      "next_block": 1017,
+      "starts_with": "li factic vocal\nformativ del verbal formes"
+    }
+  ],
+  "symbols": {
+    "[quote, Paul Lauterbach]": "(Paul Lauterbach)"
+  }
+}

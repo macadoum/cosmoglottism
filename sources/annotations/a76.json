@@ -1,0 +1,116 @@
+{
+  "sha256": "f35653a0eb961c3a003fb9d0103f075ce46bc852cc7204f1b79f56befe349411",
+  "markers": {
+    "1": 33,
+    "16": 34,
+    "23": 35,
+    "1004": 36,
+    "28": 37,
+    "34": 38,
+    "1007": 39,
+    "49": 40,
+    "64": 41,
+    "75": 42,
+    "82": 43,
+    "1012": 44,
+    "1013": 45,
+    "1014": 46,
+    "1015": 47,
+    "1016": 48,
+    "1017": 49,
+    "122": 50,
+    "133": 51,
+    "1020": 52,
+    "1021": 53,
+    "1022": 54,
+    "1023": 55,
+    "179": 56
+  },
+  "inline_notes": true,
+  "scans": "24 vues examinées, pages imprimées 33–56",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a76/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche.",
+    "verified_edits": [
+      "Le bandeau imprimé confirme « Nr 3 » pour le fascicule de mai–juin 1931."
+    ]
+  },
+  "page_splits": [
+    {
+      "block": 23,
+      "next_block": 1004,
+      "starts_with": "li ver international paroles\npor aferes sive"
+    },
+    {
+      "block": 37,
+      "next_block": 1007,
+      "starts_with": "a un action (paroles\nper -ion) o"
+    },
+    {
+      "block": 86,
+      "next_block": 1012,
+      "starts_with": "bida;\npew, despues ku\nmi mama a"
+    },
+    {
+      "block": 95,
+      "next_block": 1013,
+      "starts_with": "successa penetrar in li\nnigri obscuritá del"
+    },
+    {
+      "block": 100,
+      "next_block": 1014,
+      "starts_with": "plu, circumda li slitt, puntós\nerectet oreles"
+    },
+    {
+      "block": 108,
+      "next_block": 1015,
+      "starts_with": "li\nup-saltant\ncórpores con long crines"
+    },
+    {
+      "block": 115,
+      "next_block": 1016,
+      "starts_with": "felici homanité, ma\nli\njust reconossentie del"
+    },
+    {
+      "block": 118,
+      "next_block": 1017,
+      "starts_with": "li\narchitectonic cultura egiptian, li\nculminant arc"
+    },
+    {
+      "block": 138,
+      "next_block": 1020,
+      "starts_with": "quocunc in quelcunc\nlingue pri quelcunc interlinguistic"
+    },
+    {
+      "block": 141,
+      "next_block": 1021,
+      "starts_with": "va esser un lingue\nquam esperanto, pro"
+    },
+    {
+      "block": 149,
+      "next_block": 1022,
+      "starts_with": "votar por Esperanto,\nOccidental\no quelcunc altri"
+    },
+    {
+      "block": 156,
+      "next_block": 1023,
+      "starts_with": "e un\nnecrologie, quel relate li historie"
+    }
+  ],
+  "headings": {
+    "30": 2
+  },
+  "replace": {
+    "8": [
+      "Annu X Nro 2 May-Junio 1931 (Numeró 76)",
+      "Annu X Nro 3 May-Junio 1931 (Numeró 76)"
+    ]
+  },
+  "symbols": {
+    "[quote, O. Leibecke]": "(O. Leibecke)",
+    "[quote, Walter RATHENAU]": "(Walter RATHENAU)",
+    "[quote, O. MEAZZINI]": "(O. MEAZZINI)",
+    "[quote, Herm. HEIBERG]": "(Herm. HEIBERG)"
+  }
+}

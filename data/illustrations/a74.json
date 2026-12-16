@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.294
+    ],
+    "alt": "Bandeau original de Cosmoglotta januar–februar 1931",
+    "issue": "a74",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n074_jan-feb/Kosmoglott-Cosmoglotta_%281931%29_n074_jan-feb.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 541,
+    "web": "/illustrationes/a74/bandeau.webp",
+    "original": "illustrations/originales/a74/bandeau.png"
+  },
+  {
+    "id": "charade-karl-janotta",
+    "role": "illustration",
+    "page": 16,
+    "after": 97,
+    "box": [
+      0.26,
+      0.196,
+      0.749,
+      0.489
+    ],
+    "alt": "Grille de la charade croisée de Karl Janotta",
+    "issue": "a74",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n074_jan-feb/Kosmoglott-Cosmoglotta_%281931%29_n074_jan-feb.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 734,
+    "height": 685,
+    "web": "/illustrationes/a74/charade-karl-janotta.webp",
+    "original": "illustrations/originales/a74/charade-karl-janotta.png"
+  }
+]

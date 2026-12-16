@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 101,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.998
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta junio 1929",
+    "issue": "a61",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n061_jun/Kosmoglott-Cosmoglotta_%281929%29_n061_jun.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1106,
+    "height": 1600,
+    "web": "/illustrationes/a61/covriment.webp",
+    "original": "illustrations/originales/a61/covriment.png"
+  }
+]

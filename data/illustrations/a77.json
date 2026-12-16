@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 57,
+    "box": [
+      0.072,
+      0.05,
+      0.953,
+      0.301
+    ],
+    "alt": "Bandeau original de Cosmoglotta julí–august 1931",
+    "issue": "a77",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A30/uk4nGb4kSnjBQfNM/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1320,
+    "height": 585,
+    "web": "/illustrationes/a77/bandeau.webp",
+    "original": "illustrations/originales/a77/bandeau.png"
+  }
+]

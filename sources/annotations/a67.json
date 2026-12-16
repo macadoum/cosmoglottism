@@ -1,0 +1,103 @@
+{
+  "sha256": "61b1fccce6e2bd3c3eca54981d139775ba4cc7a3e876f6304ffe973123fe39e2",
+  "markers": {
+    "1": 205,
+    "10": 206,
+    "1005": 207,
+    "23": 208,
+    "33": 209,
+    "50": 210,
+    "59": 211,
+    "68": 212,
+    "1011": 213,
+    "1012": 214,
+    "1013": 215,
+    "1014": 216,
+    "129": 217,
+    "1016": 218,
+    "1017": 219,
+    "162": 220,
+    "1019": 221,
+    "1020": 222,
+    "1021": 223,
+    "185": 224,
+    "1023": 225,
+    "1024": 226,
+    "1025": 227,
+    "218": 228
+  },
+  "inline_notes": true,
+  "scans": "26 vues examinées, pages imprimées 205–228",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a67/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 18,
+      "next_block": 1005,
+      "starts_with": "Japan; tamen li\ngerman lingue pos li"
+    },
+    {
+      "block": 78,
+      "next_block": 1011,
+      "starts_with": "li sufix -bil a ti perfectic tema"
+    },
+    {
+      "block": 92,
+      "next_block": 1012,
+      "starts_with": "lavera\n(lavar), librero (libre),\nmagnetisero (magnetisar), molinero"
+    },
+    {
+      "block": 104,
+      "next_block": 1013,
+      "starts_with": "li qualitá de\nesser grand), yuness (témpore"
+    },
+    {
+      "block": 116,
+      "next_block": 1014,
+      "starts_with": "abat), auditoria (auditor), dominia (dómino),\ndormitoria (dormitor"
+    },
+    {
+      "block": 142,
+      "next_block": 1016,
+      "starts_with": "presentie: concordantie,\nconossentie, consistentie,\ncredentie, diferentie, distantie"
+    },
+    {
+      "block": 151,
+      "next_block": 1017,
+      "starts_with": "adjectives del derivates per -ist on\nusa"
+    },
+    {
+      "block": 169,
+      "next_block": 1019,
+      "starts_with": "casu on va dever posseder medies e"
+    },
+    {
+      "block": 172,
+      "next_block": 1020,
+      "starts_with": "african, arabic, chines, indian, japanes,\nmalay, russ"
+    },
+    {
+      "block": 180,
+      "next_block": 1021,
+      "starts_with": "anihilat. Do yo\ndeve considerar me quam"
+    },
+    {
+      "block": 200,
+      "next_block": 1023,
+      "starts_with": "Che li Congress international\nde education in"
+    },
+    {
+      "block": 208,
+      "next_block": 1024,
+      "starts_with": "parlat\nin li Mundolingual Societé de Stockholm"
+    },
+    {
+      "block": 212,
+      "next_block": 1025,
+      "starts_with": "letores mey\nleer anc li anuncia de"
+    }
+  ]
+}

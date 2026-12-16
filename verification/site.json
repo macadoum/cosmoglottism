@@ -1,7 +1,7 @@
 {
-  "html": 289,
-  "liens_locaux": 11995,
-  "pages_originales": 1945,
+  "html": 329,
+  "liens_locaux": 13606,
+  "pages_originales": 2340,
   "numeros": [
     {
       "numero": "Cosmoglotta A 38",
@@ -128,6 +128,146 @@
       "articles": 8,
       "illustrations": 1,
       "reperes": 26
+    },
+    {
+      "numero": "Cosmoglotta A 57",
+      "mots": 7481,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 20
+    },
+    {
+      "numero": "Cosmoglotta A 58",
+      "mots": 5878,
+      "articles": 2,
+      "illustrations": 1,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 59",
+      "mots": 9428,
+      "articles": 12,
+      "illustrations": 1,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 60",
+      "mots": 6304,
+      "articles": 5,
+      "illustrations": 1,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 61",
+      "mots": 9634,
+      "articles": 12,
+      "illustrations": 1,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 62–63",
+      "mots": 9342,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 64",
+      "mots": 6407,
+      "articles": 7,
+      "illustrations": 3,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 65",
+      "mots": 5744,
+      "articles": 7,
+      "illustrations": 2,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 66",
+      "mots": 9446,
+      "articles": 11,
+      "illustrations": 1,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 67",
+      "mots": 9131,
+      "articles": 10,
+      "illustrations": 1,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 68",
+      "mots": 9156,
+      "articles": 14,
+      "illustrations": 2,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 69",
+      "mots": 7715,
+      "articles": 6,
+      "illustrations": 2,
+      "reperes": 20
+    },
+    {
+      "numero": "Cosmoglotta A 70",
+      "mots": 9662,
+      "articles": 10,
+      "illustrations": 2,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 71",
+      "mots": 6392,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 72",
+      "mots": 6004,
+      "articles": 8,
+      "illustrations": 2,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 73",
+      "mots": 8309,
+      "articles": 9,
+      "illustrations": 1,
+      "reperes": 20
+    },
+    {
+      "numero": "Cosmoglotta A 74",
+      "mots": 5947,
+      "articles": 15,
+      "illustrations": 2,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 75",
+      "mots": 6117,
+      "articles": 7,
+      "illustrations": 2,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 76",
+      "mots": 8937,
+      "articles": 12,
+      "illustrations": 2,
+      "reperes": 24
+    },
+    {
+      "numero": "Cosmoglotta A 77",
+      "mots": 6052,
+      "articles": 7,
+      "illustrations": 1,
+      "reperes": 16
     },
     {
       "numero": "Cosmoglotta A 84",

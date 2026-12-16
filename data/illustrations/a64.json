@@ -1,0 +1,63 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 149,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.998
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta septembre 1929",
+    "issue": "a64",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n064_sep/Kosmoglott-Cosmoglotta_%281929%29_n064_sep.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1066,
+    "height": 1600,
+    "web": "/illustrationes/a64/covriment.webp",
+    "original": "illustrations/originales/a64/covriment.png"
+  },
+  {
+    "id": "assimilation-i",
+    "role": "illustration",
+    "page": 156,
+    "after": 75,
+    "box": [
+      0.075,
+      0.07,
+      0.935,
+      0.9
+    ],
+    "alt": "Première page du tableau d’Edgar de Wahl sur l’assimilation des préfixes",
+    "issue": "a64",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n064_sep/Kosmoglott-Cosmoglotta_%281929%29_n064_sep.pdf#page=10",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 999,
+    "height": 1469,
+    "web": "/illustrationes/a64/assimilation-i.webp",
+    "original": "illustrations/originales/a64/assimilation-i.png"
+  },
+  {
+    "id": "assimilation-ii",
+    "role": "illustration",
+    "page": 157,
+    "after": 92,
+    "box": [
+      0.076,
+      0.07,
+      0.936,
+      0.604
+    ],
+    "alt": "Suite du tableau d’assimilation des préfixes",
+    "issue": "a64",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n064_sep/Kosmoglott-Cosmoglotta_%281929%29_n064_sep.pdf#page=11",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 985,
+    "height": 941,
+    "web": "/illustrationes/a64/assimilation-ii.webp",
+    "original": "illustrations/originales/a64/assimilation-ii.png"
+  }
+]

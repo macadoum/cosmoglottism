@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.271
+    ],
+    "alt": "Bandeau original de Cosmoglotta januar–februar 1930",
+    "issue": "a68",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n068_jan-feb/Kosmoglott-Cosmoglotta_%281930%29_n068_jan-feb.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 480,
+    "web": "/illustrationes/a68/bandeau.webp",
+    "original": "illustrations/originales/a68/bandeau.png"
+  },
+  {
+    "id": "julius-lott",
+    "role": "illustration",
+    "page": 13,
+    "after": 135,
+    "box": [
+      0.182,
+      0.137,
+      0.786,
+      0.756
+    ],
+    "alt": "Portrait de Julius Lott",
+    "issue": "a68",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n068_jan-feb/Kosmoglott-Cosmoglotta_%281930%29_n068_jan-feb.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 918,
+    "height": 1446,
+    "web": "/illustrationes/a68/julius-lott.webp",
+    "original": "illustrations/originales/a68/julius-lott.png"
+  }
+]

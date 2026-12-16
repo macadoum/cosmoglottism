@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 45,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.271
+    ],
+    "alt": "Bandeau original de Cosmoglotta may–junio 1930",
+    "issue": "a70",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n070_maj-jun/Kosmoglott-Cosmoglotta_%281930%29_n070_maj-jun.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 486,
+    "web": "/illustrationes/a70/bandeau.webp",
+    "original": "illustrations/originales/a70/bandeau.png"
+  },
+  {
+    "id": "modern-scole",
+    "role": "illustration",
+    "page": 68,
+    "after": 194,
+    "box": [
+      0.09,
+      0.375,
+      0.945,
+      0.745
+    ],
+    "alt": "Annonce de la Modern Scole de Strasbourg",
+    "issue": "a70",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n070_maj-jun/Kosmoglott-Cosmoglotta_%281930%29_n070_maj-jun.pdf#page=24",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 987,
+    "height": 653,
+    "web": "/illustrationes/a70/modern-scole.webp",
+    "original": "illustrations/originales/a70/modern-scole.png"
+  }
+]

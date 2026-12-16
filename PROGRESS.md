@@ -98,3 +98,9 @@ Les fascicules de mai 1943 à décembre 1944 ajoutent 240 pages en lecture pagin
 Les 34 fascicules de janvier 1945 à novembre 1948 ajoutent 394 vues en fac-similé. Le lecteur reprend les folios des volumes imprimés, y compris les lacunes des volumes de 1946 et 1947 et le saut à la page 97 du B 99. Les encadrés de B 80, B 81, B 83 et B 93 ont été recadrés sur leurs scans. Les repères qui traversent des tableaux et des listes suivent parfois le bloc le plus proche.
 
 Le plan de parution rétrospectif recense huit autres fascicules de février 1949 à novembre 1950. Les B 100 à B 107 ont une notice publique. Le recueil de transcriptions et les volumes numérisés vérifiés s’arrêtent au B 99. Les exemplaires imprimés des B 101, B 103, B 105 et B 107 sont signalés au catalogue de la Biblioteca Ramon Molera.
+
+## Numéros A 57 à A 77
+
+L’extension ajoute 20 fascicules de février 1929 à août 1931, dont le double numéro A 62–63. Elle apporte 395 pages en lecture paginée et 424 vues en fac-similé. Les couvertures de 1929, les deux portraits, la grille de la charade d’A 74 et les tableaux et annonces recadrés proviennent des scans. Les notes des tableaux et du texte conservent leurs appels. Certains débuts de page ont été calés sur le bloc de texte le plus proche.
+
+Les documents qui suivent la page 44 d’A 57, ainsi que la grammaire de couverture et le catalogue final d’A 58, restent consultables dans les PDF. Le spécimen de *Die Auslese* annoncé dans A 73 manque au fac-similé consulté. Le bandeau imprimé confirme le numéro 3 de l’année 1931 pour le fascicule A 76.

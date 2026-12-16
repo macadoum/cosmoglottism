@@ -1,0 +1,43 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 165,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.998
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta octobre 1929",
+    "issue": "a65",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n065_okt/Kosmoglott-Cosmoglotta_%281929%29_n065_okt.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1066,
+    "height": 1600,
+    "web": "/illustrationes/a65/covriment.webp",
+    "original": "illustrations/originales/a65/covriment.png"
+  },
+  {
+    "id": "consonantes",
+    "role": "illustration",
+    "page": 170,
+    "after": 50,
+    "box": [
+      0.055,
+      0.131,
+      0.895,
+      0.524
+    ],
+    "alt": "Tableau de classification des consonnes",
+    "issue": "a65",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n065_okt/Kosmoglott-Cosmoglotta_%281929%29_n065_okt.pdf#page=8",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 964,
+    "height": 693,
+    "web": "/illustrationes/a65/consonantes.webp",
+    "original": "illustrations/originales/a65/consonantes.png"
+  }
+]

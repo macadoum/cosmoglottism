@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 69,
+    "box": [
+      0.045,
+      0.055,
+      0.95,
+      0.271
+    ],
+    "alt": "Bandeau original de Cosmoglotta julí–august 1930",
+    "issue": "a71",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1930_n071_jul-aug/Kosmoglott-Cosmoglotta_%281930%29_n071_jul-aug.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1032,
+    "height": 379,
+    "web": "/illustrationes/a71/bandeau.webp",
+    "original": "illustrations/originales/a71/bandeau.png"
+  }
+]

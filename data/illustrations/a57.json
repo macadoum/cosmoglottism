@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 25,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.002,
+      0.002,
+      0.998,
+      0.998
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta februar 1929",
+    "issue": "a57",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1929_n057_feb/Kosmoglott-Cosmoglotta_%281929%29_n057_feb.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1104,
+    "height": 1600,
+    "web": "/illustrationes/a57/covriment.webp",
+    "original": "illustrations/originales/a57/covriment.png"
+  }
+]

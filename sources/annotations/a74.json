@@ -1,0 +1,73 @@
+{
+  "sha256": "1f85f385d553fe51f31658d97d516f241e505dd64a0d03a580483cb055b74eae",
+  "markers": {
+    "1": 1,
+    "1002": 2,
+    "17": 3,
+    "1004": 4,
+    "1005": 5,
+    "1006": 6,
+    "34": 7,
+    "1008": 8,
+    "1009": 9,
+    "1010": 10,
+    "1011": 11,
+    "58": 12,
+    "72": 13,
+    "79": 14,
+    "81": 15,
+    "96": 16
+  },
+  "inline_notes": true,
+  "scans": "16 vues examinées, pages imprimées 1–16",
+  "collation": "Identité, folios, débuts de page et illustrations comparés aux scans.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a74/",
+    "page_marker_accuracy": "Repères à la phrase ou au bloc. Certains débuts de page suivent le bloc de texte le plus proche."
+  },
+  "page_splits": [
+    {
+      "block": 13,
+      "next_block": 1002,
+      "starts_with": "li simpaties e admiration de\nomnes. Malgré"
+    },
+    {
+      "block": 24,
+      "next_block": 1004,
+      "starts_with": "scrit in li respectiv lingue\nnational. Ma"
+    },
+    {
+      "block": 26,
+      "next_block": 1005,
+      "starts_with": "enorm quantitá de grec\nvocabules e de"
+    },
+    {
+      "block": 31,
+      "next_block": 1006,
+      "starts_with": "posse\ncomprender un textu,\nscrit in li"
+    },
+    {
+      "block": 41,
+      "next_block": 1008,
+      "starts_with": "parlada tal paroles queles\nes in relation"
+    },
+    {
+      "block": 47,
+      "next_block": 1009,
+      "starts_with": "del visupunctu del psicologie\nes minu enigmatic"
+    },
+    {
+      "block": 54,
+      "next_block": 1010,
+      "starts_with": "un fluvie, yo ne save\nquam on"
+    },
+    {
+      "block": 55,
+      "next_block": 1011,
+      "starts_with": "resistentie, quam si ella vell\nvoler retener"
+    }
+  ],
+  "symbols": {
+    "[quote, Hood]": "(Hood)"
+  }
+}

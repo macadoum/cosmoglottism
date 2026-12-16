@@ -1,0 +1,128 @@
+[
+  {
+    "page": 17,
+    "ratio": 1.531068,
+    "source": "/facsimiles/a75.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.045,
+          0.055,
+          0.95,
+          0.294
+        ],
+        "width": 1320,
+        "height": 534,
+        "web": "/illustrationes/a75/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta marte–april 1931",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n075_mar-apr/Kosmoglott-Cosmoglotta_%281931%29_n075_mar-apr.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.525604,
+    "source": "/facsimiles/a75.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 19,
+    "ratio": 1.556444,
+    "source": "/facsimiles/a75.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a75.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.545903,
+    "source": "/facsimiles/a75.pdf#page=5",
+    "figures": [
+      {
+        "id": "sven-krikortz",
+        "box": [
+          0.079,
+          0.383,
+          0.489,
+          0.801
+        ],
+        "width": 623,
+        "height": 982,
+        "web": "/illustrationes/a75/sven-krikortz.webp",
+        "alt": "Portrait de Sven Erik Krikortz",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1931_n075_mar-apr/Kosmoglott-Cosmoglotta_%281931%29_n075_mar-apr.pdf#page=5"
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "ratio": 1.534634,
+    "source": "/facsimiles/a75.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.549058,
+    "source": "/facsimiles/a75.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a75.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.530612,
+    "source": "/facsimiles/a75.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.522158,
+    "source": "/facsimiles/a75.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.55489,
+    "source": "/facsimiles/a75.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.54179,
+    "source": "/facsimiles/a75.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.556444,
+    "source": "/facsimiles/a75.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 30,
+    "ratio": 1.536657,
+    "source": "/facsimiles/a75.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 31,
+    "ratio": 1.546443,
+    "source": "/facsimiles/a75.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.556444,
+    "source": "/facsimiles/a75.pdf#page=16",
+    "figures": []
+  }
+]
