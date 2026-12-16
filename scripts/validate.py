@@ -8,7 +8,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 
 from lxml import html
 
-from fetch_sources import ROOT
+from fetch_sources import ROOT, published_pdf_views
 from import_editions import key, normalized
 
 SITE = ROOT / "_site"
@@ -85,6 +85,7 @@ def main():
         assert [leaf["page"] for leaf in layout] == issue["page_markers"], path
         first_view = issue.get("pdf_first_view", 1)
         views = issue.get("pdf_views", range(first_view, first_view + len(layout)))
+        published = published_pdf_views(issue) if issue.get("pdf") else {}
         view_by_page = {leaf["page"]: view if issue.get("pdf") else leaf["page"]
                         for leaf, view in zip(layout, views, strict=True)}
         printed_pages += len(layout)
@@ -93,7 +94,7 @@ def main():
             target, fragment = local_path(issue["path"], leaf["source"])
             assert target.is_file() and (target not in pages or fragment in pages[target].xpath("//@id")), leaf
             if issue.get("pdf"):
-                assert fragment == f'page={view_by_page[leaf["page"]]}', leaf
+                assert fragment == f'page={published[view_by_page[leaf["page"]]]}', leaf
             assert 0 < leaf["ratio"] < 3, leaf
             for figure in leaf["figures"]:
                 image, _ = local_path(issue["path"], figure["web"])

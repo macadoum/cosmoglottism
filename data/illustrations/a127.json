@@ -1,0 +1,65 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 49,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 127",
+    "issue": "a127",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n127_jul/Kosmoglott-Cosmoglotta_%281939%29_n127_jul.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a127/covriment.webp",
+    "original": "illustrations/originales/a127/covriment.png"
+  },
+  {
+    "id": "geneve",
+    "role": "illustration",
+    "page": 49,
+    "after": 1,
+    "box": [
+      0.0874,
+      0.2466,
+      0.8592,
+      0.7196
+    ],
+    "alt": "Pont et paysage de Chapelle, dans le canton de Vaud",
+    "view": 3,
+    "issue": "a127",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf#page=3",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1160,
+    "height": 1002,
+    "web": "/illustrationes/a127/geneve.webp",
+    "original": "illustrations/originales/a127/geneve.png"
+  },
+  {
+    "id": "polesia",
+    "role": "illustration",
+    "page": 61,
+    "after": 131,
+    "box": [
+      0.1214,
+      0.0574,
+      0.6408,
+      0.3041
+    ],
+    "alt": "Paysage de Polésie",
+    "view": 15,
+    "issue": "a127",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf#page=15",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 647,
+    "height": 433,
+    "web": "/illustrationes/a127/polesia.webp",
+    "original": "illustrations/originales/a127/polesia.png"
+  }
+]

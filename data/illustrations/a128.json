@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 65,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 128",
+    "issue": "a128",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1149,
+    "height": 1600,
+    "web": "/illustrationes/a128/covriment.webp",
+    "original": "illustrations/originales/a128/covriment.png"
+  }
+]

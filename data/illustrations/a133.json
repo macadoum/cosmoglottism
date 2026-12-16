@@ -1,0 +1,43 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "view": 201,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 133",
+    "issue": "a133",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A50/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1167,
+    "height": 1600,
+    "web": "/illustrationes/a133/covriment.webp",
+    "original": "illustrations/originales/a133/covriment.png"
+  },
+  {
+    "id": "morris",
+    "role": "illustration",
+    "page": 1,
+    "after": 13,
+    "box": [
+      0.0437,
+      0.2399,
+      0.3981,
+      0.5169
+    ],
+    "alt": "Portrait d’Alice Vanderbilt Morris, fondatrice de l’IALA",
+    "issue": "a133",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4E/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 514,
+    "height": 587,
+    "web": "/illustrationes/a133/morris.webp",
+    "original": "illustrations/originales/a133/morris.png"
+  }
+]

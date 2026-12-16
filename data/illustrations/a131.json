@@ -1,0 +1,63 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 33,
+    "view": 205,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 131",
+    "issue": "a131",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQJ6DxYSh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1143,
+    "height": 1600,
+    "web": "/illustrationes/a131/covriment.webp",
+    "original": "illustrations/originales/a131/covriment.png"
+  },
+  {
+    "id": "lingue-naturalita",
+    "role": "illustration",
+    "page": 39,
+    "after": 169,
+    "box": [
+      0.0728,
+      0.3108,
+      0.9223,
+      0.6689
+    ],
+    "alt": "Schéma des langues et de leur naturalité",
+    "issue": "a131",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRoBvKLbf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1020,
+    "height": 656,
+    "web": "/illustrationes/a131/lingue-naturalita.webp",
+    "original": "illustrations/originales/a131/lingue-naturalita.png"
+  },
+  {
+    "id": "lusettes",
+    "role": "illustration",
+    "page": 47,
+    "after": 356,
+    "box": [
+      0.6505,
+      0.3547,
+      0.9175,
+      0.6419
+    ],
+    "alt": "Dessin accompagnant Lusettes",
+    "issue": "a131",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kSHr1LAqj/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 387,
+    "height": 608,
+    "web": "/illustrationes/a131/lusettes.webp",
+    "original": "illustrations/originales/a131/lusettes.png"
+  }
+]

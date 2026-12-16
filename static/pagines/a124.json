@@ -1,0 +1,113 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.508,
+    "source": "/facsimiles/a124.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 2,
+    "ratio": 1.509491,
+    "source": "/facsimiles/a124.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.50349,
+    "source": "/facsimiles/a124.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.509491,
+    "source": "/facsimiles/a124.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.496538,
+    "source": "/facsimiles/a124.pdf#page=7",
+    "figures": [
+      {
+        "id": "revues",
+        "box": [
+          0.0583,
+          0.0811,
+          0.966,
+          0.9122
+        ],
+        "width": 1168,
+        "height": 1600,
+        "web": "/illustrationes/a124/revues.webp",
+        "alt": "Tableau des revues interlinguistiques",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n124_jan/Kosmoglott-Cosmoglotta_%281939%29_n124_jan.pdf#page=7"
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "ratio": 1.485909,
+    "source": "/facsimiles/a124.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.497532,
+    "source": "/facsimiles/a124.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.485437,
+    "source": "/facsimiles/a124.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.506494,
+    "source": "/facsimiles/a124.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.509491,
+    "source": "/facsimiles/a124.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.5,
+    "source": "/facsimiles/a124.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.501484,
+    "source": "/facsimiles/a124.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.506494,
+    "source": "/facsimiles/a124.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.509491,
+    "source": "/facsimiles/a124.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.508,
+    "source": "/facsimiles/a124.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.50198,
+    "source": "/facsimiles/a124.pdf#page=18",
+    "figures": []
+  }
+]

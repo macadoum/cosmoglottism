@@ -1,0 +1,38 @@
+{
+  "inline_notes": true,
+  "page_splits": [
+    {
+      "block": 22,
+      "next_block": 1005,
+      "starts_with": "homidino, tirstarigis, denthava, ligneĵaro, falkuŝiĝis, ĉebrusta,\nŝtelsekvis"
+    }
+  ],
+  "sha256": "4b088ab3110749099c54f46cbfc69dd7b3bc73e0722ddf36d1d4066c31ee4f27",
+  "markers": {
+    "1": 1,
+    "15": 2,
+    "1005": 3,
+    "32": 4,
+    "43": 5,
+    "49": 6,
+    "67": 7,
+    "75": 8,
+    "86": 9,
+    "90": 10,
+    "105": 11,
+    "116": 12,
+    "129": 13,
+    "135": 14,
+    "146": 15,
+    "170": 16
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a124/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ]
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

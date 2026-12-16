@@ -1,0 +1,103 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 49,
+    "view": 205,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 138",
+    "issue": "a138",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A54/uk4nGb4kQJ6DxYSh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1166,
+    "height": 1600,
+    "web": "/illustrationes/a138/covriment.webp",
+    "original": "illustrations/originales/a138/covriment.png"
+  },
+  {
+    "id": "mildebrath",
+    "role": "illustration",
+    "page": 49,
+    "after": 0,
+    "box": [
+      0.0583,
+      0.4324,
+      0.4029,
+      0.7838
+    ],
+    "alt": "Portrait de Willy Mildebrath",
+    "issue": "a138",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 481,
+    "height": 721,
+    "web": "/illustrationes/a138/mildebrath.webp",
+    "original": "illustrations/originales/a138/mildebrath.png"
+  },
+  {
+    "id": "kajs",
+    "role": "illustration",
+    "page": 50,
+    "after": 21,
+    "box": [
+      0.0583,
+      0.1318,
+      0.4175,
+      0.5101
+    ],
+    "alt": "Portrait de Jan Kajš",
+    "issue": "a138",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSmwNgrNR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 520,
+    "height": 808,
+    "web": "/illustrationes/a138/kajs.webp",
+    "original": "illustrations/originales/a138/kajs.png"
+  },
+  {
+    "id": "cifres-arab",
+    "role": "illustration",
+    "page": 64,
+    "after": 404,
+    "box": [
+      0.5971,
+      0.1216,
+      0.9369,
+      0.4797
+    ],
+    "alt": "Schéma de l’origine des chiffres arabes",
+    "issue": "a138",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTHGitfU9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 407,
+    "height": 632,
+    "web": "/illustrationes/a138/cifres-arab.webp",
+    "original": "illustrations/originales/a138/cifres-arab.png"
+  },
+  {
+    "id": "humoristica",
+    "role": "illustration",
+    "page": 64,
+    "after": 414,
+    "box": [
+      0.0583,
+      0.5101,
+      0.9466,
+      0.8311
+    ],
+    "alt": "Deux dessins humoristiques du folio 64",
+    "issue": "a138",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTHGitfU9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1066,
+    "height": 567,
+    "web": "/illustrationes/a138/humoristica.webp",
+    "original": "illustrations/originales/a138/humoristica.png"
+  }
+]

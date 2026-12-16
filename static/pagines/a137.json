@@ -1,0 +1,157 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.471685,
+    "source": "/facsimile/a137/#scan-33",
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-34",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.471875,
+    "source": "/facsimile/a137/#scan-35",
+    "figures": [
+      {
+        "id": "pos-20-annus",
+        "box": [
+          0.5146,
+          0.0845,
+          0.9272,
+          0.4696
+        ],
+        "width": 661,
+        "height": 907,
+        "web": "/illustrationes/a137/pos-20-annus.webp",
+        "alt": "Caricature accompagnant Pos 20 annus",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kRnjkC22Z/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 36,
+    "ratio": 1.471875,
+    "source": "/facsimile/a137/#scan-36",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.471685,
+    "source": "/facsimile/a137/#scan-37",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-38",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-39",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-40",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-41",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.471667,
+    "source": "/facsimile/a137/#scan-42",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.471685,
+    "source": "/facsimile/a137/#scan-43",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-44",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-45",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.471724,
+    "source": "/facsimile/a137/#scan-46",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.471685,
+    "source": "/facsimile/a137/#scan-47",
+    "figures": [
+      {
+        "id": "rari-animale",
+        "box": [
+          0.068,
+          0.1655,
+          0.6456,
+          0.3682
+        ],
+        "width": 806,
+        "height": 416,
+        "web": "/illustrationes/a137/rari-animale.webp",
+        "alt": "Dessin de l’animal présenté dans Un rari animale",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSHr1LAqj/full/max/0/default.jpg"
+      },
+      {
+        "id": "canguru",
+        "box": [
+          0.0583,
+          0.5642,
+          0.4223,
+          0.7568
+        ],
+        "width": 508,
+        "height": 396,
+        "web": "/illustrationes/a137/canguru.webp",
+        "alt": "Dessin du kangourou",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSHr1LAqj/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "ratio": 1.471875,
+    "source": "/facsimile/a137/#scan-48",
+    "figures": [
+      {
+        "id": "telefon",
+        "box": [
+          0.5583,
+          0.1351,
+          0.8689,
+          0.3919
+        ],
+        "width": 497,
+        "height": 605,
+        "web": "/illustrationes/a137/telefon.webp",
+        "alt": "Dessin du premier téléphone en Suisse",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSHxYrzz1/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

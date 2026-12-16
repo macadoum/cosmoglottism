@@ -1,0 +1,64 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 49,
+    "view": 207,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 132",
+    "issue": "a132",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQJKK2CjF/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a132/covriment.webp",
+    "original": "illustrations/originales/a132/covriment.png"
+  },
+  {
+    "id": "objetivita",
+    "role": "illustration",
+    "page": 53,
+    "after": 177,
+    "box": [
+      0.0388,
+      0.0236,
+      0.3495,
+      0.3142
+    ],
+    "alt": "Caricature accompagnant Un original exemple de objectivitá",
+    "issue": "a132",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kSnH1HLoF/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 451,
+    "height": 616,
+    "web": "/illustrationes/a132/objetivita.webp",
+    "original": "illustrations/originales/a132/objetivita.png"
+  },
+  {
+    "id": "express",
+    "role": "illustration",
+    "page": 56,
+    "after": 244,
+    "box": [
+      0.1019,
+      0.0743,
+      0.5291,
+      0.3818
+    ],
+    "alt": "Dessin accompagnant Li Express nº 13",
+    "label": 60,
+    "issue": "a132",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kTGpYmLu3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 684,
+    "height": 719,
+    "web": "/illustrationes/a132/express.webp",
+    "original": "illustrations/originales/a132/express.png"
+  }
+]

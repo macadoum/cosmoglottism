@@ -1,0 +1,48 @@
+{
+  "inline_notes": true,
+  "page_splits": [
+    {
+      "block": 15,
+      "next_block": 1004,
+      "starts_with": "depender del\netnic lingues plu quam ili"
+    },
+    {
+      "block": 130,
+      "next_block": 1014,
+      "starts_with": "ne posi in unesim plan in li"
+    },
+    {
+      "block": 134,
+      "next_block": 1015,
+      "starts_with": "yo ha obliviat li textu precis) que"
+    }
+  ],
+  "sha256": "454eab9b9deb4c03457c4b6c0b283eb1738e877bed7736e35cf987782787d72b",
+  "markers": {
+    "1": 49,
+    "1004": 50,
+    "24": 51,
+    "31": 52,
+    "36": 53,
+    "46": 54,
+    "54": 55,
+    "70": 56,
+    "111": 57,
+    "118": 58,
+    "123": 59,
+    "1014": 60,
+    "1015": 61,
+    "142": 62,
+    "152": 63,
+    "165": 64
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a122/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ]
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

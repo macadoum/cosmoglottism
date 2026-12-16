@@ -1,0 +1,113 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-1",
+    "figures": [
+      {
+        "id": "morris",
+        "box": [
+          0.0437,
+          0.2399,
+          0.3981,
+          0.5169
+        ],
+        "width": 514,
+        "height": 587,
+        "web": "/illustrationes/a133/morris.webp",
+        "alt": "Portrait d’Alice Vanderbilt Morris, fondatrice de l’IALA",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4E/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.461423,
+    "source": "/facsimile/a133/#scan-5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-12",
+    "figures": []
+  },
+  {
+    "page": 13,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-13",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.461423,
+    "source": "/facsimile/a133/#scan-14",
+    "figures": []
+  },
+  {
+    "page": 15,
+    "ratio": 1.461423,
+    "source": "/facsimile/a133/#scan-15",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.461379,
+    "source": "/facsimile/a133/#scan-16",
+    "figures": []
+  }
+]

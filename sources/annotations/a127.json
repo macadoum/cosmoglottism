@@ -1,0 +1,44 @@
+{
+  "inline_notes": true,
+  "page_splits": [
+    {
+      "block": 28,
+      "next_block": 1006,
+      "starts_with": "Flexione posse far sam. In li annu"
+    },
+    {
+      "block": 152,
+      "next_block": 1017,
+      "starts_with": "un herbiere contenent omni specimenes del flora"
+    }
+  ],
+  "sha256": "89118516503ce88eee58419114ab7d373fd7341b511d7a481e3be2a4a418816b",
+  "markers": {
+    "1": 49,
+    "10": 50,
+    "17": 51,
+    "1006": 52,
+    "38": 53,
+    "58": 54,
+    "70": 55,
+    "80": 56,
+    "86": 57,
+    "102": 58,
+    "115": 59,
+    "121": 60,
+    "131": 61,
+    "144": 62,
+    "1017": 63,
+    "169": 64
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a127/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "facsimile_composition": "Les pages de la revue proviennent du PDF commun aux nº 127 et 128. Le présent fac-similé reproduit uniquement les vues du fascicule. Les quatre pages de couverture et d’annonces proviennent de la notice de juillet."
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

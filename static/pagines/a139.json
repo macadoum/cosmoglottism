@@ -1,0 +1,201 @@
+[
+  {
+    "page": 65,
+    "ratio": 1.471875,
+    "source": "/facsimile/a139/#scan-65",
+    "figures": [
+      {
+        "id": "professor-esperanto",
+        "box": [
+          0.0631,
+          0.2872,
+          0.534,
+          0.9088
+        ],
+        "width": 753,
+        "height": 1464,
+        "web": "/illustrationes/a139/professor-esperanto.webp",
+        "alt": "Caricature Professor Esperanto ama retardar",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTHPGRVcR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 66,
+    "ratio": 1.471685,
+    "source": "/facsimile/a139/#scan-66",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.471724,
+    "source": "/facsimile/a139/#scan-67",
+    "figures": [
+      {
+        "id": "anatomie",
+        "box": [
+          0.3544,
+          0.3311,
+          0.932,
+          0.75
+        ],
+        "width": 837,
+        "height": 893,
+        "web": "/illustrationes/a139/anatomie.webp",
+        "alt": "Illustration de Li comensa del anatomie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTHcMV9ty/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 68,
+    "ratio": 1.471724,
+    "source": "/facsimile/a139/#scan-68",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.471667,
+    "source": "/facsimile/a139/#scan-69",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.471667,
+    "source": "/facsimile/a139/#scan-70",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.471685,
+    "source": "/facsimile/a139/#scan-71",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.471724,
+    "source": "/facsimile/a139/#scan-72",
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.471724,
+    "source": "/facsimile/a139/#scan-73",
+    "figures": [
+      {
+        "id": "lilie",
+        "box": [
+          0.0534,
+          0.8041,
+          0.233,
+          0.9426
+        ],
+        "width": 261,
+        "height": 296,
+        "web": "/illustrationes/a139/lilie.webp",
+        "alt": "Flor de lilie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTn3MSKrV/full/max/0/default.jpg"
+      },
+      {
+        "id": "lotus",
+        "box": [
+          0.5146,
+          0.777,
+          0.9272,
+          0.8615
+        ],
+        "width": 598,
+        "height": 180,
+        "web": "/illustrationes/a139/lotus.webp",
+        "alt": "Lotus",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTn3MSKrV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "ratio": 1.471852,
+    "source": "/facsimile/a139/#scan-74",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.471875,
+    "source": "/facsimile/a139/#scan-75",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.471685,
+    "source": "/facsimile/a139/#scan-76",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.471724,
+    "source": "/facsimile/a139/#scan-77",
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.471875,
+    "source": "/facsimile/a139/#scan-78",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.471724,
+    "source": "/facsimile/a139/#scan-79",
+    "figures": [
+      {
+        "id": "barnum",
+        "box": [
+          0.0485,
+          0.1959,
+          0.4951,
+          0.4932
+        ],
+        "width": 648,
+        "height": 634,
+        "web": "/illustrationes/a139/barnum.webp",
+        "alt": "Dessin accompagnant Qui es Barnum ?",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTnicdJi9/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 80,
+    "ratio": 1.471667,
+    "source": "/facsimile/a139/#scan-80",
+    "figures": [
+      {
+        "id": "bombe",
+        "box": [
+          0.5631,
+          0.2568,
+          0.9272,
+          0.6216
+        ],
+        "width": 437,
+        "height": 644,
+        "web": "/illustrationes/a139/bombe.webp",
+        "alt": "Dessin de la rubrique humoristique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUGatvKxH/full/max/0/default.jpg"
+      },
+      {
+        "id": "pantere",
+        "box": [
+          0.5388,
+          0.625,
+          0.932,
+          0.8851
+        ],
+        "width": 471,
+        "height": 459,
+        "web": "/illustrationes/a139/pantere.webp",
+        "alt": "Dessin de la chasse à la panthère",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUGatvKxH/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

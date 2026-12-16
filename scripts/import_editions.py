@@ -547,7 +547,8 @@ def main(check):
         metadata.update({k: v for k, v in annotations.get("metadata", {}).items()})
         metadata["bibliography"] = bibliography_entry(issue, bibliography, raw)
         metadata["reuse"] = {
-            "text": "Mention d’usage non commercial sur PBworks." if identifier == "a158"
+            "text": "Mention d’usage non commercial sur PBworks."
+            if urlsplit(issue["transcript"]).hostname == "cosmoglotta.pbworks.com"
             else "Aucune licence relevée dans le dépôt de la transcription.",
             "scan": json_file(cache / "iiif.json").get("rights") if issue.get("iiif")
             else "Aucune licence renseignée dans la notice Internet Archive.",

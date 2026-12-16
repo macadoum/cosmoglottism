@@ -1,0 +1,44 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 124",
+    "issue": "a124",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n124_jan/Kosmoglott-Cosmoglotta_%281939%29_n124_jan.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a124/covriment.webp",
+    "original": "illustrations/originales/a124/covriment.png"
+  },
+  {
+    "id": "revues",
+    "role": "illustration",
+    "page": 5,
+    "after": 43,
+    "box": [
+      0.0583,
+      0.0811,
+      0.966,
+      0.9122
+    ],
+    "alt": "Tableau des revues interlinguistiques",
+    "view": 7,
+    "issue": "a124",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n124_jan/Kosmoglott-Cosmoglotta_%281939%29_n124_jan.pdf#page=7",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1168,
+    "height": 1600,
+    "web": "/illustrationes/a124/revues.webp",
+    "original": "illustrations/originales/a124/revues.png"
+  }
+]

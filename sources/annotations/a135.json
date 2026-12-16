@@ -1,0 +1,58 @@
+{
+  "omit": [
+    23,
+    44,
+    73,
+    97,
+    121,
+    152,
+    184,
+    216,
+    240,
+    262,
+    299,
+    337,
+    479,
+    520
+  ],
+  "headings": {
+    "7": 2,
+    "63": 2,
+    "99": 2,
+    "109": 2,
+    "115": 2,
+    "154": 2,
+    "218": 2,
+    "254": 2,
+    "264": 2,
+    "286": 2,
+    "301": 2,
+    "490": 2
+  },
+  "paragraphs": [],
+  "sha256": "062222002abc06c16f5483b152ed6ad9a7862952813dced30220df85873f7350",
+  "markers": {
+    "0": 1,
+    "26": 2,
+    "46": 3,
+    "75": 4,
+    "99": 5,
+    "124": 6,
+    "154": 7,
+    "187": 8,
+    "218": 9,
+    "242": 10,
+    "264": 11,
+    "301": 12,
+    "340": 13,
+    "376": 14,
+    "481": 15,
+    "522": 16
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a135/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire."
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

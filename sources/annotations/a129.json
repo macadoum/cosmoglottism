@@ -1,0 +1,74 @@
+{
+  "omit": [
+    24,
+    56,
+    76,
+    102,
+    157,
+    181,
+    204,
+    224,
+    247,
+    275,
+    305,
+    335,
+    366,
+    390,
+    432
+  ],
+  "headings": {
+    "7": 2,
+    "51": 2,
+    "58": 2,
+    "90": 2,
+    "104": 2,
+    "151": 2,
+    "159": 2,
+    "183": 2,
+    "196": 2,
+    "206": 2,
+    "218": 2,
+    "239": 2,
+    "250": 2,
+    "307": 2,
+    "368": 2,
+    "378": 2,
+    "392": 2,
+    "405": 2
+  },
+  "paragraphs": [],
+  "sha256": "edc5cd6a8ca1c4281735b61ba57a8a2876b103d9368a03f789cf945a474b529e",
+  "markers": {
+    "0": 1,
+    "26": 2,
+    "58": 3,
+    "78": 4,
+    "104": 5,
+    "137": 6,
+    "159": 7,
+    "183": 8,
+    "206": 9,
+    "226": 10,
+    "250": 11,
+    "277": 12,
+    "307": 13,
+    "337": 14,
+    "368": 15,
+    "392": 16
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a129/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "verified_edits": [
+      "Le titre « Occidental 1939-1945 » figure au premier folio et au sommaire de la source imprimée."
+    ]
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+  "replace": {
+    "7": [
+      "OCCIDENTAL 1939-196",
+      "OCCIDENTAL 1939-1945"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "view": 203,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 134",
+    "issue": "a134",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A50/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1166,
+    "height": 1600,
+    "web": "/illustrationes/a134/covriment.webp",
+    "original": "illustrations/originales/a134/covriment.png"
+  },
+  {
+    "id": "sinus-1",
+    "role": "illustration",
+    "page": 25,
+    "after": 211,
+    "box": [
+      0.5874,
+      0.3311,
+      0.9466,
+      0.5338
+    ],
+    "alt": "Schéma géométrique de la fonction sinus",
+    "issue": "a134",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4E/uk4nGb4kRHra7XVw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 521,
+    "height": 429,
+    "web": "/illustrationes/a134/sinus-1.webp",
+    "original": "illustrations/originales/a134/sinus-1.png"
+  },
+  {
+    "id": "sinus-2",
+    "role": "illustration",
+    "page": 26,
+    "after": 235,
+    "box": [
+      0.1165,
+      0.0439,
+      0.9078,
+      0.1993
+    ],
+    "alt": "Représentation graphique de la fonction sinus",
+    "issue": "a134",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4E/uk4nGb4kRHy7eMeD/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1147,
+    "height": 329,
+    "web": "/illustrationes/a134/sinus-2.webp",
+    "original": "illustrations/originales/a134/sinus-2.png"
+  }
+]

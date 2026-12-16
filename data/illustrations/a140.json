@@ -1,0 +1,63 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 81,
+    "view": 81,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 140",
+    "issue": "a140",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUGhSTA6Z/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1087,
+    "height": 1600,
+    "web": "/illustrationes/a140/covriment.webp",
+    "original": "illustrations/originales/a140/covriment.png"
+  },
+  {
+    "id": "enigmas",
+    "role": "illustration",
+    "page": 82,
+    "after": 19,
+    "box": [
+      0.1019,
+      0.125,
+      0.5146,
+      0.3649
+    ],
+    "alt": "Dessin de la rubrique Enigmas de interlinguistica",
+    "issue": "a140",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUGoyyzEq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 557,
+    "height": 477,
+    "web": "/illustrationes/a140/enigmas.webp",
+    "original": "illustrations/originales/a140/enigmas.png"
+  },
+  {
+    "id": "domino",
+    "role": "illustration",
+    "page": 95,
+    "after": 356,
+    "box": [
+      0.0534,
+      0.3446,
+      0.8786,
+      0.8986
+    ],
+    "alt": "Illustration de Li lude de domino",
+    "issue": "a140",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUn2neyCH/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1152,
+    "height": 1138,
+    "web": "/illustrationes/a140/domino.webp",
+    "original": "illustrations/originales/a140/domino.png"
+  }
+]

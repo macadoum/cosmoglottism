@@ -1,0 +1,63 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "view": 201,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 129",
+    "issue": "a129",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1143,
+    "height": 1600,
+    "web": "/illustrationes/a129/covriment.webp",
+    "original": "illustrations/originales/a129/covriment.png"
+  },
+  {
+    "id": "sol-roy",
+    "role": "illustration",
+    "page": 11,
+    "after": 250,
+    "box": [
+      0.0194,
+      0.0372,
+      0.4903,
+      0.2128
+    ],
+    "alt": "Illustration de Li Sol-Rel-Sol",
+    "issue": "a129",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kQnXDuiQD/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 683,
+    "height": 389,
+    "web": "/illustrationes/a129/sol-roy.webp",
+    "original": "illustrations/originales/a129/sol-roy.png"
+  },
+  {
+    "id": "pexcatores",
+    "role": "illustration",
+    "page": 4,
+    "after": 90,
+    "box": [
+      0.093,
+      0.443,
+      0.829,
+      0.628
+    ],
+    "alt": "Illustration de Raconta de piscatores",
+    "issue": "a129",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kQHygRiJR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1067,
+    "height": 410,
+    "web": "/illustrationes/a129/pexcatores.webp",
+    "original": "illustrations/originales/a129/pexcatores.png"
+  }
+]

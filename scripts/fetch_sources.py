@@ -47,6 +47,15 @@ def painting(canvas):
     return canvas["items"][0]["items"][0]["body"]
 
 
+def published_pdf_views(issue):
+    """Map original PDF pages to positions in the published facsimile."""
+    selected = issue.get("pdf_facsimile_views")
+    if selected is None:
+        return {page: page for page in range(1, issue["views"] + 1)}
+    before = len(issue.get("pdf_jacket", {}).get("front", []))
+    return {page: position for position, page in enumerate(selected, before + 1)}
+
+
 def iiif_annex_files(issue, cache):
     annexes = issue.get("iiif_annexes", [])
     if "iiif_annex" in issue:
@@ -75,6 +84,8 @@ def fetch_issue(issue, scans, text):
         fetch(issue["transcript"], cache / "transcription.html", "html")
     if scans and "pdf" in issue:
         fetch(issue["pdf"], cache / "facsimile.pdf", "pdf", issue["pdf_sha1"])
+        if jacket := issue.get("pdf_jacket"):
+            fetch(jacket["pdf"], cache / "jacket.pdf", "pdf", jacket["sha1"])
     if scans and "iiif" in issue:
         path = cache / "iiif.json"
         fetch(issue["iiif"], path, "json")

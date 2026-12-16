@@ -837,5 +837,119 @@
   ],
   "a120": [
     {"id": "covriment", "role": "cover", "page": 17, "view": 1, "label": "Covriment", "box": [0.008, 0.008, 0.995, 0.994], "alt": "Couverture illustrée de Cosmoglotta A 120, par Ric Berger"}
+  ],
+  "a121": [
+    {"id": "covriment", "role": "cover", "page": 33, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 121"}
+  ],
+  "a122": [
+    {"id": "covriment", "role": "cover", "page": 49, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 122"},
+    {"id": "embleme", "role": "illustration", "page": 49, "after": 1, "box": [0.0971, 0.4932, 0.2961, 0.6115], "alt": "Emblème d’Occidental", "view": 3},
+    {"id": "medaille", "role": "illustration", "page": 59, "after": 123, "box": [0.1068, 0.1047, 0.3252, 0.3412], "alt": "Figure antique illustrant l’article sur la culture", "view": 13}
+  ],
+  "a123": [
+    {"id": "covriment", "role": "cover", "page": 65, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 123"}
+  ],
+  "a124": [
+    {"id": "covriment", "role": "cover", "page": 1, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 124"},
+    {"id": "revues", "role": "illustration", "page": 5, "after": 43, "box": [0.0583, 0.0811, 0.966, 0.9122], "alt": "Tableau des revues interlinguistiques", "view": 7}
+  ],
+  "a125": [
+    {"id": "covriment", "role": "cover", "page": 17, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 125"},
+    {"id": "alfabetes-origines", "role": "illustration", "page": 18, "after": 2, "box": [0.0146, 0.0203, 0.9757, 0.5743], "alt": "Tableau comparatif des alphabets anciens", "view": 4},
+    {"id": "alfabetes-occident", "role": "illustration", "page": 19, "after": 13, "box": [0.0146, 0.0203, 0.932, 0.5878], "alt": "Alphabets anciens et modernes", "view": 5},
+    {"id": "signe", "role": "illustration", "page": 20, "after": 23, "box": [0.0291, 0.0405, 0.4612, 0.2838], "alt": "Inscription reproduite par Ric Berger", "view": 6},
+    {"id": "scritiones", "role": "illustration", "page": 22, "after": 44, "box": [0.0971, 0.5642, 0.3786, 0.7601], "alt": "Exemples de graphies anciennes", "view": 8},
+    {"id": "inscription-romana", "role": "illustration", "page": 25, "after": 73, "box": [0.1311, 0.4426, 0.9175, 0.5372], "alt": "Spécimen d’écriture cursive romaine", "view": 11},
+    {"id": "unciale", "role": "illustration", "page": 27, "after": 93, "box": [0.0825, 0.3007, 0.8592, 0.4324], "alt": "Exemples d’écriture onciale", "view": 13},
+    {"id": "gotica", "role": "illustration", "page": 29, "after": 113, "box": [0.0825, 0.2466, 0.8932, 0.5338], "alt": "Alphabet gothique", "view": 15}
+  ],
+  "a126": [
+    {"id": "covriment", "role": "cover", "page": 33, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 126"},
+    {"id": "ecole", "role": "illustration", "page": 33, "after": 1, "box": [0.0777, 0.2669, 0.9709, 0.7399], "alt": "Vue d’un château reproduite au premier folio", "view": 3},
+    {"id": "dessin-fig-3", "role": "illustration", "page": 44, "after": 88, "box": [0.1456, 0.0473, 0.7573, 0.9628], "alt": "Figure 3 du procédé de dessin", "view": 14},
+    {"id": "dessin-fig-4-5", "role": "illustration", "page": 44, "after": 88, "box": [0.0, 0.027, 0.8883, 0.8378], "alt": "Figures 4 et 5, planche intercalée", "view": 15},
+    {"id": "ex-libris", "role": "illustration", "page": 45, "after": 1016, "box": [0.1165, 0.2635, 0.6893, 0.7466], "alt": "Ex-libris d’Axel Lundgren", "view": 16},
+    {"id": "ferriere", "role": "illustration", "page": 46, "after": 94, "box": [0.0825, 0.0743, 0.5874, 0.5439], "alt": "Portrait d’Adolphe Ferrière", "view": 17}
+  ],
+  "a127": [
+    {"id": "covriment", "role": "cover", "page": 49, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 127"},
+    {"id": "geneve", "role": "illustration", "page": 49, "after": 1, "box": [0.0874, 0.2466, 0.8592, 0.7196], "alt": "Pont et paysage de Chapelle, dans le canton de Vaud", "view": 3},
+    {"id": "polesia", "role": "illustration", "page": 61, "after": 131, "box": [0.1214, 0.0574, 0.6408, 0.3041], "alt": "Paysage de Polésie", "view": 15}
+  ],
+  "a128": [
+    {"id": "covriment", "role": "cover", "page": 65, "view": 1, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 128"}
+  ],
+  "a129": [
+    {"id": "covriment", "role": "cover", "page": 1, "view": 201, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 129"},
+    {"id": "sol-roy", "role": "illustration", "page": 11, "after": 250, "box": [0.0194, 0.0372, 0.4903, 0.2128], "alt": "Illustration de Li Sol-Rel-Sol"},
+    {"id": "pexcatores", "role": "illustration", "page": 4, "after": 90, "box": [0.093, 0.443, 0.829, 0.628], "alt": "Illustration de Raconta de piscatores"}
+  ],
+  "a130": [
+    {"id": "covriment", "role": "cover", "page": 17, "view": 203, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 130"},
+    {"id": "de-wahl", "role": "illustration", "page": 17, "after": 0, "box": [0.6165, 0.1385, 0.9175, 0.4426], "alt": "Portrait d’Edgar de Wahl"},
+    {"id": "pletbote", "role": "illustration", "page": 18, "after": 27, "box": [0.0485, 0.0304, 0.3883, 0.3074], "alt": "Portrait d’Edgar de Wahl dans le récit de sa jeunesse"},
+    {"id": "de-wahl-marine", "role": "illustration", "page": 23, "after": 159, "box": [0.0485, 0.2973, 0.3738, 0.6622], "alt": "Edgar de Wahl en officier de marine en 1914"},
+    {"id": "jespersen", "role": "illustration", "page": 29, "after": 315, "box": [0.068, 0.6284, 0.4612, 0.9088], "alt": "Otto Jespersen et Edgar de Wahl à Helsingør en 1935"},
+    {"id": "de-wahl-berger", "role": "illustration", "page": 30, "after": 341, "box": [0.3398, 0.4966, 0.8932, 0.9324], "alt": "Edgar de Wahl peint par Ric Berger"}
+  ],
+  "a131": [
+    {"id": "covriment", "role": "cover", "page": 33, "view": 205, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 131"},
+    {"id": "lingue-naturalita", "role": "illustration", "page": 39, "after": 169, "box": [0.0728, 0.3108, 0.9223, 0.6689], "alt": "Schéma des langues et de leur naturalité"},
+    {"id": "lusettes", "role": "illustration", "page": 47, "after": 356, "box": [0.6505, 0.3547, 0.9175, 0.6419], "alt": "Dessin accompagnant Lusettes"}
+  ],
+  "a132": [
+    {"id": "covriment", "role": "cover", "page": 49, "view": 207, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 132"},
+    {"id": "objetivita", "role": "illustration", "page": 53, "after": 177, "box": [0.0388, 0.0236, 0.3495, 0.3142], "alt": "Caricature accompagnant Un original exemple de objectivitá"},
+    {"id": "express", "role": "illustration", "page": 56, "after": 244, "box": [0.1019, 0.0743, 0.5291, 0.3818], "alt": "Dessin accompagnant Li Express nº 13", "label": 60}
+  ],
+  "a133": [
+    {"id": "covriment", "role": "cover", "page": 1, "view": 201, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 133"},
+    {"id": "morris", "role": "illustration", "page": 1, "after": 13, "box": [0.0437, 0.2399, 0.3981, 0.5169], "alt": "Portrait d’Alice Vanderbilt Morris, fondatrice de l’IALA"}
+  ],
+  "a134": [
+    {"id": "covriment", "role": "cover", "page": 17, "view": 203, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 134"},
+    {"id": "sinus-1", "role": "illustration", "page": 25, "after": 211, "box": [0.5874, 0.3311, 0.9466, 0.5338], "alt": "Schéma géométrique de la fonction sinus"},
+    {"id": "sinus-2", "role": "illustration", "page": 26, "after": 235, "box": [0.1165, 0.0439, 0.9078, 0.1993], "alt": "Représentation graphique de la fonction sinus"}
+  ],
+  "a135": [
+    {"id": "covriment", "role": "cover", "page": 1, "view": 201, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 135"},
+    {"id": "rubi-pectores", "role": "illustration", "page": 1, "after": 0, "box": [0.0583, 0.375, 0.665, 0.5], "alt": "Dessins des rouges-gorges"},
+    {"id": "feder", "role": "illustration", "page": 4, "after": 75, "box": [0.0825, 0.2399, 0.4078, 0.5574], "alt": "Portrait de Kurt Feder"},
+    {"id": "crocodil", "role": "illustration", "page": 9, "after": 218, "box": [0.0534, 0.1216, 0.5777, 0.2703], "alt": "Dessin du crocodile"},
+    {"id": "canzon-orfan", "role": "illustration", "page": 14, "after": 376, "box": [0.0825, 0.098, 0.6748, 0.3784], "alt": "Partition de la chanson populaire tchèque"},
+    {"id": "chasse", "role": "illustration", "page": 15, "after": 481, "box": [0.4466, 0.6926, 0.767, 0.9628], "alt": "Silhouette du récit de chasse"}
+  ],
+  "a136": [
+    {"id": "covriment", "role": "cover", "page": 17, "view": 17, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Bandeau original de Cosmoglotta A 136"},
+    {"id": "finis", "role": "illustration", "page": 32, "after": 295, "box": [0.1019, 0.4831, 0.5291, 0.777], "alt": "Dessin de fin du numéro spécial"}
+  ],
+  "a137": [
+    {"id": "covriment", "role": "cover", "page": 33, "view": 203, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 137"},
+    {"id": "pos-20-annus", "role": "illustration", "page": 35, "after": 46, "box": [0.5146, 0.0845, 0.9272, 0.4696], "alt": "Caricature accompagnant Pos 20 annus"},
+    {"id": "rari-animale", "role": "illustration", "page": 47, "after": 379, "box": [0.068, 0.1655, 0.6456, 0.3682], "alt": "Dessin de l’animal présenté dans Un rari animale"},
+    {"id": "telefon", "role": "illustration", "page": 48, "after": 403, "box": [0.5583, 0.1351, 0.8689, 0.3919], "alt": "Dessin du premier téléphone en Suisse"},
+    {"id": "canguru", "role": "illustration", "page": 47, "after": 379, "box": [0.0583, 0.5642, 0.4223, 0.7568], "alt": "Dessin du kangourou"}
+  ],
+  "a138": [
+    {"id": "covriment", "role": "cover", "page": 49, "view": 205, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 138"},
+    {"id": "mildebrath", "role": "illustration", "page": 49, "after": 0, "box": [0.0583, 0.4324, 0.4029, 0.7838], "alt": "Portrait de Willy Mildebrath"},
+    {"id": "kajs", "role": "illustration", "page": 50, "after": 21, "box": [0.0583, 0.1318, 0.4175, 0.5101], "alt": "Portrait de Jan Kajš"},
+    {"id": "cifres-arab", "role": "illustration", "page": 64, "after": 404, "box": [0.5971, 0.1216, 0.9369, 0.4797], "alt": "Schéma de l’origine des chiffres arabes"},
+    {"id": "humoristica", "role": "illustration", "page": 64, "after": 414, "box": [0.0583, 0.5101, 0.9466, 0.8311], "alt": "Deux dessins humoristiques du folio 64"}
+  ],
+  "a139": [
+    {"id": "covriment", "role": "cover", "page": 65, "view": 207, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Couverture de Cosmoglotta A 139"},
+    {"id": "professor-esperanto", "role": "illustration", "page": 65, "after": 15, "box": [0.0631, 0.2872, 0.534, 0.9088], "alt": "Caricature Professor Esperanto ama retardar"},
+    {"id": "anatomie", "role": "illustration", "page": 67, "after": 42, "box": [0.3544, 0.3311, 0.932, 0.75], "alt": "Illustration de Li comensa del anatomie"},
+    {"id": "barnum", "role": "illustration", "page": 79, "after": 333, "box": [0.0485, 0.1959, 0.4951, 0.4932], "alt": "Dessin accompagnant Qui es Barnum ?"},
+    {"id": "bombe", "role": "illustration", "page": 80, "after": 341, "box": [0.5631, 0.2568, 0.9272, 0.6216], "alt": "Dessin de la rubrique humoristique"},
+    {"id": "lilie", "role": "illustration", "page": 73, "after": 181, "box": [0.0534, 0.8041, 0.233, 0.9426], "alt": "Flor de lilie"},
+    {"id": "lotus", "role": "illustration", "page": 73, "after": 182, "box": [0.5146, 0.777, 0.9272, 0.8615], "alt": "Lotus"},
+    {"id": "pantere", "role": "illustration", "page": 80, "after": 345, "box": [0.5388, 0.625, 0.932, 0.8851], "alt": "Dessin de la chasse à la panthère"}
+  ],
+  "a140": [
+    {"id": "covriment", "role": "cover", "page": 81, "view": 81, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Bandeau original de Cosmoglotta A 140"},
+    {"id": "enigmas", "role": "illustration", "page": 82, "after": 19, "box": [0.1019, 0.125, 0.5146, 0.3649], "alt": "Dessin de la rubrique Enigmas de interlinguistica"},
+    {"id": "domino", "role": "illustration", "page": 95, "after": 356, "box": [0.0534, 0.3446, 0.8786, 0.8986], "alt": "Illustration de Li lude de domino"}
   ]
 }

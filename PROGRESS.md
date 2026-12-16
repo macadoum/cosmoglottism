@@ -110,3 +110,9 @@ Les documents qui suivent la page 44 d’A 57, ainsi que la grammaire de couvert
 L’extension complète la suite d’A 38 à A 120. Les 20 nouveaux fascicules ajoutent 319 pages en lecture paginée et 347 vues en fac-similé. Les vues des volumes autrichiens ont été recoupées avec les folios de la revue. Les illustrations de Ric Berger, les portraits, les cartes, les propositions d’insigne et les timbres reprennent leurs positions sur les scans en mode paginé.
 
 Le document nº 134 en espéranto d’A 91 et les suppléments en anglais, allemand et espagnol d’A 92 à A 94 sont consultables en fac-similé. Ces quatre séries de quatre vues sont intercalées dans les volumes sans modifier la pagination imprimée. La pagination du cahier littéraire A 96 reprend la séquence déduite des fascicules adjacents. Les couvertures et catalogues d’A 118 à A 120 figurent dans les PDF complets.
+
+## Numéros A 121 à A 140
+
+Les 20 fascicules de 1938–1939 et 1946–1948 ajoutent 312 pages en lecture paginée, 387 vues en fac-similé et 74 éléments graphiques. Les pages originales du PDF commun d’A 127 et A 128 ont été réparties entre les deux fac-similés. Les couvertures du nº 127 proviennent du PDF de juillet 1939.
+
+Le PDF d’A 123 passe du folio 79 aux annonces. Dans A 132, les folios 55–58 et 64 sont absents des sources consultées. Deux fragments des folios 61–62, retrouvés dans les annexes de l’ÖNB, figurent dans le fac-similé.

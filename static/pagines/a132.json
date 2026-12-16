@@ -1,0 +1,89 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.461379,
+    "source": "/facsimile/a132/#scan-49",
+    "figures": []
+  },
+  {
+    "page": 50,
+    "ratio": 1.461379,
+    "source": "/facsimile/a132/#scan-50",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.461379,
+    "source": "/facsimile/a132/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.461379,
+    "source": "/facsimile/a132/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.461379,
+    "source": "/facsimile/a132/#scan-53",
+    "figures": [
+      {
+        "id": "objetivita",
+        "box": [
+          0.0388,
+          0.0236,
+          0.3495,
+          0.3142
+        ],
+        "width": 451,
+        "height": 616,
+        "web": "/illustrationes/a132/objetivita.webp",
+        "alt": "Caricature accompagnant Un original exemple de objectivitá",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kSnH1HLoF/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 54,
+    "ratio": 1.461667,
+    "source": "/facsimile/a132/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.461379,
+    "source": "/facsimile/a132/#scan-55",
+    "label": 59,
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.46125,
+    "source": "/facsimile/a132/#scan-56",
+    "label": 60,
+    "figures": [
+      {
+        "id": "express",
+        "box": [
+          0.1019,
+          0.0743,
+          0.5291,
+          0.3818
+        ],
+        "width": 684,
+        "height": 719,
+        "web": "/illustrationes/a132/express.webp",
+        "alt": "Dessin accompagnant Li Express nº 13",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kTGpYmLu3/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 57,
+    "ratio": 1.461379,
+    "source": "/facsimile/a132/#scan-57",
+    "label": 63,
+    "figures": []
+  }
+]

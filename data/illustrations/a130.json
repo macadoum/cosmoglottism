@@ -1,0 +1,123 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "view": 203,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 130",
+    "issue": "a130",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1143,
+    "height": 1600,
+    "web": "/illustrationes/a130/covriment.webp",
+    "original": "illustrations/originales/a130/covriment.png"
+  },
+  {
+    "id": "de-wahl",
+    "role": "illustration",
+    "page": 17,
+    "after": 0,
+    "box": [
+      0.6165,
+      0.1385,
+      0.9175,
+      0.4426
+    ],
+    "alt": "Portrait d’Edgar de Wahl",
+    "issue": "a130",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 482,
+    "height": 744,
+    "web": "/illustrationes/a130/de-wahl.webp",
+    "original": "illustrations/originales/a130/de-wahl.png"
+  },
+  {
+    "id": "pletbote",
+    "role": "illustration",
+    "page": 18,
+    "after": 27,
+    "box": [
+      0.0485,
+      0.0304,
+      0.3883,
+      0.3074
+    ],
+    "alt": "Portrait d’Edgar de Wahl dans le récit de sa jeunesse",
+    "issue": "a130",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kQoK2dXQ9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 459,
+    "height": 571,
+    "web": "/illustrationes/a130/pletbote.webp",
+    "original": "illustrations/originales/a130/pletbote.png"
+  },
+  {
+    "id": "de-wahl-marine",
+    "role": "illustration",
+    "page": 23,
+    "after": 159,
+    "box": [
+      0.0485,
+      0.2973,
+      0.3738,
+      0.6622
+    ],
+    "alt": "Edgar de Wahl en officier de marine en 1914",
+    "issue": "a130",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRHdV3sDP/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 415,
+    "height": 712,
+    "web": "/illustrationes/a130/de-wahl-marine.webp",
+    "original": "illustrations/originales/a130/de-wahl-marine.png"
+  },
+  {
+    "id": "jespersen",
+    "role": "illustration",
+    "page": 29,
+    "after": 315,
+    "box": [
+      0.068,
+      0.6284,
+      0.4612,
+      0.9088
+    ],
+    "alt": "Otto Jespersen et Edgar de Wahl à Helsingør en 1935",
+    "issue": "a130",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRJJkEr53/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 629,
+    "height": 685,
+    "web": "/illustrationes/a130/jespersen.webp",
+    "original": "illustrations/originales/a130/jespersen.png"
+  },
+  {
+    "id": "de-wahl-berger",
+    "role": "illustration",
+    "page": 30,
+    "after": 341,
+    "box": [
+      0.3398,
+      0.4966,
+      0.8932,
+      0.9324
+    ],
+    "alt": "Edgar de Wahl peint par Ric Berger",
+    "issue": "a130",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRnB2XsKB/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 707,
+    "height": 850,
+    "web": "/illustrationes/a130/de-wahl-berger.webp",
+    "original": "illustrations/originales/a130/de-wahl-berger.png"
+  }
+]

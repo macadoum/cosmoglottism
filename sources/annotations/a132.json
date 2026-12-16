@@ -1,0 +1,47 @@
+{
+  "omit": [
+    33,
+    62,
+    84,
+    175,
+    191,
+    209,
+    242,
+    276,
+    278,
+    360,
+    362
+  ],
+  "headings": {
+    "7": 2,
+    "90": 2,
+    "171": 2,
+    "177": 2,
+    "232": 2,
+    "280": 2,
+    "309": 2,
+    "322": 2
+  },
+  "paragraphs": [],
+  "sha256": "a9d865314104817f49510ecf42425daafe28e198339dba39101582041a72765d",
+  "markers": {
+    "0": 49,
+    "36": 50,
+    "64": 51,
+    "86": 52,
+    "177": 53,
+    "193": 54,
+    "219": 55,
+    "244": 56,
+    "319": 57
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a132/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les folios 55Ã¢â‚¬â€œ58, 61Ã¢â‚¬â€œ62 et 64 ne figurent pas dans le volume ANNO ni dans la transcription consultÃƒÂ©e."
+    ]
+  },
+  "scans": "15 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

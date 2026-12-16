@@ -1,0 +1,128 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 33,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 126",
+    "issue": "a126",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a126/covriment.webp",
+    "original": "illustrations/originales/a126/covriment.png"
+  },
+  {
+    "id": "ecole",
+    "role": "illustration",
+    "page": 33,
+    "after": 1,
+    "box": [
+      0.0777,
+      0.2669,
+      0.9709,
+      0.7399
+    ],
+    "alt": "Vue d’un château reproduite au premier folio",
+    "view": 3,
+    "issue": "a126",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=3",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 984,
+    "web": "/illustrationes/a126/ecole.webp",
+    "original": "illustrations/originales/a126/ecole.png"
+  },
+  {
+    "id": "dessin-fig-3",
+    "role": "illustration",
+    "page": 44,
+    "after": 88,
+    "box": [
+      0.1456,
+      0.0473,
+      0.7573,
+      0.9628
+    ],
+    "alt": "Figure 3 du procédé de dessin",
+    "view": 14,
+    "issue": "a126",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=14",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 662,
+    "height": 1417,
+    "web": "/illustrationes/a126/dessin-fig-3.webp",
+    "original": "illustrations/originales/a126/dessin-fig-3.png"
+  },
+  {
+    "id": "dessin-fig-4-5",
+    "role": "illustration",
+    "page": 44,
+    "after": 88,
+    "box": [
+      0.0,
+      0.027,
+      0.8883,
+      0.8378
+    ],
+    "alt": "Figures 4 et 5, planche intercalée",
+    "view": 15,
+    "issue": "a126",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=15",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 972,
+    "height": 1255,
+    "web": "/illustrationes/a126/dessin-fig-4-5.webp",
+    "original": "illustrations/originales/a126/dessin-fig-4-5.png"
+  },
+  {
+    "id": "ex-libris",
+    "role": "illustration",
+    "page": 45,
+    "after": 1016,
+    "box": [
+      0.1165,
+      0.2635,
+      0.6893,
+      0.7466
+    ],
+    "alt": "Ex-libris d’Axel Lundgren",
+    "view": 16,
+    "issue": "a126",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=16",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 860,
+    "height": 1023,
+    "web": "/illustrationes/a126/ex-libris.webp",
+    "original": "illustrations/originales/a126/ex-libris.png"
+  },
+  {
+    "id": "ferriere",
+    "role": "illustration",
+    "page": 46,
+    "after": 94,
+    "box": [
+      0.0825,
+      0.0743,
+      0.5874,
+      0.5439
+    ],
+    "alt": "Portrait d’Adolphe Ferrière",
+    "view": 17,
+    "issue": "a126",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=17",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 781,
+    "height": 1020,
+    "web": "/illustrationes/a126/ferriere.webp",
+    "original": "illustrations/originales/a126/ferriere.png"
+  }
+]

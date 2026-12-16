@@ -1,0 +1,157 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.471685,
+    "source": "/facsimile/a138/#scan-49",
+    "figures": [
+      {
+        "id": "mildebrath",
+        "box": [
+          0.0583,
+          0.4324,
+          0.4029,
+          0.7838
+        ],
+        "width": 481,
+        "height": 721,
+        "web": "/illustrationes/a138/mildebrath.webp",
+        "alt": "Portrait de Willy Mildebrath",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.471724,
+    "source": "/facsimile/a138/#scan-50",
+    "figures": [
+      {
+        "id": "kajs",
+        "box": [
+          0.0583,
+          0.1318,
+          0.4175,
+          0.5101
+        ],
+        "width": 520,
+        "height": 808,
+        "web": "/illustrationes/a138/kajs.webp",
+        "alt": "Portrait de Jan Kajš",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSmwNgrNR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "ratio": 1.471724,
+    "source": "/facsimile/a138/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.471667,
+    "source": "/facsimile/a138/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.471685,
+    "source": "/facsimile/a138/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.471724,
+    "source": "/facsimile/a138/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.471724,
+    "source": "/facsimile/a138/#scan-55",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.471685,
+    "source": "/facsimile/a138/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.471875,
+    "source": "/facsimile/a138/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.471875,
+    "source": "/facsimile/a138/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.471724,
+    "source": "/facsimile/a138/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.471685,
+    "source": "/facsimile/a138/#scan-60",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.471724,
+    "source": "/facsimile/a138/#scan-61",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.471724,
+    "source": "/facsimile/a138/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.471875,
+    "source": "/facsimile/a138/#scan-63",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.471667,
+    "source": "/facsimile/a138/#scan-64",
+    "figures": [
+      {
+        "id": "cifres-arab",
+        "box": [
+          0.5971,
+          0.1216,
+          0.9369,
+          0.4797
+        ],
+        "width": 407,
+        "height": 632,
+        "web": "/illustrationes/a138/cifres-arab.webp",
+        "alt": "Schéma de l’origine des chiffres arabes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTHGitfU9/full/max/0/default.jpg"
+      },
+      {
+        "id": "humoristica",
+        "box": [
+          0.0583,
+          0.5101,
+          0.9466,
+          0.8311
+        ],
+        "width": 1066,
+        "height": 567,
+        "web": "/illustrationes/a138/humoristica.webp",
+        "alt": "Deux dessins humoristiques du folio 64",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kTHGitfU9/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

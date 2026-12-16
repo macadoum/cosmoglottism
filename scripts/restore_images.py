@@ -9,14 +9,14 @@ from functools import lru_cache
 import pypdfium2 as pdfium
 from PIL import Image, ImageDraw, ImageOps
 
-from fetch_sources import CACHE, ROOT, iiif_views, painting
+from fetch_sources import CACHE, ROOT, iiif_views, painting, published_pdf_views
 
 
 @lru_cache(maxsize=32)
-def source_view(identifier, page, pdf):
+def source_view(identifier, page, pdf, jacket=False):
     cache = CACHE / identifier
     if pdf:
-        with pdfium.PdfDocument(cache / "facsimile.pdf") as document:
+        with pdfium.PdfDocument(cache / ("jacket.pdf" if jacket else "facsimile.pdf")) as document:
             return document[page - 1].render(scale=1.5).to_pil().copy()
     with Image.open(cache / f"p{page:03}.jpg") as scan:
         return ImageOps.exif_transpose(scan).copy()
@@ -34,6 +34,27 @@ def save(path, data):
         path.write_bytes(data)
 
 
+def write_pdf(issue, target):
+    cache = CACHE / issue["id"]
+    selected = issue.get("pdf_facsimile_views")
+    if selected is None:
+        shutil.copyfile(cache / "facsimile.pdf", target)
+        return
+    with pdfium.PdfDocument.new() as output:
+        jacket = issue.get("pdf_jacket")
+        if jacket:
+            with pdfium.PdfDocument(cache / "jacket.pdf") as original:
+                output.import_pages(original, [page - 1 for page in jacket["front"]])
+        with pdfium.PdfDocument(cache / "facsimile.pdf") as original:
+            output.import_pages(original, [page - 1 for page in selected])
+        if jacket:
+            with pdfium.PdfDocument(cache / "jacket.pdf") as original:
+                output.import_pages(original, [page - 1 for page in jacket["back"]])
+        if len(output) != issue["views"]:
+            raise ValueError(f'{issue["id"]} : nombre de vues du fac-similé inattendu')
+        output.save(target)
+
+
 def write_facsimile(issue, edition_path, entries):
     identifier = issue["id"]
     front = {"title": f'Facsimile · Cosmoglotta {issue["series"]} {issue.get("number_label", issue["number"])}',
@@ -42,7 +63,7 @@ def write_facsimile(issue, edition_path, entries):
     if "pdf" in issue:
         target = ROOT / f"static/facsimiles/{identifier}.pdf"
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(CACHE / identifier / "facsimile.pdf", target)
+        write_pdf(issue, target)
         front["pdf"] = f"/facsimiles/{identifier}.pdf"
     else:
         front["scans"] = entries
@@ -61,12 +82,13 @@ def restore(issue, specifications):
         with pdfium.PdfDocument(CACHE / identifier / "facsimile.pdf") as document:
             if not views or not 1 <= views[0] <= views[-1] <= len(document):
                 raise ValueError(f"{identifier} : vue hors du fac-similé")
+            published = published_pdf_views(issue)
             for position, view in enumerate(views):
                 page = issue.get("pdf_print_start", 1) + position
                 scan_views[page] = view
                 width, height = document.get_page_size(view - 1)
                 print_pages.append({"page": page, "ratio": round(height / width, 6),
-                                    "source": f'/facsimiles/{identifier}.pdf#page={view}'})
+                                    "source": f'/facsimiles/{identifier}.pdf#page={published[view]}'})
                 if str(page) in issue.get("page_labels", {}):
                     print_pages[-1]["label"] = issue["page_labels"][str(page)]
     if "iiif" in issue:
@@ -94,7 +116,8 @@ def restore(issue, specifications):
             scan_views[page] = page
     for spec in specifications:
         page = spec.get("view", scan_views.get(spec["page"], spec["page"]))
-        image = source_view(identifier, page, "pdf" in issue)
+        jacket = issue.get("pdf_jacket") if spec["role"] == "cover" else None
+        image = source_view(identifier, page, "pdf" in issue, bool(jacket))
         left, top, right, bottom = spec["box"]
         if not (0 <= left < right <= 1 and 0 <= top < bottom <= 1):
             raise ValueError(f"{identifier} : recadrage hors de la page {page}")
@@ -115,7 +138,7 @@ def restore(issue, specifications):
         crop.thumbnail((1320, 1600), Image.Resampling.LANCZOS)
         relative = f"illustrationes/{identifier}/{stem}.webp"
         save(ROOT / "static" / relative, image_bytes(crop, "WEBP", quality=91, method=6))
-        source = sources[page] if "iiif" in issue else f'{issue["pdf"]}#page={page}'
+        source = sources[page] if "iiif" in issue else f'{(jacket or issue)["pdf"]}#page={page}'
         assets.append(dict(spec, issue=identifier, source=source, source_credit=issue["scan_provider"],
                            width=crop.width, height=crop.height, web=f"/{relative}",
                            original=original.relative_to(ROOT).as_posix()))

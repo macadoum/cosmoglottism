@@ -1,0 +1,48 @@
+{
+  "inline_notes": true,
+  "page_splits": [
+    {
+      "block": 52,
+      "next_block": 1009,
+      "starts_with": "ti\nalfabet nascentat li alfabet latin, pro"
+    },
+    {
+      "block": 84,
+      "next_block": 1012,
+      "starts_with": "on aronda plu e plu li\nangules"
+    },
+    {
+      "block": 103,
+      "next_block": 1014,
+      "starts_with": "diferent. Sur li continente li demí-unciale"
+    }
+  ],
+  "sha256": "0eb4d56edad9bb74a30d634b374e2bfa26de625f223d00e0bd5ecb91faad6925",
+  "markers": {
+    "1": 17,
+    "2": 18,
+    "13": 19,
+    "23": 20,
+    "34": 21,
+    "44": 22,
+    "1009": 23,
+    "61": 24,
+    "73": 25,
+    "1012": 26,
+    "93": 27,
+    "1014": 28,
+    "113": 29,
+    "119": 30,
+    "129": 31,
+    "141": 32
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a125/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ]
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

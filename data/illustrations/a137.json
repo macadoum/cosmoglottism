@@ -1,0 +1,103 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 33,
+    "view": 203,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 137",
+    "issue": "a137",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A54/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1167,
+    "height": 1600,
+    "web": "/illustrationes/a137/covriment.webp",
+    "original": "illustrations/originales/a137/covriment.png"
+  },
+  {
+    "id": "pos-20-annus",
+    "role": "illustration",
+    "page": 35,
+    "after": 46,
+    "box": [
+      0.5146,
+      0.0845,
+      0.9272,
+      0.4696
+    ],
+    "alt": "Caricature accompagnant Pos 20 annus",
+    "issue": "a137",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kRnjkC22Z/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 661,
+    "height": 907,
+    "web": "/illustrationes/a137/pos-20-annus.webp",
+    "original": "illustrations/originales/a137/pos-20-annus.png"
+  },
+  {
+    "id": "rari-animale",
+    "role": "illustration",
+    "page": 47,
+    "after": 379,
+    "box": [
+      0.068,
+      0.1655,
+      0.6456,
+      0.3682
+    ],
+    "alt": "Dessin de l’animal présenté dans Un rari animale",
+    "issue": "a137",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSHr1LAqj/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 806,
+    "height": 416,
+    "web": "/illustrationes/a137/rari-animale.webp",
+    "original": "illustrations/originales/a137/rari-animale.png"
+  },
+  {
+    "id": "telefon",
+    "role": "illustration",
+    "page": 48,
+    "after": 403,
+    "box": [
+      0.5583,
+      0.1351,
+      0.8689,
+      0.3919
+    ],
+    "alt": "Dessin du premier téléphone en Suisse",
+    "issue": "a137",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSHxYrzz1/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 497,
+    "height": 605,
+    "web": "/illustrationes/a137/telefon.webp",
+    "original": "illustrations/originales/a137/telefon.png"
+  },
+  {
+    "id": "canguru",
+    "role": "illustration",
+    "page": 47,
+    "after": 379,
+    "box": [
+      0.0583,
+      0.5642,
+      0.4223,
+      0.7568
+    ],
+    "alt": "Dessin du kangourou",
+    "issue": "a137",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kSHr1LAqj/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 508,
+    "height": 396,
+    "web": "/illustrationes/a137/canguru.webp",
+    "original": "illustrations/originales/a137/canguru.png"
+  }
+]

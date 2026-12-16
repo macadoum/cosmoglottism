@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 33,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 121",
+    "issue": "a121",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n121_maj/Kosmoglott-Cosmoglotta_%281938%29_n121_maj.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1163,
+    "height": 1600,
+    "web": "/illustrationes/a121/covriment.webp",
+    "original": "illustrations/originales/a121/covriment.png"
+  }
+]

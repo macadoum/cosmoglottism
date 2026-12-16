@@ -1,0 +1,158 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.40715,
+    "source": "/facsimiles/a126.pdf#page=3",
+    "figures": [
+      {
+        "id": "ecole",
+        "box": [
+          0.0777,
+          0.2669,
+          0.9709,
+          0.7399
+        ],
+        "width": 1320,
+        "height": 984,
+        "web": "/illustrationes/a126/ecole.webp",
+        "alt": "Vue d’un château reproduite au premier folio",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.427572,
+    "source": "/facsimiles/a126.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.389535,
+    "source": "/facsimiles/a126.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.426148,
+    "source": "/facsimiles/a126.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.403162,
+    "source": "/facsimiles/a126.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.418972,
+    "source": "/facsimiles/a126.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.400197,
+    "source": "/facsimiles/a126.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.427572,
+    "source": "/facsimiles/a126.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.412,
+    "source": "/facsimiles/a126.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.409357,
+    "source": "/facsimiles/a126.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.412,
+    "source": "/facsimiles/a126.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.429363,
+    "source": "/facsimiles/a126.pdf#page=14",
+    "figures": [
+      {
+        "id": "dessin-fig-3",
+        "box": [
+          0.1456,
+          0.0473,
+          0.7573,
+          0.9628
+        ],
+        "width": 662,
+        "height": 1417,
+        "web": "/illustrationes/a126/dessin-fig-3.webp",
+        "alt": "Figure 3 du procédé de dessin",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=14"
+      }
+    ]
+  },
+  {
+    "page": 45,
+    "ratio": 1.410589,
+    "source": "/facsimiles/a126.pdf#page=16",
+    "figures": [
+      {
+        "id": "ex-libris",
+        "box": [
+          0.1165,
+          0.2635,
+          0.6893,
+          0.7466
+        ],
+        "width": 860,
+        "height": 1023,
+        "web": "/illustrationes/a126/ex-libris.webp",
+        "alt": "Ex-libris d’Axel Lundgren",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=16"
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "ratio": 1.406796,
+    "source": "/facsimiles/a126.pdf#page=17",
+    "figures": [
+      {
+        "id": "ferriere",
+        "box": [
+          0.0825,
+          0.0743,
+          0.5874,
+          0.5439
+        ],
+        "width": 781,
+        "height": 1020,
+        "web": "/illustrationes/a126/ferriere.webp",
+        "alt": "Portrait d’Adolphe Ferrière",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=17"
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "ratio": 1.407555,
+    "source": "/facsimiles/a126.pdf#page=18",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.426148,
+    "source": "/facsimiles/a126.pdf#page=19",
+    "figures": []
+  }
+]

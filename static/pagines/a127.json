@@ -1,0 +1,128 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.410589,
+    "source": "/facsimiles/a127.pdf#page=3",
+    "figures": [
+      {
+        "id": "geneve",
+        "box": [
+          0.0874,
+          0.2466,
+          0.8592,
+          0.7196
+        ],
+        "width": 1160,
+        "height": 1002,
+        "web": "/illustrationes/a127/geneve.webp",
+        "alt": "Pont et paysage de Chapelle, dans le canton de Vaud",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.418146,
+    "source": "/facsimiles/a127.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.396282,
+    "source": "/facsimiles/a127.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.4222,
+    "source": "/facsimiles/a127.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.412,
+    "source": "/facsimiles/a127.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.407191,
+    "source": "/facsimiles/a127.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.412,
+    "source": "/facsimiles/a127.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.403865,
+    "source": "/facsimiles/a127.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.412,
+    "source": "/facsimiles/a127.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.419387,
+    "source": "/facsimiles/a127.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.410589,
+    "source": "/facsimiles/a127.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.410331,
+    "source": "/facsimiles/a127.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.410843,
+    "source": "/facsimiles/a127.pdf#page=15",
+    "figures": [
+      {
+        "id": "polesia",
+        "box": [
+          0.1214,
+          0.0574,
+          0.6408,
+          0.3041
+        ],
+        "width": 647,
+        "height": 433,
+        "web": "/illustrationes/a127/polesia.webp",
+        "alt": "Paysage de Polésie",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf#page=15"
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "ratio": 1.400705,
+    "source": "/facsimiles/a127.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.409146,
+    "source": "/facsimiles/a127.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.413876,
+    "source": "/facsimiles/a127.pdf#page=18",
+    "figures": []
+  }
+]

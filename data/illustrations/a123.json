@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 65,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 123",
+    "issue": "a123",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n123_nov/Kosmoglott-Cosmoglotta_%281938%29_n123_nov.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1144,
+    "height": 1600,
+    "web": "/illustrationes/a123/covriment.webp",
+    "original": "illustrations/originales/a123/covriment.png"
+  }
+]

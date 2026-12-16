@@ -1,0 +1,65 @@
+{
+  "omit": [
+    38,
+    59,
+    82,
+    109,
+    124,
+    137,
+    161,
+    184,
+    214,
+    231,
+    252,
+    273,
+    329,
+    348
+  ],
+  "headings": {
+    "19": 2,
+    "51": 2,
+    "62": 2,
+    "91": 2,
+    "116": 2,
+    "127": 2,
+    "149": 2,
+    "164": 2,
+    "254": 2,
+    "337": 2
+  },
+  "paragraphs": [],
+  "sha256": "36aa98934e3511ed302122440d1fc12eab10b4af4d79db91bebf77f8934dd40e",
+  "markers": {
+    "0": 65,
+    "19": 66,
+    "42": 67,
+    "62": 68,
+    "85": 69,
+    "112": 70,
+    "127": 71,
+    "141": 72,
+    "164": 73,
+    "187": 74,
+    "217": 75,
+    "234": 76,
+    "254": 77,
+    "277": 78,
+    "333": 79,
+    "335": 80
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a139/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "verified_edits": [
+      "Le bandeau imprimé confirme « Annu XXVII »."
+    ]
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+  "replace": {
+    "0": [
+      "ANNU XVII",
+      "ANNU XXVII"
+    ]
+  }
+}

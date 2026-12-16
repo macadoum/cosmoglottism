@@ -1,0 +1,143 @@
+[
+  {
+    "page": 81,
+    "ratio": 1.471724,
+    "source": "/facsimile/a140/#scan-81",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.007,
+          0.007,
+          0.993,
+          0.993
+        ],
+        "width": 1087,
+        "height": 1600,
+        "web": "/illustrationes/a140/covriment.webp",
+        "alt": "Bandeau original de Cosmoglotta A 140",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUGhSTA6Z/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 82,
+    "ratio": 1.471852,
+    "source": "/facsimile/a140/#scan-82",
+    "figures": [
+      {
+        "id": "enigmas",
+        "box": [
+          0.1019,
+          0.125,
+          0.5146,
+          0.3649
+        ],
+        "width": 557,
+        "height": 477,
+        "web": "/illustrationes/a140/enigmas.webp",
+        "alt": "Dessin de la rubrique Enigmas de interlinguistica",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUGoyyzEq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 83,
+    "ratio": 1.471685,
+    "source": "/facsimile/a140/#scan-83",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.471685,
+    "source": "/facsimile/a140/#scan-84",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.471685,
+    "source": "/facsimile/a140/#scan-85",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.471724,
+    "source": "/facsimile/a140/#scan-86",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.471724,
+    "source": "/facsimile/a140/#scan-87",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.471667,
+    "source": "/facsimile/a140/#scan-88",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.471724,
+    "source": "/facsimile/a140/#scan-89",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.471667,
+    "source": "/facsimile/a140/#scan-90",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.471724,
+    "source": "/facsimile/a140/#scan-91",
+    "figures": []
+  },
+  {
+    "page": 92,
+    "ratio": 1.471852,
+    "source": "/facsimile/a140/#scan-92",
+    "figures": []
+  },
+  {
+    "page": 93,
+    "ratio": 1.471875,
+    "source": "/facsimile/a140/#scan-93",
+    "figures": []
+  },
+  {
+    "page": 94,
+    "ratio": 1.471685,
+    "source": "/facsimile/a140/#scan-94",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.471685,
+    "source": "/facsimile/a140/#scan-95",
+    "figures": [
+      {
+        "id": "domino",
+        "box": [
+          0.0534,
+          0.3446,
+          0.8786,
+          0.8986
+        ],
+        "width": 1152,
+        "height": 1138,
+        "web": "/illustrationes/a140/domino.webp",
+        "alt": "Illustration de Li lude de domino",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUn2neyCH/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 96,
+    "ratio": 1.471724,
+    "source": "/facsimile/a140/#scan-96",
+    "figures": []
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.5278,
+    "source": "/facsimile/a131/#scan-33",
+    "figures": []
+  },
+  {
+    "page": 34,
+    "ratio": 1.5278,
+    "source": "/facsimile/a131/#scan-34",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.527586,
+    "source": "/facsimile/a131/#scan-35",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.527586,
+    "source": "/facsimile/a131/#scan-36",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.527586,
+    "source": "/facsimile/a131/#scan-37",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.527586,
+    "source": "/facsimile/a131/#scan-38",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.5275,
+    "source": "/facsimile/a131/#scan-39",
+    "figures": [
+      {
+        "id": "lingue-naturalita",
+        "box": [
+          0.0728,
+          0.3108,
+          0.9223,
+          0.6689
+        ],
+        "width": 1020,
+        "height": 656,
+        "web": "/illustrationes/a131/lingue-naturalita.webp",
+        "alt": "Schéma des langues et de leur naturalité",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRoBvKLbf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "ratio": 1.527586,
+    "source": "/facsimile/a131/#scan-40",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.5275,
+    "source": "/facsimile/a131/#scan-41",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.461379,
+    "source": "/facsimile/a131/#scan-42",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.461379,
+    "source": "/facsimile/a131/#scan-43",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.46125,
+    "source": "/facsimile/a131/#scan-44",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.461379,
+    "source": "/facsimile/a131/#scan-45",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.461379,
+    "source": "/facsimile/a131/#scan-46",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.461379,
+    "source": "/facsimile/a131/#scan-47",
+    "figures": [
+      {
+        "id": "lusettes",
+        "box": [
+          0.6505,
+          0.3547,
+          0.9175,
+          0.6419
+        ],
+        "width": 387,
+        "height": 608,
+        "web": "/illustrationes/a131/lusettes.webp",
+        "alt": "Dessin accompagnant Lusettes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kSHr1LAqj/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "ratio": 1.461379,
+    "source": "/facsimile/a131/#scan-48",
+    "figures": []
+  }
+]

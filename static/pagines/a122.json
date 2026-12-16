@@ -1,0 +1,128 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.473098,
+    "source": "/facsimiles/a122.pdf#page=3",
+    "figures": [
+      {
+        "id": "embleme",
+        "box": [
+          0.0971,
+          0.4932,
+          0.2961,
+          0.6115
+        ],
+        "width": 322,
+        "height": 282,
+        "web": "/illustrationes/a122/embleme.webp",
+        "alt": "Emblème d’Occidental",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n122_sep/Kosmoglott-Cosmoglotta_%281938%29_n122_sep.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.484906,
+    "source": "/facsimiles/a122.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.466359,
+    "source": "/facsimiles/a122.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.487713,
+    "source": "/facsimiles/a122.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.469935,
+    "source": "/facsimiles/a122.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.47486,
+    "source": "/facsimiles/a122.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.47037,
+    "source": "/facsimiles/a122.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.47985,
+    "source": "/facsimiles/a122.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.480337,
+    "source": "/facsimiles/a122.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.481238,
+    "source": "/facsimiles/a122.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.478952,
+    "source": "/facsimiles/a122.pdf#page=13",
+    "figures": [
+      {
+        "id": "medaille",
+        "box": [
+          0.1068,
+          0.1047,
+          0.3252,
+          0.3412
+        ],
+        "width": 351,
+        "height": 561,
+        "web": "/illustrationes/a122/medaille.webp",
+        "alt": "Figure antique illustrant l’article sur la culture",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n122_sep/Kosmoglott-Cosmoglotta_%281938%29_n122_sep.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "page": 60,
+    "ratio": 1.481238,
+    "source": "/facsimiles/a122.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.477556,
+    "source": "/facsimiles/a122.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.475716,
+    "source": "/facsimiles/a122.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.480601,
+    "source": "/facsimiles/a122.pdf#page=17",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.477556,
+    "source": "/facsimiles/a122.pdf#page=18",
+    "figures": []
+  }
+]

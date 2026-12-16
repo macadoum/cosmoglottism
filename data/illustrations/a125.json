@@ -1,0 +1,170 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 125",
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a125/covriment.webp",
+    "original": "illustrations/originales/a125/covriment.png"
+  },
+  {
+    "id": "alfabetes-origines",
+    "role": "illustration",
+    "page": 18,
+    "after": 2,
+    "box": [
+      0.0146,
+      0.0203,
+      0.9757,
+      0.5743
+    ],
+    "alt": "Tableau comparatif des alphabets anciens",
+    "view": 4,
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=4",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 1079,
+    "web": "/illustrationes/a125/alfabetes-origines.webp",
+    "original": "illustrations/originales/a125/alfabetes-origines.png"
+  },
+  {
+    "id": "alfabetes-occident",
+    "role": "illustration",
+    "page": 19,
+    "after": 13,
+    "box": [
+      0.0146,
+      0.0203,
+      0.932,
+      0.5878
+    ],
+    "alt": "Alphabets anciens et modernes",
+    "view": 5,
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=5",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 1150,
+    "web": "/illustrationes/a125/alfabetes-occident.webp",
+    "original": "illustrations/originales/a125/alfabetes-occident.png"
+  },
+  {
+    "id": "signe",
+    "role": "illustration",
+    "page": 20,
+    "after": 23,
+    "box": [
+      0.0291,
+      0.0405,
+      0.4612,
+      0.2838
+    ],
+    "alt": "Inscription reproduite par Ric Berger",
+    "view": 6,
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=6",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 670,
+    "height": 530,
+    "web": "/illustrationes/a125/signe.webp",
+    "original": "illustrations/originales/a125/signe.png"
+  },
+  {
+    "id": "scritiones",
+    "role": "illustration",
+    "page": 22,
+    "after": 44,
+    "box": [
+      0.0971,
+      0.5642,
+      0.3786,
+      0.7601
+    ],
+    "alt": "Exemples de graphies anciennes",
+    "view": 8,
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=8",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 434,
+    "height": 425,
+    "web": "/illustrationes/a125/scritiones.webp",
+    "original": "illustrations/originales/a125/scritiones.png"
+  },
+  {
+    "id": "inscription-romana",
+    "role": "illustration",
+    "page": 25,
+    "after": 73,
+    "box": [
+      0.1311,
+      0.4426,
+      0.9175,
+      0.5372
+    ],
+    "alt": "Spécimen d’écriture cursive romaine",
+    "view": 11,
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=11",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1181,
+    "height": 201,
+    "web": "/illustrationes/a125/inscription-romana.webp",
+    "original": "illustrations/originales/a125/inscription-romana.png"
+  },
+  {
+    "id": "unciale",
+    "role": "illustration",
+    "page": 27,
+    "after": 93,
+    "box": [
+      0.0825,
+      0.3007,
+      0.8592,
+      0.4324
+    ],
+    "alt": "Exemples d’écriture onciale",
+    "view": 13,
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=13",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1165,
+    "height": 279,
+    "web": "/illustrationes/a125/unciale.webp",
+    "original": "illustrations/originales/a125/unciale.png"
+  },
+  {
+    "id": "gotica",
+    "role": "illustration",
+    "page": 29,
+    "after": 113,
+    "box": [
+      0.0825,
+      0.2466,
+      0.8932,
+      0.5338
+    ],
+    "alt": "Alphabet gothique",
+    "view": 15,
+    "issue": "a125",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=15",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1216,
+    "height": 609,
+    "web": "/illustrationes/a125/gotica.webp",
+    "original": "illustrations/originales/a125/gotica.png"
+  }
+]

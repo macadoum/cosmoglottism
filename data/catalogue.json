@@ -16551,5 +16551,2186 @@
     "source_sha256": "3e9bb45ebc688060f5f0907ccfe7928611f069c713b333fa83d27921dd900870",
     "text_sha256": "ccafba01630d82b23873f6eb2fbaba35450be7d8d209ba9a0197b80206227ee2",
     "words": 7896
+  },
+  {
+    "id": "a121",
+    "series": "A",
+    "year": 1938,
+    "number": 121,
+    "date": "1938-05-01",
+    "period": "May 1938",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/121.html",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1938_n121_maj",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n121_maj/Kosmoglott-Cosmoglotta_%281938%29_n121_maj.pdf",
+    "pdf_sha1": "8f7ffa40787337c711c5abb45972c1af3e6652d5",
+    "pdf_first_view": 3,
+    "pdf_print_start": 33,
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "facsimile_path": "/facsimile/a121/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "121",
+      "titre_transcription": "Cosmoglotta A 121 (may 1938)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 121",
+    "path": "/numeros/a/1938/121/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 33,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 121",
+      "issue": "a121",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n121_maj/Kosmoglott-Cosmoglotta_%281938%29_n121_maj.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1163,
+      "height": 1600,
+      "web": "/illustrationes/a121/covriment.webp",
+      "original": "illustrations/originales/a121/covriment.png"
+    },
+    "sections": 15,
+    "page_markers": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "illustrations": 1,
+    "source_sha256": "f630fc01286fea433f9c94de87e2c45db4af4f75bd65bf46bc61f2d729022c07",
+    "text_sha256": "bde80de335e80245196b598b7d509fa9b005e53ce3957215ee165f3445e6ea76",
+    "words": 7641
+  },
+  {
+    "id": "a122",
+    "series": "A",
+    "year": 1938,
+    "number": 122,
+    "date": "1938-09-01",
+    "period": "Septembre 1938",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/122.html",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1938_n122_sep",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n122_sep/Kosmoglott-Cosmoglotta_%281938%29_n122_sep.pdf",
+    "pdf_sha1": "55c49bfe026a00501dad7219695a7d95fad87465",
+    "pdf_first_view": 3,
+    "pdf_print_start": 49,
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "facsimile_path": "/facsimile/a122/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "122",
+      "titre_transcription": "Cosmoglotta A 122 (sep 1938)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 122",
+    "path": "/numeros/a/1938/122/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 49,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 122",
+      "issue": "a122",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n122_sep/Kosmoglott-Cosmoglotta_%281938%29_n122_sep.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1140,
+      "height": 1600,
+      "web": "/illustrationes/a122/covriment.webp",
+      "original": "illustrations/originales/a122/covriment.png"
+    },
+    "sections": 11,
+    "page_markers": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "illustrations": 3,
+    "source_sha256": "454eab9b9deb4c03457c4b6c0b283eb1738e877bed7736e35cf987782787d72b",
+    "text_sha256": "21444eff6cbe30dd09dff1bd97b98173404dd9f896dfd2d86a1a410e13c10ae5",
+    "words": 7005
+  },
+  {
+    "id": "a123",
+    "series": "A",
+    "year": 1938,
+    "number": 123,
+    "date": "1938-11-01",
+    "period": "Novembre 1938",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/123.html",
+    "pages": 15,
+    "views": 19,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1938_n123_nov",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n123_nov/Kosmoglott-Cosmoglotta_%281938%29_n123_nov.pdf",
+    "pdf_sha1": "6ffb21e2a4cce8266e50c74710e217d79ccae471",
+    "pdf_first_view": 3,
+    "pdf_print_start": 65,
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "facsimile_path": "/facsimile/a123/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé.",
+      "Le PDF consulté passe du folio 79 aux annonces de couverture."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "123",
+      "titre_transcription": "Cosmoglotta A 123 (nov 1938)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 123",
+    "path": "/numeros/a/1938/123/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "19 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 65,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 123",
+      "issue": "a123",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n123_nov/Kosmoglott-Cosmoglotta_%281938%29_n123_nov.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1144,
+      "height": 1600,
+      "web": "/illustrationes/a123/covriment.webp",
+      "original": "illustrations/originales/a123/covriment.png"
+    },
+    "sections": 11,
+    "page_markers": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "illustrations": 1,
+    "source_sha256": "431a2a2df0a1438d9245ff0e79121fcd5226b9bd22b9c64b2d4a64635a266728",
+    "text_sha256": "410192a7415fa85c50d09de60b1ddaa3fabc5a490b8062ae1eb6efa4d64d2f9b",
+    "words": 6943
+  },
+  {
+    "id": "a124",
+    "series": "A",
+    "year": 1939,
+    "number": 124,
+    "date": "1939-01-01",
+    "period": "Januar 1939",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/124.html",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1939_n124_jan",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n124_jan/Kosmoglott-Cosmoglotta_%281939%29_n124_jan.pdf",
+    "pdf_sha1": "de991440c644ab57d85eef88efc3a11c2e9d7d07",
+    "pdf_first_view": 3,
+    "pdf_print_start": 1,
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "facsimile_path": "/facsimile/a124/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "124",
+      "titre_transcription": "Cosmoglotta A 124 (jan 1939)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 124",
+    "path": "/numeros/a/1939/124/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 1,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 124",
+      "issue": "a124",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n124_jan/Kosmoglott-Cosmoglotta_%281939%29_n124_jan.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1145,
+      "height": 1600,
+      "web": "/illustrationes/a124/covriment.webp",
+      "original": "illustrations/originales/a124/covriment.png"
+    },
+    "sections": 19,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "illustrations": 2,
+    "source_sha256": "4b088ab3110749099c54f46cbfc69dd7b3bc73e0722ddf36d1d4066c31ee4f27",
+    "text_sha256": "1591037226622f551c0c3926e2da9a85bb1f09ba93efab6aa2b60da5384de15d",
+    "words": 6895
+  },
+  {
+    "id": "a125",
+    "series": "A",
+    "year": 1939,
+    "number": 125,
+    "date": "1939-03-01",
+    "period": "Marte 1939",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/125.html",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1939_n125_mar",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf",
+    "pdf_sha1": "26605be92279f82781b8b324ce82b3ffad489727",
+    "pdf_first_view": 3,
+    "pdf_print_start": 17,
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "facsimile_path": "/facsimile/a125/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "125",
+      "titre_transcription": "Cosmoglotta A 125 (mar 1939)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 125",
+    "path": "/numeros/a/1939/125/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 17,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 125",
+      "issue": "a125",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n125_mar/Kosmoglott-Cosmoglotta_%281939%29_n125_mar.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1145,
+      "height": 1600,
+      "web": "/illustrationes/a125/covriment.webp",
+      "original": "illustrations/originales/a125/covriment.png"
+    },
+    "sections": 3,
+    "page_markers": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "illustrations": 8,
+    "source_sha256": "0eb4d56edad9bb74a30d634b374e2bfa26de625f223d00e0bd5ecb91faad6925",
+    "text_sha256": "5ebee06f16d1454a2383df266408ce8f0ef9eaea8b1c448c62f62a759c731341",
+    "words": 6609
+  },
+  {
+    "id": "a126",
+    "series": "A",
+    "year": 1939,
+    "number": 126,
+    "date": "1939-05-01",
+    "period": "May 1939",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/126.html",
+    "pages": 16,
+    "views": 21,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1939_n126_maj",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf",
+    "pdf_sha1": "e78b727fa6cb207ddefafa757af8e4a268e009d8",
+    "pdf_first_view": 3,
+    "pdf_print_start": 33,
+    "pdf_views": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19
+    ],
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "facsimile_path": "/facsimile/a126/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé.",
+      "La planche intercalée des figures 4 et 5 reste consultable dans le fac-similé complet."
+    ],
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "126",
+      "titre_transcription": "Cosmoglotta A 126 (may 1939)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 126",
+    "path": "/numeros/a/1939/126/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "21 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 33,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 126",
+      "issue": "a126",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n126_maj/Kosmoglott-Cosmoglotta_%281939%29_n126_maj.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1145,
+      "height": 1600,
+      "web": "/illustrationes/a126/covriment.webp",
+      "original": "illustrations/originales/a126/covriment.png"
+    },
+    "sections": 18,
+    "page_markers": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "illustrations": 6,
+    "source_sha256": "cfb03ee1d186618db9a36e5bdf8f934a9e3d1d0cb8dcab1581aa65a696530899",
+    "text_sha256": "ab436356572c009d0146b475a8ecd2709f3403a4038afac4a0db2f26274e8342",
+    "words": 6233
+  },
+  {
+    "id": "a127",
+    "series": "A",
+    "year": 1939,
+    "number": 127,
+    "date": "1939-07-01",
+    "period": "JulÃƒÂ­ 1939",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/127.html",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1939_n128_sep-dec",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf",
+    "pdf_sha1": "3ccd13659ebc0d76dbd2b054a724471e838dda8c",
+    "pdf_first_view": 3,
+    "pdf_print_start": 49,
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "pdf_facsimile_views": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "scan_alternate": "https://archive.org/details/Kosmoglott-Cosmoglotta_1939_n127_jul",
+    "pdf_jacket": {
+      "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n127_jul/Kosmoglott-Cosmoglotta_%281939%29_n127_jul.pdf",
+      "sha1": "da2f1a102d5e5790b90f271f08843d3068d8992d",
+      "front": [
+        1,
+        2
+      ],
+      "back": [
+        3,
+        4
+      ]
+    },
+    "facsimile_path": "/facsimile/a127/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "facsimile_composition": "Les pages de la revue proviennent du PDF commun aux nº 127 et 128. Le présent fac-similé reproduit uniquement les vues du fascicule. Les quatre pages de couverture et d’annonces proviennent de la notice de juillet.",
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "127",
+      "titre_transcription": "Cosmoglotta A 127 (jul 1939)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 127",
+    "path": "/numeros/a/1939/127/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 49,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 127",
+      "issue": "a127",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n127_jul/Kosmoglott-Cosmoglotta_%281939%29_n127_jul.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1145,
+      "height": 1600,
+      "web": "/illustrationes/a127/covriment.webp",
+      "original": "illustrations/originales/a127/covriment.png"
+    },
+    "sections": 17,
+    "page_markers": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "illustrations": 3,
+    "source_sha256": "89118516503ce88eee58419114ab7d373fd7341b511d7a481e3be2a4a418816b",
+    "text_sha256": "29d8613e2320f691832c8edf4afeaafdde2c21c557c97a3d5adb035244992ea9",
+    "words": 6816
+  },
+  {
+    "id": "a128",
+    "series": "A",
+    "year": 1939,
+    "number": 128,
+    "date": "1939-09-01",
+    "period": "SeptembreÃ¢â‚¬â€œDecembre 1939",
+    "edition": "Cosmoglotta",
+    "style": "magazine",
+    "transcript": "https://occidental-lang.com/cosmoglotta/nro/128.html",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://archive.org/details/Kosmoglott-Cosmoglotta_1939_n128_sep-dec",
+    "scan_provider": "BitArkivo / Internet Archive",
+    "pdf": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf",
+    "pdf_sha1": "3ccd13659ebc0d76dbd2b054a724471e838dda8c",
+    "pdf_first_view": 19,
+    "pdf_print_start": 65,
+    "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "pdf_facsimile_views": [
+      1,
+      2,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36
+    ],
+    "facsimile_path": "/facsimile/a128/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "facsimile_composition": "Les pages de la revue proviennent du PDF commun aux nº 127 et 128. Le présent fac-similé reproduit uniquement les vues du fascicule.",
+    "bibliography": {
+      "source": "https://occidental-lang.com/cosmoglotta/planDeAparition.html",
+      "notice": "128",
+      "titre_transcription": "Cosmoglotta A 128 (sep-dec 1939)"
+    },
+    "reuse": {
+      "text": "Aucune licence relevée dans le dépôt de la transcription.",
+      "scan": "Aucune licence renseignée dans la notice Internet Archive.",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 128",
+    "path": "/numeros/a/1939/128/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 65,
+      "view": 1,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 128",
+      "issue": "a128",
+      "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1939_n128_sep-dec/Kosmoglott-Cosmoglotta_%281939%29_n128_sep-dec.pdf#page=1",
+      "source_credit": "BitArkivo / Internet Archive",
+      "width": 1149,
+      "height": 1600,
+      "web": "/illustrationes/a128/covriment.webp",
+      "original": "illustrations/originales/a128/covriment.png"
+    },
+    "sections": 21,
+    "page_markers": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "illustrations": 1,
+    "source_sha256": "5c5a7bc3afb9685ad6abd808b4828a2dcf9e4ad6019376d2774f75336af24b43",
+    "text_sha256": "487c330a75481366f0d5d1275a27283f779e73ed2a724a15cdfaca3e8e69c5e7",
+    "words": 7675
+  },
+  {
+    "id": "a129",
+    "series": "A",
+    "year": 1946,
+    "number": 129,
+    "date": "1946-03-01",
+    "period": "Marte 1946",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-129-%28mar-1946%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A4B",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
+    "iiif_pages": [
+      201,
+      202,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      301,
+      302
+    ],
+    "page_labels": {
+      "201": "Covriment",
+      "202": "Covriment interior",
+      "301": "Catalog",
+      "302": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4D",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4C",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      201,
+      202,
+      301,
+      302
+    ],
+    "facsimile_path": "/facsimile/a129/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "verified_edits": [
+      "Le titre « Occidental 1939-1945 » figure au premier folio et au sommaire de la source imprimée."
+    ],
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-129-%28mar-1946%29",
+      "titre_transcription": "Cosmoglotta A 129 (mar 1946)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 129",
+    "path": "/numeros/a/1946/129/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 1,
+      "view": 201,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 129",
+      "issue": "a129",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1143,
+      "height": 1600,
+      "web": "/illustrationes/a129/covriment.webp",
+      "original": "illustrations/originales/a129/covriment.png"
+    },
+    "sections": 18,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "illustrations": 3,
+    "source_sha256": "edc5cd6a8ca1c4281735b61ba57a8a2876b103d9368a03f789cf945a474b529e",
+    "text_sha256": "926e636de85a077f757d1670d766f40c1fb5d1bb14a7bcc882462d6ed4a40f2b",
+    "words": 10303
+  },
+  {
+    "id": "a130",
+    "series": "A",
+    "year": 1946,
+    "number": 130,
+    "date": "1946-06-01",
+    "period": "Junio 1946",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-130-%28jun-1946%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A4B",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
+    "iiif_pages": [
+      203,
+      204,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      303,
+      304
+    ],
+    "page_labels": {
+      "203": "Covriment",
+      "204": "Covriment interior",
+      "303": "Catalog",
+      "304": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4D",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4C",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      203,
+      204,
+      303,
+      304
+    ],
+    "facsimile_path": "/facsimile/a130/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-130-%28jun-1946%29",
+      "titre_transcription": "Cosmoglotta A 130 (jun 1946)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 130",
+    "path": "/numeros/a/1946/130/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 17,
+      "view": 203,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 130",
+      "issue": "a130",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1143,
+      "height": 1600,
+      "web": "/illustrationes/a130/covriment.webp",
+      "original": "illustrations/originales/a130/covriment.png"
+    },
+    "sections": 1,
+    "page_markers": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "illustrations": 6,
+    "source_sha256": "3d8a4535ddd3c9d9561f12c39ef7d5f09c60fe0aee17c94d13642156084cb285",
+    "text_sha256": "7f90b51c0c96a4285e68e2e5643d31ec3de679bd96098f8038019b8b8381c30c",
+    "words": 9990
+  },
+  {
+    "id": "a131",
+    "series": "A",
+    "year": 1946,
+    "number": 131,
+    "date": "1946-10-01",
+    "period": "Octobre 1946",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-131-%28oct-1946%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A4B",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
+    "iiif_pages": [
+      205,
+      206,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      305,
+      306
+    ],
+    "page_labels": {
+      "205": "Covriment",
+      "206": "Covriment interior",
+      "305": "Catalog",
+      "306": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4D",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4C",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      205,
+      206,
+      305,
+      306
+    ],
+    "facsimile_path": "/facsimile/a131/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-131-%28oct-1946%29",
+      "titre_transcription": "Cosmoglotta A 131 (oct 1946)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 131",
+    "path": "/numeros/a/1946/131/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 33,
+      "view": 205,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 131",
+      "issue": "a131",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQJ6DxYSh/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1143,
+      "height": 1600,
+      "web": "/illustrationes/a131/covriment.webp",
+      "original": "illustrations/originales/a131/covriment.png"
+    },
+    "sections": 8,
+    "page_markers": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "illustrations": 3,
+    "source_sha256": "c5dc33c0415b319b27024c5b9f31e189ea18f3d2a8252e8b8e516b9b5cd7f3e2",
+    "text_sha256": "039bf76f1a2f22c240d6710c465b63742a73e05862b6e7edfef0d8f40a022473",
+    "words": 10424
+  },
+  {
+    "id": "a132",
+    "series": "A",
+    "year": 1946,
+    "number": 132,
+    "date": "1946-12-01",
+    "period": "Decembre 1946",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-132-%28dec-1946%29",
+    "pages": 9,
+    "views": 15,
+    "scan": "https://data.onb.ac.at/rep/13191A4B",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
+    "iiif_pages": [
+      207,
+      208,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      307,
+      308,
+      57,
+      309,
+      310
+    ],
+    "page_labels": {
+      "55": 59,
+      "56": 60,
+      "57": 63,
+      "207": "Covriment",
+      "208": "Covriment interior",
+      "307": "61 · fragment",
+      "308": "62 · fragment",
+      "309": "Catalog",
+      "310": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4D",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4C",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      207,
+      208,
+      307,
+      308,
+      309,
+      310
+    ],
+    "notice": "Li fontes consultat omisse li fÃƒÂ³lios 55Ã¢â‚¬â€œ58 e 61Ã¢â‚¬â€œ62. Li foliÃƒÂ² 64 ne es visibil in li fonte.",
+    "facsimile_path": "/facsimile/a132/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les folios 55Ã¢â‚¬â€œ58, 61Ã¢â‚¬â€œ62 et 64 ne figurent pas dans le volume ANNO ni dans la transcription consultÃƒÂ©e."
+    ],
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-132-%28dec-1946%29",
+      "titre_transcription": "Cosmoglotta A 132 (dec 1946)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 132",
+    "path": "/numeros/a/1946/132/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "15 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 49,
+      "view": 207,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 132",
+      "issue": "a132",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A4D/uk4nGb4kQJKK2CjF/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1145,
+      "height": 1600,
+      "web": "/illustrationes/a132/covriment.webp",
+      "original": "illustrations/originales/a132/covriment.png"
+    },
+    "sections": 8,
+    "page_markers": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "illustrations": 3,
+    "source_sha256": "a9d865314104817f49510ecf42425daafe28e198339dba39101582041a72765d",
+    "text_sha256": "37e553a0ff1d389dc7f313d0a16a9cb9f0e6c3594f5246d03d218ec647ae6739",
+    "words": 5846
+  },
+  {
+    "id": "a133",
+    "series": "A",
+    "year": 1947,
+    "number": 133,
+    "date": "1947-04-01",
+    "period": "April 1947",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-133-%28apr-1947%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A4E",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4E",
+    "iiif_pages": [
+      201,
+      202,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      301,
+      302
+    ],
+    "page_labels": {
+      "201": "Covriment",
+      "202": "Covriment interior",
+      "301": "Catalog",
+      "302": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A50",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4F",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      201,
+      202,
+      301,
+      302
+    ],
+    "facsimile_path": "/facsimile/a133/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-133-%28apr-1947%29",
+      "titre_transcription": "Cosmoglotta A 133 (apr 1947)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 133",
+    "path": "/numeros/a/1947/133/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 1,
+      "view": 201,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 133",
+      "issue": "a133",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A50/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1167,
+      "height": 1600,
+      "web": "/illustrationes/a133/covriment.webp",
+      "original": "illustrations/originales/a133/covriment.png"
+    },
+    "sections": 14,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "illustrations": 2,
+    "source_sha256": "67158741cd415659aca65a65ed0168e47a563781a6901830f47f967736684378",
+    "text_sha256": "90699c54a801e7e495698b457ccaa4ba22804ac31ea9766546016a427392f276",
+    "words": 9905
+  },
+  {
+    "id": "a134",
+    "series": "A",
+    "year": 1947,
+    "number": 134,
+    "date": "1947-08-01",
+    "period": "August 1947",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-134-%28aug-1947%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A4E",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4E",
+    "iiif_pages": [
+      203,
+      204,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      303,
+      304
+    ],
+    "page_labels": {
+      "203": "Covriment",
+      "204": "Covriment interior",
+      "303": "Catalog",
+      "304": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A50",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4F",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      203,
+      204,
+      303,
+      304
+    ],
+    "facsimile_path": "/facsimile/a134/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-134-%28aug-1947%29",
+      "titre_transcription": "Cosmoglotta A 134 (aug 1947)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 134",
+    "path": "/numeros/a/1947/134/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 17,
+      "view": 203,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 134",
+      "issue": "a134",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A50/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1166,
+      "height": 1600,
+      "web": "/illustrationes/a134/covriment.webp",
+      "original": "illustrations/originales/a134/covriment.png"
+    },
+    "sections": 17,
+    "page_markers": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "illustrations": 3,
+    "source_sha256": "78dc9c94cf9d7e2fbc7acb1b9a98fbb6beed4603a195208bc317205b1102aa2d",
+    "text_sha256": "358679336a8f039a9719ecda70112e34f13ce4accc03ee8684314ee89d3a4778",
+    "words": 10195
+  },
+  {
+    "id": "a135",
+    "series": "A",
+    "year": 1948,
+    "number": 135,
+    "date": "1948-01-01",
+    "period": "Januar 1948",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-135-%28jan-1948%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A52",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A52",
+    "iiif_pages": [
+      201,
+      202,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      301,
+      302
+    ],
+    "page_labels": {
+      "201": "Covriment",
+      "202": "Covriment interior",
+      "301": "Catalog",
+      "302": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A54",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A53",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      201,
+      202,
+      301,
+      302
+    ],
+    "facsimile_path": "/facsimile/a135/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-135-%28jan-1948%29",
+      "titre_transcription": "Cosmoglotta A 135 (jan 1948)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 135",
+    "path": "/numeros/a/1948/135/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 1,
+      "view": 201,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 135",
+      "issue": "a135",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A54/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1166,
+      "height": 1600,
+      "web": "/illustrationes/a135/covriment.webp",
+      "original": "illustrations/originales/a135/covriment.png"
+    },
+    "sections": 12,
+    "page_markers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "illustrations": 6,
+    "source_sha256": "062222002abc06c16f5483b152ed6ad9a7862952813dced30220df85873f7350",
+    "text_sha256": "5d22f608df2af3033d8f05708174406c05a9a787f4eb6eefe9c2cbc25eafacb5",
+    "words": 9363
+  },
+  {
+    "id": "a136",
+    "series": "A",
+    "year": 1948,
+    "number": 136,
+    "date": "1948-03-01",
+    "period": "Marte 1948",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-136-%28mar-1948%29",
+    "pages": 16,
+    "views": 16,
+    "scan": "https://data.onb.ac.at/rep/13191A52",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A52",
+    "iiif_pages": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "page_labels": {},
+    "facsimile_path": "/facsimile/a136/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-136-%28mar-1948%29",
+      "titre_transcription": "Cosmoglotta A 136 (mar 1948)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 136",
+    "path": "/numeros/a/1948/136/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "16 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 17,
+      "view": 17,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Bandeau original de Cosmoglotta A 136",
+      "issue": "a136",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1095,
+      "height": 1600,
+      "web": "/illustrationes/a136/covriment.webp",
+      "original": "illustrations/originales/a136/covriment.png"
+    },
+    "sections": 15,
+    "page_markers": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "illustrations": 2,
+    "source_sha256": "2239d37854ea759c46bbc28522bef955a810f720f51712dc7a10889384aa2eb4",
+    "text_sha256": "2b3cee5ca00447eee527fc5d0b78701597ff7a1b56199ca79e6077037e8f61f6",
+    "words": 6382
+  },
+  {
+    "id": "a137",
+    "series": "A",
+    "year": 1948,
+    "number": 137,
+    "date": "1948-04-01",
+    "period": "April 1948",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-137-%28apr-1948%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A52",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A52",
+    "iiif_pages": [
+      203,
+      204,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      303,
+      304
+    ],
+    "page_labels": {
+      "203": "Covriment",
+      "204": "Covriment interior",
+      "303": "Catalog",
+      "304": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A54",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A53",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      203,
+      204,
+      303,
+      304
+    ],
+    "facsimile_path": "/facsimile/a137/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-137-%28apr-1948%29",
+      "titre_transcription": "Cosmoglotta A 137 (apr 1948)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 137",
+    "path": "/numeros/a/1948/137/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 33,
+      "view": 203,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 137",
+      "issue": "a137",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A54/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1167,
+      "height": 1600,
+      "web": "/illustrationes/a137/covriment.webp",
+      "original": "illustrations/originales/a137/covriment.png"
+    },
+    "sections": 12,
+    "page_markers": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "illustrations": 5,
+    "source_sha256": "b7d4059ac3a98c147890c31ef21b1f53197197f8d056ea28548b2721af279903",
+    "text_sha256": "1a3254536a251010f6995bbcbde483f97d6ed12675f6a61c3dbc9c31f16a7f0f",
+    "words": 7444
+  },
+  {
+    "id": "a138",
+    "series": "A",
+    "year": 1948,
+    "number": 138,
+    "date": "1948-06-01",
+    "period": "Junio 1948",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-138-%28jun-1948%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A52",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A52",
+    "iiif_pages": [
+      205,
+      206,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      305,
+      306
+    ],
+    "page_labels": {
+      "205": "Covriment",
+      "206": "Covriment interior",
+      "305": "Catalog",
+      "306": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A54",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A53",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      205,
+      206,
+      305,
+      306
+    ],
+    "facsimile_path": "/facsimile/a138/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-138-%28jun-1948%29",
+      "titre_transcription": "Cosmoglotta A 138 (jun 1948)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 138",
+    "path": "/numeros/a/1948/138/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 49,
+      "view": 205,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 138",
+      "issue": "a138",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A54/uk4nGb4kQJ6DxYSh/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1166,
+      "height": 1600,
+      "web": "/illustrationes/a138/covriment.webp",
+      "original": "illustrations/originales/a138/covriment.png"
+    },
+    "sections": 12,
+    "page_markers": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "illustrations": 5,
+    "source_sha256": "e375c09399455deb685c3fdddbf2a549454c3844dcd8745af7574329e892488a",
+    "text_sha256": "3f7b2c3fa17e235c1f92446e11ff99fce81739a1f4e9946836ce4d4c16effcf0",
+    "words": 6789
+  },
+  {
+    "id": "a139",
+    "series": "A",
+    "year": 1948,
+    "number": 139,
+    "date": "1948-07-01",
+    "period": "JulÃƒÂ­ 1948",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-139-%28jul-1948%29",
+    "pages": 16,
+    "views": 20,
+    "scan": "https://data.onb.ac.at/rep/13191A52",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A52",
+    "iiif_pages": [
+      207,
+      208,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      307,
+      308
+    ],
+    "page_labels": {
+      "207": "Covriment",
+      "208": "Covriment interior",
+      "307": "Catalog",
+      "308": "Publicationes"
+    },
+    "iiif_annexes": [
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A54",
+        "offset": 200
+      },
+      {
+        "manifest": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A53",
+        "offset": 300
+      }
+    ],
+    "iiif_scan_only": [
+      207,
+      208,
+      307,
+      308
+    ],
+    "facsimile_path": "/facsimile/a139/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "verified_edits": [
+      "Le bandeau imprimé confirme « Annu XXVII »."
+    ],
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-139-%28jul-1948%29",
+      "titre_transcription": "Cosmoglotta A 139 (jul 1948)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 139",
+    "path": "/numeros/a/1948/139/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 65,
+      "view": 207,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Couverture de Cosmoglotta A 139",
+      "issue": "a139",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A54/uk4nGb4kQJKK2CjF/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1166,
+      "height": 1600,
+      "web": "/illustrationes/a139/covriment.webp",
+      "original": "illustrations/originales/a139/covriment.png"
+    },
+    "sections": 10,
+    "page_markers": [
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "illustrations": 8,
+    "source_sha256": "36aa98934e3511ed302122440d1fc12eab10b4af4d79db91bebf77f8934dd40e",
+    "text_sha256": "dd0e457be3ef045a8f4ec2757ebd92d392e45a565fcf59aa84719853b43a82b7",
+    "words": 6442
+  },
+  {
+    "id": "a140",
+    "series": "A",
+    "year": 1948,
+    "number": 140,
+    "date": "1948-09-01",
+    "period": "Septembre 1948",
+    "edition": "Cosmoglotta",
+    "style": "institute",
+    "transcript": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-140-%28sep-1948%29",
+    "pages": 16,
+    "views": 16,
+    "scan": "https://data.onb.ac.at/rep/13191A52",
+    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A52",
+    "iiif_pages": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "page_labels": {},
+    "facsimile_path": "/facsimile/a140/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "bibliography": {
+      "source": "https://cosmoglotta.pbworks.com/Cosmoglotta-A-140-%28sep-1948%29",
+      "titre_transcription": "Cosmoglotta A 140 (sep 1948)"
+    },
+    "reuse": {
+      "text": "Mention d’usage non commercial sur PBworks.",
+      "scan": "https://rightsstatements.org/vocab/CNE/1.0/",
+      "public": "Conditions de republication à clarifier."
+    },
+    "title": "Cosmoglotta A 140",
+    "path": "/numeros/a/1948/140/",
+    "status": {
+      "transcription": "importée",
+      "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans.",
+      "scans": "16 vues vÃƒÂ©rifiÃƒÂ©es"
+    },
+    "cover": {
+      "id": "covriment",
+      "role": "cover",
+      "page": 81,
+      "view": 81,
+      "label": "Covriment",
+      "box": [
+        0.007,
+        0.007,
+        0.993,
+        0.993
+      ],
+      "alt": "Bandeau original de Cosmoglotta A 140",
+      "issue": "a140",
+      "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUGhSTA6Z/full/max/0/default.jpg",
+      "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+      "width": 1087,
+      "height": 1600,
+      "web": "/illustrationes/a140/covriment.webp",
+      "original": "illustrations/originales/a140/covriment.png"
+    },
+    "sections": 25,
+    "page_markers": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "illustrations": 3,
+    "source_sha256": "53f2bb309032f2c76154cfb721b37649bef2d917fa08973af7251ab1656ef4f9",
+    "text_sha256": "290401559620e7619d5fd28e93eef9819bc865dc719252cf0f1bd22cd0c8ae4d",
+    "words": 7034
   }
 ]

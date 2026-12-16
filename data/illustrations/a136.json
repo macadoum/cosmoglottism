@@ -1,0 +1,43 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "view": 17,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 136",
+    "issue": "a136",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1095,
+    "height": 1600,
+    "web": "/illustrationes/a136/covriment.webp",
+    "original": "illustrations/originales/a136/covriment.png"
+  },
+  {
+    "id": "finis",
+    "role": "illustration",
+    "page": 32,
+    "after": 295,
+    "box": [
+      0.1019,
+      0.4831,
+      0.5291,
+      0.777
+    ],
+    "alt": "Dessin de fin du numéro spécial",
+    "issue": "a136",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kRnQ7bXbj/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 619,
+    "height": 627,
+    "web": "/illustrationes/a136/finis.webp",
+    "original": "illustrations/originales/a136/finis.png"
+  }
+]

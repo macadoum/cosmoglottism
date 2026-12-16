@@ -1,0 +1,31 @@
+{
+  "inline_notes": true,
+  "sha256": "431a2a2df0a1438d9245ff0e79121fcd5226b9bd22b9c64b2d4a64635a266728",
+  "markers": {
+    "1": 65,
+    "7": 66,
+    "18": 67,
+    "26": 68,
+    "34": 69,
+    "40": 70,
+    "46": 71,
+    "50": 72,
+    "55": 73,
+    "72": 74,
+    "82": 75,
+    "89": 76,
+    "103": 77,
+    "122": 78,
+    "131": 79
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a123/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé.",
+      "Le PDF consulté passe du folio 79 aux annonces de couverture."
+    ]
+  },
+  "scans": "19 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

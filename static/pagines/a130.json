@@ -1,0 +1,173 @@
+[
+  {
+    "page": 17,
+    "ratio": 1.5275,
+    "source": "/facsimile/a130/#scan-17",
+    "figures": [
+      {
+        "id": "de-wahl",
+        "box": [
+          0.6165,
+          0.1385,
+          0.9175,
+          0.4426
+        ],
+        "width": 482,
+        "height": 744,
+        "web": "/illustrationes/a130/de-wahl.webp",
+        "alt": "Portrait d’Edgar de Wahl",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kQoCV6hFs/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 18,
+    "ratio": 1.528148,
+    "source": "/facsimile/a130/#scan-18",
+    "figures": [
+      {
+        "id": "pletbote",
+        "box": [
+          0.0485,
+          0.0304,
+          0.3883,
+          0.3074
+        ],
+        "width": 459,
+        "height": 571,
+        "web": "/illustrationes/a130/pletbote.webp",
+        "alt": "Portrait d’Edgar de Wahl dans le récit de sa jeunesse",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kQoK2dXQ9/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 19,
+    "ratio": 1.527586,
+    "source": "/facsimile/a130/#scan-19",
+    "figures": []
+  },
+  {
+    "page": 20,
+    "ratio": 1.527586,
+    "source": "/facsimile/a130/#scan-20",
+    "figures": []
+  },
+  {
+    "page": 21,
+    "ratio": 1.527586,
+    "source": "/facsimile/a130/#scan-21",
+    "figures": []
+  },
+  {
+    "page": 22,
+    "ratio": 1.5278,
+    "source": "/facsimile/a130/#scan-22",
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.5278,
+    "source": "/facsimile/a130/#scan-23",
+    "figures": [
+      {
+        "id": "de-wahl-marine",
+        "box": [
+          0.0485,
+          0.2973,
+          0.3738,
+          0.6622
+        ],
+        "width": 415,
+        "height": 712,
+        "web": "/illustrationes/a130/de-wahl-marine.webp",
+        "alt": "Edgar de Wahl en officier de marine en 1914",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRHdV3sDP/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 24,
+    "ratio": 1.527586,
+    "source": "/facsimile/a130/#scan-24",
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.5275,
+    "source": "/facsimile/a130/#scan-25",
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.528148,
+    "source": "/facsimile/a130/#scan-26",
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.5275,
+    "source": "/facsimile/a130/#scan-27",
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.5275,
+    "source": "/facsimile/a130/#scan-28",
+    "figures": []
+  },
+  {
+    "page": 29,
+    "ratio": 1.5275,
+    "source": "/facsimile/a130/#scan-29",
+    "figures": [
+      {
+        "id": "jespersen",
+        "box": [
+          0.068,
+          0.6284,
+          0.4612,
+          0.9088
+        ],
+        "width": 629,
+        "height": 685,
+        "web": "/illustrationes/a130/jespersen.webp",
+        "alt": "Otto Jespersen et Edgar de Wahl à Helsingør en 1935",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRJJkEr53/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 30,
+    "ratio": 1.5278,
+    "source": "/facsimile/a130/#scan-30",
+    "figures": [
+      {
+        "id": "de-wahl-berger",
+        "box": [
+          0.3398,
+          0.4966,
+          0.8932,
+          0.9324
+        ],
+        "width": 707,
+        "height": 850,
+        "web": "/illustrationes/a130/de-wahl-berger.webp",
+        "alt": "Edgar de Wahl peint par Ric Berger",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A4B/uk4nGb4kRnB2XsKB/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 31,
+    "ratio": 1.5278,
+    "source": "/facsimile/a130/#scan-31",
+    "figures": []
+  },
+  {
+    "page": 32,
+    "ratio": 1.527586,
+    "source": "/facsimile/a130/#scan-32",
+    "figures": []
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "inline_notes": true,
+  "page_splits": [
+    {
+      "block": 7,
+      "next_block": 1004,
+      "starts_with": "presentar córam li munde li interlinguisme quam"
+    },
+    {
+      "block": 88,
+      "next_block": 1016,
+      "starts_with": "que li general publica esset\nchocat. It"
+    }
+  ],
+  "sha256": "cfb03ee1d186618db9a36e5bdf8f934a9e3d1d0cb8dcab1581aa65a696530899",
+  "markers": {
+    "1": 33,
+    "1004": 34,
+    "14": 35,
+    "21": 36,
+    "33": 37,
+    "39": 38,
+    "48": 39,
+    "53": 40,
+    "63": 41,
+    "73": 42,
+    "77": 43,
+    "88": 44,
+    "1016": 45,
+    "94": 46,
+    "108": 47,
+    "121": 48
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a126/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé.",
+      "La planche intercalée des figures 4 et 5 reste consultable dans le fac-similé complet."
+    ]
+  },
+  "scans": "21 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

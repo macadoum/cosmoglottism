@@ -1,0 +1,75 @@
+{
+  "inline_notes": true,
+  "omit": [
+    96,
+    99,
+    100,
+    112
+  ],
+  "verse": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+  ],
+  "symbols": {
+    "{pednote99904}": "«Erlkönig», verbalmen traductet «rey del alnes», es un fantoma habitant li locos humid e nebulosi proxim riveres, in li populari mitologie german e scandinav. In veritá li parol Erlkönig veni del sam orígine quam li conosset parol italian arlekin, e, es quam ti ci, un ínreconossibil personification del diábol. Li classic poema de Goethe representa li dialog inter li patre e li infante, e li paroles del fantoma, audit solmen del infante. I.F."
+  },
+  "page_splits": [
+    {
+      "block": 13,
+      "next_block": 1004,
+      "starts_with": "es grammaticalmen ínreprochabil. E tamen li sense"
+    },
+    {
+      "block": 16,
+      "next_block": 1005,
+      "starts_with": "durant\nque samtémporanmen on vendit ca. 20"
+    },
+    {
+      "block": 121,
+      "next_block": 1016,
+      "starts_with": "ritme del step-danses yo audi con"
+    },
+    {
+      "block": 134,
+      "next_block": 1018,
+      "starts_with": "del gruppe idistic in Paris. Sub li"
+    }
+  ],
+  "sha256": "f630fc01286fea433f9c94de87e2c45db4af4f75bd65bf46bc61f2d729022c07",
+  "markers": {
+    "1": 33,
+    "1004": 34,
+    "1005": 35,
+    "25": 36,
+    "40": 37,
+    "48": 38,
+    "58": 39,
+    "65": 40,
+    "75": 41,
+    "81": 42,
+    "92": 43,
+    "97": 44,
+    "114": 45,
+    "1016": 46,
+    "126": 47,
+    "1018": 48
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a121/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ]
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}

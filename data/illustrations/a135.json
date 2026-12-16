@@ -1,0 +1,123 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "view": 201,
+    "label": "Covriment",
+    "box": [
+      0.007,
+      0.007,
+      0.993,
+      0.993
+    ],
+    "alt": "Couverture de Cosmoglotta A 135",
+    "issue": "a135",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A54/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 1166,
+    "height": 1600,
+    "web": "/illustrationes/a135/covriment.webp",
+    "original": "illustrations/originales/a135/covriment.png"
+  },
+  {
+    "id": "rubi-pectores",
+    "role": "illustration",
+    "page": 1,
+    "after": 0,
+    "box": [
+      0.0583,
+      0.375,
+      0.665,
+      0.5
+    ],
+    "alt": "Dessins des rouges-gorges",
+    "issue": "a135",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 879,
+    "height": 265,
+    "web": "/illustrationes/a135/rubi-pectores.webp",
+    "original": "illustrations/originales/a135/rubi-pectores.png"
+  },
+  {
+    "id": "feder",
+    "role": "illustration",
+    "page": 4,
+    "after": 75,
+    "box": [
+      0.0825,
+      0.2399,
+      0.4078,
+      0.5574
+    ],
+    "alt": "Portrait de Kurt Feder",
+    "issue": "a135",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kQHygRiJR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 390,
+    "height": 557,
+    "web": "/illustrationes/a135/feder.webp",
+    "original": "illustrations/originales/a135/feder.png"
+  },
+  {
+    "id": "crocodil",
+    "role": "illustration",
+    "page": 9,
+    "after": 218,
+    "box": [
+      0.0534,
+      0.1216,
+      0.5777,
+      0.2703
+    ],
+    "alt": "Dessin du crocodile",
+    "issue": "a135",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kQJYQ5s1o/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 761,
+    "height": 315,
+    "web": "/illustrationes/a135/crocodil.webp",
+    "original": "illustrations/originales/a135/crocodil.png"
+  },
+  {
+    "id": "canzon-orfan",
+    "role": "illustration",
+    "page": 14,
+    "after": 376,
+    "box": [
+      0.0825,
+      0.098,
+      0.6748,
+      0.3784
+    ],
+    "alt": "Partition de la chanson populaire tchèque",
+    "issue": "a135",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kQnrrWCq3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 858,
+    "height": 594,
+    "web": "/illustrationes/a135/canzon-orfan.webp",
+    "original": "illustrations/originales/a135/canzon-orfan.png"
+  },
+  {
+    "id": "chasse",
+    "role": "illustration",
+    "page": 15,
+    "after": 481,
+    "box": [
+      0.4466,
+      0.6926,
+      0.767,
+      0.9628
+    ],
+    "alt": "Silhouette du récit de chasse",
+    "issue": "a135",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kQnyQ32yK/full/max/0/default.jpg",
+    "source_credit": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "width": 464,
+    "height": 572,
+    "web": "/illustrationes/a135/chasse.webp",
+    "original": "illustrations/originales/a135/chasse.png"
+  }
+]

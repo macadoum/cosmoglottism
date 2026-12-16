@@ -1,0 +1,44 @@
+{
+  "inline_notes": true,
+  "page_splits": [
+    {
+      "block": 102,
+      "next_block": 1028,
+      "starts_with": "ne deve manjar necos, ma omni hor"
+    },
+    {
+      "block": 194,
+      "next_block": 1033,
+      "starts_with": "constant augmentation\nde nor activitá e de"
+    }
+  ],
+  "sha256": "5c5a7bc3afb9685ad6abd808b4828a2dcf9e4ad6019376d2774f75336af24b43",
+  "markers": {
+    "1": 65,
+    "14": 66,
+    "26": 67,
+    "34": 68,
+    "43": 69,
+    "50": 70,
+    "63": 71,
+    "79": 72,
+    "95": 73,
+    "1028": 74,
+    "116": 75,
+    "130": 76,
+    "157": 77,
+    "174": 78,
+    "1033": 79,
+    "204": 80
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a128/",
+    "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
+    "missing": [
+      "Les catalogues et annonces des couvertures sont consultables dans le fac-similé."
+    ],
+    "facsimile_composition": "Les pages de la revue proviennent du PDF commun aux nº 127 et 128. Le présent fac-similé reproduit uniquement les vues du fascicule."
+  },
+  "scans": "20 vues vÃƒÂ©rifiÃƒÂ©es",
+  "collation": "DÃƒÂ©buts de page, pagination et graphismes comparÃƒÂ©s aux scans."
+}
