@@ -1,0 +1,126 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 41,
+    "box": [
+      0.04,
+      0.036,
+      0.968,
+      0.139
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 94",
+    "issue": "a94",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUaBBkD2e/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1200,
+    "height": 198,
+    "web": "/illustrationes/a94/bandeau.webp",
+    "original": "illustrations/originales/a94/bandeau.png"
+  },
+  {
+    "id": "clave",
+    "role": "illustration",
+    "page": 42,
+    "after": 23,
+    "box": [
+      0.135,
+      0.609,
+      0.286,
+      0.863
+    ],
+    "alt": "Dessin d’une clé symbolisant l’accès au vocabulaire international",
+    "label": 34,
+    "issue": "a94",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUaHjH3Av/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 195,
+    "height": 489,
+    "web": "/illustrationes/a94/clave.webp",
+    "original": "illustrations/originales/a94/clave.png"
+  },
+  {
+    "id": "engelb-pigal",
+    "role": "illustration",
+    "page": 45,
+    "after": 61,
+    "box": [
+      0.104,
+      0.324,
+      0.372,
+      0.59
+    ],
+    "alt": "Portrait d’Engelbert Pigal",
+    "label": 37,
+    "issue": "a94",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUadMsXbk/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 388,
+    "height": 573,
+    "web": "/illustrationes/a94/engelb-pigal.webp",
+    "original": "illustrations/originales/a94/engelb-pigal.png"
+  },
+  {
+    "id": "lettrine-reformar",
+    "role": "illustration",
+    "page": 46,
+    "after": 71,
+    "box": [
+      0.082,
+      0.074,
+      0.218,
+      0.204
+    ],
+    "alt": "Lettrine décorée représentant un hibou",
+    "label": 38,
+    "issue": "a94",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUajuQMk2/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 197,
+    "height": 281,
+    "web": "/illustrationes/a94/lettrine-reformar.webp",
+    "original": "illustrations/originales/a94/lettrine-reformar.png"
+  },
+  {
+    "id": "postmastre",
+    "role": "illustration",
+    "page": 57,
+    "after": 168,
+    "box": [
+      0.481,
+      0.088,
+      0.907,
+      0.303
+    ],
+    "alt": "Gravure d’André à cheval dans André e li postmastre",
+    "label": 45,
+    "issue": "a94",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxV5HStMqp/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 618,
+    "height": 463,
+    "web": "/illustrationes/a94/postmastre.webp",
+    "original": "illustrations/originales/a94/postmastre.png"
+  },
+  {
+    "id": "zoologic-jardin",
+    "role": "illustration",
+    "page": 47,
+    "after": 95,
+    "box": [
+      0.125,
+      0.717,
+      0.538,
+      0.936
+    ],
+    "alt": "Gravure d’un père et de son enfant devant des zèbres",
+    "label": 39,
+    "issue": "a94",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUarSwBtJ/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 534,
+    "height": 421,
+    "web": "/illustrationes/a94/zoologic-jardin.webp",
+    "original": "illustrations/originales/a94/zoologic-jardin.png"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "inline_notes": true,
+  "sha256": "72471ea58c0caa2d6a19c59abafdb3b4e42ea2b87b63f2f8d80472a9ed597cb1",
+  "markers": {
+    "1": 41,
+    "15": 42,
+    "27": 43,
+    "40": 44,
+    "58": 45,
+    "69": 46,
+    "86": 47,
+    "97": 48,
+    "107": 53,
+    "1054": 54,
+    "1055": 55,
+    "144": 56,
+    "163": 57,
+    "201": 58,
+    "235": 59,
+    "252": 60
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a94/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "missing": [
+      "Les quatre vues du supplément en espagnol restent accessibles dans le fac-similé sans transcription."
+    ]
+  },
+  "scans": "20 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 124,
+      "next_block": 1054,
+      "starts_with": "ocupation o occupation, raport o rapport. In"
+    },
+    {
+      "block": 132,
+      "next_block": 1055,
+      "starts_with": "difference,\nF différence vell pledar por difference"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 81,
+    "box": [
+      0.043,
+      0.042,
+      0.965,
+      0.249
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 91",
+    "issue": "a91",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy7NYv5B7L/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1320,
+    "height": 441,
+    "web": "/illustrationes/a91/bandeau.webp",
+    "original": "illustrations/originales/a91/bandeau.png"
+  },
+  {
+    "id": "tragedie-esperanto",
+    "role": "illustration",
+    "page": 82,
+    "after": 8,
+    "box": [
+      0.039,
+      0.044,
+      0.948,
+      0.432
+    ],
+    "alt": "Gravure intitulée Li tragedie de Esperanto depos 1887",
+    "issue": "a91",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy7NfTc1Fc/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1320,
+    "height": 837,
+    "web": "/illustrationes/a91/tragedie-esperanto.webp",
+    "original": "illustrations/originales/a91/tragedie-esperanto.png"
+  },
+  {
+    "id": "a-kofman",
+    "role": "illustration",
+    "page": 84,
+    "after": 23,
+    "box": [
+      0.083,
+      0.281,
+      0.413,
+      0.596
+    ],
+    "alt": "Portrait d’Abraham Kofman",
+    "issue": "a91",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy7NtYffYA/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 479,
+    "height": 679,
+    "web": "/illustrationes/a91/a-kofman.webp",
+    "original": "illustrations/originales/a91/a-kofman.png"
+  },
+  {
+    "id": "edmond-privat",
+    "role": "illustration",
+    "page": 95,
+    "after": 179,
+    "box": [
+      0.105,
+      0.204,
+      0.567,
+      0.615
+    ],
+    "alt": "Portrait gravé d’Edmond Privat",
+    "label": 91,
+    "issue": "a91",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy7sS69fdx/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 596,
+    "height": 791,
+    "web": "/illustrationes/a91/edmond-privat.webp",
+    "original": "illustrations/originales/a91/edmond-privat.png"
+  },
+  {
+    "id": "orchestre",
+    "role": "illustration",
+    "page": 96,
+    "after": 184,
+    "box": [
+      0.191,
+      0.571,
+      0.699,
+      0.763
+    ],
+    "alt": "Caricature d’un orchestre",
+    "label": 92,
+    "issue": "a91",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy7sYdgVnE/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 812,
+    "height": 457,
+    "web": "/illustrationes/a91/orchestre.webp",
+    "original": "illustrations/originales/a91/orchestre.png"
+  },
+  {
+    "id": "cat",
+    "role": "illustration",
+    "page": 97,
+    "after": 195,
+    "box": [
+      0.122,
+      0.278,
+      0.612,
+      0.505
+    ],
+    "alt": "Gravure illustrant la domestication du chat",
+    "label": 93,
+    "issue": "a91",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy7sfBDKvW/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 710,
+    "height": 491,
+    "web": "/illustrationes/a91/cat.webp",
+    "original": "illustrations/originales/a91/cat.png"
+  }
+]

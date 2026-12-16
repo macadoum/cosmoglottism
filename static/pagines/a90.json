@@ -1,0 +1,172 @@
+[
+  {
+    "page": 65,
+    "ratio": 1.489167,
+    "source": "/facsimile/a90/#scan-65",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.068,
+          0.043,
+          0.953,
+          0.194
+        ],
+        "width": 1062,
+        "height": 270,
+        "web": "/illustrationes/a90/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 90",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy6PEk3WdC/full/max/0/default.jpg"
+      },
+      {
+        "id": "ad-creux",
+        "box": [
+          0.03,
+          0.305,
+          0.509,
+          0.635
+        ],
+        "width": 575,
+        "height": 590,
+        "web": "/illustrationes/a90/ad-creux.webp",
+        "alt": "Portrait gravé d’Adolphe Creux",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy6PEk3WdC/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 66,
+    "ratio": 1.486897,
+    "source": "/facsimile/a90/#scan-66",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.489655,
+    "source": "/facsimile/a90/#scan-67",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.487239,
+    "source": "/facsimile/a90/#scan-68",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.489655,
+    "source": "/facsimile/a90/#scan-69",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.486897,
+    "source": "/facsimile/a90/#scan-70",
+    "figures": []
+  },
+  {
+    "page": 71,
+    "ratio": 1.489655,
+    "source": "/facsimile/a90/#scan-71",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.486897,
+    "source": "/facsimile/a90/#scan-72",
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.489543,
+    "source": "/facsimile/a90/#scan-73",
+    "figures": [
+      {
+        "id": "confusion",
+        "box": [
+          0.045,
+          0.675,
+          0.307,
+          0.912
+        ],
+        "width": 338,
+        "height": 456,
+        "web": "/illustrationes/a90/confusion.webp",
+        "alt": "Caricature d’un personnage au téléphone",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy6stq4LsG/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "ratio": 1.486897,
+    "source": "/facsimile/a90/#scan-74",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.489167,
+    "source": "/facsimile/a90/#scan-75",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.487407,
+    "source": "/facsimile/a90/#scan-76",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.489655,
+    "source": "/facsimile/a90/#scan-77",
+    "figures": [
+      {
+        "id": "phil-julian",
+        "box": [
+          0.105,
+          0.41,
+          0.442,
+          0.743
+        ],
+        "width": 489,
+        "height": 719,
+        "web": "/illustrationes/a90/phil-julian.webp",
+        "alt": "Portrait de Jalmar Furuskog",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy6tM1BfSN/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "ratio": 1.4875,
+    "source": "/facsimile/a90/#scan-78",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.489167,
+    "source": "/facsimile/a90/#scan-79",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.486897,
+    "source": "/facsimile/a90/#scan-80",
+    "figures": [
+      {
+        "id": "schweiklberg",
+        "box": [
+          0.144,
+          0.567,
+          0.895,
+          0.71
+        ],
+        "width": 1089,
+        "height": 309,
+        "web": "/illustrationes/a90/schweiklberg.webp",
+        "alt": "Photographie du monastère de Schweiklberg",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy7NSNYLy4/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

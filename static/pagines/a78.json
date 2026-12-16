@@ -1,0 +1,161 @@
+[
+  {
+    "page": 73,
+    "ratio": 1.557707,
+    "source": "/facsimile/a78/#scan-73",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.006,
+          0.055,
+          0.965,
+          0.342
+        ],
+        "width": 1238,
+        "height": 577,
+        "web": "/illustrationes/a78/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 78",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A30/uk4nGb4kTn3MSKrV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "ratio": 1.557931,
+    "source": "/facsimile/a78/#scan-74",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.557931,
+    "source": "/facsimile/a78/#scan-75",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-76",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.557707,
+    "source": "/facsimile/a78/#scan-77",
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.557707,
+    "source": "/facsimile/a78/#scan-78",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-79",
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-80",
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.557707,
+    "source": "/facsimile/a78/#scan-81",
+    "figures": []
+  },
+  {
+    "page": 82,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-82",
+    "figures": []
+  },
+  {
+    "page": 83,
+    "ratio": 1.557931,
+    "source": "/facsimile/a78/#scan-83",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-84",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-85",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-86",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-87",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.557931,
+    "source": "/facsimile/a78/#scan-88",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.557707,
+    "source": "/facsimile/a78/#scan-89",
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.557707,
+    "source": "/facsimile/a78/#scan-90",
+    "figures": []
+  },
+  {
+    "page": 91,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-91",
+    "figures": []
+  },
+  {
+    "page": 92,
+    "ratio": 1.557931,
+    "source": "/facsimile/a78/#scan-92",
+    "figures": []
+  },
+  {
+    "page": 93,
+    "ratio": 1.557931,
+    "source": "/facsimile/a78/#scan-93",
+    "figures": []
+  },
+  {
+    "page": 94,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-94",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.557931,
+    "source": "/facsimile/a78/#scan-95",
+    "figures": []
+  },
+  {
+    "page": 96,
+    "ratio": 1.5575,
+    "source": "/facsimile/a78/#scan-96",
+    "figures": []
+  }
+]

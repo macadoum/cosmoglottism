@@ -1,0 +1,143 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.489167,
+    "source": "/facsimile/a88/#scan-33",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.068,
+          0.043,
+          0.953,
+          0.194
+        ],
+        "width": 1062,
+        "height": 270,
+        "web": "/illustrationes/a88/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 88",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4tN8kNkn/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.486897,
+    "source": "/facsimile/a88/#scan-34",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.489543,
+    "source": "/facsimile/a88/#scan-35",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.486897,
+    "source": "/facsimile/a88/#scan-36",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.489655,
+    "source": "/facsimile/a88/#scan-37",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.486897,
+    "source": "/facsimile/a88/#scan-38",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.489543,
+    "source": "/facsimile/a88/#scan-39",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.487239,
+    "source": "/facsimile/a88/#scan-40",
+    "figures": [
+      {
+        "id": "joseph-gar",
+        "box": [
+          0.056,
+          0.051,
+          0.384,
+          0.395
+        ],
+        "width": 425,
+        "height": 662,
+        "web": "/illustrationes/a88/joseph-gar.webp",
+        "alt": "Portrait de Joseph Gär",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5NugENra/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 41,
+    "ratio": 1.489543,
+    "source": "/facsimile/a88/#scan-41",
+    "figures": [
+      {
+        "id": "de-guesnet",
+        "box": [
+          0.564,
+          0.048,
+          0.905,
+          0.368
+        ],
+        "width": 440,
+        "height": 616,
+        "web": "/illustrationes/a88/de-guesnet.webp",
+        "alt": "Portrait de Louis-Marie de Guesnet",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5P2DmCzr/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "ratio": 1.487239,
+    "source": "/facsimile/a88/#scan-42",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.489655,
+    "source": "/facsimile/a88/#scan-43",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.487239,
+    "source": "/facsimile/a88/#scan-44",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.489655,
+    "source": "/facsimile/a88/#scan-45",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.487239,
+    "source": "/facsimile/a88/#scan-46",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.489543,
+    "source": "/facsimile/a88/#scan-47",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.487239,
+    "source": "/facsimile/a88/#scan-48",
+    "figures": []
+  }
+]

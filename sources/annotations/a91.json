@@ -1,0 +1,54 @@
+{
+  "inline_notes": true,
+  "symbols": {
+    "[quote, Guy de Maupassant]": "(Guy de Maupassant)",
+    "[quote, Taine]": "(Taine)",
+    "[quote, Beaumarchais]": "(Beaumarchais)",
+    "[quote, Gogol]": "(Gogol)",
+    "[quote, Franklin]": "(Franklin)",
+    "[quote, Bremer]": "(Bremer)",
+    "[quote, Eclesiaste]": "(Eclesiaste)",
+    "[quote, Schiller]": "(Schiller)",
+    "[quote, Arago]": "(Arago)",
+    "[quote, Vauvenargues]": "(Vauvenargues)",
+    "[quote, Shakespeare]": "(Shakespeare)",
+    "[quote, La Rochefoucauld]": "(La Rochefoucauld)",
+    "(Image)": "Illustration",
+    "(Image: Li TRAGEDIE de ESPERANTO depos 1887 -- ACUSATIVE ...ojn ... ajn)": "Li tragedie de Esperanto depos 1887"
+  },
+  "sha256": "b3769e038d5cbe6bc8948bc85a512c413956612b8f1e3d19c438f37873d7d702",
+  "markers": {
+    "1": 81,
+    "8": 82,
+    "13": 83,
+    "21": 84,
+    "41": 85,
+    "50": 86,
+    "60": 87,
+    "80": 88,
+    "154": 93,
+    "1094": 94,
+    "175": 95,
+    "183": 96,
+    "191": 97,
+    "205": 98,
+    "219": 99,
+    "240": 100
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a91/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "missing": [
+      "Les quatre vues du document nº 134 en espéranto restent accessibles dans le fac-similé sans transcription."
+    ]
+  },
+  "scans": "20 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 163,
+      "next_block": 1094,
+      "starts_with": "que avies ne posset volar súper in"
+    }
+  ]
+}

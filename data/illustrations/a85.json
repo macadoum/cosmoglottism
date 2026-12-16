@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 81,
+    "box": [
+      0.006,
+      0.055,
+      0.965,
+      0.342
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 85",
+    "issue": "a85",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A33/uk4nGb4kUGhSPopA/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1320,
+    "height": 589,
+    "web": "/illustrationes/a85/bandeau.webp",
+    "original": "illustrations/originales/a85/bandeau.png"
+  }
+]

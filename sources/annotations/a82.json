@@ -1,0 +1,55 @@
+{
+  "inline_notes": true,
+  "symbols": {
+    "(Image)": "Illustration",
+    "(foto)": "Fotografie"
+  },
+  "sha256": "a8b9c11789b9f4aa5f4fc8b23da388de53bdd47e51dbc66f7c17cef6ef83d38f",
+  "markers": {
+    "1": 33,
+    "1034": 34,
+    "21": 35,
+    "36": 36,
+    "44": 37,
+    "52": 38,
+    "61": 39,
+    "66": 40,
+    "71": 41,
+    "78": 42,
+    "1043": 43,
+    "103": 44,
+    "1045": 45,
+    "1046": 46,
+    "135": 47,
+    "166": 48
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a82/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "omit": [30, 46],
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 1034,
+      "starts_with": "posse parlar con li homes; si on"
+    },
+    {
+      "block": 95,
+      "next_block": 1043,
+      "starts_with": "omni scienties, ma il scri solmen li"
+    },
+    {
+      "block": 123,
+      "next_block": 1045,
+      "starts_with": "grand mecen e protector per levar se"
+    },
+    {
+      "block": 129,
+      "next_block": 1046,
+      "starts_with": "superioritá\nde Occidental, si li investigation va"
+    }
+  ]
+}

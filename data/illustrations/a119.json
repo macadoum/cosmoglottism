@@ -1,0 +1,63 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.995,
+      0.994
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta A 119, par Ric Berger",
+    "issue": "a119",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n119_jan/Kosmoglott-Cosmoglotta_%281938%29_n119_jan.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1137,
+    "height": 1600,
+    "web": "/illustrationes/a119/covriment.webp",
+    "original": "illustrations/originales/a119/covriment.png"
+  },
+  {
+    "id": "pro-juventute-i",
+    "role": "illustration",
+    "page": 16,
+    "after": 153,
+    "box": [
+      0.077,
+      0.044,
+      0.326,
+      0.23
+    ],
+    "alt": "Premier timbre suisse Pro Juventute de 1937",
+    "issue": "a119",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n119_jan/Kosmoglott-Cosmoglotta_%281938%29_n119_jan.pdf#page=18",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 404,
+    "height": 443,
+    "web": "/illustrationes/a119/pro-juventute-i.webp",
+    "original": "illustrations/originales/a119/pro-juventute-i.png"
+  },
+  {
+    "id": "pro-juventute-ii",
+    "role": "illustration",
+    "page": 16,
+    "after": 153,
+    "box": [
+      0.665,
+      0.043,
+      0.913,
+      0.229
+    ],
+    "alt": "Second timbre suisse Pro Juventute de 1937",
+    "issue": "a119",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n119_jan/Kosmoglott-Cosmoglotta_%281938%29_n119_jan.pdf#page=18",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 402,
+    "height": 443,
+    "web": "/illustrationes/a119/pro-juventute-ii.webp",
+    "original": "illustrations/originales/a119/pro-juventute-ii.png"
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.415862,
+    "source": "/facsimile/a83/#scan-49",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.006,
+          0.055,
+          0.965,
+          0.342
+        ],
+        "width": 1320,
+        "height": 559,
+        "web": "/illustrationes/a83/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 83",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A33/uk4nGb4kSJ56LUqt/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.415862,
+    "source": "/facsimile/a83/#scan-50",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.415862,
+    "source": "/facsimile/a83/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.415625,
+    "source": "/facsimile/a83/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.415862,
+    "source": "/facsimile/a83/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.415898,
+    "source": "/facsimile/a83/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.415862,
+    "source": "/facsimile/a83/#scan-55",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.415898,
+    "source": "/facsimile/a83/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.415862,
+    "source": "/facsimile/a83/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.415898,
+    "source": "/facsimile/a83/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.415833,
+    "source": "/facsimile/a83/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.415898,
+    "source": "/facsimile/a83/#scan-60",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.415833,
+    "source": "/facsimile/a83/#scan-61",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.415862,
+    "source": "/facsimile/a83/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.415898,
+    "source": "/facsimile/a83/#scan-63",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.415625,
+    "source": "/facsimile/a83/#scan-64",
+    "figures": []
+  }
+]

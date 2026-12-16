@@ -1,0 +1,63 @@
+{
+  "inline_notes": true,
+  "symbols": {
+    "(Image)": "Illustration"
+  },
+  "sha256": "4eb1d8c2c53dc6902d8963b6aebb723447fd4018f49a6f4a4d0d9b675bad3c64",
+  "markers": {
+    "1": 49,
+    "9": 50,
+    "1051": 51,
+    "20": 52,
+    "24": 53,
+    "30": 54,
+    "36": 55,
+    "1056": 56,
+    "1057": 57,
+    "48": 58,
+    "1059": 59,
+    "69": 60,
+    "1061": 61,
+    "87": 62,
+    "1063": 63,
+    "99": 64
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a89/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 13,
+      "next_block": 1051,
+      "starts_with": "popules\nde romanic lingue, e mem, till"
+    },
+    {
+      "block": 40,
+      "next_block": 1056,
+      "starts_with": "micro-farad, e li resistentie es 1"
+    },
+    {
+      "block": 43,
+      "next_block": 1057,
+      "starts_with": "super-frequenties ne es harmonic. E il"
+    },
+    {
+      "block": 63,
+      "next_block": 1059,
+      "starts_with": "mm x 148 mm); i.e.: 148"
+    },
+    {
+      "block": 77,
+      "next_block": 1061,
+      "starts_with": "ne posse impedir li diplomatie del fabricantes"
+    },
+    {
+      "block": 90,
+      "next_block": 1063,
+      "starts_with": "si al inferne, il denove have du"
+    }
+  ]
+}

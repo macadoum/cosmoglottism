@@ -1,0 +1,67 @@
+{
+  "inline_notes": true,
+  "omit": [
+    85,
+    86,
+    88,
+    89,
+    90,
+    92
+  ],
+  "verse": [
+    87,
+    91
+  ],
+  "sha256": "e52ae3f3dca43907753f0c195e54e556973a92111612a845005f2f1d67196f89",
+  "markers": {
+    "1": 17,
+    "1018": 18,
+    "1019": 19,
+    "25": 20,
+    "1021": 21,
+    "40": 22,
+    "46": 23,
+    "59": 24,
+    "68": 25,
+    "76": 26,
+    "81": 27,
+    "94": 28,
+    "1029": 29,
+    "1030": 30,
+    "118": 31,
+    "140": 32
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a81/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 1018,
+      "starts_with": "completmen conform west-europan national cultura vell"
+    },
+    {
+      "block": 18,
+      "next_block": 1019,
+      "starts_with": "del dialectes e al predomination del oficial"
+    },
+    {
+      "block": 27,
+      "next_block": 1021,
+      "starts_with": "un complet interlingue, secun li directives del"
+    },
+    {
+      "block": 100,
+      "next_block": 1029,
+      "starts_with": "ligat le con un munde, por quel"
+    },
+    {
+      "block": 104,
+      "next_block": 1030,
+      "starts_with": "laborant\ndesde mult annus por un tal"
+    }
+  ]
+}

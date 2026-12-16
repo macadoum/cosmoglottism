@@ -713,5 +713,129 @@
   "a158": [
     {"id":"bandeau-interlingue-union","role":"cover","page":113,"box":[0.027,0.025,0.898,0.302],"alt":"Bandeau de Cosmoglotta, organ del Interlingue-Union, decembre 1950"},
     {"id":"cruce-parol","role":"illustration","page":125,"after":353,"box":[0.027,0.322,0.529,0.681],"alt":"Grille completat del cruce-parol del númere 157"}
+  ],
+  "a78": [
+    {"id": "bandeau", "role": "cover", "page": 73, "box": [0.006, 0.055, 0.965, 0.342], "alt": "Bandeau original de Cosmoglotta A 78"}
+  ],
+  "a79": [
+    {"id": "bandeau", "role": "cover", "page": 97, "box": [0.006, 0.055, 0.965, 0.342], "alt": "Bandeau original de Cosmoglotta A 79"}
+  ],
+  "a80": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.006, 0.055, 0.965, 0.342], "alt": "Bandeau original de Cosmoglotta A 80"},
+    {"id": "stockholm", "role": "illustration", "page": 3, "after": 25, "box": [0.075, 0.061, 0.849, 0.398], "alt": "Palais municipal et voiliers à Stockholm"},
+    {"id": "societe-stockholm", "role": "illustration", "page": 4, "after": 29, "box": [0.145, 0.052, 0.944, 0.395], "alt": "Membres de la Société Occidental de Stockholm"}
+  ],
+  "a81": [
+    {"id": "bandeau", "role": "cover", "page": 17, "box": [0.006, 0.055, 0.965, 0.342], "alt": "Bandeau original de Cosmoglotta A 81"}
+  ],
+  "a82": [
+    {"id": "bandeau", "role": "cover", "page": 33, "box": [0.006, 0.055, 0.965, 0.342], "alt": "Bandeau original de Cosmoglotta A 82"},
+    {"id": "lingue-comun", "role": "illustration", "page": 33, "after": 10, "box": [0.057, 0.4, 0.849, 0.854], "alt": "Dessin de voyageurs dialoguant devant la tour Eiffel", "isolate": [[0.057, 0.4, 0.849, 0.723], [0.057, 0.723, 0.497, 0.854]]},
+    {"id": "lingues-europa", "role": "illustration", "page": 39, "after": 62, "box": [0.083, 0.113, 0.86, 0.779], "alt": "Carte des langues d’Europe"},
+    {"id": "panorama-vienna", "role": "illustration", "page": 40, "after": 67, "box": [0.262, 0.16, 0.812, 0.402], "alt": "Panorama de Vienne vu du Belvédère"},
+    {"id": "habitation-vienna", "role": "illustration", "page": 40, "after": 69, "box": [0.257, 0.507, 0.791, 0.768], "alt": "Grand complexe d’habitation de la municipalité de Vienne"},
+    {"id": "panorama-helsingfors", "role": "illustration", "page": 41, "after": 72, "box": [0.124, 0.17, 0.789, 0.421], "alt": "Port sud et panorama d’Helsinki"},
+    {"id": "parlament-helsingfors", "role": "illustration", "page": 41, "after": 74, "box": [0.058, 0.602, 0.442, 0.774], "alt": "Palais du Parlement à Helsinki"},
+    {"id": "station-helsingfors", "role": "illustration", "page": 41, "after": 76, "box": [0.458, 0.595, 0.844, 0.77], "alt": "Gare centrale d’Helsinki"},
+    {"id": "progress", "role": "illustration", "page": 43, "after": 96, "box": [0.064, 0.573, 0.354, 0.879], "alt": "Caricature d’un motocycliste et de sa passagère"}
+  ],
+  "a83": [
+    {"id": "bandeau", "role": "cover", "page": 49, "box": [0.006, 0.055, 0.965, 0.342], "alt": "Bandeau original de Cosmoglotta A 83"}
+  ],
+  "a85": [
+    {"id": "bandeau", "role": "cover", "page": 81, "box": [0.006, 0.055, 0.965, 0.342], "alt": "Bandeau original de Cosmoglotta A 85"}
+  ],
+  "a86": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.068, 0.043, 0.953, 0.194], "alt": "Bandeau original de Cosmoglotta A 86"}
+  ],
+  "a88": [
+    {"id": "bandeau", "role": "cover", "page": 33, "box": [0.068, 0.043, 0.953, 0.194], "alt": "Bandeau original de Cosmoglotta A 88"},
+    {"id": "joseph-gar", "role": "illustration", "page": 40, "after": 52, "box": [0.056, 0.051, 0.384, 0.395], "alt": "Portrait de Joseph Gär"},
+    {"id": "de-guesnet", "role": "illustration", "page": 41, "after": 55, "box": [0.564, 0.048, 0.905, 0.368], "alt": "Portrait de Louis-Marie de Guesnet"}
+  ],
+  "a89": [
+    {"id": "bandeau", "role": "cover", "page": 49, "box": [0.068, 0.043, 0.953, 0.194], "alt": "Bandeau original de Cosmoglotta A 89"},
+    {"id": "musica-electric", "role": "illustration", "page": 57, "after": 47, "box": [0.285, 0.579, 0.692, 0.892], "alt": "Dessin de trois instrumentistes en costumes anciens"}
+  ],
+  "a90": [
+    {"id": "bandeau", "role": "cover", "page": 65, "box": [0.068, 0.043, 0.953, 0.194], "alt": "Bandeau original de Cosmoglotta A 90"},
+    {"id": "ad-creux", "role": "illustration", "page": 65, "after": 2, "box": [0.03, 0.305, 0.509, 0.635], "alt": "Portrait gravé d’Adolphe Creux"},
+    {"id": "confusion", "role": "illustration", "page": 73, "after": 57, "box": [0.045, 0.675, 0.307, 0.912], "alt": "Caricature d’un personnage au téléphone"},
+    {"id": "phil-julian", "role": "illustration", "page": 77, "after": 79, "box": [0.105, 0.41, 0.442, 0.743], "alt": "Portrait de Jalmar Furuskog"},
+    {"id": "schweiklberg", "role": "illustration", "page": 80, "after": 106, "box": [0.144, 0.567, 0.895, 0.71], "alt": "Photographie du monastère de Schweiklberg"}
+  ],
+  "a91": [
+    {"id": "bandeau", "role": "cover", "page": 81, "box": [0.043, 0.042, 0.965, 0.249], "alt": "Bandeau original de Cosmoglotta A 91"},
+    {"id": "tragedie-esperanto", "role": "illustration", "page": 82, "after": 8, "box": [0.039, 0.044, 0.948, 0.432], "alt": "Gravure intitulée Li tragedie de Esperanto depos 1887"},
+    {"id": "a-kofman", "role": "illustration", "page": 84, "after": 23, "box": [0.083, 0.281, 0.413, 0.596], "alt": "Portrait d’Abraham Kofman"},
+    {"id": "edmond-privat", "role": "illustration", "page": 95, "after": 179, "box": [0.105, 0.204, 0.567, 0.615], "alt": "Portrait gravé d’Edmond Privat", "label": 91},
+    {"id": "orchestre", "role": "illustration", "page": 96, "after": 184, "box": [0.191, 0.571, 0.699, 0.763], "alt": "Caricature d’un orchestre", "label": 92},
+    {"id": "cat", "role": "illustration", "page": 97, "after": 195, "box": [0.122, 0.278, 0.612, 0.505], "alt": "Gravure illustrant la domestication du chat", "label": 93}
+  ],
+  "a92": [
+    {"id": "bandeau", "role": "cover", "page": 1, "box": [0.04, 0.036, 0.968, 0.139], "alt": "Bandeau original de Cosmoglotta A 92"},
+    {"id": "nascentie", "role": "illustration", "page": 2, "after": 23, "box": [0.076, 0.7, 0.509, 0.919], "alt": "Dessin des deux personnages d’Un die de nascentie"},
+    {"id": "decroly", "role": "illustration", "page": 4, "after": 38, "box": [0.058, 0.51, 0.497, 0.883], "alt": "Portrait gravé d’Ovide Decroly"},
+    {"id": "insignes-1-4", "role": "illustration", "page": 7, "after": 88, "box": [0.041, 0.691, 0.934, 0.873], "alt": "Quatre propositions numérotées pour l’insigne d’Occidental"},
+    {"id": "insigne-5", "role": "illustration", "page": 8, "after": 91, "box": [0.066, 0.042, 0.267, 0.191], "alt": "Cinquième proposition d’insigne, un globe avec le nom Occidental"},
+    {"id": "perl-de-amore", "role": "illustration", "page": 15, "after": 124, "box": [0.061, 0.344, 0.521, 0.557], "alt": "Gravure illustrant Li perl de amore", "label": 11},
+    {"id": "mundo-hem", "role": "illustration", "page": 20, "after": 199, "box": [0.166, 0.033, 0.856, 0.649], "alt": "Gravure du Mundo-Hem à Lück", "label": 16}
+  ],
+  "a93": [
+    {"id": "bandeau", "role": "cover", "page": 21, "box": [0.04, 0.036, 0.968, 0.139], "alt": "Bandeau original de Cosmoglotta A 93"},
+    {"id": "lettrine-idistes", "role": "illustration", "page": 21, "after": 6, "box": [0.057, 0.226, 0.183, 0.334], "alt": "Lettrine décorée représentant un hibou", "label": 17},
+    {"id": "cloche", "role": "illustration", "page": 21, "after": 8, "box": [0.586, 0.433, 0.867, 0.65], "alt": "Gravure d’une cloche dans une tour", "label": 17},
+    {"id": "plurale", "role": "illustration", "page": 33, "after": 143, "box": [0.062, 0.312, 0.927, 0.622], "alt": "Carte de la diffusion du pluriel en s", "label": 25},
+    {"id": "humore", "role": "illustration", "page": 34, "after": 155, "box": [0.049, 0.704, 0.303, 0.943], "alt": "Gravure d’un croissant de lune entouré d’étoiles", "label": 26},
+    {"id": "rhinocero", "role": "illustration", "page": 39, "after": 226, "box": [0.45, 0.272, 0.909, 0.681], "alt": "Gravure d’un rhinocéros courant sous les arbres", "label": 31}
+  ],
+  "a94": [
+    {"id": "bandeau", "role": "cover", "page": 41, "box": [0.04, 0.036, 0.968, 0.139], "alt": "Bandeau original de Cosmoglotta A 94"},
+    {"id": "clave", "role": "illustration", "page": 42, "after": 23, "box": [0.135, 0.609, 0.286, 0.863], "alt": "Dessin d’une clé symbolisant l’accès au vocabulaire international", "label": 34},
+    {"id": "engelb-pigal", "role": "illustration", "page": 45, "after": 61, "box": [0.104, 0.324, 0.372, 0.59], "alt": "Portrait d’Engelbert Pigal", "label": 37},
+    {"id": "lettrine-reformar", "role": "illustration", "page": 46, "after": 71, "box": [0.082, 0.074, 0.218, 0.204], "alt": "Lettrine décorée représentant un hibou", "label": 38},
+    {"id": "postmastre", "role": "illustration", "page": 57, "after": 168, "box": [0.481, 0.088, 0.907, 0.303], "alt": "Gravure d’André à cheval dans André e li postmastre", "label": 45},
+    {"id": "zoologic-jardin", "role": "illustration", "page": 47, "after": 95, "box": [0.125, 0.717, 0.538, 0.936], "alt": "Gravure d’un père et de son enfant devant des zèbres", "label": 39}
+  ],
+  "a95": [
+    {"id": "bandeau", "role": "cover", "page": 61, "box": [0.04, 0.036, 0.968, 0.139], "alt": "Bandeau original de Cosmoglotta A 95"},
+    {"id": "descartes", "role": "illustration", "page": 67, "after": 94, "box": [0.105, 0.085, 0.401, 0.316], "alt": "Portrait gravé de René Descartes", "label": 55},
+    {"id": "songe-commun", "role": "illustration", "page": 67, "after": 97, "box": [0.575, 0.405, 0.907, 0.611], "alt": "Gravure d’un personnage allongé près d’une fenêtre", "label": 55},
+    {"id": "schleyer", "role": "illustration", "page": 67, "after": 98, "box": [0.073, 0.699, 0.471, 0.922], "alt": "Gravure représentant Johann Martin Schleyer à son bureau", "label": 55},
+    {"id": "alfabete-volapuk", "role": "illustration", "page": 68, "after": 99, "box": [0.107, 0.046, 0.5, 0.218], "alt": "Dessin de caractères alphabétiques", "label": 56},
+    {"id": "volapuk-cite", "role": "illustration", "page": 68, "after": 100, "box": [0.681, 0.284, 0.956, 0.432], "alt": "Gravure de silhouettes et de bâtiments", "label": 56},
+    {"id": "congress", "role": "illustration", "page": 68, "after": 101, "box": [0.103, 0.496, 0.495, 0.701], "alt": "Gravure représentant une réunion", "label": 56},
+    {"id": "zamenhof", "role": "illustration", "page": 68, "after": 102, "box": [0.672, 0.726, 0.952, 0.965], "alt": "Gravure de Zamenhof écrivant à sa table", "label": 56},
+    {"id": "figura-i", "role": "illustration", "page": 69, "after": 103, "box": [0.624, 0.006, 0.925, 0.251], "alt": "Gravure d’un personnage à califourchon", "label": 57},
+    {"id": "figura-ii", "role": "illustration", "page": 69, "after": 105, "box": [0.047, 0.272, 0.39, 0.507], "alt": "Gravure d’un personnage au milieu des feuilles", "label": 57},
+    {"id": "figura-iii", "role": "illustration", "page": 69, "after": 106, "box": [0.468, 0.5, 0.887, 0.71], "alt": "Gravure d’un homme allongé tenant une feuille", "label": 57},
+    {"id": "figura-iv", "role": "illustration", "page": 69, "after": 107, "box": [0.042, 0.752, 0.394, 0.985], "alt": "Gravure de trois personnages debout", "label": 57},
+    {"id": "medial", "role": "illustration", "page": 70, "after": 109, "box": [0.592, 0.024, 0.963, 0.212], "alt": "Gravure d’un chapeau et de sa plume", "label": 58},
+    {"id": "lingue", "role": "illustration", "page": 70, "after": 111, "box": [0.082, 0.395, 0.403, 0.599], "alt": "Gravure d’une personne écrivant à une table", "label": 58},
+    {"id": "occidental", "role": "illustration", "page": 70, "after": 112, "box": [0.625, 0.724, 0.958, 0.985], "alt": "Gravure montrant un orateur devant un groupe", "label": 58}
+  ],
+  "a96": [
+    {"id": "bandeau", "role": "cover", "page": 77, "box": [0.058, 0.029, 0.915, 0.538], "alt": "Du old amicos, gravure de Ric Berger"},
+    {"id": "melolont", "role": "illustration", "page": 77, "after": 11, "box": [0.505, 0.79, 0.907, 0.969], "alt": "Gravure d’un hanneton sur l’eau", "label": 65},
+    {"id": "humann", "role": "illustration", "page": 79, "after": 33, "box": [0.067, 0.399, 0.4, 0.653], "alt": "Visage gravé dans un halo de rayons", "label": 67},
+    {"id": "moriente", "role": "illustration", "page": 81, "after": 65, "box": [0.644, 0.184, 0.922, 0.435], "alt": "Gravure d’un arbre sous la pluie", "label": 69},
+    {"id": "svin-sub-li-querc", "role": "illustration", "page": 82, "after": 84, "box": [0.606, 0.019, 0.956, 0.356], "alt": "Gravure d’un corbeau et d’un cochon sous un chêne", "label": 70},
+    {"id": "animales", "role": "illustration", "page": 88, "after": 283, "box": [0.111, 0.066, 0.526, 0.206], "alt": "Gravure d’un lézard", "label": 76},
+    {"id": "lores", "role": "illustration", "page": 88, "after": 296, "box": [0.684, 0.757, 0.945, 0.955], "alt": "Gravure de fleurs dans un vase", "label": 76},
+    {"id": "mariage-i", "role": "illustration", "page": 90, "after": 319, "box": [0.104, 0.146, 0.43, 0.403], "alt": "Gravure illustrant un dialogue entre deux personnages", "label": 78},
+    {"id": "mariage-ii", "role": "illustration", "page": 90, "after": 325, "box": [0.611, 0.603, 0.952, 0.909], "alt": "Gravure d’un personnage en mouvement", "label": 78},
+    {"id": "levantie", "role": "illustration", "page": 91, "after": 344, "box": [0.623, 0.438, 0.905, 0.662], "alt": "Gravure d’un personnage souriant coiffé d’un chapeau", "label": 79}
+  ],
+  "a118": [
+    {"id": "covriment", "role": "cover", "page": 97, "view": 1, "label": "Covriment", "box": [0.008, 0.008, 0.995, 0.994], "alt": "Couverture illustrée de Cosmoglotta A 118, par Ric Berger"},
+    {"id": "de-wahl-marine", "role": "illustration", "page": 97, "after": 6, "box": [0.67, 0.224, 0.953, 0.484], "alt": "Portrait d’Edgar de Wahl en uniforme de marine"}
+  ],
+  "a119": [
+    {"id": "covriment", "role": "cover", "page": 1, "view": 1, "label": "Covriment", "box": [0.008, 0.008, 0.995, 0.994], "alt": "Couverture illustrée de Cosmoglotta A 119, par Ric Berger"},
+    {"id": "pro-juventute-i", "role": "illustration", "page": 16, "after": 153, "box": [0.077, 0.044, 0.326, 0.23], "alt": "Premier timbre suisse Pro Juventute de 1937"},
+    {"id": "pro-juventute-ii", "role": "illustration", "page": 16, "after": 153, "box": [0.665, 0.043, 0.913, 0.229], "alt": "Second timbre suisse Pro Juventute de 1937"}
+  ],
+  "a120": [
+    {"id": "covriment", "role": "cover", "page": 17, "view": 1, "label": "Covriment", "box": [0.008, 0.008, 0.995, 0.994], "alt": "Couverture illustrée de Cosmoglotta A 120, par Ric Berger"}
   ]
 }

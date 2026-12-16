@@ -1,0 +1,143 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.04,
+      0.036,
+      0.968,
+      0.139
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 92",
+    "issue": "a92",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxT5JaT5AE/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1198,
+    "height": 198,
+    "web": "/illustrationes/a92/bandeau.webp",
+    "original": "illustrations/originales/a92/bandeau.png"
+  },
+  {
+    "id": "nascentie",
+    "role": "illustration",
+    "page": 2,
+    "after": 23,
+    "box": [
+      0.076,
+      0.7,
+      0.509,
+      0.919
+    ],
+    "alt": "Dessin des deux personnages d’Un die de nascentie",
+    "issue": "a92",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxT5R7yuJW/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 628,
+    "height": 472,
+    "web": "/illustrationes/a92/nascentie.webp",
+    "original": "illustrations/originales/a92/nascentie.png"
+  },
+  {
+    "id": "decroly",
+    "role": "illustration",
+    "page": 4,
+    "after": 38,
+    "box": [
+      0.058,
+      0.51,
+      0.497,
+      0.883
+    ],
+    "alt": "Portrait gravé d’Ovide Decroly",
+    "issue": "a92",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxT5eD3Zb4/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 567,
+    "height": 717,
+    "web": "/illustrationes/a92/decroly.webp",
+    "original": "illustrations/originales/a92/decroly.png"
+  },
+  {
+    "id": "insignes-1-4",
+    "role": "illustration",
+    "page": 7,
+    "after": 88,
+    "box": [
+      0.041,
+      0.691,
+      0.934,
+      0.873
+    ],
+    "alt": "Quatre propositions numérotées pour l’insigne d’Occidental",
+    "issue": "a92",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxT5yqe41t/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1320,
+    "height": 400,
+    "web": "/illustrationes/a92/insignes-1-4.webp",
+    "original": "illustrations/originales/a92/insignes-1-4.png"
+  },
+  {
+    "id": "insigne-5",
+    "role": "illustration",
+    "page": 8,
+    "after": 91,
+    "box": [
+      0.066,
+      0.042,
+      0.267,
+      0.191
+    ],
+    "alt": "Cinquième proposition d’insigne, un globe avec le nom Occidental",
+    "issue": "a92",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxT66PAtAA/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 291,
+    "height": 322,
+    "web": "/illustrationes/a92/insigne-5.webp",
+    "original": "illustrations/originales/a92/insigne-5.png"
+  },
+  {
+    "id": "perl-de-amore",
+    "role": "illustration",
+    "page": 15,
+    "after": 124,
+    "box": [
+      0.061,
+      0.344,
+      0.521,
+      0.557
+    ],
+    "alt": "Gravure illustrant Li perl de amore",
+    "label": 11,
+    "issue": "a92",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxTaBkXZgr/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 667,
+    "height": 459,
+    "web": "/illustrationes/a92/perl-de-amore.webp",
+    "original": "illustrations/originales/a92/perl-de-amore.png"
+  },
+  {
+    "id": "mundo-hem",
+    "role": "illustration",
+    "page": 20,
+    "after": 199,
+    "box": [
+      0.166,
+      0.033,
+      0.856,
+      0.649
+    ],
+    "alt": "Gravure du Mundo-Hem à Lück",
+    "label": 16,
+    "issue": "a92",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxTakUBiQE/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 891,
+    "height": 1185,
+    "web": "/illustrationes/a92/mundo-hem.webp",
+    "original": "illustrations/originales/a92/mundo-hem.png"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "inline_notes": true,
+  "sha256": "3e9bb45ebc688060f5f0907ccfe7928611f069c713b333fa83d27921dd900870",
+  "markers": {
+    "1": 17,
+    "15": 18,
+    "1005": 19,
+    "29": 20,
+    "42": 21,
+    "58": 22,
+    "69": 23,
+    "1010": 24,
+    "1011": 25,
+    "100": 26,
+    "108": 27,
+    "125": 28,
+    "132": 29,
+    "138": 30,
+    "1017": 31,
+    "150": 32
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a120/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "missing": [
+      "Les couvertures et catalogues de fin se consultent dans le fac-similé complet."
+    ]
+  },
+  "scans": "20 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 22,
+      "next_block": 1005,
+      "starts_with": "li Occidentalismes\nusat vice li corect Ido"
+    },
+    {
+      "block": 78,
+      "next_block": 1010,
+      "starts_with": "li candel esset accendet e li yuna"
+    },
+    {
+      "block": 87,
+      "next_block": 1011,
+      "starts_with": "yo pussat mi lette contra li porta"
+    },
+    {
+      "block": 144,
+      "next_block": 1017,
+      "starts_with": "quo\non posse; on ficte ne audir"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "inline_notes": true,
+  "omit": [
+    62,
+    63,
+    67,
+    71,
+    72,
+    77,
+    82,
+    83,
+    85
+  ],
+  "verse": [
+    64,
+    65,
+    66,
+    73,
+    74,
+    75,
+    76,
+    84
+  ],
+  "symbols": {
+    "[quote, Goethe]": "(Goethe)",
+    "[quote, Vauvenargues]": "(Vauvenargues)",
+    "[quote, La Rochefoucauld]": "(La Rochefoucauld)",
+    "[quote, Gray]": "(Gray)",
+    "[quote, H. Browning]": "(H. Browning)",
+    "[quote, H. W. Holmes]": "(H. W. Holmes)",
+    "[quote, Marc Aurele]": "(Marc Aurele)",
+    "[quote, O. Feuillet]": "(O. Feuillet)",
+    "[quote, Paul Pottier]": "(Paul Pottier)",
+    "[quote, Lacordaire]": "(Lacordaire)",
+    "[quote, Systema Pelman]": "(Systema Pelman)",
+    "[quote, J.-j. rousseau]": "(J.-j. rousseau)",
+    "[quote, Maeterlinck]": "(Maeterlinck)",
+    "[quote, Victor Hugo]": "(Victor Hugo)",
+    "[quote, Beauchere]": "(Beauchere)",
+    "[quote, Euripide]": "(Euripide)",
+    "[quote, Dostoiewski]": "(Dostoiewski)",
+    "[quote, De Girardin]": "(De Girardin)",
+    "[quote, ,Ex: «Li mil e un noctes»]": "(,Ex: «Li mil e un noctes»)",
+    "[quote, Franklin]": "(Franklin)",
+    "[quote, Henri Heine]": "(Henri Heine)",
+    "[quote, Tourguéneff]": "(Tourguéneff)",
+    "[quote, Mayne reid]": "(Mayne reid)",
+    "[quote, Sterne]": "(Sterne)",
+    "[quote, O. W. Holmes]": "(O. W. Holmes)",
+    "[quote, Lessing]": "(Lessing)",
+    "[quote, P. Monsabré]": "(P. Monsabré)",
+    "[quote, Gogol]": "(Gogol)",
+    "[quote, Herbert N. Casson]": "(Herbert N. Casson)"
+  },
+  "sha256": "d8025e8bdb43ae101fb1f9ef7175e3fb64bd63ef27094835891181734cd52b39",
+  "markers": {
+    "1": 77,
+    "13": 78,
+    "1079": 79,
+    "40": 80,
+    "59": 81,
+    "80": 82,
+    "99": 83,
+    "179": 84,
+    "238": 85,
+    "254": 86,
+    "270": 87,
+    "1088": 88,
+    "299": 89,
+    "315": 90,
+    "336": 91,
+    "368": 92
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a96/",
+    "page_marker_accuracy": "La pagination 65–80 est restituée d’après les folios des fascicules adjacents."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 27,
+      "next_block": 1079,
+      "starts_with": "rugas pro suffrentie circum li ocules e"
+    },
+    {
+      "block": 282,
+      "next_block": 1088,
+      "starts_with": "max numerosi, durant que\nli gross ross"
+    }
+  ]
+}

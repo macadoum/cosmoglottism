@@ -1,6 +1,6 @@
 # Reprendre le chantier Cosmoglotta
 
-- Conserver les 161 éditions numériques du catalogue et les notices des huit derniers numéros de la série B. Le premier commit contient le contrôle de faisabilité des quatre pilotes.
+- Conserver les 181 éditions numériques du catalogue et les notices des huit derniers numéros de la série B. Le premier commit contient le contrôle de faisabilité des quatre pilotes.
 - Lire `PROGRESS.md`, `SOURCES.md` et `CATALOGUE.json` avant tout changement éditorial.
 - Conserver les sources HTML et les scans en cache. Recourir à l’API publique IIIF de l’ÖNB et aux fichiers listés dans les notices d’Internet Archive. Reprendre uniquement les fichiers manquants.
 - Comparer les transcriptions aux scans originaux. Documenter les corrections attestées dans `sources/annotations/`. Conserver les signatures, les langues, l’ordre et la présentation significative. L’orthographe des transcriptions reste la base de travail et les écarts avec le papier restent à relever.

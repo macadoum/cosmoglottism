@@ -1,0 +1,202 @@
+[
+  {
+    "page": 21,
+    "ratio": 1.487407,
+    "source": "/facsimile/a93/#scan-21",
+    "label": 17,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.04,
+          0.036,
+          0.968,
+          0.139
+        ],
+        "width": 1253,
+        "height": 207,
+        "web": "/illustrationes/a93/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 93",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxTas1iYYW/full/max/0/default.jpg"
+      },
+      {
+        "id": "lettrine-idistes",
+        "box": [
+          0.057,
+          0.226,
+          0.183,
+          0.334
+        ],
+        "width": 170,
+        "height": 217,
+        "web": "/illustrationes/a93/lettrine-idistes.webp",
+        "alt": "Lettrine décorée représentant un hibou",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxTas1iYYW/full/max/0/default.jpg"
+      },
+      {
+        "id": "cloche",
+        "box": [
+          0.586,
+          0.433,
+          0.867,
+          0.65
+        ],
+        "width": 379,
+        "height": 436,
+        "web": "/illustrationes/a93/cloche.webp",
+        "alt": "Gravure d’une cloche dans une tour",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxTas1iYYW/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 22,
+    "ratio": 1.48963,
+    "source": "/facsimile/a93/#scan-22",
+    "label": 18,
+    "figures": []
+  },
+  {
+    "page": 23,
+    "ratio": 1.487239,
+    "source": "/facsimile/a93/#scan-23",
+    "label": 19,
+    "figures": []
+  },
+  {
+    "page": 24,
+    "ratio": 1.489655,
+    "source": "/facsimile/a93/#scan-24",
+    "label": 20,
+    "figures": []
+  },
+  {
+    "page": 25,
+    "ratio": 1.487239,
+    "source": "/facsimile/a93/#scan-25",
+    "label": 21,
+    "figures": []
+  },
+  {
+    "page": 26,
+    "ratio": 1.489655,
+    "source": "/facsimile/a93/#scan-26",
+    "label": 22,
+    "figures": []
+  },
+  {
+    "page": 27,
+    "ratio": 1.486897,
+    "source": "/facsimile/a93/#scan-27",
+    "label": 23,
+    "figures": []
+  },
+  {
+    "page": 28,
+    "ratio": 1.489543,
+    "source": "/facsimile/a93/#scan-28",
+    "label": 24,
+    "figures": []
+  },
+  {
+    "page": 33,
+    "ratio": 1.487239,
+    "source": "/facsimile/a93/#scan-33",
+    "label": 25,
+    "figures": [
+      {
+        "id": "plurale",
+        "box": [
+          0.062,
+          0.312,
+          0.927,
+          0.622
+        ],
+        "width": 1119,
+        "height": 596,
+        "web": "/illustrationes/a93/plurale.webp",
+        "alt": "Carte de la diffusion du pluriel en s",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxU5X6jNna/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.489655,
+    "source": "/facsimile/a93/#scan-34",
+    "label": 26,
+    "figures": [
+      {
+        "id": "humore",
+        "box": [
+          0.049,
+          0.704,
+          0.303,
+          0.943
+        ],
+        "width": 368,
+        "height": 516,
+        "web": "/illustrationes/a93/humore.webp",
+        "alt": "Gravure d’un croissant de lune entouré d’étoiles",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxU5deGCvr/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "ratio": 1.486897,
+    "source": "/facsimile/a93/#scan-35",
+    "label": 27,
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.489655,
+    "source": "/facsimile/a93/#scan-36",
+    "label": 28,
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.487239,
+    "source": "/facsimile/a93/#scan-37",
+    "label": 29,
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.489375,
+    "source": "/facsimile/a93/#scan-38",
+    "label": 30,
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.486897,
+    "source": "/facsimile/a93/#scan-39",
+    "label": 31,
+    "figures": [
+      {
+        "id": "rhinocero",
+        "box": [
+          0.45,
+          0.272,
+          0.909,
+          0.681
+        ],
+        "width": 666,
+        "height": 882,
+        "web": "/illustrationes/a93/rhinocero.webp",
+        "alt": "Gravure d’un rhinocéros courant sous les arbres",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUZx6gYk6/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "ratio": 1.489655,
+    "source": "/facsimile/a93/#scan-40",
+    "label": 32,
+    "figures": []
+  }
+]

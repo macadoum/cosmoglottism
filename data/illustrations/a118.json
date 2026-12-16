@@ -1,0 +1,43 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 97,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.995,
+      0.994
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta A 118, par Ric Berger",
+    "issue": "a118",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n118_nov-dec/Kosmoglott-Cosmoglotta_%281937%29_n118_nov-dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1159,
+    "height": 1600,
+    "web": "/illustrationes/a118/covriment.webp",
+    "original": "illustrations/originales/a118/covriment.png"
+  },
+  {
+    "id": "de-wahl-marine",
+    "role": "illustration",
+    "page": 97,
+    "after": 6,
+    "box": [
+      0.67,
+      0.224,
+      0.953,
+      0.484
+    ],
+    "alt": "Portrait d’Edgar de Wahl en uniforme de marine",
+    "issue": "a118",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n118_nov-dec/Kosmoglott-Cosmoglotta_%281937%29_n118_nov-dec.pdf#page=3",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 337,
+    "height": 450,
+    "web": "/illustrationes/a118/de-wahl-marine.webp",
+    "original": "illustrations/originales/a118/de-wahl-marine.png"
+  }
+]

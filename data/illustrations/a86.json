@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.068,
+      0.043,
+      0.953,
+      0.194
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 86",
+    "issue": "a86",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy3PVXTEtN/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1283,
+    "height": 326,
+    "web": "/illustrationes/a86/bandeau.webp",
+    "original": "illustrations/originales/a86/bandeau.png"
+  }
+]

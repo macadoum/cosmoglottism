@@ -1,0 +1,315 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 61,
+    "box": [
+      0.04,
+      0.036,
+      0.968,
+      0.139
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 95",
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxV5jd1gQv/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1320,
+    "height": 218,
+    "web": "/illustrationes/a95/bandeau.webp",
+    "original": "illustrations/originales/a95/bandeau.png"
+  },
+  {
+    "id": "descartes",
+    "role": "illustration",
+    "page": 67,
+    "after": 94,
+    "box": [
+      0.105,
+      0.085,
+      0.401,
+      0.316
+    ],
+    "alt": "Portrait gravé de René Descartes",
+    "label": 55,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaAcxrNS/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 382,
+    "height": 445,
+    "web": "/illustrationes/a95/descartes.webp",
+    "original": "illustrations/originales/a95/descartes.png"
+  },
+  {
+    "id": "songe-commun",
+    "role": "illustration",
+    "page": 67,
+    "after": 97,
+    "box": [
+      0.575,
+      0.405,
+      0.907,
+      0.611
+    ],
+    "alt": "Gravure d’un personnage allongé près d’une fenêtre",
+    "label": 55,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaAcxrNS/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 430,
+    "height": 396,
+    "web": "/illustrationes/a95/songe-commun.webp",
+    "original": "illustrations/originales/a95/songe-commun.png"
+  },
+  {
+    "id": "schleyer",
+    "role": "illustration",
+    "page": 67,
+    "after": 98,
+    "box": [
+      0.073,
+      0.699,
+      0.471,
+      0.922
+    ],
+    "alt": "Gravure représentant Johann Martin Schleyer à son bureau",
+    "label": 55,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaAcxrNS/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 515,
+    "height": 429,
+    "web": "/illustrationes/a95/schleyer.webp",
+    "original": "illustrations/originales/a95/schleyer.png"
+  },
+  {
+    "id": "alfabete-volapuk",
+    "role": "illustration",
+    "page": 68,
+    "after": 99,
+    "box": [
+      0.107,
+      0.046,
+      0.5,
+      0.218
+    ],
+    "alt": "Dessin de caractères alphabétiques",
+    "label": 56,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 570,
+    "height": 372,
+    "web": "/illustrationes/a95/alfabete-volapuk.webp",
+    "original": "illustrations/originales/a95/alfabete-volapuk.png"
+  },
+  {
+    "id": "volapuk-cite",
+    "role": "illustration",
+    "page": 68,
+    "after": 100,
+    "box": [
+      0.681,
+      0.284,
+      0.956,
+      0.432
+    ],
+    "alt": "Gravure de silhouettes et de bâtiments",
+    "label": 56,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 399,
+    "height": 320,
+    "web": "/illustrationes/a95/volapuk-cite.webp",
+    "original": "illustrations/originales/a95/volapuk-cite.png"
+  },
+  {
+    "id": "congress",
+    "role": "illustration",
+    "page": 68,
+    "after": 101,
+    "box": [
+      0.103,
+      0.496,
+      0.495,
+      0.701
+    ],
+    "alt": "Gravure représentant une réunion",
+    "label": 56,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 569,
+    "height": 443,
+    "web": "/illustrationes/a95/congress.webp",
+    "original": "illustrations/originales/a95/congress.png"
+  },
+  {
+    "id": "zamenhof",
+    "role": "illustration",
+    "page": 68,
+    "after": 102,
+    "box": [
+      0.672,
+      0.726,
+      0.952,
+      0.965
+    ],
+    "alt": "Gravure de Zamenhof écrivant à sa table",
+    "label": 56,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 406,
+    "height": 516,
+    "web": "/illustrationes/a95/zamenhof.webp",
+    "original": "illustrations/originales/a95/zamenhof.png"
+  },
+  {
+    "id": "figura-i",
+    "role": "illustration",
+    "page": 69,
+    "after": 103,
+    "box": [
+      0.624,
+      0.006,
+      0.925,
+      0.251
+    ],
+    "alt": "Gravure d’un personnage à califourchon",
+    "label": 57,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 389,
+    "height": 471,
+    "web": "/illustrationes/a95/figura-i.webp",
+    "original": "illustrations/originales/a95/figura-i.png"
+  },
+  {
+    "id": "figura-ii",
+    "role": "illustration",
+    "page": 69,
+    "after": 105,
+    "box": [
+      0.047,
+      0.272,
+      0.39,
+      0.507
+    ],
+    "alt": "Gravure d’un personnage au milieu des feuilles",
+    "label": 57,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 443,
+    "height": 452,
+    "web": "/illustrationes/a95/figura-ii.webp",
+    "original": "illustrations/originales/a95/figura-ii.png"
+  },
+  {
+    "id": "figura-iii",
+    "role": "illustration",
+    "page": 69,
+    "after": 106,
+    "box": [
+      0.468,
+      0.5,
+      0.887,
+      0.71
+    ],
+    "alt": "Gravure d’un homme allongé tenant une feuille",
+    "label": 57,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 542,
+    "height": 403,
+    "web": "/illustrationes/a95/figura-iii.webp",
+    "original": "illustrations/originales/a95/figura-iii.png"
+  },
+  {
+    "id": "figura-iv",
+    "role": "illustration",
+    "page": 69,
+    "after": 107,
+    "box": [
+      0.042,
+      0.752,
+      0.394,
+      0.985
+    ],
+    "alt": "Gravure de trois personnages debout",
+    "label": 57,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 455,
+    "height": 448,
+    "web": "/illustrationes/a95/figura-iv.webp",
+    "original": "illustrations/originales/a95/figura-iv.png"
+  },
+  {
+    "id": "medial",
+    "role": "illustration",
+    "page": 70,
+    "after": 109,
+    "box": [
+      0.592,
+      0.024,
+      0.963,
+      0.212
+    ],
+    "alt": "Gravure d’un chapeau et de sa plume",
+    "label": 58,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaWFZLoG/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 594,
+    "height": 448,
+    "web": "/illustrationes/a95/medial.webp",
+    "original": "illustrations/originales/a95/medial.png"
+  },
+  {
+    "id": "lingue",
+    "role": "illustration",
+    "page": 70,
+    "after": 111,
+    "box": [
+      0.082,
+      0.395,
+      0.403,
+      0.599
+    ],
+    "alt": "Gravure d’une personne écrivant à une table",
+    "label": 58,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaWFZLoG/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 514,
+    "height": 486,
+    "web": "/illustrationes/a95/lingue.webp",
+    "original": "illustrations/originales/a95/lingue.png"
+  },
+  {
+    "id": "occidental",
+    "role": "illustration",
+    "page": 70,
+    "after": 112,
+    "box": [
+      0.625,
+      0.724,
+      0.958,
+      0.985
+    ],
+    "alt": "Gravure montrant un orateur devant un groupe",
+    "label": 58,
+    "issue": "a95",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaWFZLoG/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 533,
+    "height": 622,
+    "web": "/illustrationes/a95/occidental.webp",
+    "original": "illustrations/originales/a95/occidental.png"
+  }
+]

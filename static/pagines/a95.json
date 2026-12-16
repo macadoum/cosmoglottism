@@ -1,0 +1,329 @@
+[
+  {
+    "page": 61,
+    "ratio": 1.486897,
+    "source": "/facsimile/a95/#scan-61",
+    "label": 49,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.04,
+          0.036,
+          0.968,
+          0.139
+        ],
+        "width": 1320,
+        "height": 218,
+        "web": "/illustrationes/a95/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 95",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxV5jd1gQv/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 62,
+    "ratio": 1.489167,
+    "source": "/facsimile/a95/#scan-62",
+    "label": 50,
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.487239,
+    "source": "/facsimile/a95/#scan-63",
+    "label": 51,
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.489543,
+    "source": "/facsimile/a95/#scan-64",
+    "label": 52,
+    "figures": []
+  },
+  {
+    "page": 65,
+    "ratio": 1.486897,
+    "source": "/facsimile/a95/#scan-65",
+    "label": 53,
+    "figures": []
+  },
+  {
+    "page": 66,
+    "ratio": 1.489655,
+    "source": "/facsimile/a95/#scan-66",
+    "label": 54,
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.487239,
+    "source": "/facsimile/a95/#scan-67",
+    "label": 55,
+    "figures": [
+      {
+        "id": "descartes",
+        "box": [
+          0.105,
+          0.085,
+          0.401,
+          0.316
+        ],
+        "width": 382,
+        "height": 445,
+        "web": "/illustrationes/a95/descartes.webp",
+        "alt": "Portrait gravé de René Descartes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaAcxrNS/full/max/0/default.jpg"
+      },
+      {
+        "id": "songe-commun",
+        "box": [
+          0.575,
+          0.405,
+          0.907,
+          0.611
+        ],
+        "width": 430,
+        "height": 396,
+        "web": "/illustrationes/a95/songe-commun.webp",
+        "alt": "Gravure d’un personnage allongé près d’une fenêtre",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaAcxrNS/full/max/0/default.jpg"
+      },
+      {
+        "id": "schleyer",
+        "box": [
+          0.073,
+          0.699,
+          0.471,
+          0.922
+        ],
+        "width": 515,
+        "height": 429,
+        "web": "/illustrationes/a95/schleyer.webp",
+        "alt": "Gravure représentant Johann Martin Schleyer à son bureau",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaAcxrNS/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 68,
+    "ratio": 1.489655,
+    "source": "/facsimile/a95/#scan-68",
+    "label": 56,
+    "figures": [
+      {
+        "id": "alfabete-volapuk",
+        "box": [
+          0.107,
+          0.046,
+          0.5,
+          0.218
+        ],
+        "width": 570,
+        "height": 372,
+        "web": "/illustrationes/a95/alfabete-volapuk.webp",
+        "alt": "Dessin de caractères alphabétiques",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg"
+      },
+      {
+        "id": "volapuk-cite",
+        "box": [
+          0.681,
+          0.284,
+          0.956,
+          0.432
+        ],
+        "width": 399,
+        "height": 320,
+        "web": "/illustrationes/a95/volapuk-cite.webp",
+        "alt": "Gravure de silhouettes et de bâtiments",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg"
+      },
+      {
+        "id": "congress",
+        "box": [
+          0.103,
+          0.496,
+          0.495,
+          0.701
+        ],
+        "width": 569,
+        "height": 443,
+        "web": "/illustrationes/a95/congress.webp",
+        "alt": "Gravure représentant une réunion",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg"
+      },
+      {
+        "id": "zamenhof",
+        "box": [
+          0.672,
+          0.726,
+          0.952,
+          0.965
+        ],
+        "width": 406,
+        "height": 516,
+        "web": "/illustrationes/a95/zamenhof.webp",
+        "alt": "Gravure de Zamenhof écrivant à sa table",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaHAVgWi/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 69,
+    "ratio": 1.487239,
+    "source": "/facsimile/a95/#scan-69",
+    "label": 57,
+    "figures": [
+      {
+        "id": "figura-i",
+        "box": [
+          0.624,
+          0.006,
+          0.925,
+          0.251
+        ],
+        "width": 389,
+        "height": 471,
+        "web": "/illustrationes/a95/figura-i.webp",
+        "alt": "Gravure d’un personnage à califourchon",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg"
+      },
+      {
+        "id": "figura-ii",
+        "box": [
+          0.047,
+          0.272,
+          0.39,
+          0.507
+        ],
+        "width": 443,
+        "height": 452,
+        "web": "/illustrationes/a95/figura-ii.webp",
+        "alt": "Gravure d’un personnage au milieu des feuilles",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg"
+      },
+      {
+        "id": "figura-iii",
+        "box": [
+          0.468,
+          0.5,
+          0.887,
+          0.71
+        ],
+        "width": 542,
+        "height": 403,
+        "web": "/illustrationes/a95/figura-iii.webp",
+        "alt": "Gravure d’un homme allongé tenant une feuille",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg"
+      },
+      {
+        "id": "figura-iv",
+        "box": [
+          0.042,
+          0.752,
+          0.394,
+          0.985
+        ],
+        "width": 455,
+        "height": 448,
+        "web": "/illustrationes/a95/figura-iv.webp",
+        "alt": "Gravure de trois personnages debout",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaPi2Wez/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 70,
+    "ratio": 1.489375,
+    "source": "/facsimile/a95/#scan-70",
+    "label": 58,
+    "figures": [
+      {
+        "id": "medial",
+        "box": [
+          0.592,
+          0.024,
+          0.963,
+          0.212
+        ],
+        "width": 594,
+        "height": 448,
+        "web": "/illustrationes/a95/medial.webp",
+        "alt": "Gravure d’un chapeau et de sa plume",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaWFZLoG/full/max/0/default.jpg"
+      },
+      {
+        "id": "lingue",
+        "box": [
+          0.082,
+          0.395,
+          0.403,
+          0.599
+        ],
+        "width": 514,
+        "height": 486,
+        "web": "/illustrationes/a95/lingue.webp",
+        "alt": "Gravure d’une personne écrivant à une table",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaWFZLoG/full/max/0/default.jpg"
+      },
+      {
+        "id": "occidental",
+        "box": [
+          0.625,
+          0.724,
+          0.958,
+          0.985
+        ],
+        "width": 533,
+        "height": 622,
+        "web": "/illustrationes/a95/occidental.webp",
+        "alt": "Gravure montrant un orateur devant un groupe",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxVaWFZLoG/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "ratio": 1.487239,
+    "source": "/facsimile/a95/#scan-71",
+    "label": 59,
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.489167,
+    "source": "/facsimile/a95/#scan-72",
+    "label": 60,
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.487239,
+    "source": "/facsimile/a95/#scan-73",
+    "label": 61,
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.489543,
+    "source": "/facsimile/a95/#scan-74",
+    "label": 62,
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.486897,
+    "source": "/facsimile/a95/#scan-75",
+    "label": 63,
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.489375,
+    "source": "/facsimile/a95/#scan-76",
+    "label": 64,
+    "figures": []
+  }
+]

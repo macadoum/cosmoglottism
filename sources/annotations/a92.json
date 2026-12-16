@@ -1,0 +1,49 @@
+{
+  "inline_notes": true,
+  "symbols": {
+    "[quote, Lindsey]": "(Lindsey)",
+    "[quote, Lao Tse]": "(Lao Tse)",
+    "[quote, G. Mazzini]": "(G. Mazzini)",
+    "[quote, Herm. Heiberg]": "(Herm. Heiberg)"
+  },
+  "sha256": "1025cc96d85645df4ed8df4c3242e4be618b59bd0cd9d6546cf83637b6acccdb",
+  "markers": {
+    "1": 1,
+    "13": 2,
+    "27": 3,
+    "36": 4,
+    "43": 5,
+    "59": 6,
+    "74": 7,
+    "90": 8,
+    "101": 13,
+    "104": 14,
+    "118": 15,
+    "1016": 16,
+    "154": 17,
+    "1018": 18,
+    "184": 19,
+    "192": 20
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a92/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "missing": [
+      "Les quatre vues du supplément en anglais restent accessibles dans le fac-similé sans transcription."
+    ]
+  },
+  "scans": "20 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 126,
+      "next_block": 1016,
+      "starts_with": "montes, un tornant fluvie e in grand"
+    },
+    {
+      "block": 170,
+      "next_block": 1018,
+      "starts_with": "pri ti lingue quelc annus antey). Yo"
+    }
+  ]
+}

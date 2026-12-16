@@ -1,0 +1,204 @@
+[
+  {
+    "page": 41,
+    "ratio": 1.487239,
+    "source": "/facsimile/a94/#scan-41",
+    "label": 33,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.04,
+          0.036,
+          0.968,
+          0.139
+        ],
+        "width": 1200,
+        "height": 198,
+        "web": "/illustrationes/a94/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 94",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUaBBkD2e/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 42,
+    "ratio": 1.489543,
+    "source": "/facsimile/a94/#scan-42",
+    "label": 34,
+    "figures": [
+      {
+        "id": "clave",
+        "box": [
+          0.135,
+          0.609,
+          0.286,
+          0.863
+        ],
+        "width": 195,
+        "height": 489,
+        "web": "/illustrationes/a94/clave.webp",
+        "alt": "Dessin d’une clé symbolisant l’accès au vocabulaire international",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUaHjH3Av/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 43,
+    "ratio": 1.4875,
+    "source": "/facsimile/a94/#scan-43",
+    "label": 35,
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.489655,
+    "source": "/facsimile/a94/#scan-44",
+    "label": 36,
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.486897,
+    "source": "/facsimile/a94/#scan-45",
+    "label": 37,
+    "figures": [
+      {
+        "id": "engelb-pigal",
+        "box": [
+          0.104,
+          0.324,
+          0.372,
+          0.59
+        ],
+        "width": 388,
+        "height": 573,
+        "web": "/illustrationes/a94/engelb-pigal.webp",
+        "alt": "Portrait d’Engelbert Pigal",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUadMsXbk/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "ratio": 1.489655,
+    "source": "/facsimile/a94/#scan-46",
+    "label": 38,
+    "figures": [
+      {
+        "id": "lettrine-reformar",
+        "box": [
+          0.082,
+          0.074,
+          0.218,
+          0.204
+        ],
+        "width": 197,
+        "height": 281,
+        "web": "/illustrationes/a94/lettrine-reformar.webp",
+        "alt": "Lettrine décorée représentant un hibou",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUajuQMk2/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 47,
+    "ratio": 1.487239,
+    "source": "/facsimile/a94/#scan-47",
+    "label": 39,
+    "figures": [
+      {
+        "id": "zoologic-jardin",
+        "box": [
+          0.125,
+          0.717,
+          0.538,
+          0.936
+        ],
+        "width": 534,
+        "height": 421,
+        "web": "/illustrationes/a94/zoologic-jardin.webp",
+        "alt": "Gravure d’un père et de son enfant devant des zèbres",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxUarSwBtJ/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 48,
+    "ratio": 1.489543,
+    "source": "/facsimile/a94/#scan-48",
+    "label": 40,
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.487407,
+    "source": "/facsimile/a94/#scan-53",
+    "label": 41,
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.489655,
+    "source": "/facsimile/a94/#scan-54",
+    "label": 42,
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.486897,
+    "source": "/facsimile/a94/#scan-55",
+    "label": 43,
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.489167,
+    "source": "/facsimile/a94/#scan-56",
+    "label": 44,
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.486897,
+    "source": "/facsimile/a94/#scan-57",
+    "label": 45,
+    "figures": [
+      {
+        "id": "postmastre",
+        "box": [
+          0.481,
+          0.088,
+          0.907,
+          0.303
+        ],
+        "width": 618,
+        "height": 463,
+        "web": "/illustrationes/a94/postmastre.webp",
+        "alt": "Gravure d’André à cheval dans André e li postmastre",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxV5HStMqp/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 58,
+    "ratio": 1.489655,
+    "source": "/facsimile/a94/#scan-58",
+    "label": 46,
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.486897,
+    "source": "/facsimile/a94/#scan-59",
+    "label": 47,
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.489655,
+    "source": "/facsimile/a94/#scan-60",
+    "label": 48,
+    "figures": []
+  }
+]

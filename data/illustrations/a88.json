@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 33,
+    "box": [
+      0.068,
+      0.043,
+      0.953,
+      0.194
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 88",
+    "issue": "a88",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy4tN8kNkn/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1062,
+    "height": 270,
+    "web": "/illustrationes/a88/bandeau.webp",
+    "original": "illustrations/originales/a88/bandeau.png"
+  },
+  {
+    "id": "joseph-gar",
+    "role": "illustration",
+    "page": 40,
+    "after": 52,
+    "box": [
+      0.056,
+      0.051,
+      0.384,
+      0.395
+    ],
+    "alt": "Portrait de Joseph Gär",
+    "issue": "a88",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5NugENra/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 425,
+    "height": 662,
+    "web": "/illustrationes/a88/joseph-gar.webp",
+    "original": "illustrations/originales/a88/joseph-gar.png"
+  },
+  {
+    "id": "de-guesnet",
+    "role": "illustration",
+    "page": 41,
+    "after": 55,
+    "box": [
+      0.564,
+      0.048,
+      0.905,
+      0.368
+    ],
+    "alt": "Portrait de Louis-Marie de Guesnet",
+    "issue": "a88",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5P2DmCzr/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 440,
+    "height": 616,
+    "web": "/illustrationes/a88/de-guesnet.webp",
+    "original": "illustrations/originales/a88/de-guesnet.png"
+  }
+]

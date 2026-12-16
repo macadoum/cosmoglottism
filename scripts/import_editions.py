@@ -175,7 +175,7 @@ def figure(asset):
             f'<img src="/illustrationes/{asset["issue"]}/{identifier}.webp" width="{asset["width"]}" '
             f'height="{asset["height"]}" alt="{label}" loading="lazy" decoding="async">'
             f'<figcaption>{caption}<a href="{escape(asset["source"], quote=True)}" rel="external">'
-            f'Original · p. {escape(str(asset["page"]))}</a></figcaption></figure>')
+            f'Original · p. {escape(str(asset.get("label", asset["page"])))}</a></figcaption></figure>')
 
 
 def style_paragraph(block, value):

@@ -1,0 +1,53 @@
+{
+  "inline_notes": true,
+  "sha256": "1e778c4b14284ac1e5b8a1a9231c4567588b78b03f581ef61adfe19e0672b2a0",
+  "markers": {
+    "1": 21,
+    "1022": 22,
+    "22": 23,
+    "1024": 24,
+    "56": 25,
+    "1026": 26,
+    "97": 27,
+    "114": 28,
+    "138": 33,
+    "148": 34,
+    "158": 35,
+    "1036": 36,
+    "189": 37,
+    "204": 38,
+    "220": 39,
+    "236": 40
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a93/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "missing": [
+      "Les quatre vues du supplément en allemand restent accessibles dans le fac-similé sans transcription."
+    ]
+  },
+  "scans": "20 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 9,
+      "next_block": 1022,
+      "starts_with": "contra. --\nNo 119 Lettre a un Idist"
+    },
+    {
+      "block": 33,
+      "next_block": 1024,
+      "starts_with": "constantmen nov formes con nov significationes, e"
+    },
+    {
+      "block": 71,
+      "next_block": 1026,
+      "starts_with": "imposir su propri logica al munde? Esque"
+    },
+    {
+      "block": 172,
+      "next_block": 1036,
+      "starts_with": "expenset 200.000 frs por imposir un"
+    }
+  ]
+}

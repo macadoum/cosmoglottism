@@ -1,0 +1,70 @@
+{
+  "inline_notes": true,
+  "sha256": "ab92b768121fe11d3d51bf068abc21771b4e3b0a32319604f8436facd9333a13",
+  "markers": {
+    "1": 1,
+    "1002": 2,
+    "25": 3,
+    "29": 4,
+    "35": 5,
+    "1006": 6,
+    "1007": 7,
+    "51": 8,
+    "1009": 9,
+    "1010": 10,
+    "75": 11,
+    "86": 12,
+    "1013": 13,
+    "1014": 14,
+    "1015": 15,
+    "123": 16
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a80/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 1002,
+      "starts_with": "Lingue International (1911), redactet de J. Meysmans"
+    },
+    {
+      "block": 39,
+      "next_block": 1006,
+      "starts_with": "sam fact, que ja de long ha"
+    },
+    {
+      "block": 44,
+      "next_block": 1007,
+      "starts_with": "lingual usu e tradition international! Pro quo"
+    },
+    {
+      "block": 57,
+      "next_block": 1009,
+      "starts_with": "ortografie del lingue international es destinat por"
+    },
+    {
+      "block": 63,
+      "next_block": 1010,
+      "starts_with": "anc ne va acceptar un desfiguration del"
+    },
+    {
+      "block": 90,
+      "next_block": 1013,
+      "starts_with": "stimulant quam bonissim intoxicative e per null"
+    },
+    {
+      "block": 99,
+      "next_block": 1014,
+      "starts_with": "mult-episodic «Märchen», queles ordinarimen ne es"
+    },
+    {
+      "block": 104,
+      "next_block": 1015,
+      "starts_with": "multi-episodic,\nplu minu realistic raconta, «saga"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "inline_notes": true,
+  "replace": {
+    "98": [
+      "Cosmoglotta 1939",
+      "Cosmoglotta 1933"
+    ]
+  },
+  "symbols": {
+    "[quote, \"J. Lott, 1888\"]": "(\"J. Lott, 1888\")"
+  },
+  "sha256": "68e329b32ca976d1ced06c8473d928e2923b6dc0c3a99e05d3db5977d8a89e4e",
+  "markers": {
+    "1": 81,
+    "1082": 82,
+    "1083": 83,
+    "31": 84,
+    "1085": 85,
+    "42": 86,
+    "49": 87,
+    "64": 88,
+    "78": 89,
+    "88": 90,
+    "92": 91,
+    "98": 92
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a85/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "verified_edits": [
+      "Le folio 92 du fac-similé annonce « Cosmoglotta 1933 »."
+    ]
+  },
+  "scans": "12 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 13,
+      "next_block": 1082,
+      "starts_with": "Permanent\nCommission, quel esset nominat del Comité"
+    },
+    {
+      "block": 22,
+      "next_block": 1083,
+      "starts_with": "international\ne fat su decisiones tro mult"
+    },
+    {
+      "block": 36,
+      "next_block": 1085,
+      "starts_with": "constructer\nli vocabularium del interlingue. Sive li"
+    }
+  ]
+}

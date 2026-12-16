@@ -1,0 +1,261 @@
+[
+  {
+    "page": 77,
+    "ratio": 1.486897,
+    "source": "/facsimile/a96/#scan-77",
+    "label": 65,
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.058,
+          0.029,
+          0.915,
+          0.538
+        ],
+        "width": 1243,
+        "height": 1097,
+        "web": "/illustrationes/a96/bandeau.webp",
+        "alt": "Du old amicos, gravure de Ric Berger",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW53o3Lu4/full/max/0/default.jpg"
+      },
+      {
+        "id": "melolont",
+        "box": [
+          0.505,
+          0.79,
+          0.907,
+          0.969
+        ],
+        "width": 583,
+        "height": 386,
+        "web": "/illustrationes/a96/melolont.webp",
+        "alt": "Gravure d’un hanneton sur l’eau",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW53o3Lu4/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 78,
+    "ratio": 1.489655,
+    "source": "/facsimile/a96/#scan-78",
+    "label": 66,
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.4875,
+    "source": "/facsimile/a96/#scan-79",
+    "label": 67,
+    "figures": [
+      {
+        "id": "humann",
+        "box": [
+          0.067,
+          0.399,
+          0.4,
+          0.653
+        ],
+        "width": 533,
+        "height": 604,
+        "web": "/illustrationes/a96/humann.webp",
+        "alt": "Visage gravé dans un halo de rayons",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW5Gt71Bc/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 80,
+    "ratio": 1.489543,
+    "source": "/facsimile/a96/#scan-80",
+    "label": 68,
+    "figures": []
+  },
+  {
+    "page": 81,
+    "ratio": 1.487239,
+    "source": "/facsimile/a96/#scan-81",
+    "label": 69,
+    "figures": [
+      {
+        "id": "moriente",
+        "box": [
+          0.644,
+          0.184,
+          0.922,
+          0.435
+        ],
+        "width": 359,
+        "height": 483,
+        "web": "/illustrationes/a96/moriente.webp",
+        "alt": "Gravure d’un arbre sous la pluie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW5VyAfUA/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 82,
+    "ratio": 1.489543,
+    "source": "/facsimile/a96/#scan-82",
+    "label": 70,
+    "figures": [
+      {
+        "id": "svin-sub-li-querc",
+        "box": [
+          0.606,
+          0.019,
+          0.956,
+          0.356
+        ],
+        "width": 452,
+        "height": 648,
+        "web": "/illustrationes/a96/svin-sub-li-querc.webp",
+        "alt": "Gravure d’un corbeau et d’un cochon sous un chêne",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWZNFTgiJ/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 83,
+    "ratio": 1.487239,
+    "source": "/facsimile/a96/#scan-83",
+    "label": 71,
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.489543,
+    "source": "/facsimile/a96/#scan-84",
+    "label": 72,
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.4875,
+    "source": "/facsimile/a96/#scan-85",
+    "label": 73,
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.489543,
+    "source": "/facsimile/a96/#scan-86",
+    "label": 74,
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.486897,
+    "source": "/facsimile/a96/#scan-87",
+    "label": 75,
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.489543,
+    "source": "/facsimile/a96/#scan-88",
+    "label": 76,
+    "figures": [
+      {
+        "id": "animales",
+        "box": [
+          0.111,
+          0.066,
+          0.526,
+          0.206
+        ],
+        "width": 536,
+        "height": 269,
+        "web": "/illustrationes/a96/animales.webp",
+        "alt": "Gravure d’un lézard",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWa3WefZx/full/max/0/default.jpg"
+      },
+      {
+        "id": "lores",
+        "box": [
+          0.684,
+          0.757,
+          0.945,
+          0.955
+        ],
+        "width": 337,
+        "height": 380,
+        "web": "/illustrationes/a96/lores.webp",
+        "alt": "Gravure de fleurs dans un vase",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWa3WefZx/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 89,
+    "ratio": 1.487407,
+    "source": "/facsimile/a96/#scan-89",
+    "label": 77,
+    "figures": []
+  },
+  {
+    "page": 90,
+    "ratio": 1.489655,
+    "source": "/facsimile/a96/#scan-90",
+    "label": 78,
+    "figures": [
+      {
+        "id": "mariage-i",
+        "box": [
+          0.104,
+          0.146,
+          0.43,
+          0.403
+        ],
+        "width": 473,
+        "height": 555,
+        "web": "/illustrationes/a96/mariage-i.webp",
+        "alt": "Gravure illustrant un dialogue entre deux personnages",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWaGbiKrW/full/max/0/default.jpg"
+      },
+      {
+        "id": "mariage-ii",
+        "box": [
+          0.611,
+          0.603,
+          0.952,
+          0.909
+        ],
+        "width": 494,
+        "height": 661,
+        "web": "/illustrationes/a96/mariage-ii.webp",
+        "alt": "Gravure d’un personnage en mouvement",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWaGbiKrW/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 91,
+    "ratio": 1.486897,
+    "source": "/facsimile/a96/#scan-91",
+    "label": 79,
+    "figures": [
+      {
+        "id": "levantie",
+        "box": [
+          0.623,
+          0.438,
+          0.905,
+          0.662
+        ],
+        "width": 409,
+        "height": 483,
+        "web": "/illustrationes/a96/levantie.webp",
+        "alt": "Gravure d’un personnage souriant coiffé d’un chapeau",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWaP9F9zn/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 92,
+    "ratio": 1.489655,
+    "source": "/facsimile/a96/#scan-92",
+    "label": 80,
+    "figures": []
+  }
+]

@@ -1,0 +1,107 @@
+[
+  {
+    "page": 97,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a118.pdf#page=3",
+    "figures": [
+      {
+        "id": "de-wahl-marine",
+        "box": [
+          0.67,
+          0.224,
+          0.953,
+          0.484
+        ],
+        "width": 337,
+        "height": 450,
+        "web": "/illustrationes/a118/de-wahl-marine.webp",
+        "alt": "Portrait d’Edgar de Wahl en uniforme de marine",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1937_n118_nov-dec/Kosmoglott-Cosmoglotta_%281937%29_n118_nov-dec.pdf#page=3"
+      }
+    ]
+  },
+  {
+    "page": 98,
+    "ratio": 1.451572,
+    "source": "/facsimiles/a118.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 99,
+    "ratio": 1.451572,
+    "source": "/facsimiles/a118.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.449312,
+    "source": "/facsimiles/a118.pdf#page=6",
+    "figures": []
+  },
+  {
+    "page": 101,
+    "ratio": 1.4475,
+    "source": "/facsimiles/a118.pdf#page=7",
+    "figures": []
+  },
+  {
+    "page": 102,
+    "ratio": 1.44625,
+    "source": "/facsimiles/a118.pdf#page=8",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.451572,
+    "source": "/facsimiles/a118.pdf#page=9",
+    "figures": []
+  },
+  {
+    "page": 104,
+    "ratio": 1.441687,
+    "source": "/facsimiles/a118.pdf#page=10",
+    "figures": []
+  },
+  {
+    "page": 105,
+    "ratio": 1.453401,
+    "source": "/facsimiles/a118.pdf#page=11",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.4475,
+    "source": "/facsimiles/a118.pdf#page=12",
+    "figures": []
+  },
+  {
+    "page": 107,
+    "ratio": 1.445693,
+    "source": "/facsimiles/a118.pdf#page=13",
+    "figures": []
+  },
+  {
+    "page": 108,
+    "ratio": 1.44806,
+    "source": "/facsimiles/a118.pdf#page=14",
+    "figures": []
+  },
+  {
+    "page": 109,
+    "ratio": 1.445137,
+    "source": "/facsimiles/a118.pdf#page=15",
+    "figures": []
+  },
+  {
+    "page": 110,
+    "ratio": 1.446941,
+    "source": "/facsimiles/a118.pdf#page=16",
+    "figures": []
+  },
+  {
+    "page": 111,
+    "ratio": 1.438813,
+    "source": "/facsimiles/a118.pdf#page=17",
+    "figures": []
+  }
+]

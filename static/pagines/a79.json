@@ -1,0 +1,89 @@
+[
+  {
+    "page": 97,
+    "ratio": 1.5575,
+    "source": "/facsimile/a79/#scan-97",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.006,
+          0.055,
+          0.965,
+          0.342
+        ],
+        "width": 1151,
+        "height": 536,
+        "web": "/illustrationes/a79/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 79",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A30/uk4nGb4kUnFsidUq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 98,
+    "ratio": 1.557931,
+    "source": "/facsimile/a79/#scan-98",
+    "figures": []
+  },
+  {
+    "page": 99,
+    "ratio": 1.5575,
+    "source": "/facsimile/a79/#scan-99",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.5575,
+    "source": "/facsimile/a79/#scan-100",
+    "figures": []
+  },
+  {
+    "page": 101,
+    "ratio": 1.557931,
+    "source": "/facsimile/a79/#scan-101",
+    "figures": []
+  },
+  {
+    "page": 102,
+    "ratio": 1.5575,
+    "source": "/facsimile/a79/#scan-102",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.557707,
+    "source": "/facsimile/a79/#scan-103",
+    "figures": []
+  },
+  {
+    "page": 104,
+    "ratio": 1.557931,
+    "source": "/facsimile/a79/#scan-104",
+    "figures": []
+  },
+  {
+    "page": 105,
+    "ratio": 1.557931,
+    "source": "/facsimile/a79/#scan-105",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.557931,
+    "source": "/facsimile/a79/#scan-106",
+    "figures": []
+  },
+  {
+    "page": 107,
+    "ratio": 1.557931,
+    "source": "/facsimile/a79/#scan-107",
+    "figures": []
+  },
+  {
+    "page": 108,
+    "ratio": 1.557931,
+    "source": "/facsimile/a79/#scan-108",
+    "figures": []
+  }
+]

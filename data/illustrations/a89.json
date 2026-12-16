@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 49,
+    "box": [
+      0.068,
+      0.043,
+      0.953,
+      0.194
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 89",
+    "issue": "a89",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5Pva1r94/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1195,
+    "height": 304,
+    "web": "/illustrationes/a89/bandeau.webp",
+    "original": "illustrations/originales/a89/bandeau.png"
+  },
+  {
+    "id": "musica-electric",
+    "role": "illustration",
+    "page": 57,
+    "after": 47,
+    "box": [
+      0.285,
+      0.579,
+      0.692,
+      0.892
+    ],
+    "alt": "Dessin de trois instrumentistes en costumes anciens",
+    "issue": "a89",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5taf2gP8/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 590,
+    "height": 676,
+    "web": "/illustrationes/a89/musica-electric.webp",
+    "original": "illustrations/originales/a89/musica-electric.png"
+  }
+]

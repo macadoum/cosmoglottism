@@ -1,0 +1,48 @@
+{
+  "inline_notes": true,
+  "sha256": "801d6b9a2134cfecc29add3305131bb2e7a7e6144710f5129a37946199aa8269",
+  "markers": {
+    "1": 1,
+    "12": 2,
+    "19": 3,
+    "34": 4,
+    "63": 5,
+    "74": 6,
+    "86": 7,
+    "99": 8,
+    "111": 9,
+    "119": 10,
+    "1013": 11,
+    "1014": 12,
+    "137": 13,
+    "145": 14,
+    "1017": 15,
+    "152": 16
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a119/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "missing": [
+      "Les couvertures et catalogues de fin se consultent dans le fac-similé complet."
+    ]
+  },
+  "scans": "20 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 126,
+      "next_block": 1013,
+      "starts_with": "ante\nmortation. Li eclastro (strangulator de árbores"
+    },
+    {
+      "block": 128,
+      "next_block": 1014,
+      "starts_with": "li mosse retenet junt li humid terre"
+    },
+    {
+      "block": 151,
+      "next_block": 1017,
+      "starts_with": "les. Li letor\nregarda in un circul"
+    }
+  ]
+}

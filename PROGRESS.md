@@ -104,3 +104,9 @@ Le plan de parution rétrospectif recense huit autres fascicules de février 194
 L’extension ajoute 20 fascicules de février 1929 à août 1931, dont le double numéro A 62–63. Elle apporte 395 pages en lecture paginée et 424 vues en fac-similé. Les couvertures de 1929, les deux portraits, la grille de la charade d’A 74 et les tableaux et annonces recadrés proviennent des scans. Les notes des tableaux et du texte conservent leurs appels. Certains débuts de page ont été calés sur le bloc de texte le plus proche.
 
 Les documents qui suivent la page 44 d’A 57, ainsi que la grammaire de couverture et le catalogue final d’A 58, restent consultables dans les PDF. Le spécimen de *Die Auslese* annoncé dans A 73 manque au fac-similé consulté. Le bandeau imprimé confirme le numéro 3 de l’année 1931 pour le fascicule A 76.
+
+## Numéros A 78 à A 96 et A 118 à A 120
+
+L’extension complète la suite d’A 38 à A 120. Les 20 nouveaux fascicules ajoutent 319 pages en lecture paginée et 347 vues en fac-similé. Les vues des volumes autrichiens ont été recoupées avec les folios de la revue. Les illustrations de Ric Berger, les portraits, les cartes, les propositions d’insigne et les timbres reprennent leurs positions sur les scans en mode paginé.
+
+Le document nº 134 en espéranto d’A 91 et les suppléments en anglais, allemand et espagnol d’A 92 à A 94 sont consultables en fac-similé. Ces quatre séries de quatre vues sont intercalées dans les volumes sans modifier la pagination imprimée. La pagination du cahier littéraire A 96 reprend la séquence déduite des fascicules adjacents. Les couvertures et catalogues d’A 118 à A 120 figurent dans les PDF complets.

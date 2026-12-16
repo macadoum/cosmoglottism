@@ -1,0 +1,21 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 97,
+    "box": [
+      0.006,
+      0.055,
+      0.965,
+      0.342
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 79",
+    "issue": "a79",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A30/uk4nGb4kUnFsidUq/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1151,
+    "height": 536,
+    "web": "/illustrationes/a79/bandeau.webp",
+    "original": "illustrations/originales/a79/bandeau.png"
+  }
+]

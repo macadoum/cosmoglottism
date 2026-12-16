@@ -1,0 +1,97 @@
+{
+  "inline_notes": true,
+  "symbols": {
+    "[quote, M. Pirro]": "(M. Pirro)",
+    "[quote, O. Leibecke]": "(O. Leibecke)"
+  },
+  "sha256": "99b555e63146e5b5cd64846bf62fa092488606883abc402d65139fe86dd81f91",
+  "markers": {
+    "1": 73,
+    "1074": 74,
+    "1075": 75,
+    "26": 76,
+    "1077": 77,
+    "38": 78,
+    "1079": 79,
+    "51": 80,
+    "55": 81,
+    "1082": 82,
+    "1083": 83,
+    "70": 84,
+    "81": 85,
+    "94": 86,
+    "102": 87,
+    "116": 88,
+    "1089": 89,
+    "139": 90,
+    "1091": 91,
+    "1092": 92,
+    "175": 93,
+    "184": 94,
+    "1095": 95,
+    "1096": 96
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a78/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "24 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 14,
+      "next_block": 1074,
+      "starts_with": "on\ndeve posir\nconcernent un interlingue, depende"
+    },
+    {
+      "block": 19,
+      "next_block": 1075,
+      "starts_with": "Ido ne existe in\nli lexicos del"
+    },
+    {
+      "block": 33,
+      "next_block": 1077,
+      "starts_with": "polonés, etc.? It sembla\nque null nation"
+    },
+    {
+      "block": 44,
+      "next_block": 1079,
+      "starts_with": "international. Pro quo li Academia consilia\nun"
+    },
+    {
+      "block": 59,
+      "next_block": 1082,
+      "starts_with": "renversebleso,\nlogikaleso», 2) li retroverbalisation\nde verbal"
+    },
+    {
+      "block": 63,
+      "next_block": 1083,
+      "starts_with": "tal. Forsan it ne vell esser\nimpossibil"
+    },
+    {
+      "block": 125,
+      "next_block": 1089,
+      "starts_with": "moderaten\n(mem pregaten, amaten) --\no il departi"
+    },
+    {
+      "block": 148,
+      "next_block": 1091,
+      "starts_with": "comoditá.\nMa alor pro quo\ncriticar Occidental"
+    },
+    {
+      "block": 156,
+      "next_block": 1092,
+      "starts_with": "Geneve un proposition,\nscrit solmen in Occidental"
+    },
+    {
+      "block": 189,
+      "next_block": 1095,
+      "starts_with": "posse reciver\nli necessi grand expansion e"
+    },
+    {
+      "block": 195,
+      "next_block": 1096,
+      "starts_with": "del\nortografie ma anc\ndel grammatica. Plur"
+    }
+  ]
+}

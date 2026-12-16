@@ -1,0 +1,55 @@
+{
+  "inline_notes": true,
+  "sha256": "1b1651971cb71269c75408ced8fefe76612e0fdcd012dd166061e8634a9d6f7b",
+  "markers": {
+    "1": 65,
+    "5": 66,
+    "12": 67,
+    "15": 68,
+    "26": 69,
+    "35": 70,
+    "41": 71,
+    "46": 72,
+    "1073": 73,
+    "63": 74,
+    "1075": 75,
+    "1076": 76,
+    "1077": 77,
+    "83": 78,
+    "90": 79,
+    "1080": 80
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a90/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 52,
+      "next_block": 1073,
+      "starts_with": "ha\nesset li revolutionari changes in li"
+    },
+    {
+      "block": 68,
+      "next_block": 1075,
+      "starts_with": "a «Sapdu, li Dómino del Ost». Li"
+    },
+    {
+      "block": 73,
+      "next_block": 1076,
+      "starts_with": "signe-gruppe\ntrova se anc sur un"
+    },
+    {
+      "block": 77,
+      "next_block": 1077,
+      "starts_with": "li unesim scritura per real lítteres. Alquel"
+    },
+    {
+      "block": 99,
+      "next_block": 1080,
+      "starts_with": "it va posser centralisar li eforties por"
+    }
+  ]
+}

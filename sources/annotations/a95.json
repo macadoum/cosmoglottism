@@ -1,0 +1,35 @@
+{
+  "inline_notes": true,
+  "sha256": "3864adbe027c79705970a16af3cf9162ad70a9035110ae7acf2998e7c9434e26",
+  "markers": {
+    "1": 61,
+    "13": 62,
+    "25": 63,
+    "37": 64,
+    "53": 65,
+    "1066": 66,
+    "93": 67,
+    "99": 68,
+    "103": 69,
+    "109": 70,
+    "114": 71,
+    "134": 72,
+    "147": 73,
+    "191": 74,
+    "245": 75,
+    "260": 76
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a95/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 72,
+      "next_block": 1066,
+      "starts_with": "paroles on vide que for, car, logo"
+    }
+  ]
+}

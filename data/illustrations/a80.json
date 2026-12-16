@@ -1,0 +1,61 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "box": [
+      0.006,
+      0.055,
+      0.965,
+      0.342
+    ],
+    "alt": "Bandeau original de Cosmoglotta A 80",
+    "issue": "a80",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A33/uk4nGb4kQHe3msbC/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1320,
+    "height": 559,
+    "web": "/illustrationes/a80/bandeau.webp",
+    "original": "illustrations/originales/a80/bandeau.png"
+  },
+  {
+    "id": "stockholm",
+    "role": "illustration",
+    "page": 3,
+    "after": 25,
+    "box": [
+      0.075,
+      0.061,
+      0.849,
+      0.398
+    ],
+    "alt": "Palais municipal et voiliers à Stockholm",
+    "issue": "a80",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A33/uk4nGb4kQHs8qXsk/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1122,
+    "height": 692,
+    "web": "/illustrationes/a80/stockholm.webp",
+    "original": "illustrations/originales/a80/stockholm.png"
+  },
+  {
+    "id": "societe-stockholm",
+    "role": "illustration",
+    "page": 4,
+    "after": 29,
+    "box": [
+      0.145,
+      0.052,
+      0.944,
+      0.395
+    ],
+    "alt": "Membres de la Société Occidental de Stockholm",
+    "issue": "a80",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A33/uk4nGb4kQHygNN22/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1159,
+    "height": 704,
+    "web": "/illustrationes/a80/societe-stockholm.webp",
+    "original": "illustrations/originales/a80/societe-stockholm.png"
+  }
+]

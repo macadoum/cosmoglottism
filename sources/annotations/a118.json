@@ -1,0 +1,55 @@
+{
+  "inline_notes": true,
+  "symbols": {
+    "(Image: E. de Wahl, aspirante de marine in li epoca de Volapük.)": "E. de Wahl, aspirante de marine in li epoca de Volapük."
+  },
+  "sha256": "0ed323cd26854bc2fd53cd2da5c406a08bcbf7ce6d60b8cd2be967032c24010c",
+  "markers": {
+    "1": 97,
+    "1004": 98,
+    "19": 99,
+    "34": 100,
+    "42": 101,
+    "43": 102,
+    "44": 103,
+    "49": 104,
+    "57": 105,
+    "1012": 106,
+    "1013": 107,
+    "1014": 108,
+    "94": 109,
+    "101": 110,
+    "120": 111
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a118/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe.",
+    "missing": [
+      "Les couvertures et catalogues de fin se consultent dans le fac-similé complet."
+    ]
+  },
+  "scans": "19 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 12,
+      "next_block": 1004,
+      "starts_with": "signification che li creation del stil. Pontes"
+    },
+    {
+      "block": 68,
+      "next_block": 1012,
+      "starts_with": "impression\ndesordinat, con portas apert, e con"
+    },
+    {
+      "block": 76,
+      "next_block": 1013,
+      "starts_with": "deceptet, si ella ne vell har venit"
+    },
+    {
+      "block": 85,
+      "next_block": 1014,
+      "starts_with": "in detallie li desesperat deception e furiosi"
+    }
+  ]
+}

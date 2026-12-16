@@ -1,0 +1,128 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.48963,
+    "source": "/facsimile/a89/#scan-49",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.068,
+          0.043,
+          0.953,
+          0.194
+        ],
+        "width": 1195,
+        "height": 304,
+        "web": "/illustrationes/a89/bandeau.webp",
+        "alt": "Bandeau original de Cosmoglotta A 89",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5Pva1r94/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.487239,
+    "source": "/facsimile/a89/#scan-50",
+    "figures": []
+  },
+  {
+    "page": 51,
+    "ratio": 1.489167,
+    "source": "/facsimile/a89/#scan-51",
+    "figures": []
+  },
+  {
+    "page": 52,
+    "ratio": 1.4875,
+    "source": "/facsimile/a89/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.489543,
+    "source": "/facsimile/a89/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.487239,
+    "source": "/facsimile/a89/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.489655,
+    "source": "/facsimile/a89/#scan-55",
+    "figures": []
+  },
+  {
+    "page": 56,
+    "ratio": 1.486897,
+    "source": "/facsimile/a89/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.489655,
+    "source": "/facsimile/a89/#scan-57",
+    "figures": [
+      {
+        "id": "musica-electric",
+        "box": [
+          0.285,
+          0.579,
+          0.692,
+          0.892
+        ],
+        "width": 590,
+        "height": 676,
+        "web": "/illustrationes/a89/musica-electric.webp",
+        "alt": "Dessin de trois instrumentistes en costumes anciens",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A36/8KqcCi2tpmbENhAhSADedhke2SmPZ7cv9sWuzTjQyJd94Ff6Pgy5taf2gP8/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 58,
+    "ratio": 1.486897,
+    "source": "/facsimile/a89/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.489543,
+    "source": "/facsimile/a89/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.486897,
+    "source": "/facsimile/a89/#scan-60",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.489543,
+    "source": "/facsimile/a89/#scan-61",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.487239,
+    "source": "/facsimile/a89/#scan-62",
+    "figures": []
+  },
+  {
+    "page": 63,
+    "ratio": 1.489543,
+    "source": "/facsimile/a89/#scan-63",
+    "figures": []
+  },
+  {
+    "page": 64,
+    "ratio": 1.486897,
+    "source": "/facsimile/a89/#scan-64",
+    "figures": []
+  }
+]

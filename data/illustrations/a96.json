@@ -1,0 +1,210 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 77,
+    "box": [
+      0.058,
+      0.029,
+      0.915,
+      0.538
+    ],
+    "alt": "Du old amicos, gravure de Ric Berger",
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW53o3Lu4/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 1243,
+    "height": 1097,
+    "web": "/illustrationes/a96/bandeau.webp",
+    "original": "illustrations/originales/a96/bandeau.png"
+  },
+  {
+    "id": "melolont",
+    "role": "illustration",
+    "page": 77,
+    "after": 11,
+    "box": [
+      0.505,
+      0.79,
+      0.907,
+      0.969
+    ],
+    "alt": "Gravure d’un hanneton sur l’eau",
+    "label": 65,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW53o3Lu4/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 583,
+    "height": 386,
+    "web": "/illustrationes/a96/melolont.webp",
+    "original": "illustrations/originales/a96/melolont.png"
+  },
+  {
+    "id": "humann",
+    "role": "illustration",
+    "page": 79,
+    "after": 33,
+    "box": [
+      0.067,
+      0.399,
+      0.4,
+      0.653
+    ],
+    "alt": "Visage gravé dans un halo de rayons",
+    "label": 67,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW5Gt71Bc/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 533,
+    "height": 604,
+    "web": "/illustrationes/a96/humann.webp",
+    "original": "illustrations/originales/a96/humann.png"
+  },
+  {
+    "id": "moriente",
+    "role": "illustration",
+    "page": 81,
+    "after": 65,
+    "box": [
+      0.644,
+      0.184,
+      0.922,
+      0.435
+    ],
+    "alt": "Gravure d’un arbre sous la pluie",
+    "label": 69,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxW5VyAfUA/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 359,
+    "height": 483,
+    "web": "/illustrationes/a96/moriente.webp",
+    "original": "illustrations/originales/a96/moriente.png"
+  },
+  {
+    "id": "svin-sub-li-querc",
+    "role": "illustration",
+    "page": 82,
+    "after": 84,
+    "box": [
+      0.606,
+      0.019,
+      0.956,
+      0.356
+    ],
+    "alt": "Gravure d’un corbeau et d’un cochon sous un chêne",
+    "label": 70,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWZNFTgiJ/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 452,
+    "height": 648,
+    "web": "/illustrationes/a96/svin-sub-li-querc.webp",
+    "original": "illustrations/originales/a96/svin-sub-li-querc.png"
+  },
+  {
+    "id": "animales",
+    "role": "illustration",
+    "page": 88,
+    "after": 283,
+    "box": [
+      0.111,
+      0.066,
+      0.526,
+      0.206
+    ],
+    "alt": "Gravure d’un lézard",
+    "label": 76,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWa3WefZx/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 536,
+    "height": 269,
+    "web": "/illustrationes/a96/animales.webp",
+    "original": "illustrations/originales/a96/animales.png"
+  },
+  {
+    "id": "lores",
+    "role": "illustration",
+    "page": 88,
+    "after": 296,
+    "box": [
+      0.684,
+      0.757,
+      0.945,
+      0.955
+    ],
+    "alt": "Gravure de fleurs dans un vase",
+    "label": 76,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWa3WefZx/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 337,
+    "height": 380,
+    "web": "/illustrationes/a96/lores.webp",
+    "original": "illustrations/originales/a96/lores.png"
+  },
+  {
+    "id": "mariage-i",
+    "role": "illustration",
+    "page": 90,
+    "after": 319,
+    "box": [
+      0.104,
+      0.146,
+      0.43,
+      0.403
+    ],
+    "alt": "Gravure illustrant un dialogue entre deux personnages",
+    "label": 78,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWaGbiKrW/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 473,
+    "height": 555,
+    "web": "/illustrationes/a96/mariage-i.webp",
+    "original": "illustrations/originales/a96/mariage-i.png"
+  },
+  {
+    "id": "mariage-ii",
+    "role": "illustration",
+    "page": 90,
+    "after": 325,
+    "box": [
+      0.611,
+      0.603,
+      0.952,
+      0.909
+    ],
+    "alt": "Gravure d’un personnage en mouvement",
+    "label": 78,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWaGbiKrW/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 494,
+    "height": 661,
+    "web": "/illustrationes/a96/mariage-ii.webp",
+    "original": "illustrations/originales/a96/mariage-ii.png"
+  },
+  {
+    "id": "levantie",
+    "role": "illustration",
+    "page": 91,
+    "after": 344,
+    "box": [
+      0.623,
+      0.438,
+      0.905,
+      0.662
+    ],
+    "alt": "Gravure d’un personnage souriant coiffé d’un chapeau",
+    "label": 79,
+    "issue": "a96",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A38/8KqcCi2tpmbENhAhSADedhke2SmPZ7tfBR74tfbRVU5zCb6ydWxWaP9F9zn/full/max/0/default.jpg",
+    "source_credit": "ANNO / ÖNB",
+    "width": 409,
+    "height": 483,
+    "web": "/illustrationes/a96/levantie.webp",
+    "original": "illustrations/originales/a96/levantie.png"
+  }
+]

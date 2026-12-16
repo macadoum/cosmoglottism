@@ -1,0 +1,23 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "view": 1,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.995,
+      0.994
+    ],
+    "alt": "Couverture illustrée de Cosmoglotta A 120, par Ric Berger",
+    "issue": "a120",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1938_n120_mar/Kosmoglott-Cosmoglotta_%281938%29_n120_mar.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1137,
+    "height": 1600,
+    "web": "/illustrationes/a120/covriment.webp",
+    "original": "illustrations/originales/a120/covriment.png"
+  }
+]

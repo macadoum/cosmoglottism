@@ -1,0 +1,68 @@
+{
+  "inline_notes": true,
+  "headings": {
+    "9": 2
+  },
+  "sha256": "848ba56726172eea463b7d2bd36b14c8f9da1132fdfd251c4b64ae58b79f4eb1",
+  "markers": {
+    "1": 49,
+    "16": 50,
+    "1051": 51,
+    "25": 52,
+    "29": 53,
+    "1054": 54,
+    "1055": 55,
+    "53": 56,
+    "1057": 57,
+    "78": 58,
+    "1059": 59,
+    "89": 60,
+    "1061": 61,
+    "96": 62,
+    "104": 63,
+    "1064": 64
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a83/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 21,
+      "next_block": 1051,
+      "starts_with": "oculare, oculista,\nR okulist, Sp ocular, oculista"
+    },
+    {
+      "block": 34,
+      "next_block": 1054,
+      "starts_with": "les ne apartene al linguistica, ma forsan"
+    },
+    {
+      "block": 38,
+      "next_block": 1055,
+      "starts_with": "quasi un biologic amore inter mann e"
+    },
+    {
+      "block": 61,
+      "next_block": 1057,
+      "starts_with": "via por atinger nor scop, e ili"
+    },
+    {
+      "block": 83,
+      "next_block": 1059,
+      "starts_with": "interessant libre (Die Germanen, München 1917) Dr"
+    },
+    {
+      "block": 92,
+      "next_block": 1061,
+      "starts_with": "it va esser fix, tant quant to"
+    },
+    {
+      "block": 113,
+      "next_block": 1064,
+      "starts_with": "ma in quel in veritá omnicos es"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "inline_notes": true,
+  "sha256": "495e53f4510f62630ae8536701147a922d16474745695f8408c7ef033e4a0c27",
+  "markers": {
+    "1": 1,
+    "1002": 2,
+    "12": 3,
+    "18": 4,
+    "23": 5,
+    "29": 6,
+    "35": 7,
+    "47": 8,
+    "1009": 9,
+    "75": 10,
+    "81": 11,
+    "1012": 12,
+    "101": 13,
+    "1014": 14,
+    "115": 15,
+    "123": 16
+  },
+  "metadata": {
+    "facsimile_path": "/facsimile/a86/",
+    "page_marker_accuracy": "Les repères suivent la phrase ou le bloc le plus proche lorsque le début de page coupe un paragraphe."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Débuts de page, pagination et graphismes comparés aux scans.",
+  "page_splits": [
+    {
+      "block": 6,
+      "next_block": 1002,
+      "starts_with": "accepta quam li corect anc hodie. On"
+    },
+    {
+      "block": 61,
+      "next_block": 1009,
+      "starts_with": "ni alcun altri statue o figura ne"
+    },
+    {
+      "block": 89,
+      "next_block": 1012,
+      "starts_with": "e malgré li gestes desesperat de Schulz"
+    },
+    {
+      "block": 109,
+      "next_block": 1014,
+      "starts_with": "de gravitation\nde Europa transi del meridional"
+    }
+  ]
+}
