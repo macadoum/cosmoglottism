@@ -106,7 +106,7 @@ dialog h2 {font:700 24px var(--serif)}
   #total {min-width:25px;font-size:12px}
   .paging label {gap:3px}
 }
-@media (max-width:410px) {
+@media (max-width:455px) {
   footer {display:grid;height:88px;grid-template-columns:1fr 1fr;padding:0 9px}
   .paging {grid-row:1;grid-column:1/3;justify-content:center;gap:14px}
   footer button {min-width:40px}

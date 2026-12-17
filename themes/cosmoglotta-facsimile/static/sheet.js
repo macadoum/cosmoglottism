@@ -1,6 +1,7 @@
 export function sheet(page, annotations, title, fail) {
   const leaf = document.createElement('div');
   leaf.className = 'leaf';
+  leaf.dataset.page = page.id;
   leaf.style.width = Math.round(1600 * page.width / page.height) + 'px';
   const scan = new Image();
   scan.alt = page.label;

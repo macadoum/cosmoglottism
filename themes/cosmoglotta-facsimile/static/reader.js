@@ -23,8 +23,12 @@ async function start() {
   const menu = $('#menu'), choices = $('#choices'), mobile = matchMedia('(max-width: 760px)');
   const title = id => articles.find(a => a.id === id).title;
   const first = id => pages.findIndex(p => p.id === annotations.zones.find(z => z.article === id)?.page);
-  let page = -1, active, spread = false, outlines = false;
-  const viewer = viewport($('#stage'), book, id => go(page, id));
+  let page = -1, focusedPage = 0, active, spread = false, outlines = false;
+  function selectZone(zone) {
+    const id = zone.closest('.leaf').dataset.page;
+    go(pages.findIndex(p => p.id === id), zone.dataset.article);
+  }
+  const viewer = viewport($('#stage'), book, selectZone);
   const indices = n => spread && n > 0 && n < pages.length - 1 ? [n,n+1] : [n];
   const align = n => spread && n > 0 ? n - (n+1)%2 : n;
   function show(n) {
@@ -32,6 +36,11 @@ async function start() {
     const current = indices(page);
     viewer.show(current.map(i => sheet(pages[i], annotations.zones, title, () =>
       message('Li facsimile ne es disponibil.', true))));
+    for (const option of $('#page').options) {
+      const i = Number(option.value);
+      option.hidden = i !== align(i);
+      option.textContent = indices(i).map(n => n+1).join('–');
+    }
     $('#page').value = page;
     $('#prev').disabled = !page;
     $('#next').disabled = current.at(-1) === pages.length-1;
@@ -52,7 +61,7 @@ async function start() {
   book.onfocusin = e => mark(e.target.dataset.article);
   book.onfocusout = () => mark();
   book.onclick = e => {
-    if (e.detail === 0 && e.target.dataset.article) go(page, e.target.dataset.article);
+    if (e.detail === 0 && e.target.dataset.article) selectZone(e.target);
   };
   function read(id) {
     active = id;
@@ -73,6 +82,7 @@ async function start() {
   }
   function go(n, id, remember = true) {
     if (n < 0 || n >= pages.length) return;
+    focusedPage = n;
     if (id !== active) read(id);
     if (align(n) !== page) show(n);
     mark();
@@ -93,14 +103,13 @@ async function start() {
   window.onpopstate = restore;
   on('before', () => adjacent(-1));
   on('after', () => adjacent(1));
-  on('close', () => { go(page); $('#stage').focus(); });
-  on('prev', () => go(page-1, active));
+  on('close', () => { go(focusedPage); $('#stage').focus(); });
+  on('prev', () => go(align(page-1), active));
   on('next', () => go(indices(page).at(-1)+1, active));
   function mode(value) {
     spread = value;
-    const n = page;
     page = -1;
-    go(n, active, false);
+    go(focusedPage, active, false);
   }
   on('single', () => mode(false));
   on('double', () => mode(true));
@@ -115,7 +124,7 @@ async function start() {
     option.title = p.label;
     $('#page').add(option);
   });
-  $('#page').onchange = e => go(Number(e.target.value), active);
+  $('#page').onchange = e => { go(Number(e.target.value), active); e.target.value = page; };
   on('plus', () => viewer.magnify(1.25));
   on('minus', () => viewer.magnify(.8));
   on('fit', viewer.reset);
@@ -217,7 +226,7 @@ async function start() {
     else if (e.key === '+' || e.key === '=') $('#plus').click();
     else if (e.key === '-') $('#minus').click();
     else if (e.key === '0') viewer.reset();
-    else if (['Enter',' '].includes(e.key) && e.target.dataset.article) go(page,e.target.dataset.article);
+    else if (['Enter',' '].includes(e.key) && e.target.dataset.article) selectZone(e.target);
     else return;
     e.preventDefault();
   });

@@ -23,6 +23,7 @@ if len(document) != edition["views"]:
 issue = {key: edition[key] for key in ("id", "series", "number", "period", "date",
          "scan", "pdf", "pdf_sha1", "scan_provider", "transcript", "notice", "reuse")}
 issue["pages"] = []
+issue["iiif"] = "https://iiif.archive.org/iiif/3/Kosmoglott-Cosmoglotta_1927_n038_jan-feb/manifest.json"
 assets = Path("scans") / digest
 (out / assets).mkdir(parents=True, exist_ok=True)
 for n, page in enumerate(document, 1):

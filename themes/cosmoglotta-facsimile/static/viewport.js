@@ -48,7 +48,7 @@ export function viewport(stage, book, selectZone) {
     stage.setPointerCapture(e.pointerId);
     start = point(e);
     pointers.set(e.pointerId, start);
-    zone = e.target.dataset.article;
+    zone = e.target.closest('polygon');
     moved = pointers.size > 1;
     stage.classList.add('drag');
   };
