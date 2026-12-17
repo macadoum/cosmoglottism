@@ -310,7 +310,7 @@ try {
       ['Fidel Amore', 'a141'], ['folklore musical', 'a142'], ['rododendron', 'a143'], ['Kioto', 'a144'],
       ['lacte artificial', 'a145'], ['pioneros', 'a146'], ['turre de Babel', 'a147'], ['pictografie', 'a148'],
       ['tularemie', 'a149'], ['dorme del urses', 'a150'], ['Valere', 'a151'], ['pidgin-english', 'a152'],
-      ['Mistral', 'a153'], ['Cantonnet', 'a154'], ['Duchenne', 'a155'], ['stenografie', 'a156'], ['stereocinema', 'a157'],
+      ['Mistral', 'a153'], ['Cantonnet', 'a154'], ['Duchenne', 'a155'], ['minimum vital', 'a156'], ['stereocinema', 'a157'],
       ['Rubaiyat', 'a84'], ['Schweiklberg', 'a87'], ['Grimsel', 'a97'], ['Dewey', 'a106'], ['Kemp', 'a112'],
       ['Chanaud', 'a98'], ['Pampelune', 'a99'], ['cangurú', 'a102'], ['parapluvie', 'a103'],
       ['tachotype', 'a104'], ['Combalette', 'a105'], ['linoleum', 'a107'], ['Engadine', 'a108'],
