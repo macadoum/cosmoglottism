@@ -160,4 +160,3 @@ try {
   legacy.kill();
   await browser?.close();
 }
-
