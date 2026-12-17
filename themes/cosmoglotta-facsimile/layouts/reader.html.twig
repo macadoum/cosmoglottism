@@ -6,10 +6,11 @@
   <meta name="robots" content="noindex">
   <title>{{ page.title }} · Facsimile</title>
   <link rel="stylesheet" href="/reader.css">
-  <script defer src="/reader.js"></script>
+  <script type="module" src="/reader.js"></script>
 </head>
 <body>
   {% include 'viewer.html.twig' %}
   <template id="source">{{ page.content|raw }}</template>
 </body>
 </html>
+
