@@ -122,3 +122,13 @@ Le PDF d’A 123 passe du folio 79 aux annonces. Dans A 132, les folios 55–58 
 L’extension complète le catalogue de la série A pour la période 1922–1950. Elle ajoute 46 fiches, dont huit fascicules doubles, 44 fac-similés (554 vues) et 286 pages en lecture paginée. Les 27 PDF de Kosmoglott comprennent la transcription partielle du premier fascicule et les six suppléments scientifiques et littéraires de 1926 en lecture numérique. Les fac-similés conservent les textes des autres langues et des fascicules principaux. Le plan de parution atteste A 13 et A 15, dont aucun scan ou texte n’a été retrouvé dans les fonds consultés.
 
 Les dix-sept fascicules A 141 à A 157 suivent les transcriptions de PBworks et les volumes de l’ÖNB. Les catalogues et annonces écartés de la transcription restent accessibles dans les fac-similés. Le numéro spécial A 155 conserve ses folios 1 à 16 dans le volume de 1950. Les volumes consultés se terminent aux folios 127 pour A 142 et 126 pour A 150.
+
+## 17 décembre 2026 — Pilote local cosmoglotta-facsimile
+
+Branche locale `cosmoglotta-facsimile` depuis `c29fb7c`. Montage et commandes dans [PLAN.md](PLAN.md), choix et droits dans [DECISIONS.md](DECISIONS.md), suite dans [TODO.md](TODO.md). L’archive classique, ses sources et son déploiement restent inchangés.
+
+- Cecil 9.38.0 a produit le site isolé. Le PDF local de BitArkivo correspond à l’empreinte du catalogue. 24 rendus WebP, environ 15 Mo. Les 16 pages principales ont 37 polygones provisoires couvrant 16 sections et le bandeau. Les 8 pages du supplément sont consultables sans transcription.
+- Relevé manuel sur les vues, puis contrôle des centres des caractères de la couche OCR du PDF sur le corps des pages. Ajustements sur les vues 2, 5, 6 et 10. Les débuts et fins des groupes ont été rapprochés des sections. Aucune validation éditoriale exhaustive.
+- `pilot/test.mjs` a réussi dans Chromium. Décodage des 24 images, clic des 37 zones, comparaison des 16 sections HTML avant affichage avec le site classique, zoom, déplacement, superposition SVG, double page, volet redimensionnable, clavier, copie, permalien rechargé, note p. 8, plein écran et menus. Sélection et pincement simulés, largeurs 320, 390, 430, 768 et 1366 px. Aucun échec HTTP ni exception JavaScript observés pendant ces essais.
+- Contrôle ciblé du site classique déjà construit sur écran étroit, sommaire A 38 et recherche « transtemporanes ». Pagefind a aussi réindexé une copie isolée de cette page (2 259 mots). Aucun traitement global du fonds, aucun envoi distant.
+- Derniers jalons de développement avant documentation — `675a923`, `9187983`, `a73b520`, `96d83b8`.
