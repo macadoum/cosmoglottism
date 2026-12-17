@@ -1,0 +1,25 @@
+title: Cosmoglotta
+theme: cosmoglotta-facsimile
+baseurl: http://127.0.0.1:8338/
+language: ie
+languages:
+  - code: ie
+    name: Interlingue
+    locale: ie
+timezone: Europe/Paris
+taxonomies: []
+pages:
+  frontmatter: yaml
+  pagination:
+    enabled: false
+  generators:
+    enabled: false
+layouts:
+  autoescape: html
+  images:
+    responsive: false
+    lazy: false
+output:
+  dir: _site
+optimize:
+  enabled: false
