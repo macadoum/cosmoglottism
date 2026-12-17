@@ -190,7 +190,7 @@ async function start() {
       list.replaceChildren();
       for (const item of catalog.filter(i => i.series === select.value)) {
         const a = document.createElement('a');
-        a.href = item.id === issue.id ? '/' : item.url;
+        a.href = item.id === issue.id ? './' : item.url;
         a.textContent = 'Nr ' + item.number + ' · ' + item.period + (item.id === issue.id ? ' · Facsimile' : ' ↗');
         list.append(a);
       }

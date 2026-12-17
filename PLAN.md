@@ -39,3 +39,7 @@ node pilot/test.mjs
 - `pilot/a38/zones.json` est le fichier maître des tracés. Les champs `issue` et `pdf_sha1` identifient la source. Une zone relie `page` et `article` à une liste ordonnée de sommets `[x,y]`. L’origine est le coin supérieur gauche de la vue entière, chaque axe allant de 0 à 1000. Le polygone se ferme automatiquement. Répéter la clé de l’article pour chaque colonne, bloc ou page. `draft` désigne un tracé provisoire, `reviewed` une relecture et `validated` une validation explicite.
 - L’URL du numéro suivie de `#art-82` ouvre le début d’un article. `#art-82/p-8` restaure une vue précise. Les autres thèmes peuvent reprendre ces clés et les JSON indépendamment des contrôles du lecteur.
 - Les prochaines étapes sont ordonnées dans [TODO.md](TODO.md).
+
+## Publication séparée du lecteur dans le site classique
+
+Après compilation locale du pilote, exporter la branche dans un répertoire neuf avec git archive. Depuis le dépôt de travail, lancer `node pilot/export.mjs CHEMIN_EXPORT`. Le script ajoute les fichiers statiques à `static/lectura/a38/` dans cette copie. L’archive fournit les polices et illustrations. Construire ensuite cette copie avec la configuration Netlify habituelle. Le lecteur est disponible sous `/lectura/a38/` sans changement de thème à la racine. Une publication ultérieure du site depuis main seul omettrait le pilote.
