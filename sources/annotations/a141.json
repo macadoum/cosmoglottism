@@ -1,0 +1,61 @@
+{
+  "omit": [
+    27,
+    47,
+    106,
+    132,
+    149,
+    179,
+    196,
+    215,
+    230,
+    247,
+    272,
+    293,
+    319,
+    342,
+    361
+  ],
+  "headings": {
+    "6": 2,
+    "58": 2,
+    "110": 2,
+    "160": 2,
+    "182": 2,
+    "205": 2,
+    "233": 2,
+    "259": 2,
+    "268": 2,
+    "275": 2,
+    "297": 2,
+    "345": 2
+  },
+  "paragraphs": [],
+  "replace": {},
+  "symbols": {},
+  "sha256": "b59b746a70fc366563cce10d63349e3cd8e7794ac5afc8e92939c076d083d0c7",
+  "markers": {
+    "0": 97,
+    "11": 98,
+    "29": 99,
+    "50": 100,
+    "110": 101,
+    "135": 102,
+    "152": 103,
+    "182": 104,
+    "198": 105,
+    "218": 106,
+    "233": 107,
+    "251": 108,
+    "275": 109,
+    "297": 110,
+    "321": 111,
+    "345": 112
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Bandeau, pagination et graphismes comparés au volume de l’ÖNB.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a141/",
+    "page_marker_accuracy": "Les repères suivent les folios de la source, avec une coupure au bloc le plus proche si nécessaire."
+  }
+}

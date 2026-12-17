@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 23–24",
+    "issue": "a23",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1924_n023-024_dec/Kosmoglott-Cosmoglotta_%281924%29_n023-024_dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1026,
+    "height": 545,
+    "web": "/illustrationes/a23/bandeau.webp",
+    "original": "illustrations/originales/a23/bandeau.png"
+  }
+]

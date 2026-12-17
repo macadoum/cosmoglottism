@@ -57,7 +57,8 @@ def write_pdf(issue, target):
 
 def write_facsimile(issue, edition_path, entries):
     identifier = issue["id"]
-    front = {"title": f'Facsimile · Cosmoglotta {issue["series"]} {issue.get("number_label", issue["number"])}',
+    name = "Kosmoglott" if issue["edition"] == "Kosmoglott" else "Cosmoglotta"
+    front = {"title": f'Facsimile · {name} {issue["series"]} {issue.get("number_label", issue["number"])}',
              "layout": "facsimile", "edition": edition_path, "source": issue["scan"],
              "provider": issue["scan_provider"]}
     if "pdf" in issue:
@@ -74,7 +75,7 @@ def write_facsimile(issue, edition_path, entries):
 def restore(issue, specifications):
     identifier = issue["id"]
     entries, assets, sources, print_pages, scan_views = [], [], {}, [], {}
-    if "pdf" in issue:
+    if "pdf" in issue and issue["pages"]:
         first_view = issue.get("pdf_first_view", 1)
         views = issue.get("pdf_views", range(first_view, first_view + issue["pages"]))
         if len(views) != issue["pages"] or sorted(set(views)) != list(views):
@@ -153,7 +154,8 @@ def restore(issue, specifications):
     record = json.dumps(print_pages, ensure_ascii=False, indent=2) + "\n"
     save(ROOT / f"static/pagines/{identifier}.json", record.encode())
     edition = f'/numeros/{issue["series"].lower()}/{issue["year"]}/{issue["number"]:03}/'
-    write_facsimile(issue, edition, entries)
+    if "pdf" in issue or "iiif" in issue:
+        write_facsimile(issue, edition, entries)
     print(f"{identifier}: {len(assets)} éléments graphiques, {issue['views']} vues")
 
 

@@ -116,3 +116,9 @@ Le document nº 134 en espéranto d’A 91 et les suppléments en anglais, allem
 Les 20 fascicules de 1938–1939 et 1946–1948 ajoutent 312 pages en lecture paginée, 387 vues en fac-similé et 74 éléments graphiques. Les pages originales du PDF commun d’A 127 et A 128 ont été réparties entre les deux fac-similés. Les couvertures du nº 127 proviennent du PDF de juillet 1939.
 
 Le PDF d’A 123 passe du folio 79 aux annonces. Dans A 132, les folios 55–58 et 64 sont absents des sources consultées. Deux fragments des folios 61–62, retrouvés dans les annexes de l’ÖNB, figurent dans le fac-similé.
+
+## Kosmoglott A 1 à A 37 et Cosmoglotta A 141 à A 157
+
+L’extension complète le catalogue de la série A pour la période 1922–1950. Elle ajoute 46 fiches, dont huit fascicules doubles, 44 fac-similés (554 vues) et 286 pages en lecture paginée. Les 27 PDF de Kosmoglott comprennent la transcription partielle du premier fascicule et les six suppléments scientifiques et littéraires de 1926 en lecture numérique. Les fac-similés conservent les textes des autres langues et des fascicules principaux. Le plan de parution atteste A 13 et A 15, dont aucun scan ou texte n’a été retrouvé dans les fonds consultés.
+
+Les dix-sept fascicules A 141 à A 157 suivent les transcriptions de PBworks et les volumes de l’ÖNB. Les catalogues et annonces écartés de la transcription restent accessibles dans les fac-similés. Le numéro spécial A 155 conserve ses folios 1 à 16 dans le volume de 1950. Les volumes consultés se terminent aux folios 127 pour A 142 et 126 pour A 150.

@@ -1,0 +1,57 @@
+{
+  "omit": [
+    35,
+    52,
+    69,
+    96,
+    129,
+    146,
+    179,
+    205,
+    228,
+    253,
+    281,
+    308
+  ],
+  "headings": {
+    "6": 2,
+    "11": 2,
+    "38": 2,
+    "99": 2,
+    "159": 2,
+    "163": 2,
+    "183": 2,
+    "199": 2,
+    "208": 2,
+    "348": 2
+  },
+  "paragraphs": [],
+  "replace": {},
+  "symbols": {},
+  "sha256": "418fb413a7ff54878ee4b54ccf88752e8bdf59f95dc2a0d3014855051bdf4498",
+  "markers": {
+    "0": 1,
+    "11": 3,
+    "38": 4,
+    "57": 5,
+    "73": 6,
+    "99": 7,
+    "132": 8,
+    "150": 9,
+    "183": 10,
+    "208": 11,
+    "231": 12,
+    "255": 13,
+    "285": 14,
+    "311": 15
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Bandeau, pagination et graphismes comparés au volume de l’ÖNB.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a143/",
+    "page_marker_accuracy": "Les repères suivent les folios de la source, avec une coupure au bloc le plus proche si nécessaire.",
+    "missing": [
+      "Les vues de couverture ou de catalogue omises par la transcription restent accessibles dans le fac-similé."
+    ]
+  }
+}

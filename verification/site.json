@@ -1,7 +1,7 @@
 {
-  "html": 409,
-  "liens_locaux": 17545,
-  "pages_originales": 2971,
+  "html": 499,
+  "liens_locaux": 20181,
+  "pages_originales": 3257,
   "numeros": [
     {
       "numero": "Cosmoglotta A 38",
@@ -1408,6 +1408,328 @@
       "mots": 7034,
       "articles": 25,
       "illustrations": 3,
+      "reperes": 16
+    },
+    {
+      "numero": "Kosmoglott A 1",
+      "mots": 2666,
+      "articles": 3,
+      "illustrations": 1,
+      "reperes": 6
+    },
+    {
+      "numero": "Kosmoglott A 2",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 3",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 4",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 5",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 6",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 7–8",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 9",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 10",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 11–12",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 13",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 0,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 14",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 15",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 0,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 16",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 17–18",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 19–20",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 21–22",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 23–24",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 25–26",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 27–28",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 29",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 30",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 31",
+      "mots": 0,
+      "articles": 0,
+      "illustrations": 1,
+      "reperes": 0
+    },
+    {
+      "numero": "Kosmoglott A 32",
+      "mots": 985,
+      "articles": 22,
+      "illustrations": 1,
+      "reperes": 4
+    },
+    {
+      "numero": "Kosmoglott A 33",
+      "mots": 1845,
+      "articles": 5,
+      "illustrations": 1,
+      "reperes": 4
+    },
+    {
+      "numero": "Kosmoglott A 34",
+      "mots": 1841,
+      "articles": 3,
+      "illustrations": 1,
+      "reperes": 4
+    },
+    {
+      "numero": "Kosmoglott A 35",
+      "mots": 1726,
+      "articles": 11,
+      "illustrations": 1,
+      "reperes": 4
+    },
+    {
+      "numero": "Kosmoglott A 36",
+      "mots": 1004,
+      "articles": 4,
+      "illustrations": 1,
+      "reperes": 2
+    },
+    {
+      "numero": "Kosmoglott A 37",
+      "mots": 2122,
+      "articles": 4,
+      "illustrations": 1,
+      "reperes": 4
+    },
+    {
+      "numero": "Cosmoglotta A 141",
+      "mots": 6235,
+      "articles": 12,
+      "illustrations": 6,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 142",
+      "mots": 6001,
+      "articles": 18,
+      "illustrations": 2,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 143",
+      "mots": 5673,
+      "articles": 10,
+      "illustrations": 7,
+      "reperes": 14
+    },
+    {
+      "numero": "Cosmoglotta A 144",
+      "mots": 7262,
+      "articles": 14,
+      "illustrations": 4,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 145",
+      "mots": 6874,
+      "articles": 18,
+      "illustrations": 3,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 146",
+      "mots": 6884,
+      "articles": 12,
+      "illustrations": 7,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 147",
+      "mots": 7231,
+      "articles": 17,
+      "illustrations": 3,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 148",
+      "mots": 7471,
+      "articles": 8,
+      "illustrations": 7,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 149",
+      "mots": 8469,
+      "articles": 15,
+      "illustrations": 2,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 150",
+      "mots": 7272,
+      "articles": 15,
+      "illustrations": 4,
+      "reperes": 14
+    },
+    {
+      "numero": "Cosmoglotta A 151",
+      "mots": 6595,
+      "articles": 28,
+      "illustrations": 4,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 152",
+      "mots": 7358,
+      "articles": 20,
+      "illustrations": 2,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 153",
+      "mots": 6964,
+      "articles": 15,
+      "illustrations": 5,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 154",
+      "mots": 7193,
+      "articles": 13,
+      "illustrations": 5,
+      "reperes": 15
+    },
+    {
+      "numero": "Cosmoglotta A 155",
+      "mots": 6210,
+      "articles": 27,
+      "illustrations": 12,
+      "reperes": 16
+    },
+    {
+      "numero": "Cosmoglotta A 156",
+      "mots": 6688,
+      "articles": 16,
+      "illustrations": 2,
+      "reperes": 14
+    },
+    {
+      "numero": "Cosmoglotta A 157",
+      "mots": 8416,
+      "articles": 20,
+      "illustrations": 1,
       "reperes": 16
     }
   ]

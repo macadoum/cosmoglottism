@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 2",
+    "issue": "a2",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1922_n002_mar/Kosmoglott-Cosmoglotta_%281922%29_n002_mar.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 815,
+    "web": "/illustrationes/a2/bandeau.webp",
+    "original": "illustrations/originales/a2/bandeau.png"
+  }
+]

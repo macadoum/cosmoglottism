@@ -1,0 +1,42 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 113,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 142",
+    "issue": "a142",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4ncGcnoHqf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1155,
+    "height": 1600,
+    "web": "/illustrationes/a142/covriment.webp",
+    "original": "illustrations/originales/a142/covriment.png"
+  },
+  {
+    "id": "folklore",
+    "role": "illustration",
+    "page": 114,
+    "after": 7,
+    "box": [
+      0.034,
+      0.0642,
+      0.2476,
+      0.3581
+    ],
+    "alt": "Illustration du folklore musical",
+    "issue": "a142",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4ncGjLL7yw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 246,
+    "height": 497,
+    "web": "/illustrationes/a142/folklore.webp",
+    "original": "illustrations/originales/a142/folklore.png"
+  }
+]

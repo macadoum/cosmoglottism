@@ -1,0 +1,102 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 49,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 154",
+    "issue": "a154",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a154/covriment.webp",
+    "original": "illustrations/originales/a154/covriment.png"
+  },
+  {
+    "id": "andersen",
+    "role": "illustration",
+    "page": 53,
+    "after": 81,
+    "box": [
+      0.0437,
+      0.0811,
+      0.2816,
+      0.3682
+    ],
+    "alt": "Monument à Hans Christian Andersen à Copenhague",
+    "issue": "a154",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSnH1HLoF/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 349,
+    "height": 590,
+    "web": "/illustrationes/a154/andersen.webp",
+    "original": "illustrations/originales/a154/andersen.png"
+  },
+  {
+    "id": "cantonnet",
+    "role": "illustration",
+    "page": 63,
+    "after": 292,
+    "box": [
+      0.068,
+      0.2939,
+      0.3301,
+      0.4797
+    ],
+    "alt": "Dessin de l’expérience de Cantonnet",
+    "issue": "a154",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHABMqKs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 341,
+    "height": 338,
+    "web": "/illustrationes/a154/cantonnet.webp",
+    "original": "illustrations/originales/a154/cantonnet.png"
+  },
+  {
+    "id": "humoristica-1",
+    "role": "illustration",
+    "page": 63,
+    "after": 310,
+    "box": [
+      0.0631,
+      0.5878,
+      0.4806,
+      0.9122
+    ],
+    "alt": "Vignette du léopard Zippo",
+    "issue": "a154",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHABMqKs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 543,
+    "height": 590,
+    "web": "/illustrationes/a154/humoristica-1.webp",
+    "original": "illustrations/originales/a154/humoristica-1.png"
+  },
+  {
+    "id": "humoristica-2",
+    "role": "illustration",
+    "page": 63,
+    "after": 312,
+    "box": [
+      0.5,
+      0.5878,
+      0.9078,
+      0.8784
+    ],
+    "alt": "Vignette de la salle de bains",
+    "issue": "a154",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHABMqKs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 530,
+    "height": 529,
+    "web": "/illustrationes/a154/humoristica-2.webp",
+    "original": "illustrations/originales/a154/humoristica-2.png"
+  }
+]

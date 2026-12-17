@@ -1,0 +1,142 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 143",
+    "issue": "a143",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1144,
+    "height": 1600,
+    "web": "/illustrationes/a143/covriment.webp",
+    "original": "illustrations/originales/a143/covriment.png"
+  },
+  {
+    "id": "pro-juventute",
+    "role": "illustration",
+    "page": 3,
+    "after": 23,
+    "box": [
+      0.0388,
+      0.4493,
+      0.9563,
+      0.7128
+    ],
+    "alt": "Timbres suisses Pro Juventute de 1948",
+    "issue": "a143",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQHs8ttA9/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1193,
+    "height": 479,
+    "web": "/illustrationes/a143/pro-juventute.webp",
+    "original": "illustrations/originales/a143/pro-juventute.png"
+  },
+  {
+    "id": "colaboratores",
+    "role": "illustration",
+    "page": 9,
+    "after": 161,
+    "box": [
+      0.1019,
+      0.4358,
+      0.8786,
+      0.7162
+    ],
+    "alt": "Trois portraits de collaborateurs",
+    "issue": "a143",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQJYQ5s1o/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1141,
+    "height": 575,
+    "web": "/illustrationes/a143/colaboratores.webp",
+    "original": "illustrations/originales/a143/colaboratores.png"
+  },
+  {
+    "id": "vota",
+    "role": "illustration",
+    "page": 12,
+    "after": 249,
+    "box": [
+      0.0437,
+      0.5169,
+      0.7184,
+      0.9257
+    ],
+    "alt": "Dessin sur le vote des femmes",
+    "issue": "a143",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQndmSYYV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 877,
+    "height": 744,
+    "web": "/illustrationes/a143/vota.webp",
+    "original": "illustrations/originales/a143/vota.png"
+  },
+  {
+    "id": "dorothy-lamour",
+    "role": "illustration",
+    "page": 13,
+    "after": 273,
+    "box": [
+      0.0583,
+      0.4764,
+      0.4951,
+      0.8547
+    ],
+    "alt": "Dessin humoristique sur Dorothy Lamour",
+    "issue": "a143",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQnkJyNgm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 633,
+    "height": 767,
+    "web": "/illustrationes/a143/dorothy-lamour.webp",
+    "original": "illustrations/originales/a143/dorothy-lamour.png"
+  },
+  {
+    "id": "comedie-1",
+    "role": "illustration",
+    "page": 14,
+    "after": 301,
+    "box": [
+      0.0631,
+      0.3919,
+      0.466,
+      0.8041
+    ],
+    "alt": "Première scène humoristique",
+    "issue": "a143",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQnrrWCq3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 591,
+    "height": 846,
+    "web": "/illustrationes/a143/comedie-1.webp",
+    "original": "illustrations/originales/a143/comedie-1.png"
+  },
+  {
+    "id": "comedie-2",
+    "role": "illustration",
+    "page": 14,
+    "after": 305,
+    "box": [
+      0.5049,
+      0.3851,
+      0.9369,
+      0.8784
+    ],
+    "alt": "Seconde scène humoristique",
+    "issue": "a143",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQnrrWCq3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 633,
+    "height": 1012,
+    "web": "/illustrationes/a143/comedie-2.webp",
+    "original": "illustrations/originales/a143/comedie-2.png"
+  }
+]

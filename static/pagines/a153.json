@@ -1,0 +1,165 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.397549,
+    "source": "/facsimile/a153/#scan-33",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1144,
+        "height": 1600,
+        "web": "/illustrationes/a153/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 153",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kRnWf8Mk1/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.399455,
+    "source": "/facsimile/a153/#scan-34",
+    "figures": []
+  },
+  {
+    "page": 35,
+    "ratio": 1.399231,
+    "source": "/facsimile/a153/#scan-35",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.39913,
+    "source": "/facsimile/a153/#scan-36",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.399455,
+    "source": "/facsimile/a153/#scan-37",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.399455,
+    "source": "/facsimile/a153/#scan-38",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.399455,
+    "source": "/facsimile/a153/#scan-39",
+    "figures": [
+      {
+        "id": "mistral",
+        "box": [
+          0.0485,
+          0.0642,
+          0.3738,
+          0.3514
+        ],
+        "width": 477,
+        "height": 589,
+        "web": "/illustrationes/a153/mistral.webp",
+        "alt": "Portrait de Frédéric Mistral",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kRoBvKLbf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 40,
+    "ratio": 1.399455,
+    "source": "/facsimile/a153/#scan-40",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.399231,
+    "source": "/facsimile/a153/#scan-41",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.399231,
+    "source": "/facsimile/a153/#scan-42",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.399231,
+    "source": "/facsimile/a153/#scan-43",
+    "figures": [
+      {
+        "id": "verbal",
+        "box": [
+          0.0534,
+          0.1014,
+          0.3689,
+          0.2669
+        ],
+        "width": 411,
+        "height": 301,
+        "web": "/illustrationes/a153/verbal.webp",
+        "alt": "Grille de mots croisés",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSHPqCrGd/full/max/0/default.jpg"
+      },
+      {
+        "id": "sententies-1",
+        "box": [
+          0.0583,
+          0.5169,
+          0.466,
+          0.8378
+        ],
+        "width": 530,
+        "height": 584,
+        "web": "/illustrationes/a153/sententies-1.webp",
+        "alt": "Première vignette humoristique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSHPqCrGd/full/max/0/default.jpg"
+      },
+      {
+        "id": "sententies-2",
+        "box": [
+          0.4709,
+          0.5169,
+          0.9417,
+          0.8378
+        ],
+        "width": 612,
+        "height": 584,
+        "web": "/illustrationes/a153/sententies-2.webp",
+        "alt": "Seconde vignette humoristique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSHPqCrGd/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 44,
+    "ratio": 1.39913,
+    "source": "/facsimile/a153/#scan-44",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.399231,
+    "source": "/facsimile/a153/#scan-45",
+    "figures": []
+  },
+  {
+    "page": 46,
+    "ratio": 1.399231,
+    "source": "/facsimile/a153/#scan-46",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.399231,
+    "source": "/facsimile/a153/#scan-47",
+    "figures": []
+  }
+]

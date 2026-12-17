@@ -1,0 +1,122 @@
+[
+  {
+    "page": 113,
+    "ratio": 1.384138,
+    "source": "/facsimile/a142/#scan-113",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1155,
+        "height": 1600,
+        "web": "/illustrationes/a142/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 142",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4ncGcnoHqf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 114,
+    "ratio": 1.471304,
+    "source": "/facsimile/a142/#scan-114",
+    "figures": [
+      {
+        "id": "folklore",
+        "box": [
+          0.034,
+          0.0642,
+          0.2476,
+          0.3581
+        ],
+        "width": 246,
+        "height": 497,
+        "web": "/illustrationes/a142/folklore.webp",
+        "alt": "Illustration du folklore musical",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4ncGjLL7yw/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 115,
+    "ratio": 1.384615,
+    "source": "/facsimile/a142/#scan-115",
+    "figures": []
+  },
+  {
+    "page": 116,
+    "ratio": 1.471685,
+    "source": "/facsimile/a142/#scan-116",
+    "figures": []
+  },
+  {
+    "page": 117,
+    "ratio": 1.384615,
+    "source": "/facsimile/a142/#scan-117",
+    "figures": []
+  },
+  {
+    "page": 118,
+    "ratio": 1.471538,
+    "source": "/facsimile/a142/#scan-118",
+    "figures": []
+  },
+  {
+    "page": 119,
+    "ratio": 1.471538,
+    "source": "/facsimile/a142/#scan-119",
+    "figures": []
+  },
+  {
+    "page": 120,
+    "ratio": 1.471685,
+    "source": "/facsimile/a142/#scan-120",
+    "figures": []
+  },
+  {
+    "page": 121,
+    "ratio": 1.471685,
+    "source": "/facsimile/a142/#scan-121",
+    "figures": []
+  },
+  {
+    "page": 122,
+    "ratio": 1.471538,
+    "source": "/facsimile/a142/#scan-122",
+    "figures": []
+  },
+  {
+    "page": 123,
+    "ratio": 1.471538,
+    "source": "/facsimile/a142/#scan-123",
+    "figures": []
+  },
+  {
+    "page": 124,
+    "ratio": 1.471685,
+    "source": "/facsimile/a142/#scan-124",
+    "figures": []
+  },
+  {
+    "page": 125,
+    "ratio": 1.471538,
+    "source": "/facsimile/a142/#scan-125",
+    "figures": []
+  },
+  {
+    "page": 126,
+    "ratio": 1.471538,
+    "source": "/facsimile/a142/#scan-126",
+    "figures": []
+  },
+  {
+    "page": 127,
+    "ratio": 1.471538,
+    "source": "/facsimile/a142/#scan-127",
+    "figures": []
+  }
+]

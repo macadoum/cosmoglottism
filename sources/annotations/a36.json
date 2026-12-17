@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "facsimile_path": "/facsimile/a36/",
+    "missing": [
+      "La lecture numérique reprend le supplément en Occidental. Le fascicule principal et le supplément sont consultables dans le PDF."
+    ],
+    "page_marker_accuracy": "Coupures placées au bloc de texte le plus proche aux folios sans repère éditorial."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Identification et première page comparées au plan de parution et au fac-similé.",
+  "omit": [],
+  "headings": {
+    "8": 2,
+    "10": 2,
+    "34": 2,
+    "49": 2
+  },
+  "paragraphs": [],
+  "replace": {
+    "0": [
+      "#SUPLEMENT AL KOSMOGLOTT",
+      "SUPLEMENT AL KOSMOGLOTT"
+    ],
+    "2": [
+      "## PARTE SCIENTIC-LITTERARI",
+      "PARTE SCIENTIC-LITTERARI"
+    ],
+    "4": [
+      "## IN OCCIDENTAL)",
+      "IN OCCIDENTAL)"
+    ],
+    "6": [
+      "## Nr. 5 1926",
+      "Nr. 5 1926"
+    ],
+    "8": [
+      "###Exemples de Modellic Prosa.",
+      "Exemples de Modellic Prosa."
+    ],
+    "10": [
+      "###Li reva pri li eternitá.",
+      "Li reva pri li eternitá."
+    ],
+    "34": [
+      "###Li responsabilitá del printat parol.",
+      "Li responsabilitá del printat parol."
+    ],
+    "49": [
+      "##EDITIONES DE KOSMOGLOTT.",
+      "EDITIONES DE KOSMOGLOTT."
+    ]
+  },
+  "symbols": {},
+  "sha256": "a7b2e207bce14bb91cf1399bc8d41babd0561bea8006d0833eb1105a3c18bba0",
+  "markers": {
+    "0": 17,
+    "34": 18
+  },
+  "transcription_status": "partielle"
+}

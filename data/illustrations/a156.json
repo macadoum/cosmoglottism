@@ -1,0 +1,42 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 81,
+    "label": "Unesim págine",
+    "box": [
+      0.055,
+      0.023,
+      0.948,
+      0.218
+    ],
+    "alt": "Bandeau de Cosmoglotta A 156",
+    "issue": "a156",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kUGhSTA6Z/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1295,
+    "height": 395,
+    "web": "/illustrationes/a156/bandeau.webp",
+    "original": "illustrations/originales/a156/bandeau.png"
+  },
+  {
+    "id": "stenografie",
+    "role": "illustration",
+    "page": 93,
+    "after": 258,
+    "box": [
+      0.068,
+      0.0439,
+      0.8981,
+      0.9595
+    ],
+    "alt": "Table manuscrite des signes d’une sténographie pour l’Interlingue",
+    "issue": "a156",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kUmohbJuj/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1036,
+    "height": 1600,
+    "web": "/illustrationes/a156/stenografie.webp",
+    "original": "illustrations/originales/a156/stenografie.png"
+  }
+]

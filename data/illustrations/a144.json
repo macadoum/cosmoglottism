@@ -1,0 +1,82 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 144",
+    "issue": "a144",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1146,
+    "height": 1600,
+    "web": "/illustrationes/a144/covriment.webp",
+    "original": "illustrations/originales/a144/covriment.png"
+  },
+  {
+    "id": "kioto",
+    "role": "illustration",
+    "page": 24,
+    "after": 201,
+    "box": [
+      0.0631,
+      0.0608,
+      0.4078,
+      0.4122
+    ],
+    "alt": "Illustrations du pavillon de Taiko à Kyoto",
+    "issue": "a144",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kRHk2ahMf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 448,
+    "height": 639,
+    "web": "/illustrationes/a144/kioto.webp",
+    "original": "illustrations/originales/a144/kioto.png"
+  },
+  {
+    "id": "acriliatus",
+    "role": "illustration",
+    "page": 29,
+    "after": 453,
+    "box": [
+      0.0631,
+      0.0777,
+      0.301,
+      0.2601
+    ],
+    "alt": "Schéma anatomique de la vessie",
+    "issue": "a144",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kRJJkEr53/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 345,
+    "height": 370,
+    "web": "/illustrationes/a144/acriliatus.webp",
+    "original": "illustrations/originales/a144/acriliatus.png"
+  },
+  {
+    "id": "recamier",
+    "role": "illustration",
+    "page": 31,
+    "after": 515,
+    "box": [
+      0.0437,
+      0.1182,
+      0.4951,
+      0.4595
+    ],
+    "alt": "Portrait de Juliette Récamier par François Gérard",
+    "issue": "a144",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kRnHa4hTT/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 587,
+    "height": 620,
+    "web": "/illustrationes/a144/recamier.webp",
+    "original": "illustrations/originales/a144/recamier.png"
+  }
+]

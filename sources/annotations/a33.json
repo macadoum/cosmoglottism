@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "facsimile_path": "/facsimile/a33/",
+    "missing": [
+      "La lecture numérique reprend le supplément en Occidental. Le fascicule principal et le supplément sont consultables dans le PDF."
+    ],
+    "page_marker_accuracy": "Coupures placées au bloc de texte le plus proche aux folios sans repère éditorial."
+  },
+  "scans": "12 vues vérifiées",
+  "collation": "Identification et première page comparées au plan de parution et au fac-similé.",
+  "omit": [],
+  "headings": {
+    "6": 2,
+    "12": 2,
+    "14": 2,
+    "48": 2,
+    "101": 2
+  },
+  "paragraphs": [],
+  "replace": {
+    "2": [
+      "#SUPLEMENT AL KOSMOGLOTT",
+      "SUPLEMENT AL KOSMOGLOTT"
+    ],
+    "4": [
+      "## PARTE SCIENTIC-LITTERARI",
+      "PARTE SCIENTIC-LITTERARI"
+    ],
+    "6": [
+      "## IN OCCIDENTAL)",
+      "IN OCCIDENTAL)"
+    ],
+    "8": [
+      "## Nr. 2 1926",
+      "Nr. 2 1926"
+    ],
+    "12": [
+      "##Li Hypotese de Wegener pri translocation del continentes.",
+      "Li Hypotese de Wegener pri translocation del continentes."
+    ],
+    "14": [
+      "###Prof. Dr. C. Gagel.",
+      "Prof. Dr. C. Gagel."
+    ],
+    "48": [
+      "##PROVERBIES",
+      "PROVERBIES"
+    ],
+    "101": [
+      "##Ex \"DOLARAS\" de Ramon de Campoamor.",
+      "Ex \"DOLARAS\" de Ramon de Campoamor."
+    ]
+  },
+  "symbols": {},
+  "sha256": "5221a330b1b0448e704e3b6edd668ce8eacb24eb5279bb343fc06867513e75f0",
+  "markers": {
+    "2": 5,
+    "26": 6,
+    "32": 7,
+    "48": 8
+  },
+  "transcription_status": "partielle"
+}

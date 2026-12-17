@@ -1,0 +1,196 @@
+[
+  {
+    "page": 49,
+    "ratio": 1.476154,
+    "source": "/facsimile/a146/#scan-49",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1084,
+        "height": 1600,
+        "web": "/illustrationes/a146/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 146",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 50,
+    "ratio": 1.39931,
+    "source": "/facsimile/a146/#scan-50",
+    "figures": [
+      {
+        "id": "aurin",
+        "box": [
+          0.0631,
+          0.0777,
+          0.3738,
+          0.3885
+        ],
+        "width": 451,
+        "height": 630,
+        "web": "/illustrationes/a146/aurin.webp",
+        "alt": "Dessin accompagnant Un aurin libre a scrir",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSmwNgrNR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 51,
+    "ratio": 1.39931,
+    "source": "/facsimile/a146/#scan-51",
+    "figures": [
+      {
+        "id": "heroldo",
+        "box": [
+          0.0437,
+          0.0405,
+          0.2767,
+          0.2669
+        ],
+        "width": 338,
+        "height": 460,
+        "web": "/illustrationes/a146/heroldo.webp",
+        "alt": "Dessin accompagnant Heroldo e li naturalitá",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSn3vDgWh/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 52,
+    "ratio": 1.39931,
+    "source": "/facsimile/a146/#scan-52",
+    "figures": []
+  },
+  {
+    "page": 53,
+    "ratio": 1.399231,
+    "source": "/facsimile/a146/#scan-53",
+    "figures": []
+  },
+  {
+    "page": 54,
+    "ratio": 1.399231,
+    "source": "/facsimile/a146/#scan-54",
+    "figures": []
+  },
+  {
+    "page": 55,
+    "ratio": 1.399455,
+    "source": "/facsimile/a146/#scan-55",
+    "figures": [
+      {
+        "id": "pioneros",
+        "box": [
+          0.034,
+          0.1385,
+          0.9078,
+          0.3581
+        ],
+        "width": 1282,
+        "height": 451,
+        "web": "/illustrationes/a146/pioneros.webp",
+        "alt": "Trois portraits des pionniers de la langue internationale",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSnW6M15o/full/max/0/default.jpg"
+      },
+      {
+        "id": "eterni-conflicte",
+        "box": [
+          0.0388,
+          0.7331,
+          0.966,
+          0.9561
+        ],
+        "width": 1320,
+        "height": 445,
+        "web": "/illustrationes/a146/eterni-conflicte.webp",
+        "alt": "Trois vignettes de Li eterni conflicte",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSnW6M15o/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 56,
+    "ratio": 1.399455,
+    "source": "/facsimile/a146/#scan-56",
+    "figures": []
+  },
+  {
+    "page": 57,
+    "ratio": 1.399455,
+    "source": "/facsimile/a146/#scan-57",
+    "figures": []
+  },
+  {
+    "page": 58,
+    "ratio": 1.399455,
+    "source": "/facsimile/a146/#scan-58",
+    "figures": []
+  },
+  {
+    "page": 59,
+    "ratio": 1.399455,
+    "source": "/facsimile/a146/#scan-59",
+    "figures": []
+  },
+  {
+    "page": 60,
+    "ratio": 1.399231,
+    "source": "/facsimile/a146/#scan-60",
+    "figures": []
+  },
+  {
+    "page": 61,
+    "ratio": 1.399231,
+    "source": "/facsimile/a146/#scan-61",
+    "figures": []
+  },
+  {
+    "page": 62,
+    "ratio": 1.399455,
+    "source": "/facsimile/a146/#scan-62",
+    "figures": [
+      {
+        "id": "anglese-ortografie",
+        "box": [
+          0.0534,
+          0.0811,
+          0.4029,
+          0.2939
+        ],
+        "width": 513,
+        "height": 437,
+        "web": "/illustrationes/a146/anglese-ortografie.webp",
+        "alt": "Dessin sur les difficultés de l’orthographe anglaise",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTH3dq1Bb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 63,
+    "ratio": 1.399455,
+    "source": "/facsimile/a146/#scan-63",
+    "figures": [
+      {
+        "id": "cruce-parol",
+        "box": [
+          0.0485,
+          0.4561,
+          0.3932,
+          0.75
+        ],
+        "width": 506,
+        "height": 604,
+        "web": "/illustrationes/a146/cruce-parol.webp",
+        "alt": "Grille du concours de mots croisés",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTHABMqKs/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

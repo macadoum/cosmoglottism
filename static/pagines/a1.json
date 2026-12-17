@@ -1,0 +1,53 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.731068,
+    "source": "/facsimiles/a1.pdf#page=1",
+    "figures": [
+      {
+        "id": "bandeau",
+        "box": [
+          0.06,
+          0.02,
+          0.94,
+          0.33
+        ],
+        "width": 1320,
+        "height": 805,
+        "web": "/illustrationes/a1/bandeau.webp",
+        "alt": "Bandeau de Kosmoglott, fascicule 1",
+        "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1922_n001_feb/Kosmoglott-Cosmoglotta_%281922%29_n001_feb.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.739003,
+    "source": "/facsimiles/a1.pdf#page=2",
+    "figures": []
+  },
+  {
+    "page": 3,
+    "ratio": 1.763473,
+    "source": "/facsimiles/a1.pdf#page=3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.749507,
+    "source": "/facsimiles/a1.pdf#page=4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.747047,
+    "source": "/facsimiles/a1.pdf#page=5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.765235,
+    "source": "/facsimiles/a1.pdf#page=6",
+    "figures": []
+  }
+]

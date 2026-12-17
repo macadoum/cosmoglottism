@@ -44,7 +44,7 @@
             {% endif %}
           </div>
           <h3>{{ issue.title }}</h3>
-          <p>{{ issue.period }}</p>
+          <p>{{ issue.period }}{% if issue.transcript is not defined %} · {{ issue.facsimile_path is defined ? 'Facsimile' : 'Notice' }}{% endif %}</p>
         </a>
       </li>
       {% endfor %}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 81,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 148",
+    "issue": "a148",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUGhSTA6Z/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1142,
+    "height": 1600,
+    "web": "/illustrationes/a148/covriment.webp",
+    "original": "illustrations/originales/a148/covriment.png"
+  },
+  {
+    "id": "latin",
+    "role": "illustration",
+    "page": 82,
+    "after": 2,
+    "box": [
+      0.0728,
+      0.0473,
+      0.3204,
+      0.2128
+    ],
+    "alt": "Dessin accompagnant Latin e Interlingue",
+    "issue": "a148",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUGoyyzEq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 322,
+    "height": 301,
+    "web": "/illustrationes/a148/latin.webp",
+    "original": "illustrations/originales/a148/latin.png"
+  },
+  {
+    "id": "pictografie-1",
+    "role": "illustration",
+    "page": 89,
+    "after": 166,
+    "box": [
+      0.0631,
+      0.2534,
+      0.6602,
+      0.3514
+    ],
+    "alt": "Gestes figurés en pictographie",
+    "issue": "a148",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUHbnhoEm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 776,
+    "height": 178,
+    "web": "/illustrationes/a148/pictografie-1.webp",
+    "original": "illustrations/originales/a148/pictografie-1.png"
+  },
+  {
+    "id": "pictografie-2",
+    "role": "illustration",
+    "page": 89,
+    "after": 172,
+    "box": [
+      0.0437,
+      0.5034,
+      0.9272,
+      0.6081
+    ],
+    "alt": "Signes pictographiques",
+    "issue": "a148",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUHbnhoEm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1148,
+    "height": 190,
+    "web": "/illustrationes/a148/pictografie-2.webp",
+    "original": "illustrations/originales/a148/pictografie-2.png"
+  },
+  {
+    "id": "pictografie-3",
+    "role": "illustration",
+    "page": 90,
+    "after": 188,
+    "box": [
+      0.0728,
+      0.1959,
+      0.9029,
+      0.4257
+    ],
+    "alt": "Tableau de signes et scènes pictographiques",
+    "issue": "a148",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUmU4zpUu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1079,
+    "height": 418,
+    "web": "/illustrationes/a148/pictografie-3.webp",
+    "original": "illustrations/originales/a148/pictografie-3.png"
+  },
+  {
+    "id": "pictografie-4",
+    "role": "illustration",
+    "page": 90,
+    "after": 196,
+    "box": [
+      0.1019,
+      0.6723,
+      0.534,
+      0.8243
+    ],
+    "alt": "Quatre pictogrammes",
+    "issue": "a148",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUmU4zpUu/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 562,
+    "height": 276,
+    "web": "/illustrationes/a148/pictografie-4.webp",
+    "original": "illustrations/originales/a148/pictografie-4.png"
+  },
+  {
+    "id": "rodin",
+    "role": "illustration",
+    "page": 91,
+    "after": 202,
+    "box": [
+      0.0534,
+      0.1182,
+      0.4078,
+      0.4459
+    ],
+    "alt": "Dessin d’Auguste Rodin",
+    "issue": "a148",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUmacXedB/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 520,
+    "height": 672,
+    "web": "/illustrationes/a148/rodin.webp",
+    "original": "illustrations/originales/a148/rodin.png"
+  }
+]

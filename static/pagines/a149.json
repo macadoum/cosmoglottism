@@ -1,0 +1,128 @@
+[
+  {
+    "page": 97,
+    "ratio": 1.399231,
+    "source": "/facsimile/a149/#scan-97",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1145,
+        "height": 1600,
+        "web": "/illustrationes/a149/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 149",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUnFsidUq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 98,
+    "ratio": 1.399455,
+    "source": "/facsimile/a149/#scan-98",
+    "figures": []
+  },
+  {
+    "page": 99,
+    "ratio": 1.39913,
+    "source": "/facsimile/a149/#scan-99",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.39913,
+    "source": "/facsimile/a149/#scan-100",
+    "figures": []
+  },
+  {
+    "page": 101,
+    "ratio": 1.399231,
+    "source": "/facsimile/a149/#scan-101",
+    "figures": []
+  },
+  {
+    "page": 102,
+    "ratio": 1.399455,
+    "source": "/facsimile/a149/#scan-102",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.399231,
+    "source": "/facsimile/a149/#scan-103",
+    "figures": []
+  },
+  {
+    "page": 104,
+    "ratio": 1.39931,
+    "source": "/facsimile/a149/#scan-104",
+    "figures": []
+  },
+  {
+    "page": 105,
+    "ratio": 1.39931,
+    "source": "/facsimile/a149/#scan-105",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.39913,
+    "source": "/facsimile/a149/#scan-106",
+    "figures": []
+  },
+  {
+    "page": 107,
+    "ratio": 1.439231,
+    "source": "/facsimile/a149/#scan-107",
+    "figures": []
+  },
+  {
+    "page": 108,
+    "ratio": 1.399231,
+    "source": "/facsimile/a149/#scan-108",
+    "figures": []
+  },
+  {
+    "page": 109,
+    "ratio": 1.399231,
+    "source": "/facsimile/a149/#scan-109",
+    "figures": []
+  },
+  {
+    "page": 110,
+    "ratio": 1.399231,
+    "source": "/facsimile/a149/#scan-110",
+    "figures": [
+      {
+        "id": "boucher",
+        "box": [
+          0.0534,
+          0.0507,
+          0.7039,
+          0.4155
+        ],
+        "width": 846,
+        "height": 664,
+        "web": "/illustrationes/a149/boucher.webp",
+        "alt": "Les Amusements de l’hiver, de François Boucher",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4ncGHACoQq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 111,
+    "ratio": 1.39913,
+    "source": "/facsimile/a149/#scan-111",
+    "figures": []
+  },
+  {
+    "page": 112,
+    "ratio": 1.399455,
+    "source": "/facsimile/a149/#scan-112",
+    "figures": []
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 17–18",
+    "issue": "a17",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1923_n017-018_dec/Kosmoglott-Cosmoglotta_%281923%29_n017-018_dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 706,
+    "web": "/illustrationes/a17/bandeau.webp",
+    "original": "illustrations/originales/a17/bandeau.png"
+  }
+]

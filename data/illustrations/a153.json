@@ -1,0 +1,102 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 33,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 153",
+    "issue": "a153",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kRnWf8Mk1/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1144,
+    "height": 1600,
+    "web": "/illustrationes/a153/covriment.webp",
+    "original": "illustrations/originales/a153/covriment.png"
+  },
+  {
+    "id": "mistral",
+    "role": "illustration",
+    "page": 39,
+    "after": 146,
+    "box": [
+      0.0485,
+      0.0642,
+      0.3738,
+      0.3514
+    ],
+    "alt": "Portrait de Frédéric Mistral",
+    "issue": "a153",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kRoBvKLbf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 477,
+    "height": 589,
+    "web": "/illustrationes/a153/mistral.webp",
+    "original": "illustrations/originales/a153/mistral.png"
+  },
+  {
+    "id": "verbal",
+    "role": "illustration",
+    "page": 43,
+    "after": 263,
+    "box": [
+      0.0534,
+      0.1014,
+      0.3689,
+      0.2669
+    ],
+    "alt": "Grille de mots croisés",
+    "issue": "a153",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSHPqCrGd/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 411,
+    "height": 301,
+    "web": "/illustrationes/a153/verbal.webp",
+    "original": "illustrations/originales/a153/verbal.png"
+  },
+  {
+    "id": "sententies-1",
+    "role": "illustration",
+    "page": 43,
+    "after": 308,
+    "box": [
+      0.0583,
+      0.5169,
+      0.466,
+      0.8378
+    ],
+    "alt": "Première vignette humoristique",
+    "issue": "a153",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSHPqCrGd/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 530,
+    "height": 584,
+    "web": "/illustrationes/a153/sententies-1.webp",
+    "original": "illustrations/originales/a153/sententies-1.png"
+  },
+  {
+    "id": "sententies-2",
+    "role": "illustration",
+    "page": 43,
+    "after": 311,
+    "box": [
+      0.4709,
+      0.5169,
+      0.9417,
+      0.8378
+    ],
+    "alt": "Seconde vignette humoristique",
+    "issue": "a153",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kSHPqCrGd/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 612,
+    "height": 584,
+    "web": "/illustrationes/a153/sententies-2.webp",
+    "original": "illustrations/originales/a153/sententies-2.png"
+  }
+]

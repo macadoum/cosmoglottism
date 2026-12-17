@@ -1,0 +1,82 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 1,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 151",
+    "issue": "a151",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQHe3qDsb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a151/covriment.webp",
+    "original": "illustrations/originales/a151/covriment.png"
+  },
+  {
+    "id": "linguistica",
+    "role": "illustration",
+    "page": 2,
+    "after": 3,
+    "box": [
+      0.0583,
+      0.1014,
+      0.4272,
+      0.2601
+    ],
+    "alt": "Dessin de la rubrique Linguistica",
+    "issue": "a151",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQHkbN41s/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 534,
+    "height": 322,
+    "web": "/illustrationes/a151/linguistica.webp",
+    "original": "illustrations/originales/a151/linguistica.png"
+  },
+  {
+    "id": "david",
+    "role": "illustration",
+    "page": 12,
+    "after": 292,
+    "box": [
+      0.0631,
+      0.0845,
+      0.4029,
+      0.4527
+    ],
+    "alt": "Autoportrait de Jacques-Louis David",
+    "issue": "a151",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQndmSYYV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 498,
+    "height": 756,
+    "web": "/illustrationes/a151/david.webp",
+    "original": "illustrations/originales/a151/david.png"
+  },
+  {
+    "id": "jazz",
+    "role": "illustration",
+    "page": 14,
+    "after": 327,
+    "box": [
+      0.0583,
+      0.0743,
+      0.4709,
+      0.2568
+    ],
+    "alt": "Dessin de musiciens de jazz",
+    "issue": "a151",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQnrrWCq3/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 605,
+    "height": 374,
+    "web": "/illustrationes/a151/jazz.webp",
+    "original": "illustrations/originales/a151/jazz.png"
+  }
+]

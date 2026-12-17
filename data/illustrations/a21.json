@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 21–22",
+    "issue": "a21",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1924_n021-022_maj/Kosmoglott-Cosmoglotta_%281924%29_n021-022_maj.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1039,
+    "height": 551,
+    "web": "/illustrationes/a21/bandeau.webp",
+    "original": "illustrations/originales/a21/bandeau.png"
+  }
+]

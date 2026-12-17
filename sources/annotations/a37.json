@@ -1,0 +1,60 @@
+{
+  "metadata": {
+    "facsimile_path": "/facsimile/a37/",
+    "missing": [
+      "La lecture numérique reprend le supplément en Occidental. Le fascicule principal et le supplément sont consultables dans le PDF."
+    ],
+    "page_marker_accuracy": "Coupures placées au bloc de texte le plus proche aux folios sans repère éditorial."
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Identification et première page comparées au plan de parution et au fac-similé.",
+  "omit": [],
+  "headings": {
+    "8": 2,
+    "68": 2,
+    "69": 2,
+    "96": 2
+  },
+  "paragraphs": [],
+  "replace": {
+    "0": [
+      "#SUPLEMENT AL KOSMOGLOTT",
+      "SUPLEMENT AL KOSMOGLOTT"
+    ],
+    "2": [
+      "## PARTE SCIENTIC-LITTERARI",
+      "PARTE SCIENTIC-LITTERARI"
+    ],
+    "4": [
+      "## (IN OCCIDENTAL)",
+      "(IN OCCIDENTAL)"
+    ],
+    "6": [
+      "## Nr. 6 1926",
+      "Nr. 6 1926"
+    ],
+    "8": [
+      "###Li \"micri tormentes\" del Continente.",
+      "Li \"micri tormentes\" del Continente."
+    ],
+    "68": [
+      "##Exemples de Modell Prosa.",
+      "Exemples de Modell Prosa."
+    ],
+    "69": [
+      "##Li belli terre.",
+      "Li belli terre."
+    ]
+  },
+  "symbols": {
+    "##Rubaiyat.": "Rubaiyat."
+  },
+  "sha256": "934f6aa62ca4c3a15ae4d2231851d9eab06fd7a4e6a9c1beb5c3c74dad81a80f",
+  "markers": {
+    "0": 19,
+    "32": 20,
+    "47": 21,
+    "75": 22
+  },
+  "transcription_status": "partielle"
+}

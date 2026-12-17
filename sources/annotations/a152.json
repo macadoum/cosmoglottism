@@ -1,0 +1,70 @@
+{
+  "omit": [
+    27,
+    47,
+    68,
+    91,
+    122,
+    168,
+    200,
+    229,
+    259,
+    283,
+    306,
+    330,
+    344,
+    371
+  ],
+  "headings": {
+    "6": 2,
+    "29": 2,
+    "33": 2,
+    "41": 2,
+    "58": 2,
+    "64": 2,
+    "95": 2,
+    "116": 2,
+    "125": 2,
+    "203": 2,
+    "262": 2,
+    "273": 2,
+    "286": 2,
+    "298": 2,
+    "309": 2,
+    "316": 2,
+    "324": 2,
+    "333": 2,
+    "334": 2,
+    "368": 2
+  },
+  "paragraphs": [],
+  "replace": {},
+  "symbols": {},
+  "sha256": "81750fdf9aab316ffd3f8d3d0cf1831ade5a908a063ea1e893a7fb0713dea3ff",
+  "markers": {
+    "0": 17,
+    "6": 18,
+    "29": 19,
+    "50": 20,
+    "71": 21,
+    "95": 22,
+    "125": 23,
+    "171": 24,
+    "203": 25,
+    "231": 26,
+    "262": 27,
+    "286": 28,
+    "309": 29,
+    "333": 30,
+    "346": 31
+  },
+  "scans": "16 vues vérifiées",
+  "collation": "Bandeau, pagination et graphismes comparés au volume de l’ÖNB.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a152/",
+    "page_marker_accuracy": "Les repères suivent les folios de la source, avec une coupure au bloc le plus proche si nécessaire.",
+    "missing": [
+      "Les vues de couverture ou de catalogue omises par la transcription restent accessibles dans le fac-similé."
+    ]
+  }
+}

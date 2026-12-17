@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 97,
+    "label": "Unesim págine",
+    "box": [
+      0.055,
+      0.023,
+      0.948,
+      0.218
+    ],
+    "alt": "Bandeau de Cosmoglotta A 157",
+    "issue": "a157",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kUnFsidUq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1160,
+    "height": 355,
+    "web": "/illustrationes/a157/bandeau.webp",
+    "original": "illustrations/originales/a157/bandeau.png"
+  }
+]

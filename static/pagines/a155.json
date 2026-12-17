@@ -1,0 +1,291 @@
+[
+  {
+    "page": 65,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-65",
+    "label": 1,
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1145,
+        "height": 1600,
+        "web": "/illustrationes/a155/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 155",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHPGRVcR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 66,
+    "ratio": 1.39913,
+    "source": "/facsimile/a155/#scan-66",
+    "label": 2,
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.39931,
+    "source": "/facsimile/a155/#scan-67",
+    "label": 3,
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.399455,
+    "source": "/facsimile/a155/#scan-68",
+    "label": 4,
+    "figures": [
+      {
+        "id": "muscules",
+        "box": [
+          0.0485,
+          0.0304,
+          0.5243,
+          0.4595
+        ],
+        "width": 698,
+        "height": 881,
+        "web": "/illustrationes/a155/muscules.webp",
+        "alt": "Schéma des muscles de l’expression du visage",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHiu1z3F/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 69,
+    "ratio": 1.399455,
+    "source": "/facsimile/a155/#scan-69",
+    "label": 5,
+    "figures": [
+      {
+        "id": "expressiones",
+        "box": [
+          0.0534,
+          0.0507,
+          0.966,
+          0.2331
+        ],
+        "width": 1320,
+        "height": 370,
+        "web": "/illustrationes/a155/expressiones.webp",
+        "alt": "Expressions du visage, première planche",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHqSYpBX/full/max/0/default.jpg"
+      },
+      {
+        "id": "zigomatico",
+        "box": [
+          0.0485,
+          0.3108,
+          0.9903,
+          0.5507
+        ],
+        "width": 1320,
+        "height": 471,
+        "web": "/illustrationes/a155/zigomatico.webp",
+        "alt": "Schémas de la contraction du zygomatique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHqSYpBX/full/max/0/default.jpg"
+      },
+      {
+        "id": "faces",
+        "box": [
+          0.0485,
+          0.6588,
+          0.9612,
+          0.8378
+        ],
+        "width": 1320,
+        "height": 362,
+        "web": "/illustrationes/a155/faces.webp",
+        "alt": "Expressions du visage, deuxième planche",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHqSYpBX/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 70,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-70",
+    "label": 6,
+    "figures": [
+      {
+        "id": "brovale",
+        "box": [
+          0.5728,
+          0.1757,
+          0.9612,
+          0.5676
+        ],
+        "width": 505,
+        "height": 712,
+        "web": "/illustrationes/a155/brovale.webp",
+        "alt": "Schémas des mouvements des sourcils",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmhiqqRf/full/max/0/default.jpg"
+      },
+      {
+        "id": "piramidale",
+        "box": [
+          0.0631,
+          0.7973,
+          0.9612,
+          0.9831
+        ],
+        "width": 1168,
+        "height": 338,
+        "web": "/illustrationes/a155/piramidale.webp",
+        "alt": "Schémas du muscle pyramidal du nez",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmhiqqRf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-71",
+    "label": 7,
+    "figures": [
+      {
+        "id": "contration",
+        "box": [
+          0.5631,
+          0.0777,
+          0.9515,
+          0.4189
+        ],
+        "width": 505,
+        "height": 621,
+        "web": "/illustrationes/a155/contration.webp",
+        "alt": "Contraction des muscles du visage",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmpGNfZw/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 72,
+    "ratio": 1.39931,
+    "source": "/facsimile/a155/#scan-72",
+    "label": 8,
+    "figures": [
+      {
+        "id": "expressiones-2",
+        "box": [
+          0.0485,
+          0.0574,
+          0.9709,
+          0.2703
+        ],
+        "width": 1320,
+        "height": 426,
+        "web": "/illustrationes/a155/expressiones-2.webp",
+        "alt": "Série de visages exprimant différentes émotions",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmvouViD/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 73,
+    "ratio": 1.39913,
+    "source": "/facsimile/a155/#scan-73",
+    "label": 9,
+    "figures": []
+  },
+  {
+    "page": 74,
+    "ratio": 1.39913,
+    "source": "/facsimile/a155/#scan-74",
+    "label": 10,
+    "figures": [
+      {
+        "id": "repulsion",
+        "box": [
+          0.0583,
+          0.1757,
+          0.9612,
+          0.4189
+        ],
+        "width": 1038,
+        "height": 391,
+        "web": "/illustrationes/a155/repulsion.webp",
+        "alt": "Expression du dégoût et mouvements du menton",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTn9ty9zm/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 75,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-75",
+    "label": 11,
+    "figures": [
+      {
+        "id": "plicas",
+        "box": [
+          0.0485,
+          0.5878,
+          0.3981,
+          0.8446
+        ],
+        "width": 455,
+        "height": 467,
+        "web": "/illustrationes/a155/plicas.webp",
+        "alt": "Plis du nez et du visage",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTnGSVz93/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 76,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-76",
+    "label": 12,
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-77",
+    "label": 13,
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-78",
+    "label": 14,
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-79",
+    "label": 15,
+    "figures": []
+  },
+  {
+    "page": 80,
+    "ratio": 1.399231,
+    "source": "/facsimile/a155/#scan-80",
+    "label": 16,
+    "figures": [
+      {
+        "id": "caricatura",
+        "box": [
+          0.5777,
+          0.3547,
+          0.9612,
+          0.6791
+        ],
+        "width": 499,
+        "height": 590,
+        "web": "/illustrationes/a155/caricatura.webp",
+        "alt": "Exemple de caricature du visage",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kUGatvKxH/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

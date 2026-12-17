@@ -1,0 +1,253 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 65,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 155",
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHPGRVcR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a155/covriment.webp",
+    "original": "illustrations/originales/a155/covriment.png"
+  },
+  {
+    "id": "muscules",
+    "role": "illustration",
+    "page": 68,
+    "after": 57,
+    "box": [
+      0.0485,
+      0.0304,
+      0.5243,
+      0.4595
+    ],
+    "alt": "Schéma des muscles de l’expression du visage",
+    "label": 4,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHiu1z3F/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 698,
+    "height": 881,
+    "web": "/illustrationes/a155/muscules.webp",
+    "original": "illustrations/originales/a155/muscules.png"
+  },
+  {
+    "id": "expressiones",
+    "role": "illustration",
+    "page": 69,
+    "after": 84,
+    "box": [
+      0.0534,
+      0.0507,
+      0.966,
+      0.2331
+    ],
+    "alt": "Expressions du visage, première planche",
+    "label": 5,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHqSYpBX/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 370,
+    "web": "/illustrationes/a155/expressiones.webp",
+    "original": "illustrations/originales/a155/expressiones.png"
+  },
+  {
+    "id": "zigomatico",
+    "role": "illustration",
+    "page": 69,
+    "after": 96,
+    "box": [
+      0.0485,
+      0.3108,
+      0.9903,
+      0.5507
+    ],
+    "alt": "Schémas de la contraction du zygomatique",
+    "label": 5,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHqSYpBX/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 471,
+    "web": "/illustrationes/a155/zigomatico.webp",
+    "original": "illustrations/originales/a155/zigomatico.png"
+  },
+  {
+    "id": "faces",
+    "role": "illustration",
+    "page": 69,
+    "after": 84,
+    "box": [
+      0.0485,
+      0.6588,
+      0.9612,
+      0.8378
+    ],
+    "alt": "Expressions du visage, deuxième planche",
+    "label": 5,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTHqSYpBX/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 362,
+    "web": "/illustrationes/a155/faces.webp",
+    "original": "illustrations/originales/a155/faces.png"
+  },
+  {
+    "id": "brovale",
+    "role": "illustration",
+    "page": 70,
+    "after": 111,
+    "box": [
+      0.5728,
+      0.1757,
+      0.9612,
+      0.5676
+    ],
+    "alt": "Schémas des mouvements des sourcils",
+    "label": 6,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmhiqqRf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 505,
+    "height": 712,
+    "web": "/illustrationes/a155/brovale.webp",
+    "original": "illustrations/originales/a155/brovale.png"
+  },
+  {
+    "id": "piramidale",
+    "role": "illustration",
+    "page": 70,
+    "after": 127,
+    "box": [
+      0.0631,
+      0.7973,
+      0.9612,
+      0.9831
+    ],
+    "alt": "Schémas du muscle pyramidal du nez",
+    "label": 6,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmhiqqRf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1168,
+    "height": 338,
+    "web": "/illustrationes/a155/piramidale.webp",
+    "original": "illustrations/originales/a155/piramidale.png"
+  },
+  {
+    "id": "contration",
+    "role": "illustration",
+    "page": 71,
+    "after": 144,
+    "box": [
+      0.5631,
+      0.0777,
+      0.9515,
+      0.4189
+    ],
+    "alt": "Contraction des muscles du visage",
+    "label": 7,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmpGNfZw/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 505,
+    "height": 621,
+    "web": "/illustrationes/a155/contration.webp",
+    "original": "illustrations/originales/a155/contration.png"
+  },
+  {
+    "id": "expressiones-2",
+    "role": "illustration",
+    "page": 72,
+    "after": 154,
+    "box": [
+      0.0485,
+      0.0574,
+      0.9709,
+      0.2703
+    ],
+    "alt": "Série de visages exprimant différentes émotions",
+    "label": 8,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTmvouViD/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 426,
+    "web": "/illustrationes/a155/expressiones-2.webp",
+    "original": "illustrations/originales/a155/expressiones-2.png"
+  },
+  {
+    "id": "repulsion",
+    "role": "illustration",
+    "page": 74,
+    "after": 201,
+    "box": [
+      0.0583,
+      0.1757,
+      0.9612,
+      0.4189
+    ],
+    "alt": "Expression du dégoût et mouvements du menton",
+    "label": 10,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTn9ty9zm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1038,
+    "height": 391,
+    "web": "/illustrationes/a155/repulsion.webp",
+    "original": "illustrations/originales/a155/repulsion.png"
+  },
+  {
+    "id": "plicas",
+    "role": "illustration",
+    "page": 75,
+    "after": 220,
+    "box": [
+      0.0485,
+      0.5878,
+      0.3981,
+      0.8446
+    ],
+    "alt": "Plis du nez et du visage",
+    "label": 11,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kTnGSVz93/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 455,
+    "height": 467,
+    "web": "/illustrationes/a155/plicas.webp",
+    "original": "illustrations/originales/a155/plicas.png"
+  },
+  {
+    "id": "caricatura",
+    "role": "illustration",
+    "page": 80,
+    "after": 311,
+    "box": [
+      0.5777,
+      0.3547,
+      0.9612,
+      0.6791
+    ],
+    "alt": "Exemple de caricature du visage",
+    "label": 16,
+    "issue": "a155",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kUGatvKxH/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 499,
+    "height": 590,
+    "web": "/illustrationes/a155/caricatura.webp",
+    "original": "illustrations/originales/a155/caricatura.png"
+  }
+]

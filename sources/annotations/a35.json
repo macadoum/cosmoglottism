@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "facsimile_path": "/facsimile/a35/",
+    "missing": [
+      "La lecture numérique reprend le supplément en Occidental. Le fascicule principal et le supplément sont consultables dans le PDF."
+    ],
+    "page_marker_accuracy": "Coupures placées au bloc de texte le plus proche aux folios sans repère éditorial."
+  },
+  "scans": "12 vues vérifiées",
+  "collation": "Identification et première page comparées au plan de parution et au fac-similé.",
+  "omit": [],
+  "headings": {
+    "9": 2,
+    "18": 2,
+    "31": 2,
+    "51": 2,
+    "68": 2,
+    "75": 2,
+    "106": 2,
+    "110": 2,
+    "127": 2,
+    "142": 2,
+    "201": 2
+  },
+  "paragraphs": [],
+  "replace": {
+    "1": [
+      "#SUPLEMENT AL KOSMOGLOTT",
+      "SUPLEMENT AL KOSMOGLOTT"
+    ],
+    "3": [
+      "## PARTE SCIENTIC-LITTERARI",
+      "PARTE SCIENTIC-LITTERARI"
+    ],
+    "5": [
+      "## IN OCCIDENTAL)",
+      "IN OCCIDENTAL)"
+    ],
+    "7": [
+      "## Nr. 4 1926",
+      "Nr. 4 1926"
+    ],
+    "9": [
+      "###Al teorie de relativitá.",
+      "Al teorie de relativitá."
+    ],
+    "18": [
+      "###Un strangi nómine de animale.",
+      "Un strangi nómine de animale."
+    ],
+    "31": [
+      "###Proverbies.",
+      "Proverbies."
+    ],
+    "51": [
+      "###Astutitá feminin.",
+      "Astutitá feminin."
+    ],
+    "68": [
+      "###Li grat leon.",
+      "Li grat leon."
+    ],
+    "75": [
+      "###Pos pluvie.",
+      "Pos pluvie."
+    ],
+    "106": [
+      "###Exemples de modellic prosa.",
+      "Exemples de modellic prosa."
+    ],
+    "110": [
+      "### Urgentie. (*)",
+      "Urgentie. (*)"
+    ],
+    "127": [
+      "### Himne al féminas",
+      "Himne al féminas"
+    ],
+    "142": [
+      "###Proverbies.",
+      "Proverbies."
+    ],
+    "201": [
+      "###Sententies.",
+      "Sententies."
+    ]
+  },
+  "symbols": {},
+  "sha256": "9f66e3c5cebcd6af49ce3c71337f2221a3ba0491f165b85d96eae6e6fd16ab44",
+  "markers": {
+    "1": 13,
+    "51": 14,
+    "106": 15,
+    "131": 16
+  },
+  "transcription_status": "partielle"
+}

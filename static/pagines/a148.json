@@ -1,0 +1,195 @@
+[
+  {
+    "page": 81,
+    "ratio": 1.399455,
+    "source": "/facsimile/a148/#scan-81",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1142,
+        "height": 1600,
+        "web": "/illustrationes/a148/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 148",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUGhSTA6Z/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 82,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-82",
+    "figures": [
+      {
+        "id": "latin",
+        "box": [
+          0.0728,
+          0.0473,
+          0.3204,
+          0.2128
+        ],
+        "width": 322,
+        "height": 301,
+        "web": "/illustrationes/a148/latin.webp",
+        "alt": "Dessin accompagnant Latin e Interlingue",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUGoyyzEq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 83,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-83",
+    "figures": []
+  },
+  {
+    "page": 84,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-84",
+    "figures": []
+  },
+  {
+    "page": 85,
+    "ratio": 1.399455,
+    "source": "/facsimile/a148/#scan-85",
+    "figures": []
+  },
+  {
+    "page": 86,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-86",
+    "figures": []
+  },
+  {
+    "page": 87,
+    "ratio": 1.399455,
+    "source": "/facsimile/a148/#scan-87",
+    "figures": []
+  },
+  {
+    "page": 88,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-88",
+    "figures": []
+  },
+  {
+    "page": 89,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-89",
+    "figures": [
+      {
+        "id": "pictografie-1",
+        "box": [
+          0.0631,
+          0.2534,
+          0.6602,
+          0.3514
+        ],
+        "width": 776,
+        "height": 178,
+        "web": "/illustrationes/a148/pictografie-1.webp",
+        "alt": "Gestes figurés en pictographie",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUHbnhoEm/full/max/0/default.jpg"
+      },
+      {
+        "id": "pictografie-2",
+        "box": [
+          0.0437,
+          0.5034,
+          0.9272,
+          0.6081
+        ],
+        "width": 1148,
+        "height": 190,
+        "web": "/illustrationes/a148/pictografie-2.webp",
+        "alt": "Signes pictographiques",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUHbnhoEm/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 90,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-90",
+    "figures": [
+      {
+        "id": "pictografie-3",
+        "box": [
+          0.0728,
+          0.1959,
+          0.9029,
+          0.4257
+        ],
+        "width": 1079,
+        "height": 418,
+        "web": "/illustrationes/a148/pictografie-3.webp",
+        "alt": "Tableau de signes et scènes pictographiques",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUmU4zpUu/full/max/0/default.jpg"
+      },
+      {
+        "id": "pictografie-4",
+        "box": [
+          0.1019,
+          0.6723,
+          0.534,
+          0.8243
+        ],
+        "width": 562,
+        "height": 276,
+        "web": "/illustrationes/a148/pictografie-4.webp",
+        "alt": "Quatre pictogrammes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUmU4zpUu/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 91,
+    "ratio": 1.399455,
+    "source": "/facsimile/a148/#scan-91",
+    "figures": [
+      {
+        "id": "rodin",
+        "box": [
+          0.0534,
+          0.1182,
+          0.4078,
+          0.4459
+        ],
+        "width": 520,
+        "height": 672,
+        "web": "/illustrationes/a148/rodin.webp",
+        "alt": "Dessin d’Auguste Rodin",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUmacXedB/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 92,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-92",
+    "figures": []
+  },
+  {
+    "page": 93,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-93",
+    "figures": []
+  },
+  {
+    "page": 94,
+    "ratio": 1.399455,
+    "source": "/facsimile/a148/#scan-94",
+    "figures": []
+  },
+  {
+    "page": 95,
+    "ratio": 1.399231,
+    "source": "/facsimile/a148/#scan-95",
+    "figures": []
+  }
+]

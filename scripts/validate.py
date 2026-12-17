@@ -65,17 +65,18 @@ def main():
         tree = pages[path]
         assert tree.get("lang") == "ie", path
         candidates = tree.xpath("//*[@class='transcription']")
-        assert len(candidates) == 1, path
-        edition = candidates[0]
+        assert len(candidates) == bool(issue.get("transcript")), path
         toc = tree.xpath("//aside[contains(@class,'issue-side')]//a[starts-with(@href, '#art-')]/@href")
-        article_ids = edition.xpath(".//section[@class='review-article']/@id")
+        article_ids = candidates[0].xpath(".//section[@class='review-article']/@id") if candidates else []
         assert toc == [f"#{article}" for article in article_ids], path
         assert len(toc) == issue["sections"], path
         figures = tree.xpath("//figure[contains(@class,'historical-figure') or contains(@class,'lead-figure')]")
         assert len(figures) == issue["illustrations"], path
-        for item in edition.xpath(".//*[@data-edition='true']"):
-            item.drop_tree()
-        assert key(normalized(edition.text_content())) == issue["text_sha256"], f"Écart du texte HTML : {path}"
+        if candidates:
+            edition = candidates[0]
+            for item in edition.xpath(".//*[@data-edition='true']"):
+                item.drop_tree()
+            assert key(normalized(edition.text_content())) == issue["text_sha256"], f"Écart du texte HTML : {path}"
         manifest_path = ROOT / "data/illustrations" / f'{issue["id"]}.json'
         assets = json.loads(manifest_path.read_bytes())
         for asset in assets:

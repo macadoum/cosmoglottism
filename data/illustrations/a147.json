@@ -1,0 +1,62 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 65,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 147",
+    "issue": "a147",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTHPGRVcR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1142,
+    "height": 1600,
+    "web": "/illustrationes/a147/covriment.webp",
+    "original": "illustrations/originales/a147/covriment.png"
+  },
+  {
+    "id": "chines",
+    "role": "illustration",
+    "page": 70,
+    "after": 178,
+    "box": [
+      0.0825,
+      0.0743,
+      0.4223,
+      0.3784
+    ],
+    "alt": "Dessin de Chine nomencaltura",
+    "issue": "a147",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTmhiqqRf/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 499,
+    "height": 624,
+    "web": "/illustrationes/a147/chines.webp",
+    "original": "illustrations/originales/a147/chines.png"
+  },
+  {
+    "id": "babel",
+    "role": "illustration",
+    "page": 73,
+    "after": 248,
+    "box": [
+      0.1068,
+      0.098,
+      0.4854,
+      0.3615
+    ],
+    "alt": "Tour de Babel, entre observatoire et temple",
+    "issue": "a147",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTn3MSKrV/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 492,
+    "height": 480,
+    "web": "/illustrationes/a147/babel.webp",
+    "original": "illustrations/originales/a147/babel.png"
+  }
+]

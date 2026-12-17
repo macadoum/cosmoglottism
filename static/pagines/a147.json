@@ -1,0 +1,137 @@
+[
+  {
+    "page": 65,
+    "ratio": 1.399455,
+    "source": "/facsimile/a147/#scan-65",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1142,
+        "height": 1600,
+        "web": "/illustrationes/a147/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 147",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTHPGRVcR/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 66,
+    "ratio": 1.39913,
+    "source": "/facsimile/a147/#scan-66",
+    "figures": []
+  },
+  {
+    "page": 67,
+    "ratio": 1.39913,
+    "source": "/facsimile/a147/#scan-67",
+    "figures": []
+  },
+  {
+    "page": 68,
+    "ratio": 1.399231,
+    "source": "/facsimile/a147/#scan-68",
+    "figures": []
+  },
+  {
+    "page": 69,
+    "ratio": 1.399231,
+    "source": "/facsimile/a147/#scan-69",
+    "figures": []
+  },
+  {
+    "page": 70,
+    "ratio": 1.399455,
+    "source": "/facsimile/a147/#scan-70",
+    "figures": [
+      {
+        "id": "chines",
+        "box": [
+          0.0825,
+          0.0743,
+          0.4223,
+          0.3784
+        ],
+        "width": 499,
+        "height": 624,
+        "web": "/illustrationes/a147/chines.webp",
+        "alt": "Dessin de Chine nomencaltura",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTmhiqqRf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 71,
+    "ratio": 1.399231,
+    "source": "/facsimile/a147/#scan-71",
+    "figures": []
+  },
+  {
+    "page": 72,
+    "ratio": 1.399231,
+    "source": "/facsimile/a147/#scan-72",
+    "figures": []
+  },
+  {
+    "page": 73,
+    "ratio": 1.399231,
+    "source": "/facsimile/a147/#scan-73",
+    "figures": [
+      {
+        "id": "babel",
+        "box": [
+          0.1068,
+          0.098,
+          0.4854,
+          0.3615
+        ],
+        "width": 492,
+        "height": 480,
+        "web": "/illustrationes/a147/babel.webp",
+        "alt": "Tour de Babel, entre observatoire et temple",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTn3MSKrV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 74,
+    "ratio": 1.39931,
+    "source": "/facsimile/a147/#scan-74",
+    "figures": []
+  },
+  {
+    "page": 75,
+    "ratio": 1.399231,
+    "source": "/facsimile/a147/#scan-75",
+    "figures": []
+  },
+  {
+    "page": 76,
+    "ratio": 1.399455,
+    "source": "/facsimile/a147/#scan-76",
+    "figures": []
+  },
+  {
+    "page": 77,
+    "ratio": 1.39931,
+    "source": "/facsimile/a147/#scan-77",
+    "figures": []
+  },
+  {
+    "page": 78,
+    "ratio": 1.39931,
+    "source": "/facsimile/a147/#scan-78",
+    "figures": []
+  },
+  {
+    "page": 79,
+    "ratio": 1.39913,
+    "source": "/facsimile/a147/#scan-79",
+    "figures": []
+  }
+]

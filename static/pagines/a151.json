@@ -1,0 +1,158 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.399231,
+    "source": "/facsimile/a151/#scan-1",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1145,
+        "height": 1600,
+        "web": "/illustrationes/a151/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 151",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "ratio": 1.39931,
+    "source": "/facsimile/a151/#scan-2",
+    "figures": [
+      {
+        "id": "linguistica",
+        "box": [
+          0.0583,
+          0.1014,
+          0.4272,
+          0.2601
+        ],
+        "width": 534,
+        "height": 322,
+        "web": "/illustrationes/a151/linguistica.webp",
+        "alt": "Dessin de la rubrique Linguistica",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQHkbN41s/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "ratio": 1.399231,
+    "source": "/facsimile/a151/#scan-3",
+    "figures": []
+  },
+  {
+    "page": 4,
+    "ratio": 1.399455,
+    "source": "/facsimile/a151/#scan-4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.399231,
+    "source": "/facsimile/a151/#scan-5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.399455,
+    "source": "/facsimile/a151/#scan-6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.39913,
+    "source": "/facsimile/a151/#scan-7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.399231,
+    "source": "/facsimile/a151/#scan-8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.39931,
+    "source": "/facsimile/a151/#scan-9",
+    "figures": []
+  },
+  {
+    "page": 10,
+    "ratio": 1.39931,
+    "source": "/facsimile/a151/#scan-10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.39913,
+    "source": "/facsimile/a151/#scan-11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.399455,
+    "source": "/facsimile/a151/#scan-12",
+    "figures": [
+      {
+        "id": "david",
+        "box": [
+          0.0631,
+          0.0845,
+          0.4029,
+          0.4527
+        ],
+        "width": 498,
+        "height": 756,
+        "web": "/illustrationes/a151/david.webp",
+        "alt": "Autoportrait de Jacques-Louis David",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQndmSYYV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "ratio": 1.39931,
+    "source": "/facsimile/a151/#scan-13",
+    "figures": []
+  },
+  {
+    "page": 14,
+    "ratio": 1.399455,
+    "source": "/facsimile/a151/#scan-14",
+    "figures": [
+      {
+        "id": "jazz",
+        "box": [
+          0.0583,
+          0.0743,
+          0.4709,
+          0.2568
+        ],
+        "width": 605,
+        "height": 374,
+        "web": "/illustrationes/a151/jazz.webp",
+        "alt": "Dessin de musiciens de jazz",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQnrrWCq3/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "ratio": 1.399231,
+    "source": "/facsimile/a151/#scan-15",
+    "figures": []
+  },
+  {
+    "page": 16,
+    "ratio": 1.399231,
+    "source": "/facsimile/a151/#scan-16",
+    "figures": []
+  }
+]

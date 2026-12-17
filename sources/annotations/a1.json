@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "facsimile_path": "/facsimile/a1/",
+    "missing": [
+      "La transcription publiée couvre des extraits de la revue. Les huit pages et les textes dans les autres langues sont consultables dans le fac-similé."
+    ],
+    "page_marker_accuracy": "Coupures placées au bloc de texte le plus proche aux folios sans repère éditorial."
+  },
+  "scans": "8 vues vérifiées",
+  "collation": "Identification et première page comparées au plan de parution et au fac-similé.",
+  "omit": [
+    33,
+    55,
+    86,
+    130,
+    193
+  ],
+  "headings": {
+    "38": 2,
+    "196": 2,
+    "202": 2
+  },
+  "paragraphs": [],
+  "replace": {
+    "0": [
+      "# KOSMOGLOTT",
+      "KOSMOGLOTT"
+    ],
+    "38": [
+      "## W.K. Rosenberger †",
+      "W.K. Rosenberger †"
+    ],
+    "196": [
+      "## Fusione de Ido et de Interlingua.",
+      "Fusione de Ido et de Interlingua."
+    ],
+    "202": [
+      "## Qual instructiones da nos li historie de lingue universal.",
+      "Qual instructiones da nos li historie de lingue universal."
+    ]
+  },
+  "symbols": {},
+  "sha256": "6a1a6a60e8a5d6216f4f60a5f34939059b7bae1b6bbd726e8e3fc296fc0ce8bc",
+  "markers": {
+    "0": 1,
+    "36": 2,
+    "58": 3,
+    "89": 4,
+    "132": 5,
+    "196": 6
+  },
+  "transcription_status": "partielle"
+}

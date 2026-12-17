@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 4",
+    "issue": "a4",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1922_n004_maj/Kosmoglott-Cosmoglotta_%281922%29_n004_maj.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 817,
+    "web": "/illustrationes/a4/bandeau.webp",
+    "original": "illustrations/originales/a4/bandeau.png"
+  }
+]

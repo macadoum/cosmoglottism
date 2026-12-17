@@ -1,6 +1,6 @@
 # Cosmoglotta — Archives numériques
 
-Édition numérique des séries A et B de la revue en Occidental-Interlingue. Le catalogue contient les 101 fascicules d’A 38 à A 140 (dont les doubles numéros A 51–52 et A 62–63), A 158 et B 1 à B 99. Les fac-similés se consultent depuis les éditions HTML. Les [notices des B 100 à B 107](https://cosmoglottism.netlify.app/serie-b-1949-1950/) recensent les huit fascicules de 1949–1950 dont les scans et transcriptions restent à trouver.
+Archives historiques de la revue en Occidental-Interlingue, de 1922 à 1950. Le catalogue couvre les 148 fascicules de la série A, de *Kosmoglott* à *Cosmoglotta*, et les 99 premiers fascicules de la série B. Il signale les transcriptions partielles, les éditions en fac-similé seul et les deux notices d’A 13 et A 15 dont les sources restent à trouver. Les [notices des B 100 à B 107](https://cosmoglottism.netlify.app/serie-b-1949-1950/) recensent les huit fascicules de 1949–1950 dont les scans et transcriptions restent à trouver.
 
 [Consulter l’édition en ligne](https://cosmoglottism.netlify.app/).
 

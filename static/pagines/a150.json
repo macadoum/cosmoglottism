@@ -1,0 +1,145 @@
+[
+  {
+    "page": 113,
+    "ratio": 1.399455,
+    "source": "/facsimile/a150/#scan-113",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1142,
+        "height": 1600,
+        "web": "/illustrationes/a150/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 150",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4ncGcnoHqf/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 114,
+    "ratio": 1.39931,
+    "source": "/facsimile/a150/#scan-114",
+    "figures": []
+  },
+  {
+    "page": 115,
+    "ratio": 1.399455,
+    "source": "/facsimile/a150/#scan-115",
+    "figures": []
+  },
+  {
+    "page": 116,
+    "ratio": 1.39913,
+    "source": "/facsimile/a150/#scan-116",
+    "figures": [
+      {
+        "id": "humoristica-1",
+        "box": [
+          0.0583,
+          0.5236,
+          0.4466,
+          0.8277
+        ],
+        "width": 447,
+        "height": 490,
+        "web": "/illustrationes/a150/humoristica-1.webp",
+        "alt": "Première vignette humoristique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4ncGxRPnGV/full/max/0/default.jpg"
+      },
+      {
+        "id": "humoristica-2",
+        "box": [
+          0.4806,
+          0.5236,
+          0.9612,
+          0.8446
+        ],
+        "width": 552,
+        "height": 517,
+        "web": "/illustrationes/a150/humoristica-2.webp",
+        "alt": "Seconde vignette humoristique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4ncGxRPnGV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 117,
+    "ratio": 1.399231,
+    "source": "/facsimile/a150/#scan-117",
+    "figures": []
+  },
+  {
+    "page": 118,
+    "ratio": 1.39931,
+    "source": "/facsimile/a150/#scan-118",
+    "figures": []
+  },
+  {
+    "page": 119,
+    "ratio": 1.399231,
+    "source": "/facsimile/a150/#scan-119",
+    "figures": []
+  },
+  {
+    "page": 120,
+    "ratio": 1.399231,
+    "source": "/facsimile/a150/#scan-120",
+    "figures": []
+  },
+  {
+    "page": 121,
+    "ratio": 1.39931,
+    "source": "/facsimile/a150/#scan-121",
+    "figures": []
+  },
+  {
+    "page": 122,
+    "ratio": 1.39931,
+    "source": "/facsimile/a150/#scan-122",
+    "figures": []
+  },
+  {
+    "page": 123,
+    "ratio": 1.399231,
+    "source": "/facsimile/a150/#scan-123",
+    "figures": []
+  },
+  {
+    "page": 124,
+    "ratio": 1.399231,
+    "source": "/facsimile/a150/#scan-124",
+    "figures": []
+  },
+  {
+    "page": 125,
+    "ratio": 1.399231,
+    "source": "/facsimile/a150/#scan-125",
+    "figures": []
+  },
+  {
+    "page": 126,
+    "ratio": 1.399455,
+    "source": "/facsimile/a150/#scan-126",
+    "figures": [
+      {
+        "id": "urses",
+        "box": [
+          0.0485,
+          0.0946,
+          0.3204,
+          0.2264
+        ],
+        "width": 399,
+        "height": 271,
+        "web": "/illustrationes/a150/urses.webp",
+        "alt": "Dessin accompagnant Li dorme del urses",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4ncmqbUGo7/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

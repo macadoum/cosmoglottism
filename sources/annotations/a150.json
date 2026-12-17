@@ -1,0 +1,63 @@
+{
+  "omit": [
+    50,
+    68,
+    88,
+    111,
+    130,
+    156,
+    194,
+    220,
+    246,
+    266,
+    289,
+    329,
+    358
+  ],
+  "headings": {
+    "7": 2,
+    "9": 2,
+    "18": 2,
+    "31": 2,
+    "54": 2,
+    "114": 2,
+    "134": 2,
+    "183": 2,
+    "197": 2,
+    "224": 2,
+    "279": 2,
+    "292": 2,
+    "296": 2,
+    "332": 2,
+    "340": 2
+  },
+  "paragraphs": [],
+  "replace": {},
+  "symbols": {},
+  "sha256": "bbf7096d0fe48b868790857661b8012bbde85b99ca8df524104a56a1883a00c8",
+  "markers": {
+    "0": 113,
+    "7": 114,
+    "54": 115,
+    "71": 116,
+    "91": 117,
+    "114": 118,
+    "134": 119,
+    "159": 120,
+    "197": 121,
+    "224": 122,
+    "250": 123,
+    "270": 124,
+    "292": 125,
+    "332": 126
+  },
+  "scans": "14 vues vérifiées",
+  "collation": "Bandeau, pagination et graphismes comparés au volume de l’ÖNB.",
+  "metadata": {
+    "facsimile_path": "/facsimile/a150/",
+    "page_marker_accuracy": "Les repères suivent les folios de la source, avec une coupure au bloc le plus proche si nécessaire.",
+    "missing": [
+      "Le volume source s’arrête au folio 126."
+    ]
+  }
+}

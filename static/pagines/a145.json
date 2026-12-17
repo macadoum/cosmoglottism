@@ -1,0 +1,143 @@
+[
+  {
+    "page": 33,
+    "ratio": 1.397241,
+    "source": "/facsimile/a145/#scan-33",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1144,
+        "height": 1600,
+        "web": "/illustrationes/a145/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 145",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kRnWf8Mk1/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 34,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-34",
+    "figures": [
+      {
+        "id": "invasion",
+        "box": [
+          0.0631,
+          0.0912,
+          0.4078,
+          0.3446
+        ],
+        "width": 448,
+        "height": 461,
+        "web": "/illustrationes/a145/invasion.webp",
+        "alt": "Dessin accompagnant Invasion de nov lingues international",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kRndCfBtH/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 35,
+    "ratio": 1.397692,
+    "source": "/facsimile/a145/#scan-35",
+    "figures": []
+  },
+  {
+    "page": 36,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-36",
+    "figures": []
+  },
+  {
+    "page": 37,
+    "ratio": 1.397692,
+    "source": "/facsimile/a145/#scan-37",
+    "figures": []
+  },
+  {
+    "page": 38,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-38",
+    "figures": []
+  },
+  {
+    "page": 39,
+    "ratio": 1.397692,
+    "source": "/facsimile/a145/#scan-39",
+    "figures": []
+  },
+  {
+    "page": 40,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-40",
+    "figures": []
+  },
+  {
+    "page": 41,
+    "ratio": 1.397692,
+    "source": "/facsimile/a145/#scan-41",
+    "figures": []
+  },
+  {
+    "page": 42,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-42",
+    "figures": []
+  },
+  {
+    "page": 43,
+    "ratio": 1.397692,
+    "source": "/facsimile/a145/#scan-43",
+    "figures": []
+  },
+  {
+    "page": 44,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-44",
+    "figures": []
+  },
+  {
+    "page": 45,
+    "ratio": 1.397692,
+    "source": "/facsimile/a145/#scan-45",
+    "figures": [
+      {
+        "id": "lacte",
+        "box": [
+          0.0388,
+          0.0676,
+          0.2621,
+          0.3547
+        ],
+        "width": 291,
+        "height": 521,
+        "web": "/illustrationes/a145/lacte.webp",
+        "alt": "Illustration de Lacte artificial",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSHcvGWZB/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 46,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-46",
+    "figures": []
+  },
+  {
+    "page": 47,
+    "ratio": 1.397692,
+    "source": "/facsimile/a145/#scan-47",
+    "figures": []
+  },
+  {
+    "page": 48,
+    "ratio": 1.399231,
+    "source": "/facsimile/a145/#scan-48",
+    "figures": []
+  }
+]

@@ -118,6 +118,21 @@ try {
     for (const [index, issue] of catalogue.entries()) {
       await load(page, issue.path);
       if (issue.number_label) assert.ok((await page.locator('h1').textContent()).includes(issue.number_label));
+      if (!issue.transcript) {
+        assert.equal(await page.locator('.theme-choice').count(), 0);
+        assert.equal(await page.locator('.editorial-note:visible').count(), 1);
+        if (issue.facsimile_path) {
+          await page.getByRole('link', { name: 'Aperter li facsimile' }).click();
+          await page.waitForURL(new URL(issue.facsimile_path, baseURL).href);
+          const pdf = await page.locator('object').getAttribute('data');
+          const response = await context.request.head(pdf);
+          assert.equal(response.status(), 200);
+          assert.equal(response.headers()['content-type'], 'application/pdf');
+        } else {
+          assert.equal(await page.getByRole('link', { name: 'Aperter li facsimile' }).count(), 0);
+        }
+        continue;
+      }
       assert.equal(await page.locator('.review-article').count(), issue.sections);
       assert.equal(await page.locator('.page-marker[id]').count(), issue.page_markers.length);
       if (issue.id === 'b5') {
@@ -290,6 +305,12 @@ try {
       ['tambures de Africa', 'a133'], ['li sinus', 'a134'], ['rubi-pectores', 'a135'],
       ['autonomie e regularitá', 'a136'], ['consciosi intervention', 'a137'], ['Willy Mildebrath', 'a138'],
       ['li comensa del anatomie', 'a139'], ['li lude de domino', 'a140'],
+      ['Rosenberger', 'a1'], ['Alfred de Musset', 'a32'], ['Wegener', 'a33'], ['Vistonice', 'a34'],
+      ['Gösta Berling', 'a35'], ['responsabilitá del printat parol', 'a36'], ['Rubaiyat', 'a37'],
+      ['Fidel Amore', 'a141'], ['folklore musical', 'a142'], ['rododendron', 'a143'], ['Kioto', 'a144'],
+      ['lacte artificial', 'a145'], ['pioneros', 'a146'], ['turre de Babel', 'a147'], ['pictografie', 'a148'],
+      ['tularemie', 'a149'], ['dorme del urses', 'a150'], ['Valere', 'a151'], ['pidgin-english', 'a152'],
+      ['Mistral', 'a153'], ['Cantonnet', 'a154'], ['Duchenne', 'a155'], ['stenografie', 'a156'], ['stereocinema', 'a157'],
       ['Rubaiyat', 'a84'], ['Schweiklberg', 'a87'], ['Grimsel', 'a97'], ['Dewey', 'a106'], ['Kemp', 'a112'],
       ['Chanaud', 'a98'], ['Pampelune', 'a99'], ['cangurú', 'a102'], ['parapluvie', 'a103'],
       ['tachotype', 'a104'], ['Combalette', 'a105'], ['linoleum', 'a107'], ['Engadine', 'a108'],
@@ -338,7 +359,8 @@ try {
     await load(page, editionsById.get('a100') + '?tema=original&trova=compatre&occ=2#art-93');
     assert.equal(await page.locator('#p-11 #occurrence-trovat').textContent(), 'compatre');
     await load(page, '/verification-inconnue/', 404);
-    result.push({ profile, editions: catalogue.length, facsimiles: catalogue.length,
+    result.push({ profile, editions: catalogue.filter(issue => issue.transcript).length,
+      facsimiles: catalogue.filter(issue => issue.facsimile_path).length,
       pagesOriginales: printedPages, recherches: queries.length });
     await context.close();
   }

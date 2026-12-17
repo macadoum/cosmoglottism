@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 11–12",
+    "issue": "a11",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1922_n011-012_dec/Kosmoglott-Cosmoglotta_%281922%29_n011-012_dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1020,
+    "height": 599,
+    "web": "/illustrationes/a11/bandeau.webp",
+    "original": "illustrations/originales/a11/bandeau.png"
+  }
+]

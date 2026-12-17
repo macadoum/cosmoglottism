@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 35",
+    "issue": "a35",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1926_n035_jul/Kosmoglott-Cosmoglotta_%281926%29_n035_jul.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 755,
+    "web": "/illustrationes/a35/bandeau.webp",
+    "original": "illustrations/originales/a35/bandeau.png"
+  }
+]

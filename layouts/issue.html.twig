@@ -2,7 +2,7 @@
 {% set collection = site.data.catalogue %}
 {% set issue = collection|filter(n => n.id == page.issue_id)|first %}
 {% block body_class %}issue-page {{ issue.style }}{% endblock %}
-{% block head %}<script type="module" src="/js/issue.js"></script>{% endblock %}
+{% block head %}{% if issue.transcript is defined %}<script type="module" src="/js/issue.js"></script>{% endif %}{% endblock %}
 {% block main %}
 <main id="contenete" class="frame">
   <header class="issue-masthead">
@@ -12,6 +12,7 @@
       <p>{{ issue.period }}</p>
     </div>
   </header>
+  {% if issue.transcript is defined %}
   <div class="issue-body">
     <aside class="issue-side">
       <details class="contents" open>
@@ -47,6 +48,7 @@
           <span aria-hidden="true">↗</span>
         </a>
       </nav>
+      {% if issue.status.transcription == 'partielle' and issue.notice|default %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
       <p class="theme-status" role="status" hidden></p>
       <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
            data-series="{{ issue.series }}" data-year="{{ issue.year }}"
@@ -74,6 +76,21 @@
       </details>
     </div>
   </div>
+  {% else %}
+  <div class="facsimile">
+    <p class="editorial-note">{{ issue.notice }}</p>
+    {% if issue.facsimile_path|default %}
+    <p><a class="primary-link" href="{{ issue.facsimile_path }}">Aperter li facsimile <span aria-hidden="true">↗</span></a></p>
+    {% endif %}
+    {% if issue.cover %}
+    <figure class="lead-figure">
+      <a href="{{ issue.facsimile_path }}"><img src="{{ issue.cover.web }}" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" alt="{{ issue.cover.alt }}"></a>
+      <figcaption><a href="{{ issue.cover.source }}">Original · {{ issue.cover.label }}</a></figcaption>
+    </figure>
+    {% endif %}
+    <p><a href="{{ issue.scan|default(issue.bibliography.source) }}">{{ issue.scan_provider|default('Plan de aparition') }}</a></p>
+  </div>
+  {% endif %}
   <nav class="issue-navigation" aria-label="Navigation inter númeres">
     {% for entry in collection %}
       {% if entry.id == issue.id %}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 97,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 149",
+    "issue": "a149",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kUnFsidUq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1145,
+    "height": 1600,
+    "web": "/illustrationes/a149/covriment.webp",
+    "original": "illustrations/originales/a149/covriment.png"
+  },
+  {
+    "id": "boucher",
+    "role": "illustration",
+    "page": 110,
+    "after": 327,
+    "box": [
+      0.0534,
+      0.0507,
+      0.7039,
+      0.4155
+    ],
+    "alt": "Les Amusements de l’hiver, de François Boucher",
+    "issue": "a149",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4ncGHACoQq/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 846,
+    "height": 664,
+    "web": "/illustrationes/a149/boucher.webp",
+    "original": "illustrations/originales/a149/boucher.png"
+  }
+]

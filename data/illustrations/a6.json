@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 6",
+    "issue": "a6",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1922_n006_jul/Kosmoglott-Cosmoglotta_%281922%29_n006_jul.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 779,
+    "web": "/illustrationes/a6/bandeau.webp",
+    "original": "illustrations/originales/a6/bandeau.png"
+  }
+]

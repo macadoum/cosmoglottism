@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 34",
+    "issue": "a34",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1926_n034_maj/Kosmoglott-Cosmoglotta_%281926%29_n034_maj.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 767,
+    "web": "/illustrationes/a34/bandeau.webp",
+    "original": "illustrations/originales/a34/bandeau.png"
+  }
+]

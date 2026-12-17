@@ -1,0 +1,57 @@
+{
+  "metadata": {
+    "facsimile_path": "/facsimile/a34/",
+    "missing": [
+      "La lecture numérique reprend le supplément en Occidental. Le fascicule principal et le supplément sont consultables dans le PDF."
+    ],
+    "page_marker_accuracy": "Coupures placées au bloc de texte le plus proche aux folios sans repère éditorial."
+  },
+  "scans": "12 vues vérifiées",
+  "collation": "Identification et première page comparées au plan de parution et au fac-similé.",
+  "omit": [],
+  "headings": {
+    "8": 2,
+    "48": 2,
+    "50": 2
+  },
+  "paragraphs": [],
+  "replace": {
+    "0": [
+      "#SUPLEMENT AL KOSMOGLOTT",
+      "SUPLEMENT AL KOSMOGLOTT"
+    ],
+    "2": [
+      "## PARTE SCIENTIC-LITTERARI",
+      "PARTE SCIENTIC-LITTERARI"
+    ],
+    "4": [
+      "## IN OCCIDENTAL)",
+      "IN OCCIDENTAL)"
+    ],
+    "6": [
+      "## Nr. 3 1926",
+      "Nr. 3 1926"
+    ],
+    "8": [
+      "##Li hom ante 30.000 annus.",
+      "Li hom ante 30.000 annus."
+    ],
+    "48": [
+      "##Proverbies.",
+      "Proverbies."
+    ],
+    "50": [
+      "###Arangeat de E.K. Pigal.",
+      "Arangeat de E.K. Pigal."
+    ]
+  },
+  "symbols": {},
+  "sha256": "0ae0df1d7a0ff7cb13945be8759c51e0aad4244ba74d31837f014df19b66245e",
+  "markers": {
+    "0": 9,
+    "18": 10,
+    "26": 11,
+    "41": 12
+  },
+  "transcription_status": "partielle"
+}

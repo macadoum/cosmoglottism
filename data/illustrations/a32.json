@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 32",
+    "issue": "a32",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1926_n032_jan/Kosmoglott-Cosmoglotta_%281926%29_n032_jan.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 770,
+    "web": "/illustrationes/a32/bandeau.webp",
+    "original": "illustrations/originales/a32/bandeau.png"
+  }
+]

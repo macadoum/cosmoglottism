@@ -1,0 +1,142 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 49,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 146",
+    "issue": "a146",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSJ56Pq8H/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1084,
+    "height": 1600,
+    "web": "/illustrationes/a146/covriment.webp",
+    "original": "illustrations/originales/a146/covriment.png"
+  },
+  {
+    "id": "aurin",
+    "role": "illustration",
+    "page": 50,
+    "after": 7,
+    "box": [
+      0.0631,
+      0.0777,
+      0.3738,
+      0.3885
+    ],
+    "alt": "Dessin accompagnant Un aurin libre a scrir",
+    "issue": "a146",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSmwNgrNR/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 451,
+    "height": 630,
+    "web": "/illustrationes/a146/aurin.webp",
+    "original": "illustrations/originales/a146/aurin.png"
+  },
+  {
+    "id": "heroldo",
+    "role": "illustration",
+    "page": 51,
+    "after": 39,
+    "box": [
+      0.0437,
+      0.0405,
+      0.2767,
+      0.2669
+    ],
+    "alt": "Dessin accompagnant Heroldo e li naturalitá",
+    "issue": "a146",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSn3vDgWh/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 338,
+    "height": 460,
+    "web": "/illustrationes/a146/heroldo.webp",
+    "original": "illustrations/originales/a146/heroldo.png"
+  },
+  {
+    "id": "pioneros",
+    "role": "illustration",
+    "page": 55,
+    "after": 114,
+    "box": [
+      0.034,
+      0.1385,
+      0.9078,
+      0.3581
+    ],
+    "alt": "Trois portraits des pionniers de la langue internationale",
+    "issue": "a146",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSnW6M15o/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1282,
+    "height": 451,
+    "web": "/illustrationes/a146/pioneros.webp",
+    "original": "illustrations/originales/a146/pioneros.png"
+  },
+  {
+    "id": "eterni-conflicte",
+    "role": "illustration",
+    "page": 55,
+    "after": 126,
+    "box": [
+      0.0388,
+      0.7331,
+      0.966,
+      0.9561
+    ],
+    "alt": "Trois vignettes de Li eterni conflicte",
+    "issue": "a146",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kSnW6M15o/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1320,
+    "height": 445,
+    "web": "/illustrationes/a146/eterni-conflicte.webp",
+    "original": "illustrations/originales/a146/eterni-conflicte.png"
+  },
+  {
+    "id": "anglese-ortografie",
+    "role": "illustration",
+    "page": 62,
+    "after": 318,
+    "box": [
+      0.0534,
+      0.0811,
+      0.4029,
+      0.2939
+    ],
+    "alt": "Dessin sur les difficultés de l’orthographe anglaise",
+    "issue": "a146",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTH3dq1Bb/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 513,
+    "height": 437,
+    "web": "/illustrationes/a146/anglese-ortografie.webp",
+    "original": "illustrations/originales/a146/anglese-ortografie.png"
+  },
+  {
+    "id": "cruce-parol",
+    "role": "illustration",
+    "page": 63,
+    "after": 351,
+    "box": [
+      0.0485,
+      0.4561,
+      0.3932,
+      0.75
+    ],
+    "alt": "Grille du concours de mots croisés",
+    "issue": "a146",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kTHABMqKs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 506,
+    "height": 604,
+    "web": "/illustrationes/a146/cruce-parol.webp",
+    "original": "illustrations/originales/a146/cruce-parol.png"
+  }
+]

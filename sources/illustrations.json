@@ -951,5 +951,198 @@
     {"id": "covriment", "role": "cover", "page": 81, "view": 81, "label": "Covriment", "box": [0.007, 0.007, 0.993, 0.993], "alt": "Bandeau original de Cosmoglotta A 140"},
     {"id": "enigmas", "role": "illustration", "page": 82, "after": 19, "box": [0.1019, 0.125, 0.5146, 0.3649], "alt": "Dessin de la rubrique Enigmas de interlinguistica"},
     {"id": "domino", "role": "illustration", "page": 95, "after": 356, "box": [0.0534, 0.3446, 0.8786, 0.8986], "alt": "Illustration de Li lude de domino"}
+  ],
+  "a1": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 1"}
+  ],
+  "a2": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 2"}
+  ],
+  "a3": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 3"}
+  ],
+  "a4": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 4"}
+  ],
+  "a5": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 5"}
+  ],
+  "a6": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 6"}
+  ],
+  "a7": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 7–8"}
+  ],
+  "a9": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 9"}
+  ],
+  "a10": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 10"}
+  ],
+  "a11": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 11–12"}
+  ],
+  "a13": [],
+  "a14": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 14"}
+  ],
+  "a15": [],
+  "a16": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 16"}
+  ],
+  "a17": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 17–18"}
+  ],
+  "a19": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 19–20"}
+  ],
+  "a21": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 21–22"}
+  ],
+  "a23": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 23–24"}
+  ],
+  "a25": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 25–26"}
+  ],
+  "a27": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 27–28"}
+  ],
+  "a29": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 29"}
+  ],
+  "a30": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 30"}
+  ],
+  "a31": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 31"}
+  ],
+  "a32": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 32"}
+  ],
+  "a33": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 33"}
+  ],
+  "a34": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 34"}
+  ],
+  "a35": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 35"}
+  ],
+  "a36": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 36"}
+  ],
+  "a37": [
+    {"id": "bandeau", "role": "cover", "page": 1, "view": 1, "label": "Unesim págine", "box": [0.06, 0.02, 0.94, 0.33], "alt": "Bandeau de Kosmoglott, fascicule 37"}
+  ],
+  "a141": [
+    {"id": "covriment", "role": "cover", "page": 97, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 141"},
+    {"id": "carte-de-wahl", "role": "illustration", "page": 98, "after": 17, "box": [0.0631, 0.2466, 0.932, 0.6385], "alt": "Carte postale retournée après la mort d’Edgar de Wahl"},
+    {"id": "fidel-amore", "role": "illustration", "page": 100, "after": 50, "box": [0.0874, 0.2736, 0.8641, 0.6689], "alt": "Partition de Fidel Amore"},
+    {"id": "faune", "role": "illustration", "page": 110, "after": 301, "box": [0.5825, 0.3851, 0.9417, 0.6791], "alt": "Dessin du faune"},
+    {"id": "licorne", "role": "illustration", "page": 111, "after": 329, "box": [0.6748, 0.277, 0.9126, 0.4561], "alt": "Dessin de la licorne"},
+    {"id": "palomar", "role": "illustration", "page": 112, "after": 345, "box": [0.0728, 0.0676, 0.4223, 0.2804], "alt": "Illustration du télescope du mont Palomar"}
+  ],
+  "a142": [
+    {"id": "covriment", "role": "cover", "page": 113, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 142"},
+    {"id": "folklore", "role": "illustration", "page": 114, "after": 7, "box": [0.034, 0.0642, 0.2476, 0.3581], "alt": "Illustration du folklore musical"}
+  ],
+  "a143": [
+    {"id": "covriment", "role": "cover", "page": 1, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 143"},
+    {"id": "pro-juventute", "role": "illustration", "page": 3, "after": 23, "box": [0.0388, 0.4493, 0.9563, 0.7128], "alt": "Timbres suisses Pro Juventute de 1948"},
+    {"id": "colaboratores", "role": "illustration", "page": 9, "after": 161, "box": [0.1019, 0.4358, 0.8786, 0.7162], "alt": "Trois portraits de collaborateurs"},
+    {"id": "vota", "role": "illustration", "page": 12, "after": 249, "box": [0.0437, 0.5169, 0.7184, 0.9257], "alt": "Dessin sur le vote des femmes"},
+    {"id": "dorothy-lamour", "role": "illustration", "page": 13, "after": 273, "box": [0.0583, 0.4764, 0.4951, 0.8547], "alt": "Dessin humoristique sur Dorothy Lamour"},
+    {"id": "comedie-1", "role": "illustration", "page": 14, "after": 301, "box": [0.0631, 0.3919, 0.466, 0.8041], "alt": "Première scène humoristique"},
+    {"id": "comedie-2", "role": "illustration", "page": 14, "after": 305, "box": [0.5049, 0.3851, 0.9369, 0.8784], "alt": "Seconde scène humoristique"}
+  ],
+  "a144": [
+    {"id": "covriment", "role": "cover", "page": 17, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 144"},
+    {"id": "kioto", "role": "illustration", "page": 24, "after": 201, "box": [0.0631, 0.0608, 0.4078, 0.4122], "alt": "Illustrations du pavillon de Taiko à Kyoto"},
+    {"id": "acriliatus", "role": "illustration", "page": 29, "after": 453, "box": [0.0631, 0.0777, 0.301, 0.2601], "alt": "Schéma anatomique de la vessie"},
+    {"id": "recamier", "role": "illustration", "page": 31, "after": 515, "box": [0.0437, 0.1182, 0.4951, 0.4595], "alt": "Portrait de Juliette Récamier par François Gérard"}
+  ],
+  "a145": [
+    {"id": "covriment", "role": "cover", "page": 33, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 145"},
+    {"id": "invasion", "role": "illustration", "page": 34, "after": 2, "box": [0.0631, 0.0912, 0.4078, 0.3446], "alt": "Dessin accompagnant Invasion de nov lingues international"},
+    {"id": "lacte", "role": "illustration", "page": 45, "after": 287, "box": [0.0388, 0.0676, 0.2621, 0.3547], "alt": "Illustration de Lacte artificial"}
+  ],
+  "a146": [
+    {"id": "covriment", "role": "cover", "page": 49, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 146"},
+    {"id": "aurin", "role": "illustration", "page": 50, "after": 7, "box": [0.0631, 0.0777, 0.3738, 0.3885], "alt": "Dessin accompagnant Un aurin libre a scrir"},
+    {"id": "heroldo", "role": "illustration", "page": 51, "after": 39, "box": [0.0437, 0.0405, 0.2767, 0.2669], "alt": "Dessin accompagnant Heroldo e li naturalitá"},
+    {"id": "pioneros", "role": "illustration", "page": 55, "after": 114, "box": [0.034, 0.1385, 0.9078, 0.3581], "alt": "Trois portraits des pionniers de la langue internationale"},
+    {"id": "eterni-conflicte", "role": "illustration", "page": 55, "after": 126, "box": [0.0388, 0.7331, 0.966, 0.9561], "alt": "Trois vignettes de Li eterni conflicte"},
+    {"id": "anglese-ortografie", "role": "illustration", "page": 62, "after": 318, "box": [0.0534, 0.0811, 0.4029, 0.2939], "alt": "Dessin sur les difficultés de l’orthographe anglaise"},
+    {"id": "cruce-parol", "role": "illustration", "page": 63, "after": 351, "box": [0.0485, 0.4561, 0.3932, 0.75], "alt": "Grille du concours de mots croisés"}
+  ],
+  "a147": [
+    {"id": "covriment", "role": "cover", "page": 65, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 147"},
+    {"id": "chines", "role": "illustration", "page": 70, "after": 178, "box": [0.0825, 0.0743, 0.4223, 0.3784], "alt": "Dessin de Chine nomencaltura"},
+    {"id": "babel", "role": "illustration", "page": 73, "after": 248, "box": [0.1068, 0.098, 0.4854, 0.3615], "alt": "Tour de Babel, entre observatoire et temple"}
+  ],
+  "a148": [
+    {"id": "covriment", "role": "cover", "page": 81, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 148"},
+    {"id": "latin", "role": "illustration", "page": 82, "after": 2, "box": [0.0728, 0.0473, 0.3204, 0.2128], "alt": "Dessin accompagnant Latin e Interlingue"},
+    {"id": "pictografie-1", "role": "illustration", "page": 89, "after": 166, "box": [0.0631, 0.2534, 0.6602, 0.3514], "alt": "Gestes figurés en pictographie"},
+    {"id": "pictografie-2", "role": "illustration", "page": 89, "after": 172, "box": [0.0437, 0.5034, 0.9272, 0.6081], "alt": "Signes pictographiques"},
+    {"id": "pictografie-3", "role": "illustration", "page": 90, "after": 188, "box": [0.0728, 0.1959, 0.9029, 0.4257], "alt": "Tableau de signes et scènes pictographiques"},
+    {"id": "pictografie-4", "role": "illustration", "page": 90, "after": 196, "box": [0.1019, 0.6723, 0.534, 0.8243], "alt": "Quatre pictogrammes"},
+    {"id": "rodin", "role": "illustration", "page": 91, "after": 202, "box": [0.0534, 0.1182, 0.4078, 0.4459], "alt": "Dessin d’Auguste Rodin"}
+  ],
+  "a149": [
+    {"id": "covriment", "role": "cover", "page": 97, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 149"},
+    {"id": "boucher", "role": "illustration", "page": 110, "after": 327, "box": [0.0534, 0.0507, 0.7039, 0.4155], "alt": "Les Amusements de l’hiver, de François Boucher"}
+  ],
+  "a150": [
+    {"id": "covriment", "role": "cover", "page": 113, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 150"},
+    {"id": "humoristica-1", "role": "illustration", "page": 116, "after": 81, "box": [0.0583, 0.5236, 0.4466, 0.8277], "alt": "Première vignette humoristique"},
+    {"id": "humoristica-2", "role": "illustration", "page": 116, "after": 85, "box": [0.4806, 0.5236, 0.9612, 0.8446], "alt": "Seconde vignette humoristique"},
+    {"id": "urses", "role": "illustration", "page": 126, "after": 332, "box": [0.0485, 0.0946, 0.3204, 0.2264], "alt": "Dessin accompagnant Li dorme del urses"}
+  ],
+  "a151": [
+    {"id": "covriment", "role": "cover", "page": 1, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 151"},
+    {"id": "linguistica", "role": "illustration", "page": 2, "after": 3, "box": [0.0583, 0.1014, 0.4272, 0.2601], "alt": "Dessin de la rubrique Linguistica"},
+    {"id": "david", "role": "illustration", "page": 12, "after": 292, "box": [0.0631, 0.0845, 0.4029, 0.4527], "alt": "Autoportrait de Jacques-Louis David"},
+    {"id": "jazz", "role": "illustration", "page": 14, "after": 327, "box": [0.0583, 0.0743, 0.4709, 0.2568], "alt": "Dessin de musiciens de jazz"}
+  ],
+  "a152": [
+    {"id": "covriment", "role": "cover", "page": 17, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 152"},
+    {"id": "angelus", "role": "illustration", "page": 28, "after": 286, "box": [0.0388, 0.0473, 0.3107, 0.2568], "alt": "Dessin accompagnant Origine del Angelus"}
+  ],
+  "a153": [
+    {"id": "covriment", "role": "cover", "page": 33, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 153"},
+    {"id": "mistral", "role": "illustration", "page": 39, "after": 146, "box": [0.0485, 0.0642, 0.3738, 0.3514], "alt": "Portrait de Frédéric Mistral"},
+    {"id": "verbal", "role": "illustration", "page": 43, "after": 263, "box": [0.0534, 0.1014, 0.3689, 0.2669], "alt": "Grille de mots croisés"},
+    {"id": "sententies-1", "role": "illustration", "page": 43, "after": 308, "box": [0.0583, 0.5169, 0.466, 0.8378], "alt": "Première vignette humoristique"},
+    {"id": "sententies-2", "role": "illustration", "page": 43, "after": 311, "box": [0.4709, 0.5169, 0.9417, 0.8378], "alt": "Seconde vignette humoristique"}
+  ],
+  "a154": [
+    {"id": "covriment", "role": "cover", "page": 49, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 154"},
+    {"id": "andersen", "role": "illustration", "page": 53, "after": 81, "box": [0.0437, 0.0811, 0.2816, 0.3682], "alt": "Monument à Hans Christian Andersen à Copenhague"},
+    {"id": "cantonnet", "role": "illustration", "page": 63, "after": 292, "box": [0.068, 0.2939, 0.3301, 0.4797], "alt": "Dessin de l’expérience de Cantonnet"},
+    {"id": "humoristica-1", "role": "illustration", "page": 63, "after": 310, "box": [0.0631, 0.5878, 0.4806, 0.9122], "alt": "Vignette du léopard Zippo"},
+    {"id": "humoristica-2", "role": "illustration", "page": 63, "after": 312, "box": [0.5, 0.5878, 0.9078, 0.8784], "alt": "Vignette de la salle de bains"}
+  ],
+  "a155": [
+    {"id": "covriment", "role": "cover", "page": 65, "label": "Covriment", "box": [0.008, 0.008, 0.992, 0.992], "alt": "Couverture de Cosmoglotta A 155"},
+    {"id": "muscules", "role": "illustration", "page": 68, "after": 57, "box": [0.0485, 0.0304, 0.5243, 0.4595], "alt": "Schéma des muscles de l’expression du visage", "label": 4},
+    {"id": "expressiones", "role": "illustration", "page": 69, "after": 84, "box": [0.0534, 0.0507, 0.966, 0.2331], "alt": "Expressions du visage, première planche", "label": 5},
+    {"id": "zigomatico", "role": "illustration", "page": 69, "after": 96, "box": [0.0485, 0.3108, 0.9903, 0.5507], "alt": "Schémas de la contraction du zygomatique", "label": 5},
+    {"id": "faces", "role": "illustration", "page": 69, "after": 84, "box": [0.0485, 0.6588, 0.9612, 0.8378], "alt": "Expressions du visage, deuxième planche", "label": 5},
+    {"id": "brovale", "role": "illustration", "page": 70, "after": 111, "box": [0.5728, 0.1757, 0.9612, 0.5676], "alt": "Schémas des mouvements des sourcils", "label": 6},
+    {"id": "piramidale", "role": "illustration", "page": 70, "after": 127, "box": [0.0631, 0.7973, 0.9612, 0.9831], "alt": "Schémas du muscle pyramidal du nez", "label": 6},
+    {"id": "contration", "role": "illustration", "page": 71, "after": 144, "box": [0.5631, 0.0777, 0.9515, 0.4189], "alt": "Contraction des muscles du visage", "label": 7},
+    {"id": "expressiones-2", "role": "illustration", "page": 72, "after": 154, "box": [0.0485, 0.0574, 0.9709, 0.2703], "alt": "Série de visages exprimant différentes émotions", "label": 8},
+    {"id": "repulsion", "role": "illustration", "page": 74, "after": 201, "box": [0.0583, 0.1757, 0.9612, 0.4189], "alt": "Expression du dégoût et mouvements du menton", "label": 10},
+    {"id": "plicas", "role": "illustration", "page": 75, "after": 220, "box": [0.0485, 0.5878, 0.3981, 0.8446], "alt": "Plis du nez et du visage", "label": 11},
+    {"id": "caricatura", "role": "illustration", "page": 80, "after": 311, "box": [0.5777, 0.3547, 0.9612, 0.6791], "alt": "Exemple de caricature du visage", "label": 16}
+  ],
+  "a156": [
+    {"id": "bandeau", "role": "cover", "page": 81, "label": "Unesim págine", "box": [0.055, 0.023, 0.948, 0.218], "alt": "Bandeau de Cosmoglotta A 156"},
+    {"id": "stenografie", "role": "illustration", "page": 93, "after": 258, "box": [0.068, 0.0439, 0.8981, 0.9595], "alt": "Table manuscrite des signes d’une sténographie pour l’Interlingue"}
+  ],
+  "a157": [
+    {"id": "bandeau", "role": "cover", "page": 97, "label": "Unesim págine", "box": [0.055, 0.023, 0.948, 0.218], "alt": "Bandeau de Cosmoglotta A 157"}
   ]
 }

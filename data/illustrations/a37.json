@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 37",
+    "issue": "a37",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1926_n037_nov/Kosmoglott-Cosmoglotta_%281926%29_n037_nov.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 765,
+    "web": "/illustrationes/a37/bandeau.webp",
+    "original": "illustrations/originales/a37/bandeau.png"
+  }
+]

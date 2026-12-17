@@ -1,0 +1,190 @@
+[
+  {
+    "page": 1,
+    "ratio": 1.397549,
+    "source": "/facsimile/a143/#scan-1",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1144,
+        "height": 1600,
+        "web": "/illustrationes/a143/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 143",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQHe3qDsb/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "ratio": 1.397692,
+    "source": "/facsimile/a143/#scan-3",
+    "figures": [
+      {
+        "id": "pro-juventute",
+        "box": [
+          0.0388,
+          0.4493,
+          0.9563,
+          0.7128
+        ],
+        "width": 1193,
+        "height": 479,
+        "web": "/illustrationes/a143/pro-juventute.webp",
+        "alt": "Timbres suisses Pro Juventute de 1948",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQHs8ttA9/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "ratio": 1.39913,
+    "source": "/facsimile/a143/#scan-4",
+    "figures": []
+  },
+  {
+    "page": 5,
+    "ratio": 1.397692,
+    "source": "/facsimile/a143/#scan-5",
+    "figures": []
+  },
+  {
+    "page": 6,
+    "ratio": 1.399231,
+    "source": "/facsimile/a143/#scan-6",
+    "figures": []
+  },
+  {
+    "page": 7,
+    "ratio": 1.397549,
+    "source": "/facsimile/a143/#scan-7",
+    "figures": []
+  },
+  {
+    "page": 8,
+    "ratio": 1.399231,
+    "source": "/facsimile/a143/#scan-8",
+    "figures": []
+  },
+  {
+    "page": 9,
+    "ratio": 1.397549,
+    "source": "/facsimile/a143/#scan-9",
+    "figures": [
+      {
+        "id": "colaboratores",
+        "box": [
+          0.1019,
+          0.4358,
+          0.8786,
+          0.7162
+        ],
+        "width": 1141,
+        "height": 575,
+        "web": "/illustrationes/a143/colaboratores.webp",
+        "alt": "Trois portraits de collaborateurs",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQJYQ5s1o/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 10,
+    "ratio": 1.399231,
+    "source": "/facsimile/a143/#scan-10",
+    "figures": []
+  },
+  {
+    "page": 11,
+    "ratio": 1.397549,
+    "source": "/facsimile/a143/#scan-11",
+    "figures": []
+  },
+  {
+    "page": 12,
+    "ratio": 1.399231,
+    "source": "/facsimile/a143/#scan-12",
+    "figures": [
+      {
+        "id": "vota",
+        "box": [
+          0.0437,
+          0.5169,
+          0.7184,
+          0.9257
+        ],
+        "width": 877,
+        "height": 744,
+        "web": "/illustrationes/a143/vota.webp",
+        "alt": "Dessin sur le vote des femmes",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQndmSYYV/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 13,
+    "ratio": 1.397241,
+    "source": "/facsimile/a143/#scan-13",
+    "figures": [
+      {
+        "id": "dorothy-lamour",
+        "box": [
+          0.0583,
+          0.4764,
+          0.4951,
+          0.8547
+        ],
+        "width": 633,
+        "height": 767,
+        "web": "/illustrationes/a143/dorothy-lamour.webp",
+        "alt": "Dessin humoristique sur Dorothy Lamour",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQnkJyNgm/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 14,
+    "ratio": 1.399455,
+    "source": "/facsimile/a143/#scan-14",
+    "figures": [
+      {
+        "id": "comedie-1",
+        "box": [
+          0.0631,
+          0.3919,
+          0.466,
+          0.8041
+        ],
+        "width": 591,
+        "height": 846,
+        "web": "/illustrationes/a143/comedie-1.webp",
+        "alt": "Première scène humoristique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQnrrWCq3/full/max/0/default.jpg"
+      },
+      {
+        "id": "comedie-2",
+        "box": [
+          0.5049,
+          0.3851,
+          0.9369,
+          0.8784
+        ],
+        "width": 633,
+        "height": 1012,
+        "web": "/illustrationes/a143/comedie-2.webp",
+        "alt": "Seconde scène humoristique",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A56/uk4nGb4kQnrrWCq3/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 15,
+    "ratio": 1.397391,
+    "source": "/facsimile/a143/#scan-15",
+    "figures": []
+  }
+]

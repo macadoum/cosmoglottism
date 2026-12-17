@@ -1,0 +1,188 @@
+[
+  {
+    "page": 97,
+    "ratio": 1.471724,
+    "source": "/facsimile/a141/#scan-97",
+    "figures": [
+      {
+        "id": "covriment",
+        "box": [
+          0.008,
+          0.008,
+          0.992,
+          0.992
+        ],
+        "width": 1086,
+        "height": 1600,
+        "web": "/illustrationes/a141/covriment.webp",
+        "alt": "Couverture de Cosmoglotta A 141",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUnFsidUq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 98,
+    "ratio": 1.471724,
+    "source": "/facsimile/a141/#scan-98",
+    "figures": [
+      {
+        "id": "carte-de-wahl",
+        "box": [
+          0.0631,
+          0.2466,
+          0.932,
+          0.6385
+        ],
+        "width": 1260,
+        "height": 837,
+        "web": "/illustrationes/a141/carte-de-wahl.webp",
+        "alt": "Carte postale retournée après la mort d’Edgar de Wahl",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4kUnNRFTd7/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 99,
+    "ratio": 1.471724,
+    "source": "/facsimile/a141/#scan-99",
+    "figures": []
+  },
+  {
+    "page": 100,
+    "ratio": 1.471724,
+    "source": "/facsimile/a141/#scan-100",
+    "figures": [
+      {
+        "id": "fidel-amore",
+        "box": [
+          0.0874,
+          0.2736,
+          0.8641,
+          0.6689
+        ],
+        "width": 1126,
+        "height": 843,
+        "web": "/illustrationes/a141/fidel-amore.webp",
+        "alt": "Partition de Fidel Amore",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4nbmPz8JtD/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 101,
+    "ratio": 1.471538,
+    "source": "/facsimile/a141/#scan-101",
+    "figures": []
+  },
+  {
+    "page": 102,
+    "ratio": 1.471538,
+    "source": "/facsimile/a141/#scan-102",
+    "figures": []
+  },
+  {
+    "page": 103,
+    "ratio": 1.471685,
+    "source": "/facsimile/a141/#scan-103",
+    "figures": []
+  },
+  {
+    "page": 104,
+    "ratio": 1.471538,
+    "source": "/facsimile/a141/#scan-104",
+    "figures": []
+  },
+  {
+    "page": 105,
+    "ratio": 1.471685,
+    "source": "/facsimile/a141/#scan-105",
+    "figures": []
+  },
+  {
+    "page": 106,
+    "ratio": 1.471685,
+    "source": "/facsimile/a141/#scan-106",
+    "figures": []
+  },
+  {
+    "page": 107,
+    "ratio": 1.471685,
+    "source": "/facsimile/a141/#scan-107",
+    "figures": []
+  },
+  {
+    "page": 108,
+    "ratio": 1.471538,
+    "source": "/facsimile/a141/#scan-108",
+    "figures": []
+  },
+  {
+    "page": 109,
+    "ratio": 1.471538,
+    "source": "/facsimile/a141/#scan-109",
+    "figures": []
+  },
+  {
+    "page": 110,
+    "ratio": 1.471304,
+    "source": "/facsimile/a141/#scan-110",
+    "figures": [
+      {
+        "id": "faune",
+        "box": [
+          0.5825,
+          0.3851,
+          0.9417,
+          0.6791
+        ],
+        "width": 413,
+        "height": 497,
+        "web": "/illustrationes/a141/faune.webp",
+        "alt": "Dessin du faune",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4ncGHACoQq/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 111,
+    "ratio": 1.471685,
+    "source": "/facsimile/a141/#scan-111",
+    "figures": [
+      {
+        "id": "licorne",
+        "box": [
+          0.6748,
+          0.277,
+          0.9126,
+          0.4561
+        ],
+        "width": 332,
+        "height": 367,
+        "web": "/illustrationes/a141/licorne.webp",
+        "alt": "Dessin de la licorne",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4ncGPhjdZ7/full/max/0/default.jpg"
+      }
+    ]
+  },
+  {
+    "page": 112,
+    "ratio": 1.471685,
+    "source": "/facsimile/a141/#scan-112",
+    "figures": [
+      {
+        "id": "palomar",
+        "box": [
+          0.0728,
+          0.0676,
+          0.4223,
+          0.2804
+        ],
+        "width": 487,
+        "height": 437,
+        "web": "/illustrationes/a141/palomar.webp",
+        "alt": "Illustration du télescope du mont Palomar",
+        "source": "https://api.onb.ac.at/iiif/image/v3/13191A52/uk4nGb4ncGWFGThP/full/max/0/default.jpg"
+      }
+    ]
+  }
+]

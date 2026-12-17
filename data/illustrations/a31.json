@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bandeau",
+    "role": "cover",
+    "page": 1,
+    "view": 1,
+    "label": "Unesim págine",
+    "box": [
+      0.06,
+      0.02,
+      0.94,
+      0.33
+    ],
+    "alt": "Bandeau de Kosmoglott, fascicule 31",
+    "issue": "a31",
+    "source": "https://archive.org/download/Kosmoglott-Cosmoglotta_1925_n031_dec/Kosmoglott-Cosmoglotta_%281925%29_n031_dec.pdf#page=1",
+    "source_credit": "BitArkivo / Internet Archive",
+    "width": 1320,
+    "height": 699,
+    "web": "/illustrationes/a31/bandeau.webp",
+    "original": "illustrations/originales/a31/bandeau.png"
+  }
+]

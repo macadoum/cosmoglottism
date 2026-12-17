@@ -538,36 +538,43 @@ def main(check):
     for issue in issues:
         identifier = issue["id"]
         cache = CACHE / identifier
-        raw = (cache / "transcription.html").read_bytes()
+        transcript = issue.get("transcript")
+        raw = (cache / "transcription.html").read_bytes() if transcript else None
         annotations = json_file(ROOT / "sources/annotations" / f"{identifier}.json")
         asset_path = ROOT / "data/illustrations" / f"{identifier}.json"
         assets = json_file(asset_path) if asset_path.exists() else []
-        edition, toc, markers, text = issue_content(issue, raw, annotations, assets)
+        edition, toc, markers, text = issue_content(issue, raw, annotations, assets) if raw is not None else ("", [], [], "")
         metadata = {k: v for k, v in issue.items() if k not in {"selector", "heading_xpath", "identity"}}
         metadata.update({k: v for k, v in annotations.get("metadata", {}).items()})
-        metadata["bibliography"] = bibliography_entry(issue, bibliography, raw)
+        metadata["bibliography"] = bibliography_entry(issue, bibliography, raw) if raw is not None else {
+            "source": issue.get("publication_plan", BIBLIOGRAPHY)
+        }
         metadata["reuse"] = {
             "text": "Mention d’usage non commercial sur PBworks."
-            if urlsplit(issue["transcript"]).hostname == "cosmoglotta.pbworks.com"
-            else "Aucune licence relevée dans le dépôt de la transcription.",
+            if transcript and urlsplit(transcript).hostname == "cosmoglotta.pbworks.com"
+            else "Aucune licence relevée dans le dépôt de la transcription." if transcript else None,
             "scan": json_file(cache / "iiif.json").get("rights") if issue.get("iiif")
-            else "Aucune licence renseignée dans la notice Internet Archive.",
+            else "Aucune licence renseignée dans la notice Internet Archive." if issue.get("pdf") else None,
             "public": "Conditions de republication à clarifier."
         }
         slug = f'{issue["series"].lower()}/{issue["year"]}/{issue["number"]:03}'
         path = f'/numeros/{slug}/'
-        title = f'Cosmoglotta {issue["series"]} {issue.get("number_label", issue["number"])}'
+        title = f'{issue["edition"] if issue["edition"] == "Kosmoglott" else "Cosmoglotta"} {issue["series"]} {issue.get("number_label", issue["number"])}'
         cover = next((a for a in assets if a["role"] == "cover"), None)
-        status = {"transcription": "importée", "collation": annotations.get("collation", "à compléter"),
+        status = {"transcription": annotations.get("transcription_status", "importée" if transcript else "indisponible"),
+                  "collation": annotations.get("collation", "à compléter"),
                   "scans": annotations.get("scans", "à vérifier")}
         catalogue.append(dict(metadata, title=title, path=path, status=status, cover=cover,
                               sections=len(toc), page_markers=markers, illustrations=len(assets),
-                              source_sha256=hashlib.sha256(raw).hexdigest(), text_sha256=key(text),
+                              source_sha256=hashlib.sha256(raw).hexdigest() if raw is not None else None, text_sha256=key(text),
                               words=len(text.split())))
         front = {"title": title, "layout": "issue", "issue_id": identifier, "toc_entries": toc,
                  "printed_pages": markers, "sections": len(toc)}
         lines = "\n".join(f"{name}: {json.dumps(value, ensure_ascii=False)}" for name, value in front.items())
-        write_generated(f"pages/numeros/{slug}.md", f"---\n{lines}\n---\n\n{edition}\n")
+        document = f"---\n{lines}\n---\n"
+        if edition:
+            document += f"\n{edition}\n"
+        write_generated(f"pages/numeros/{slug}.md", document)
     record = json.dumps(catalogue, ensure_ascii=False, indent=2) + "\n"
     write_generated("CATALOGUE.json", record)
     write_generated("data/catalogue.json", record)

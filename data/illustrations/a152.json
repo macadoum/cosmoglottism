@@ -1,0 +1,42 @@
+[
+  {
+    "id": "covriment",
+    "role": "cover",
+    "page": 17,
+    "label": "Covriment",
+    "box": [
+      0.008,
+      0.008,
+      0.992,
+      0.992
+    ],
+    "alt": "Couverture de Cosmoglotta A 152",
+    "issue": "a152",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kQoCV6hFs/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 1132,
+    "height": 1583,
+    "web": "/illustrationes/a152/covriment.webp",
+    "original": "illustrations/originales/a152/covriment.png"
+  },
+  {
+    "id": "angelus",
+    "role": "illustration",
+    "page": 28,
+    "after": 286,
+    "box": [
+      0.0388,
+      0.0473,
+      0.3107,
+      0.2568
+    ],
+    "alt": "Dessin accompagnant Origine del Angelus",
+    "issue": "a152",
+    "source": "https://api.onb.ac.at/iiif/image/v3/13191A59/uk4nGb4kRJCCi1vm/full/max/0/default.jpg",
+    "source_credit": "ANNO / Österreichische Nationalbibliothek",
+    "width": 354,
+    "height": 381,
+    "web": "/illustrationes/a152/angelus.webp",
+    "original": "illustrations/originales/a152/angelus.png"
+  }
+]

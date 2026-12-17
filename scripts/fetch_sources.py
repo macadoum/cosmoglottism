@@ -80,7 +80,7 @@ def iiif_views(issue, cache):
 
 def fetch_issue(issue, scans, text):
     cache = CACHE / issue["id"]
-    if text:
+    if text and "transcript" in issue:
         fetch(issue["transcript"], cache / "transcription.html", "html")
     if scans and "pdf" in issue:
         fetch(issue["pdf"], cache / "facsimile.pdf", "pdf", issue["pdf_sha1"])
