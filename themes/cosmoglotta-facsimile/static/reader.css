@@ -16,3 +16,111 @@ polygon[aria-pressed=true] {fill:#eab62e55;stroke:#935b05;stroke-width:1.6}
 #reading {overflow:auto;overscroll-behavior:contain}
 #gutter {position:absolute;right:-5px;top:0;width:10px;height:100%;cursor:ew-resize;touch-action:none;z-index:1}
 .icon {width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+@font-face {font-family:Source;src:url(/fonts/source-serif-pro-regular-latin.woff2)}
+@font-face {font-family:Source;font-weight:700;src:url(/fonts/source-serif-pro-bold-latin.woff2)}
+:root {
+  --ink:#1a3531;--paper:#fbf9f3;--line:#d8d6ca;--muted:#586860;--accent:#8b4b28;
+  --serif:Georgia,Source,serif;
+  color:var(--ink);background:var(--paper);font:15px/1.45 "Segoe UI",sans-serif;
+}
+button,select {font:inherit;color:inherit;background:transparent;cursor:pointer;border:none}
+button,select,.brand {min-height:39px;min-width:39px;justify-content:center;gap:8px;border-radius:5px}
+button:disabled {opacity:.3;cursor:default}
+button:hover:enabled,select:hover {background:#e8e9df}
+button[aria-pressed=true],button[aria-pressed=true]:hover {background:#1e4a42;color:white}
+:focus-visible {outline:2px solid #bd722b;outline-offset:-2px}
+a {color:var(--accent);text-underline-offset:3px}
+header,footer {padding:0 2vw;flex:none;gap:8px}
+header {height:62px;border-bottom:1px solid var(--line)}
+.brand {font:700 26px/1 var(--serif);color:var(--ink);letter-spacing:-.9px;text-decoration:none}
+.brand .icon {width:27px;height:27px;stroke:var(--accent)}
+#issues {padding:0 12px;gap:14px;margin-left:12px}
+#issues span {font:italic 16px var(--serif);color:var(--muted);padding-left:14px;border-left:1px solid var(--line)}
+#issues svg {width:15px}
+#toc {margin-left:auto;border:1px solid var(--line);padding:0 14px;font-weight:600}
+#stage {background:radial-gradient(ellipse at 50% 40%,#475853,#2e3e3a 84%);box-shadow:inset 0 2px 6px #0001}
+.leaf {background:#fff;box-shadow:0 10px 40px #09181355,0 1px 5px #0004}
+footer {height:58px;display:grid;grid-template-columns:1fr auto 1fr;gap:0;font-variant-numeric:tabular-nums}
+footer>div {gap:3px}
+footer>div:last-child {justify-content:end}
+.paging {gap:10px}
+.paging label {display:flex;align-items:center;gap:7px}
+#page {font-weight:600;padding:0 5px;border:1px solid var(--line);min-height:32px}
+#scale,#position,#total {font-size:14px;text-align:center;min-width:43px;color:var(--muted)}
+#zones,#full {margin-left:10px}
+#message {position:fixed;left:50%;transform:translateX(-50%);bottom:76px;padding:8px 16px;background:var(--ink);color:white;border-radius:5px;pointer-events:none;text-align:center;z-index:3}
+#message:empty {display:none}
+
+nav {padding:7px 12px;border-bottom:1px solid var(--line)}
+#copy {margin-left:auto}
+#reading {padding:30px clamp(20px,3vw,54px) 60px;scrollbar-color:#bdbfb5 transparent}
+#reading>* {max-width:38em;margin:auto}
+#byline {color:var(--accent);font-weight:600}
+#byline:not(:empty) {margin-bottom:10px}
+article {font:18px/1.62 var(--serif);color:#242d28;overflow-wrap:anywhere}
+article h2,article h3 {line-height:1.18;color:var(--ink);text-wrap:pretty}
+article h2 {margin:0 0 24px;font-size:1.63em;letter-spacing:-.45px}
+article p {margin:0 0 1em}
+article hr {border:none;border-top:1px solid var(--line);width:25%;margin:1em auto}
+article [lang=eo] {padding-left:1em;border-left:2px solid var(--line);color:#42554f}
+article img {display:block;width:100%;height:auto;margin:15px 0}
+figure {margin:18px 0}
+figcaption,.footnote {font-size:.87em;color:var(--muted)}
+figcaption a {display:block}
+.footnote {border-top:1px solid var(--line);padding:1em 0}
+.edition-credit {font-style:italic;text-align:right}
+#gutter::after {content:"";position:absolute;inset:calc(50% - 23px) 3px;background:#a6a99b;border:1px solid var(--paper);border-radius:8px}
+dialog {width:min(510px,94vw);max-height:80dvh;padding:0 24px 24px;background:var(--paper);color:inherit;border:0;border-radius:8px;overscroll-behavior:contain}
+dialog::backdrop {background:#11222080}
+dialog form {position:sticky;top:0;background:inherit;justify-content:space-between;border-bottom:1px solid var(--line)}
+dialog h2 {font:700 24px var(--serif)}
+#choices>button,#choices div>a {text-align:left;justify-content:space-between;padding:11px 6px;width:100%;border-bottom:1px solid var(--line);font:17px/1.35 var(--serif);border-radius:0}
+#choices div>a {display:block;text-decoration:none;color:inherit}
+#choices select {margin:12px 0;padding:0 8px;border:1px solid var(--line)}
+#choices div>a:hover,#choices [aria-current] {background:#e7e8de}
+#choices button span {color:var(--accent);font-size:14px}
+@media (max-width:900px) {
+  #issues span {display:none}
+  header,footer {padding:0 10px}
+  footer>div,.paging {gap:1px}
+  #zones,#full {margin:0}
+}
+@media (max-width:760px) {
+  header {height:51px;gap:2px;padding:0 6px}
+  .brand {font-size:21px}
+  .brand .icon,#toc span,#scale {display:none}
+  #toc {padding:0;border:0}
+  #issues {margin:0;padding:0 5px;gap:4px;font-size:13px}
+  main {flex-direction:column-reverse}
+  #panel {width:100%;height:clamp(115px,var(--height,49%),74%)}
+  #gutter {top:-8px;left:0;width:100%;height:18px;cursor:ns-resize}
+  #gutter::after {inset:6px calc(50% - 25px)}
+  nav {padding:7px 10px 1px}
+  #reading {padding:18px 21px 36px}
+  article {font-size:17px}
+  article h2 {font-size:1.35em}
+  footer {height:49px;display:flex;justify-content:space-between;padding:0 3px}
+  footer button {min-width:34px;padding:0}
+  #page {min-width:0;padding:0;font-size:14px}
+  #total {min-width:25px;font-size:12px}
+  .paging label {gap:3px}
+}
+@media (max-width:410px) {
+  footer {display:grid;height:88px;grid-template-columns:1fr 1fr;padding:0 9px}
+  .paging {grid-row:1;grid-column:1/3;justify-content:center;gap:14px}
+  footer button {min-width:40px}
+  #message {bottom:94px;width:max-content;max-width:90%}
+  #issues strong {font-size:12px}
+}
+@media (max-width:355px) {
+  .brand {font-size:17px}
+  header button {min-width:33px;padding:0}
+  footer button {min-width:36px}
+}
+@media (prefers-reduced-motion:no-preference) {
+  polygon {transition:fill .13s}
+  button {transition:background .12s}
+  #panel:not([hidden]) {animation:appear .14s ease-out}
+  @keyframes appear {from {opacity:.45} to {opacity:1}}
+}
