@@ -132,3 +132,11 @@ Branche locale `cosmoglotta-facsimile` depuis `c29fb7c`. Montage et commandes da
 - `pilot/test.mjs` a réussi dans Chromium. Décodage des 24 images, clic des 37 zones, comparaison des 16 sections HTML avant affichage avec le site classique, zoom, déplacement, superposition SVG, double page, volet redimensionnable, clavier, copie, permalien rechargé, note p. 8, plein écran et menus. Sélection et pincement simulés, largeurs 320, 390, 430, 768 et 1366 px. Aucun échec HTTP ni exception JavaScript observés pendant ces essais.
 - Contrôle ciblé du site classique déjà construit sur écran étroit, sommaire A 38 et recherche « transtemporanes ». Pagefind a aussi réindexé une copie isolée de cette page (2 259 mots). Aucun traitement global du fonds, aucun envoi distant.
 - Derniers jalons de développement avant documentation — `675a923`, `9187983`, `a73b520`, `96d83b8`.
+
+## Lecteur de 1927 · A 38 à A 43
+
+- 110 vues de revue et 60 vues de supplément. Associations A 38 / 7, A 39 / 8, A 40 / 9, A 42 / 10 et A 43 / 11 confirmées par le plan de parution et les cinq bandeaux « Supplement al Cosmoglotta ». A 41 n’a aucun supplément identifié.
+- Les 86 sections du Markdown rendu conservent le texte classique après exclusion des bandeaux de suppléments. Sept entrées accessibles uniquement par le sommaire, dont les cinq « Contenete » des nouvelles éditions, A 39 art-203 et A 41 art-171. Aucun texte inventé pour les suppléments.
+- 37 zones existantes conservées et 154 nouvelles zones provisoires relevées sur les scans. Contrôle des transitions d’article avec les coordonnées du texte des PDF. Les vues 2 et 19 d’A 41 partagent art-16. La vue 19 interrompt la suite de l’article art-236.
+- Chromium local a décodé les 170 images et contrôlé les 191 sélections. Tests des trois modes, du retour à chaque onglet, du glissement sans sélection, du zoom et de la vue générale, du volet, des permaliens, des superpositions et des gestes simulés. Le catalogue classique compilé avec l’export propose 11 accès. Commandes dans PLAN.md.
+- Jalons Git 6743642 et ae3a15a sur la branche cosmoglotta-facsimile.

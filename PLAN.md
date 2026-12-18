@@ -1,13 +1,10 @@
-# Cosmoglotta en fac-similé
+# Cosmoglotta en fac-similé · 1927
 
-## Pilote local
+La branche `cosmoglotta-facsimile` comporte A 38 à A 43 et cinq suppléments. [Catalogue local](http://127.0.0.1:8338/lectura/) et [catalogue public](https://cosmoglottism.netlify.app/lectura/). Le serveur local ouvre également A 38 à la racine pour conserver les anciens liens.
 
-Branche `cosmoglotta-facsimile`, issue A 38, janvier–février 1927. Le lecteur statique occupe la racine du site pilote. Les autres numéros du sélecteur ouvrent l’archive publique existante. Aucune autre édition n’est importée dans le pilote.
-
-- `themes/cosmoglotta-facsimile/` contient les modèles Twig et les ressources du lecteur.
-- `pilot/build.mjs` assemble dans `pilot/.local/` un projet Cecil autonome avec `pilot/cecil.yml`. Il reprend la page Markdown d’A 38, encadre le préambule dans une section et utilise le rendu HTML de Cecil. La sortie est `pilot/.local/_site/`.
-- `pilot/import.py` contrôle le PDF contre le catalogue, rend les vues WebP dans le cache local et prépare les fichiers JSON. Les images du panneau viennent de `static/illustrationes/a38/`.
-- Le catalogue et les sources éditoriales d’origine restent dans leurs emplacements habituels. La compilation de production ne sélectionne pas le nouveau thème.
+- `themes/cosmoglotta-facsimile/` contient les modèles Twig et le lecteur statique. Le catalogue classique conserve ses 247 fiches et ajoute les accès aux publications de `data/readers.json` quand cet export est présent.
+- `pilot/build.mjs` assemble dans `pilot/.local/` un projet Cecil autonome avec `pilot/cecil.yml`. Il reprend les six pages Markdown et isole les préambules. Les bandeaux des suppléments sont exclus du corps de la revue dans cette copie. La sortie est `pilot/.local/_site/lectura/`.
+- `pilot/render.py` vérifie les PDF contre le catalogue, crée des vues WebP de 2 000 pixels de large et des aperçus de 420 pixels. `pilot/import.py` produit les données séparées. Les images du volet proviennent de `static/illustrationes/`.
 
 ## Reprendre sur ce poste
 
@@ -20,7 +17,7 @@ $env:PHP_BIN = "$HOME\Documents\Codex\2026-09-04\cr-e-un-site-avec-le\work\tools
 node pilot/build.mjs --serve
 ```
 
-[Accueil local](http://127.0.0.1:8338/) · [Article bilingue](http://127.0.0.1:8338/#art-6) · [Annonce illustrée](http://127.0.0.1:8338/#art-181) · [Supplément](http://127.0.0.1:8338/#p-17).
+[Accueil local](http://127.0.0.1:8338/) · [Article bilingue](http://127.0.0.1:8338/#art-6) · [Annonce illustrée](http://127.0.0.1:8338/#art-181) · [Supplément](http://127.0.0.1:8338/lectura/a38/#s7/p-1).
 
 Pour recompiler sans lancer de serveur, omettre `--serve`. Pour servir seulement la dernière compilation, depuis `pilot/.local`, lancer `node ../../scripts/serve.mjs 8338`. Le serveur écoute sur la boucle locale.
 
@@ -30,16 +27,23 @@ Pour reproduire les tests, garder le serveur actif et lancer dans un autre termi
 $env:PLAYWRIGHT_MODULE = "$HOME\.cache\codex-runtimes\codex-primary-runtime\dependencies\node\node_modules\playwright"
 $env:CHROMIUM_BIN = (Get-ChildItem "$env:LOCALAPPDATA\ms-playwright" -Filter chrome.exe -Recurse | Select-Object -First 1).FullName
 node pilot/test.mjs
+node pilot/continuous.mjs
 ```
+
+## Publications et navigation
+
+`pilot/publications.json` décrit les associations attestées par le [Plan de Aparition](https://occidental-lang.com/cosmoglotta/planDeAparition.html). Chaque tableau peut référencer plusieurs suppléments. Le lecteur charge les clés de `tabs.json` puis les fichiers `issue.json` et `zones.json` de chaque publication. Les listes de transcriptions des suppléments sont vides en l’absence de source.
+
+Les liens utilisent le chemin du numéro et un fragment. Exemple [A 42 en continu](http://127.0.0.1:8338/lectura/a42/#art-11/p-2/strip) ou [supplément 10 en double page](http://127.0.0.1:8338/lectura/a42/#s10/p-4/double). Les anciens liens A 38 des vues 17 à 24 ouvrent les pages 1 à 8 du supplément. La page, le zoom, le cadrage, le mode, la sélection et le défilement du texte sont conservés par onglet pendant la session du lecteur. Après rechargement, le lien restitue la publication, la page, le mode et la sélection.
 
 ## Contrat de données v1
 
-- `issue.json` reprend identité, série, date de classement, période publiée, liens, empreinte et réserves du catalogue. Chaque page contient identifiant de vue, dimensions originales, fichier local, source et indicateur de supplément. Les vues 17 à 24 correspondent aux folios 1 à 8 du supplément.
-- Chaque entrée de lecture possède un identifiant unique dans le numéro, un type, un titre du sommaire, une liste d’auteurs et la clé de sa section HTML. `front` désigne le bandeau. Les 16 identifiants `art-…` viennent de la transcription préparée. Les conserver même si un import change les numéros de blocs. Les signatures sont relevées dans `pilot/a38/authors.json` sans développer les initiales.
-- `pilot/a38/zones.json` est le fichier maître des tracés. Les champs `issue` et `pdf_sha1` identifient la source. Une zone relie `page` et `article` à une liste ordonnée de sommets `[x,y]`. L’origine est le coin supérieur gauche de la vue entière, chaque axe allant de 0 à 1000. Le polygone se ferme automatiquement. Répéter la clé de l’article pour chaque colonne, bloc ou page. `draft` désigne un tracé provisoire, `reviewed` une relecture et `validated` une validation explicite.
+- `issue.json` reprend identité, série, date de classement, période publiée, liens, empreinte et réserves du catalogue. Chaque page contient identifiant de vue, dimensions originales, fichier local, source et indicateur de supplément. Les pages d’une publication repartent à 1. Le champ `view` est la position dans le PDF et `label` donne le folio lorsqu’il est identifié. A 41 utilise la position du scan en raison des feuillets intercalés.
+- Chaque entrée de lecture possède un identifiant unique dans le numéro, un type, un titre du sommaire, une liste d’auteurs et la clé de sa section HTML. `front` désigne le bandeau. Les 16 identifiants `art-…` viennent de la transcription préparée. Les conserver même si un import change les numéros de blocs. Les signatures sont relevées dans `pilot/<id>/authors.json` sans développer les initiales.
+- `pilot/<id>/zones.json` est le fichier maître des tracés. Les champs `issue` et `pdf_sha1` identifient la source. Une zone relie `page` et `article` à une liste ordonnée de sommets `[x,y]`. L’origine est le coin supérieur gauche de la vue entière, chaque axe allant de 0 à 1000. Le polygone se ferme automatiquement. Répéter la clé de l’article pour chaque colonne, bloc ou page. `draft` désigne un tracé provisoire, `reviewed` une relecture et `validated` une validation explicite.
 - L’URL du numéro suivie de `#art-82` ouvre le début d’un article. `#art-82/p-8` restaure une vue précise. Les autres thèmes peuvent reprendre ces clés et les JSON indépendamment des contrôles du lecteur.
 - Les prochaines étapes sont ordonnées dans [TODO.md](TODO.md).
 
 ## Publication séparée du lecteur dans le site classique
 
-Après compilation locale du pilote, exporter la branche dans un répertoire neuf avec git archive. Depuis le dépôt de travail, lancer `node pilot/export.mjs CHEMIN_EXPORT`. Le script ajoute les fichiers statiques à `static/lectura/a38/` dans cette copie. L’archive fournit les polices et illustrations. Construire ensuite cette copie avec la configuration Netlify habituelle. Le lecteur est disponible sous `/lectura/a38/` sans changement de thème à la racine. Une publication ultérieure du site depuis main seul omettrait le pilote.
+Après compilation locale du pilote, exporter la branche dans un répertoire neuf avec git archive. Depuis le dépôt de travail, lancer `node pilot/export.mjs CHEMIN_EXPORT`. Le script ajoute les fichiers statiques à `static/lectura/a38/` et le sommaire `data/readers.json` dans cette copie. L’archive fournit les polices et illustrations. Construire ensuite cette copie avec la configuration Netlify habituelle. Le lecteur est disponible sous `/lectura/` sans changement de thème à la racine. Une publication ultérieure du site depuis main seul omettrait le pilote.

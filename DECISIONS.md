@@ -6,3 +6,10 @@
 - Une transformation commune au scan et au SVG suffit pour une ou deux pages chargées à la fois. Les polygones utilisent un repère normalisé et sont indépendants du zoom. Aucun composant externe n’est nécessaire dans le navigateur.
 - La [transcription source](https://occidental-lang.com/cosmoglotta/nro/038.html) a déjà été importée. Conserver les choix de l’édition Markdown, y compris les deux notes et le texte parallèle. Retirer seulement les repères de pagination de la copie affichée dans le volet. L’OCR du PDF a servi au contrôle géométrique.
 - Les notices consultées ne donnent pas de licence explicite de rediffusion pour le PDF et le texte. Les [conditions ÖNB](https://www.onb.ac.at/nutzung) concernent ses propres fichiers et réservent les droits de tiers. Voir aussi [SOURCES.md](SOURCES.md). La diffusion publique reste à examiner séparément.
+
+## Extension aux six fascicules de 1927
+
+- Le [plan de parution](https://occidental-lang.com/cosmoglotta/planDeAparition.html) fournit les associations. Les bandeaux confirment les dates et le titre « Supplement al Cosmoglotta ». Les publications partagent un PDF de provenance mais leurs métadonnées, numéros, pages, zones et liens sont distincts.
+- Le lecteur d’origine utilise des transformations CSS et des calques SVG. La bande continue réutilise le même composant par page et les mêmes polygones. Les scans proches du centre passent en pleine résolution si nécessaire, avec au plus cinq vues détaillées simultanées. Les autres utilisent les aperçus.
+- Le déplacement libre met à jour le repère de page à partir du centre visible sans aimantation. Un changement d’onglet restaure aussi la position dans le plan du livre. Les entrées sans zone restent disponibles dans le sommaire sans créer d’association géométrique.
+- Le catalogue général affiche les liens grâce aux données d’export, sans remplacer le lecteur classique. L’index Pagefind continue de privilégier la transcription classique.

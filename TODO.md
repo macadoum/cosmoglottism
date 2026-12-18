@@ -1,7 +1,7 @@
-# Suite du pilote
+# Suite du lecteur de 1927
 
-1. Relire les 37 contours sur les vues agrandies, notamment les signatures, les filets, les deux notes et les annonces de la page 15. Consigner chaque validation. Conserver les références au PDF lors des corrections.
-2. Contrôler les gestes sur appareils physiques et le plein écran selon les navigateurs mobiles. Faire relire les libellés interlingues.
-3. Rechercher une transcription documentée du supplément nº 7. Le bandeau du supplément reste avec la dernière section, selon le Markdown existant. Ne pas rattacher les huit scans à des articles par conjecture.
-4. Clarifier les droits du texte, des scans et des illustrations avant toute décision de publication.
-5. Pour une extension ultérieure, paramétrer la sélection du numéro, les libellés Twig, le manifeste et les adresses. Préserver les identifiants. Tester l’alignement des blocs DjVu avec le PDF avant d’automatiser les zones et la revue des incertitudes. Reporter l’éditeur, la recherche globale du pilote et l’indexation des auteurs à une phase distincte.
+1. Relire les 191 tracés provisoires, surtout les colonnes bilingues, les annonces et les limites entre articles. Conserver les identifiants et les empreintes des PDF.
+2. Rechercher une transcription sourcée des suppléments 7 à 11. Ne pas remplacer les textes absents par l’OCR.
+3. Vérifier les cinq sommaires éditoriaux, le texte allemand d’A 39 et la photographie signalée dans A 41 sur d’autres exemplaires. Ils restent accessibles par le sommaire, sans correspondance forcée.
+4. Essayer le lecteur sur appareils physiques et faire relire les libellés interlingues. Les tests tactiles utilisent Chromium en émulation.
+5. Les licences de rediffusion restent à clarifier. Pour les publications ultérieures, inclure l’export du lecteur avec le catalogue classique.
