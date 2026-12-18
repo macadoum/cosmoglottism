@@ -13,3 +13,9 @@
 - Le lecteur d’origine utilise des transformations CSS et des calques SVG. La bande continue réutilise le même composant par page et les mêmes polygones. Les scans proches du centre passent en pleine résolution si nécessaire, avec au plus cinq vues détaillées simultanées. Les autres utilisent les aperçus.
 - Le déplacement libre met à jour le repère de page à partir du centre visible sans aimantation. Un changement d’onglet restaure aussi la position dans le plan du livre. Les entrées sans zone restent disponibles dans le sommaire sans créer d’association géométrique.
 - Le catalogue général affiche les liens grâce aux données d’export, sans remplacer le lecteur classique. L’index Pagefind continue de privilégier la transcription classique.
+
+## Repérage et annexes de la série B
+
+- Les clés de pilot/series-b/bN.json suivent les vues du manifeste de l’édition. Chaque rectangle contient la section puis les coordonnées gauche, haut, droite, bas sur 1 000. Le lecteur numérote les pages par onglet et conserve la clé de provenance et le lien IIIF de chaque image. Les couvertures peuvent venir d’un autre manifeste.
+- L’OCR local et l’inspection des scans ont servi au repérage initial. Les textes viennent des transcriptions existantes. La position des sommaires et les reprises d’articles ont priorité sur les repères approximatifs. Dans la copie destinée au lecteur, B 2 reprend « SVISSIA. » après le bulletin de Prague et B 19 réunit la suite de « Progreso » avec son début, en laissant les notes APIS dans leur section.
+- Les bandeaux de l’Occidental-Bulletin identifient les numéros 1, 3, 7, 10 et 11, joints respectivement à B 1, B 2, B 3 et B 4 pour les deux derniers. B 4 contient également International revúe pedagogic (vues 43 à 46, sans numéro attribué). B 16 annonce « Conversationes inter instructores », série III, feuille 5 (vues 101 à 108). Voir pilot/publications.json.

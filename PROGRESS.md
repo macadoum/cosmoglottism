@@ -141,3 +141,10 @@ Branche locale `cosmoglotta-facsimile` depuis `c29fb7c`. Montage et commandes da
 - Chromium local a décodé les 170 images et contrôlé les 191 sélections. Tests des trois modes, du retour à chaque onglet, du glissement sans sélection, du zoom et de la vue générale, du volet, des permaliens, des superpositions et des gestes simulés. Le catalogue classique compilé avec l’export propose 11 accès. Commandes dans PLAN.md.
 - Jalons Git 6743642 et ae3a15a sur la branche cosmoglotta-facsimile.
 Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet espace en présence du badge. Vérification des chevauchements de 320 à 1280 px et test navigateur des commandes visibles.
+
+## Série B · 1935–1942
+
+- Les 30 premiers numéros et sept publications jointes utilisent 426 scans. Les huit vues sans section transcrite restent accessibles sans zone. Les 647 rectangles provisoires desservent 386 sections, en comptant les en-têtes.
+- Contrôle local des 30 transcriptions par comparaison des occurrences de mots avec les éditions classiques. Tests Chromium des 647 sélections, décodage de toutes les images, quatre tailles d’écran pour les onglets de B 4 et tests de régression de la série A. Aucune validation philologique ne découle de ces tests.
+- Compilation intégrée de 247 fiches, 48 accès, 225 pages indexées par Pagefind et 21 129 liens locaux vérifiés. Les sources classiques et leurs repères sont conservés.
+- Jalons 50cbde6 et ba129e0 sur cosmoglotta-facsimile.

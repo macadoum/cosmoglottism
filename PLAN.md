@@ -47,3 +47,10 @@ Les liens utilisent le chemin du numéro et un fragment. Exemple [A 42 en contin
 ## Publication séparée du lecteur dans le site classique
 
 Après compilation locale du pilote, exporter la branche dans un répertoire neuf avec git archive. Depuis le dépôt de travail, lancer `node pilot/export.mjs CHEMIN_EXPORT`. Le script ajoute les fichiers statiques à `static/lectura/a38/` et le sommaire `data/readers.json` dans cette copie. L’archive fournit les polices et illustrations. Construire ensuite cette copie avec la configuration Netlify habituelle. Le lecteur est disponible sous `/lectura/` sans changement de thème à la racine. Une publication ultérieure du site depuis main seul omettrait le pilote.
+
+## Série B · B 1 à B 30
+
+- Construire le lecteur avec `node pilot/build.mjs --serve` (PHP, Python avec Pillow et pypdfium2). Consulter `http://127.0.0.1:8338/lectura/#serie-b`. Les ressources de la bibliothèque ÖNB sont déjà dans le dépôt. L’OCR ne participe pas à la compilation.
+- Depuis la racine, exécuter `node pilot/test.mjs`, `node pilot/continuous.mjs` et `node pilot/series-b.mjs` avec Chromium et Playwright. Les deux derniers prennent aussi une URL de production dans PUBLIC_URL.
+- Préférer l’export dans une copie propre décrit ci-dessus. Il inclut tous les lecteurs, les vignettes et la liste des accès. Les scans B restent dans static/facsimiles. Construire ensuite la copie avec `node scripts/build.mjs`.
+- Pour un envoi compact, `node pilot/export.mjs DOSSIER_NEUF --compact` produit lectura et readers.json à placer dans static et data du même commit. Reconstruire les images A et les vignettes B avec `python pilot/render.py` et `python pilot/series_b.py`, puis copier scans et preview depuis pilot/.local/static/lectura dans static/lectura avant la compilation classique. Vérifier 340 fichiers d’images A, 426 vignettes B et 48 publications.
