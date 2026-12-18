@@ -256,6 +256,13 @@ async function start() {
     dialog('Fontes e comandes');
     choices.append($('#help').content.cloneNode(true));
     $('#original').href = issue.scan;
+    $('#original').textContent = 'Facsimile · '+issue.scan_provider;
+    if (pages[focusedPage].source) {
+      const link=document.createElement('a');
+      link.href=pages[focusedPage].source;
+      link.textContent=pages[focusedPage].label+' · Original';
+      $('#original').after(document.createElement('br'),link);
+    }
     $('#text').hidden=!issue.transcript;
     if(issue.transcript) $('#text').href=issue.transcript;
     if(issue.evidence) {
@@ -277,7 +284,7 @@ async function start() {
       for (const item of catalog.filter(i => i.series === select.value)) {
         const a = document.createElement('a');
         a.href = item.url;
-        a.textContent = 'Nr ' + item.number + ' · ' + item.period + (item.interactive ? ' · Facsimile' : ' ↗');
+        a.textContent = (item.title || 'Nr ' + item.number) + ' · ' + item.period + (item.interactive ? ' · Facsimile' : ' ↗');
         a.onclick=()=>menu.close();
         list.append(a);
       }

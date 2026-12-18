@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 from render import render
+from series_b import compile_b
 
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -24,10 +25,13 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
         interactive=in_reader))
     if not in_reader:
         continue
-    views = render(edition, out/"scans")
     md = Path(f"pilot/.local/pages/lectura/{uid}.md").read_text(encoding="utf-8")
     fields = {k: json.loads(next(l.split(": ",1)[1] for l in md.splitlines() if l.startswith(k+": ")))
               for k in ("toc_entries","printed_pages")}
+    if edition["series"] == "B":
+        compile_b(edition, plan[uid], fields, md, navigation, out, save)
+        continue
+    views = render(edition, out/"scans")
     common = {k: edition[k] for k in ("scan","pdf","pdf_sha1","scan_provider","reuse")}
     common["iiif"] = "https://iiif.archive.org/iiif/3/"+edition["scan"].split("/")[-1]+"/manifest.json"
     label = f'Cosmoglotta — Nr. {edition["number"]}'

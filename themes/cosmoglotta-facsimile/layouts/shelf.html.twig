@@ -9,11 +9,16 @@
 <body class="shelf" data-pagefind-ignore="all">
   <section>
     <h1>Cosmoglotta · Facsimiles</h1>
-    {% for edition in site.data.readers %}
-      <a href="{{ edition.url }}"{% if edition.parent is defined %} class="extra"{% endif %}>
-        <span>{{ edition.parent is defined ? 'Supplement al Cosmoglotta' : 'Cosmoglotta' }} — Nr. {{ edition.number }}</span>
-        <small>{{ edition.period }}</small>
-      </a>
+    {% for series in ['A', 'B'] %}
+      <h2 id="serie-{{ series|lower }}">Serie {{ series }}</h2>
+      {% for edition in site.data.readers %}
+        {% if edition.series == series or (edition.parent|default('') starts with series|lower) %}
+          <a href="{{ edition.url }}"{% if edition.parent is defined %} class="extra"{% endif %}>
+            <span>{{ edition.title|default((edition.parent is defined ? 'Supplement al Cosmoglotta' : 'Cosmoglotta') ~ ' — Nr. ' ~ edition.number) }}</span>
+            <small>{{ edition.period }}</small>
+          </a>
+        {% endif %}
+      {% endfor %}
     {% endfor %}
     <a href="/">Cosmoglotta</a>
   </section>

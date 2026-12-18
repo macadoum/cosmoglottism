@@ -48,7 +48,7 @@
         </a>
         {% for reader in site.data.readers|default([]) %}
           {% if reader.id == issue.id or reader.parent|default('') == issue.id %}
-            <a class="reader-access" href="{{ reader.url }}">{{ reader.parent is defined ? 'Supplement al Cosmoglotta — Nr. ' ~ reader.number : 'Facsimile interactiv' }}</a><br>
+            <a class="reader-access" href="{{ reader.url }}">{{ reader.parent is defined ? reader.title|default('Supplement al Cosmoglotta — Nr. ' ~ reader.number) : 'Facsimile interactiv' }}</a><br>
           {% endif %}
         {% endfor %}
       </li>

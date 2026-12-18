@@ -15,6 +15,9 @@
   {% if issue.transcript is defined %}
   <div class="issue-body">
     <aside class="issue-side">
+      {% for reader in site.data.readers|default([]) %}
+        {% if reader.id == issue.id %}<p><a class="reader-access" href="{{ reader.url }}">Facsimile interactiv</a></p>{% endif %}
+      {% endfor %}
       <details class="contents" open>
         <summary>Contenete</summary>
         <nav aria-label="Contenete del númere">

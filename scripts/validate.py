@@ -29,6 +29,19 @@ def page_url(path):
     return url.removesuffix("index.html")
 
 
+def reader_anchor(target, fragment):
+    """The reader resolves publication/page fragments after loading its tabs."""
+    match = re.fullmatch(r"([a-z0-9]+)/(p-[0-9]+)", fragment)
+    if not match or target.parent.parent != SITE / "lectura":
+        return False
+    tab, page = match.groups()
+    tabs = target.with_name("tabs.json")
+    if not tabs.exists() or tab not in json.loads(tabs.read_bytes()):
+        return False
+    meta = json.loads((SITE / "lectura" / tab / "issue.json").read_bytes())
+    return meta.get("parent") == target.parent.name and any(p["id"] == page for p in meta["pages"])
+
+
 def verify_links(pages):
     count = 0
     errors = []
@@ -47,7 +60,8 @@ def verify_links(pages):
                 count += 1
                 if not target.is_file():
                     errors.append(f"{page_url(path)} → {url} : fichier absent")
-                elif fragment and target in pages and fragment not in pages[target].xpath("//@id"):
+                elif (fragment and target in pages and fragment not in pages[target].xpath("//@id")
+                      and not reader_anchor(target, fragment)):
                     errors.append(f"{page_url(path)} → {url} : ancre absente")
     if errors:
         raise SystemExit("\n".join(errors))

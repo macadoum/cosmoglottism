@@ -208,3 +208,10 @@ body.shelf:has(#nl-badge-frame) section {padding-bottom:72px}
   body:has(#nl-badge-frame) #total {display:none}
   body:has(#nl-badge-frame) #page {max-width:56px}
 }
+
+.shelf h2 {margin-top:1.75em;font:700 22px var(--serif)}
+.shelf a span, #tabs button {overflow-wrap:anywhere;min-width:0}
+@media (max-width:900px) {
+  #tabs:has(button:nth-child(4)) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #tabs button {justify-content:center}
+}

@@ -38,13 +38,13 @@ try {
    async function goCatalog(){
      await p.goto('/',{waitUntil:'domcontentloaded'});
      assert.equal(await p.locator('.issue-list li').count(),247);
-     assert.equal(await p.locator('.reader-access').count(),11);
+     assert.equal(await p.locator('.reader-access').count(),Object.values(plan).reduce((n,tabs)=>n+1+tabs.length,0));
      await p.locator('a[href="/lectura/a39/#s8/p-1"]').click();
      await p.waitForSelector('[data-doc=s8][aria-selected=true]');
    }
  }
  let count=0, scans=0;
- for(const [id,extra] of Object.entries(plan)){
+ for(const [id,extra] of Object.entries(plan).filter(([id])=>id.startsWith("a"))){
    await go('/lectura/'+id+'/#p-1/strip');
    const total=id==='a41'?30:16;
    assert.equal(await p.locator('.leaf').count(),total);

@@ -22,7 +22,7 @@
 <header>
   <a class="brand" href="/" title="Cosmoglotta">{{ ui.icon('book') }}Cosmoglotta</a>
   <button id="issues" aria-haspopup="dialog" title="Archives · Serie A e B">
-    <strong>Serie A · Nr {{ page.number }}</strong><span>{{ page.period }}</span>{{ ui.icon('down') }}
+    <strong>Serie {{ page.series_code }} · Nr {{ page.number }}</strong><span>{{ page.period }}</span>{{ ui.icon('down') }}
   </button>
   <button id="toc" aria-label="Sommarie" aria-haspopup="dialog">{{ ui.icon('list') }}<span>Sommarie</span></button>
   {{ ui.control('info','info','Fontes e comandes') }}
@@ -81,7 +81,7 @@
   Shift + fleches &nbsp; Mover &nbsp; · &nbsp; Esc &nbsp; Cluder</p>
   <p>In li bande continue, trena li págines o usa Shift e li rolette. Li vise general monstra li tot publication.</p>
   <p id="notice"></p>
-  <p><a id="original">Facsimile · BitArkivo / Internet Archive</a><br>
+  <p><a id="original">Facsimile</a><br>
   <a id="text">Transcription · Occidental-lang.com</a></p>
   <p>Li jures de republication resta a verificar.</p>
   <a href="https://cecil.app/">Creat con Cecil</a>
