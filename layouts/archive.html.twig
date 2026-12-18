@@ -46,6 +46,11 @@
           <h3>{{ issue.title }}</h3>
           <p>{{ issue.period }}{% if issue.transcript is not defined %} · {{ issue.facsimile_path is defined ? 'Facsimile' : 'Notice' }}{% endif %}</p>
         </a>
+        {% for reader in site.data.readers|default([]) %}
+          {% if reader.id == issue.id or reader.parent|default('') == issue.id %}
+            <a class="reader-access" href="{{ reader.url }}">{{ reader.parent is defined ? 'Supplement al Cosmoglotta — Nr. ' ~ reader.number : 'Facsimile interactiv' }}</a><br>
+          {% endif %}
+        {% endfor %}
       </li>
       {% endfor %}
     </ol>

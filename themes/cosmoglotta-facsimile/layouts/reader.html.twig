@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <title>{{ page.title }} · Facsimile</title>
-  <link rel="stylesheet" href="/reader.css">
-  <script type="module" src="/reader.js"></script>
+  <link rel="stylesheet" href="/lectura/reader.css">
+  <script type="module" src="/lectura/reader.js"></script>
 </head>
-<body>
+<body data-edition="{{ page.issue_id }}">
   {% include 'viewer.html.twig' %}
   <template id="source">{{ page.content|raw }}</template>
 </body>

@@ -1,61 +1,83 @@
-"""Rebuild one isolated issue from the archive and its Cecil Markdown."""
-import hashlib
+"""Compile independent publications, retaining source PDF view numbers."""
 import json
 from pathlib import Path
-import pypdfium2 as pdfium
+from render import render
 
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
-out = Path("pilot/.local/static")
+out = Path("pilot/.local/static/lectura")
 def save(name, value):
-    (out / name).write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
+    path = out / name
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
 
+plan = load("pilot/publications.json")
 catalog = load("CATALOGUE.json")
-edition = next(i for i in catalog if i["id"] == "a38")
-pdf = Path("static/facsimiles/a38.pdf")
-digest = hashlib.sha1(pdf.read_bytes()).hexdigest()
-if digest != edition["pdf_sha1"]:
-    raise ValueError("A38 PDF checksum mismatch")
-document = pdfium.PdfDocument(pdf)
-if len(document) != edition["views"]:
-    raise ValueError("Missing scans")
-issue = {key: edition[key] for key in ("id", "series", "number", "period", "date",
-         "scan", "pdf", "pdf_sha1", "scan_provider", "transcript", "notice", "reuse")}
-issue["pages"] = []
-issue["iiif"] = "https://iiif.archive.org/iiif/3/Kosmoglott-Cosmoglotta_1927_n038_jan-feb/manifest.json"
-assets = Path("scans") / digest
-(out / assets).mkdir(parents=True, exist_ok=True)
-for n, page in enumerate(document, 1):
-    supplement = n > edition["pages"]
-    path = assets / f"{n:02}.webp"
-    if not (out / path).exists():
-        image = page.render(scale=2000 / page.get_width()).to_pil()
-        image.save(out / path, quality=91, method=4)
-    label = f"Suplement nro 7 · p. {n-edition['pages']}" if supplement else f"Págine {n}"
-    issue["pages"].append(dict(id=f"p-{n}", label=label, supplement=supplement,
-        width=page.get_width(), height=page.get_height(), scan=path.as_posix(),
-        source=edition["pdf"] + f"#page={n}"))
-
-md = Path("pilot/.local/pages/index.md").read_text(encoding="utf-8")
-toc = json.loads(next(line for line in md.splitlines() if line.startswith("toc_entries:")).split(": ",1)[1])
-authors = load("pilot/a38/authors.json")
-issue["articles"] = [dict(id="front", section="front", title="Cosmoglotta · Nr 38", authors=[], kind="masthead")]
-for item in toc:
-    key = item["id"]
-    if md.count(f'id="{key}"') != 1:
-        raise ValueError(key)
-    issue["articles"].append(dict(**item, section=key, authors=authors.get(key, []), kind="section"))
-annotations = load("pilot/a38/zones.json")
-ids = {a["id"] for a in issue["articles"]}
-zones = annotations["zones"]
-assert annotations["pdf_sha1"] == digest
-assert ids == {z["article"] for z in zones}
-assert {z["page"] for z in zones} == {p["id"] for p in issue["pages"] if not p["supplement"]}
-for z in zones:
-    assert z["status"] in ("draft","reviewed","validated")
-    assert len(z["points"]) >= 3 and all(0 <= v <= 1000 for pair in z["points"] for v in pair)
-save("issue.json", issue)
-save("zones.json", annotations)
-save("navigation.json", [dict(id=i["id"], series=i["series"], number=i["number"], period=i["period"],
-    url="https://cosmoglottism.netlify.app" + i["path"]) for i in sorted(catalog,key=lambda i:i["number"])])
+navigation = []
+for edition in sorted(catalog,key=lambda i:i["number"]):
+    uid = edition["id"]
+    url = f"/lectura/{uid}/"
+    in_reader = uid in plan
+    navigation.append(dict(id=uid, series=edition["series"], number=edition["number"],
+        period=edition["period"], url=url if in_reader else "https://cosmoglottism.netlify.app"+edition["path"],
+        interactive=in_reader))
+    if not in_reader:
+        continue
+    views = render(edition, out/"scans")
+    md = Path(f"pilot/.local/pages/lectura/{uid}.md").read_text(encoding="utf-8")
+    fields = {k: json.loads(next(l.split(": ",1)[1] for l in md.splitlines() if l.startswith(k+": ")))
+              for k in ("toc_entries","printed_pages")}
+    common = {k: edition[k] for k in ("scan","pdf","pdf_sha1","scan_provider","reuse")}
+    common["iiif"] = "https://iiif.archive.org/iiif/3/"+edition["scan"].split("/")[-1]+"/manifest.json"
+    label = f'Cosmoglotta — Nr. {edition["number"]}'
+    main = dict(common, id=uid, title=label, number=edition["number"],series="A",
+        period=edition["period"], date=edition["date"],transcript=edition["transcript"],
+        notice=edition.get("notice",""), firstView=1,count=edition["pages"],articles=[],
+        evidence=edition["bibliography"]["source"], url=url)
+    authors = load(f"pilot/{uid}/authors.json")
+    for item in [{"id":"front","title":label}]+fields["toc_entries"]:
+        key = item["id"]
+        if md.count(f'id="{key}"') != 1:
+            raise ValueError(f"{uid} {key}")
+        main["articles"].append(dict(**item,section=key,authors=authors.get(key,[]),
+            kind="masthead" if key=="front" else "section"))
+    pubs = [main]
+    for extra in plan[uid]:
+        number = extra["number"]
+        if f"s.{number}" not in edition["bibliography"]["notice"]:
+            raise ValueError("Check Plan de Aparition")
+        supplement = dict(common,**extra,title=f"Supplement al Cosmoglotta — Nr. {number}",
+            series="Supplement", parent=uid, evidence=main["evidence"],transcript=None,
+            notice="Solmen facsimile. Null transcription disponibil.", articles=[],
+            url=url+"#"+extra["id"]+"/p-1")
+        pubs.append(supplement)
+        navigation.append(dict(id=extra["id"],series="Supplement",number=number,period=extra["period"],
+            url=supplement["url"],parent=uid,interactive=True))
+    covered = []
+    for doc in pubs:
+        key = doc["id"]
+        start = doc["firstView"] - 1
+        doc["pages"] = []
+        for j, view in enumerate(views[start:start+doc["count"]]):
+            folio = fields["printed_pages"][j] if doc is main else doc["firstFolio"]+j
+            label = f"Págine {folio}" if uid!="a41" else f"Image {j+1}"
+            doc["pages"].append(dict(view,id=f"p-{j+1}",label=label))
+            covered.append(view["view"])
+        zones = load(f"pilot/{uid}/zones.json") if doc is main else dict(
+            version=1,issue=key,pdf_sha1=doc["pdf_sha1"],viewBox=[0,0,1000,1000],zones=[])
+        assert zones["issue"] == key and zones["pdf_sha1"] == doc["pdf_sha1"]
+        mapped = {z["article"] for z in zones["zones"]}
+        ids = {a["id"] for a in doc["articles"]}
+        assert mapped <= ids
+        for z in zones["zones"]:
+            assert z["page"] in {p["id"] for p in doc["pages"]}
+            assert z["status"] in ("draft","reviewed","validated")
+            assert len(z["points"])>=3 and all(0<=v<=1000 for pair in z["points"] for v in pair)
+        save(key+"/issue.json",doc)
+        save(key+"/zones.json",zones)
+        print(key, len(doc["pages"]), "views", len(zones["zones"]), "zones, text only",sorted(ids-mapped))
+    assert covered == list(range(1,len(views)+1))
+    save(uid+"/tabs.json",[d["id"] for d in pubs])
+save("navigation.json",navigation)
+save("catalog.json",[entry for entry in navigation if entry["interactive"]])

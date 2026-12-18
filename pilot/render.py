@@ -1,0 +1,36 @@
+"""Cache independent views by source fingerprint. No modification of the PDFs."""
+import hashlib
+import json
+from pathlib import Path
+import pypdfium2 as pdfium
+from PIL import Image
+
+def render(edition, out):
+    source = Path("static/facsimiles") / (edition["id"] + ".pdf")
+    key = hashlib.sha1(source.read_bytes()).hexdigest()
+    if key != edition["pdf_sha1"]:
+        raise ValueError(f"{source}: fingerprint mismatch")
+    root = out / key
+    root.mkdir(exist_ok=True, parents=True)
+    views = []
+    with pdfium.PdfDocument(source) as pdf:
+        if len(pdf) != edition["views"]:
+            raise ValueError(f"{source}: view count mismatch")
+        for n, page in enumerate(pdf,1):
+            large, small = f"{n:02}.webp", f"{n:02}-s.webp"
+            if not (root/large).exists():
+                page.render(scale=2000/page.get_width()).to_pil().save(root/large,quality=91,method=3)
+            if not (root/small).exists():
+                with Image.open(root/large) as im:
+                    im.thumbnail((420,800))
+                    im.save(root/small, quality=80)
+            views.append(dict(width=page.get_width(),height=page.get_height(),
+                view=n,scan=f"/lectura/scans/{key}/{large}",preview=f"/lectura/scans/{key}/{small}",
+                source=edition["pdf"]+f"#page={n}"))
+    return views
+
+if __name__ == "__main__":
+    for e in json.loads(Path("CATALOGUE.json").read_text(encoding="utf-8")):
+        if e["series"] == "A" and 38 <= e["number"] <= 43:
+            print(e["id"],flush=True)
+            render(e,Path("pilot/.local/static/lectura/scans"))
