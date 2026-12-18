@@ -140,3 +140,4 @@ Branche locale `cosmoglotta-facsimile` depuis `c29fb7c`. Montage et commandes da
 - 37 zones existantes conservées et 154 nouvelles zones provisoires relevées sur les scans. Contrôle des transitions d’article avec les coordonnées du texte des PDF. Les vues 2 et 19 d’A 41 partagent art-16. La vue 19 interrompt la suite de l’article art-236.
 - Chromium local a décodé les 170 images et contrôlé les 191 sélections. Tests des trois modes, du retour à chaque onglet, du glissement sans sélection, du zoom et de la vue générale, du volet, des permaliens, des superpositions et des gestes simulés. Le catalogue classique compilé avec l’export propose 11 accès. Commandes dans PLAN.md.
 - Jalons Git 6743642 et ae3a15a sur la branche cosmoglotta-facsimile.
+Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet espace en présence du badge. Vérification des chevauchements de 320 à 1280 px et test navigateur des commandes visibles.

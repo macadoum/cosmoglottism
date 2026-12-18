@@ -164,6 +164,10 @@ try {
    await phone.waitForTimeout(120);
    assert(await phone.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&
      [...document.querySelectorAll('footer,header,#tabs,nav')].every(el=>el.scrollWidth<=el.clientWidth+1)), 'Overflow '+width);
+   assert(await phone.evaluate(()=>[...document.querySelectorAll('footer button,footer select')].every(el=>{
+     const r=el.getBoundingClientRect();
+     return !r.width || el.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));
+   })), 'Control obscured at '+width);
    if(process.env.SHOTS)await phone.screenshot({path:process.env.SHOTS+'/strip'+width+'.png'});
  }
  assert.deepEqual(errors,[]);
