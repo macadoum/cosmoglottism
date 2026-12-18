@@ -1,35 +1,60 @@
-// Coordinates are in the composite book plane. Both layers share one transform.
-export function viewport(stage, book, selectZone) {
+// All images and SVGs share a book plane. Zoom is relative to the fit scale.
+export function viewport(stage, book, selectZone, onPage) {
   const scaleLabel = document.querySelector('#scale');
   const pointers = new Map();
-  let width, height, fit, zoom, x, y, moved, start, zone;
+  let width, height, fit, zoom, x, y, moved, start, zone, strip;
+  let leaves = [], w, h, frame, lastPage;
+  const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
+  const nearest = () => {
+    const center = (w/2-x)/(fit*zoom);
+    return leaves.reduce((a,b) => Math.abs(center-a.mid)<=Math.abs(center-b.mid) ? a : b);
+  };
+  function update() {
+    frame = null;
+    const current = nearest();
+    const s = fit*zoom;
+    for (const leaf of leaves) {
+      const {img, mid, size, index} = leaf;
+      const visible = Math.abs(x+mid*s-w/2) < (w+size*s)/2 + 60;
+      const large = !strip || (visible && Math.abs(index-current.index)<=2 && size*s*devicePixelRatio>300);
+      const url = large ? img.dataset.scan : img.dataset.preview;
+      if (img.getAttribute('src') !== url) img.src = url;
+    }
+    if (strip && lastPage !== current.index) {
+      lastPage = current.index;
+      onPage(lastPage);
+    }
+  }
   function paint() {
     const s = fit * zoom;
-    const clamp = (n, extent, visible) => Math.min(visible - 40, Math.max(40 - extent * s, n));
-    x = clamp(x, width, stage.clientWidth);
-    y = clamp(y, height, stage.clientHeight);
+    if (strip) {
+      x = clamp(x,w/2-leaves.at(-1).mid*s,w/2-leaves[0].mid*s);
+    } else x = clamp(x,40-width*s,w-40);
+    y = clamp(y,40-height*s,h-40);
     book.style.transform = 'translate(' + x + 'px,' + y + 'px) scale(' + s + ')';
     scaleLabel.textContent = Math.round(100 * zoom) + '%';
+    if (!frame) frame = requestAnimationFrame(update);
   }
-  function resize(reset = false) {
-    if (!width || !stage.clientHeight) return;
-    const w = stage.clientWidth, h = stage.clientHeight;
-    const margin = w < 600 ? 12 : 40;
-    const previous = fit * zoom;
-    const cx = reset ? width / 2 : (resize.w / 2 - x) / previous;
-    const cy = reset ? height / 2 : (resize.h / 2 - y) / previous;
-    if (reset) zoom = 1;
-    fit = Math.max(.01, Math.min((w - margin) / width, (h - margin) / height));
-    x = w / 2 - cx * fit * zoom;
-    y = h / 2 - cy * fit * zoom;
-    resize.w = w;
-    resize.h = h;
+  function snapshot() {
+    if (!leaves.length) return;
+    return {zoom, cx:(w/2-x)/(fit*zoom), cy:(h/2-y)/(fit*zoom)};
+  }
+  function layout(index, saved) {
+    w=stage.clientWidth; h=stage.clientHeight;
+    const margin=w<600 ? 12 : 40;
+    fit=Math.max(.01, Math.min(strip ? Infinity : (w-margin)/width,(h-margin)/height));
+    zoom=saved?.zoom ?? 1;
+    const cx=saved?.cx ?? (strip ? leaves[index].mid : width/2);
+    x=w/2-cx*fit*zoom;
+    y=h/2-(saved?.cy ?? height/2)*fit*zoom;
     paint();
   }
-  new ResizeObserver(() => resize()).observe(stage);
-  function magnify(factor, a = stage.clientWidth / 2, b = stage.clientHeight / 2) {
+  new ResizeObserver(() => {
+    if (leaves.length && (stage.clientWidth!==w || stage.clientHeight!==h)) layout(0,snapshot());
+  }).observe(stage);
+  function magnify(factor, a = w/2, b = h/2) {
     const old = zoom;
-    zoom = Math.min(12, Math.max(.5, zoom * factor));
+    zoom = clamp(zoom*factor,strip ? Math.min(.5,(w-12)/width/fit) : .5,12);
     x = a - (a - x) * zoom / old;
     y = b - (b - y) * zoom / old;
     paint();
@@ -41,8 +66,11 @@ export function viewport(stage, book, selectZone) {
   }
   stage.addEventListener('wheel', e => {
     e.preventDefault();
-    magnify(Math.exp(-e.deltaY * (e.deltaMode ? .055 : .0018)), ...point(e));
-  }, { passive: false });
+    if (strip && !e.ctrlKey && (e.shiftKey || e.deltaX)) {
+      const unit=e.deltaMode ? 22 : 1;
+      pan(-(e.deltaX || e.deltaY)*unit,e.deltaX ? -e.deltaY*unit : 0);
+    } else magnify(Math.exp(-e.deltaY*(e.deltaMode ? .055 : .0018)),...point(e));
+  }, {passive:false});
   stage.onpointerdown = e => {
     if (e.button !== 0) return;
     stage.setPointerCapture(e.pointerId);
@@ -72,12 +100,30 @@ export function viewport(stage, book, selectZone) {
     if (!moved && zone && e.type === 'pointerup') selectZone(zone);
   };
   return {
-    magnify, pan, reset: () => resize(true),
-    show(sheets) {
+    magnify, pan, snapshot,
+    reset: () => layout(nearest().index),
+    overview() {
+      zoom=Math.min(1,(w-12)/width/fit);
+      x=(w-width*zoom*fit)/2; y=(h-height*zoom*fit)/2;
+      paint();
+    },
+    jump(index) {
+      if (zoom<.5) zoom=1;
+      x=w/2-leaves[index].mid*zoom*fit;
+      y=(h-height*zoom*fit)/2;
+      paint();
+    },
+    show(sheets, continuous, index, saved) {
+      strip=continuous;
+      lastPage=index;
       book.replaceChildren(...sheets);
-      width = book.offsetWidth;
-      height = book.offsetHeight;
-      resize(true);
+      width=book.offsetWidth;
+      height=book.offsetHeight;
+      leaves=sheets.map((el,i)=>({index:i,img:el.querySelector('img'),
+        mid:el.offsetLeft+el.offsetWidth/2,size:el.offsetWidth}));
+      layout(index,saved);
+      cancelAnimationFrame(frame);
+      update();
     }
   };
 }

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ie">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cosmoglotta · Facsimiles</title>
+  <link rel="stylesheet" href="/lectura/reader.css">
+</head>
+<body class="shelf" data-pagefind-ignore="all">
+  <section>
+    <h1>Cosmoglotta · Facsimiles</h1>
+    {% for edition in site.data.readers %}
+      <a href="{{ edition.url }}"{% if edition.parent is defined %} class="extra"{% endif %}>
+        <span>{{ edition.parent is defined ? 'Supplement al Cosmoglotta' : 'Cosmoglotta' }} — Nr. {{ edition.number }}</span>
+        <small>{{ edition.period }}</small>
+      </a>
+    {% endfor %}
+    <a href="/">Cosmoglotta</a>
+  </section>
+</body>
+</html>

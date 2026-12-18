@@ -1,0 +1,171 @@
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { readFileSync } from 'node:fs';
+const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE||'playwright');
+const online=!!process.env.PUBLIC_URL;
+const baseURL=process.env.PUBLIC_URL||'http://127.0.0.1:8338/';
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_BIN,args:['--disable-quic']});
+const errors=[];
+const plan=JSON.parse(readFileSync('pilot/publications.json'));
+const listen=p=>{
+  p.setDefaultTimeout(online?60000:6500);
+  p.on('pageerror',e=>errors.push(String(e)));
+  p.on('response',r=>{if(r.status()>=400) errors.push([r.status(),r.url()])});
+};
+try {
+ const p=await browser.newPage({baseURL,viewport:{width:1280,height:800}});
+ listen(p);
+ const settle=()=>p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))));
+ const dims=selector=>p.locator(selector).first().boundingBox();
+ const geometry=async()=>{
+   await settle();
+   assert(await p.evaluate(()=>[...document.querySelectorAll('.leaf')].every(el=>{
+     const a=el.querySelector('img').getBoundingClientRect();
+     const g=el.querySelector('svg').getScreenCTM();
+     return Math.abs(a.x-g.e)<.2 && Math.abs(a.y-g.f)<.2 &&
+       Math.abs(a.width-g.a*1000)<.2 && Math.abs(a.height-g.d*1000)<.2;
+   })));
+ };
+ const go=async path=>{
+   for(let i=0;i<3;i++)try {
+     const r=await p.goto(path,{waitUntil:'domcontentloaded'});
+     if (r) assert.equal(r.status(),200,path); else await p.waitForTimeout(100);break;
+   }catch(e){if(i===2)throw e}
+   await p.waitForSelector('.leaf img');
+ };
+ if(online){
+   await goCatalog();
+   async function goCatalog(){
+     await p.goto('/',{waitUntil:'domcontentloaded'});
+     assert.equal(await p.locator('.issue-list li').count(),247);
+     assert.equal(await p.locator('.reader-access').count(),11);
+     await p.locator('a[href="/lectura/a39/#s8/p-1"]').click();
+     await p.waitForSelector('[data-doc=s8][aria-selected=true]');
+   }
+ }
+ let count=0, scans=0;
+ for(const [id,extra] of Object.entries(plan)){
+   await go('/lectura/'+id+'/#p-1/strip');
+   const total=id==='a41'?30:16;
+   assert.equal(await p.locator('.leaf').count(),total);
+   assert.equal(await p.isVisible('#tabs'),!!extra.length);
+   const zones=JSON.parse(readFileSync('pilot/'+id+'/zones.json')).zones;
+   assert.equal(await p.locator('polygon').count(),zones.length);
+   assert(await p.evaluate(()=>[...document.querySelectorAll('.leaf img')].filter(el=>el.src.endsWith('-s.webp')).length>5));
+   await geometry();
+   const hits=await p.evaluate(()=>[...document.querySelectorAll('polygon')].map(z=>{
+     const source=document.querySelector('#source').content;
+     if(!source.querySelector('#'+z.dataset.article))throw Error('Missing '+z.dataset.article);
+     return [z.closest('.leaf').dataset.page,z.dataset.article];
+   }));
+   assert.deepEqual(hits,zones.map(z=>[z.page,z.article]));
+   if(!online) {
+     for(let i=0;i<zones.length;i++) {
+       const z=zones[i], index=Number(z.page.slice(2))-1;
+       await p.selectOption('#page',{value:String(index)});
+       await settle();
+       const zone=p.locator('polygon').nth(i);
+       await zone.click();
+       assert.equal(await p.locator('article section').first().getAttribute('id'),z.article);
+       assert.equal(await zone.getAttribute('aria-pressed'),'true');
+     }
+     await p.click('#close');
+   }
+   count+=hits.length;
+   for(const doc of [id,...extra.map(e=>e.id)]) {
+     if(doc!==id) {
+       await p.click('[data-doc='+doc+']');
+       assert.equal(await p.locator('.leaf').count(),extra.find(e=>e.id===doc).count);
+       assert.equal(await p.locator('polygon').count(),0);
+       assert(await p.isDisabled('#toc'));
+     }
+     const images=await p.locator('.leaf img').evaluateAll(imgs=>imgs.map(i=>i.dataset.scan));
+     scans+=images.length;
+     if(!online) await p.evaluate(async urls=>{
+       for(const url of urls) {const im=new Image();im.src=url;await im.decode();}
+     },images);
+     else {
+       await p.locator('.leaf img').first().evaluate(i=>i.decode());
+       await p.selectOption('#page',{value:String(images.length-1)});
+       await settle();
+       await p.locator('.leaf img').last().evaluate(i=>i.decode());
+     }
+   }
+   console.log(id,total,hits.length,'zones OK');
+ }
+ assert.equal(scans,170);
+ assert.equal(count,191);
+ await go('/lectura/a38/#art-91/p-9/strip');
+ await p.waitForSelector('article #art-91');
+ await p.click('#plus');
+ await p.locator('#reading').evaluate(e=>e.scrollTop=245);
+ await settle();
+ const before=await dims('#book');
+ await p.click('[data-doc=s7]');
+ assert.equal(await p.textContent('#total'),'/ 8');
+ await p.selectOption('#page',{value:'4'});
+ await p.click('#double');
+ await p.click('#plus');
+ const supURL=p.url();
+ await p.click('[data-doc=a38]');
+ await settle();
+ assert.equal(await p.inputValue('#page'),'8');
+ assert.equal(await p.textContent('#scale'),'125%');
+ assert.equal(await p.locator('#reading').evaluate(e=>e.scrollTop),245);
+ assert.equal(await p.getAttribute('#strip','aria-pressed'),'true');
+ assert(Math.abs((await dims('#book')).x-before.x)<1);
+ await p.click('[data-doc=s7]');
+ assert.equal(p.url(),supURL);
+ await p.reload();
+ await p.waitForSelector('[data-doc=s7][aria-selected=true]');
+ assert.equal(await p.inputValue('#page'),'3');
+ await go('/lectura/a38/#p-17');
+ assert.equal(await p.getAttribute('[data-doc=s7]','aria-selected'),'true');
+ await go('/lectura/a41/#p-16/strip');
+ const stage=await dims('#stage'), x=stage.x+stage.width/2,y=stage.y+stage.height/2;
+ await p.mouse.move(x,y);await p.mouse.down();await p.mouse.move(x-490,y+24,{steps:10});await p.mouse.up();
+ await settle();
+ assert(await p.isHidden('#panel'));
+ assert.equal(await p.inputValue('#page'),'16');
+ await p.mouse.move(x,y); await p.mouse.wheel(540,0);
+ await p.waitForFunction(()=>Number(document.querySelector('#page').value)>=17);
+ await p.mouse.wheel(0,-200);
+ await p.waitForFunction(()=>parseInt(document.querySelector('#scale').textContent)>100);
+ await geometry();
+ await p.click('#overview');await settle();
+ assert((await dims('#book')).width<=stage.width+1);
+ await p.selectOption('#page',{value:'18'});
+ await p.locator('[data-page=p-19] [data-article=art-156]').last().click();
+ await p.click('#single');await p.click('#double');await p.click('#strip');
+ assert.equal(await p.inputValue('#page'),'18');
+ assert(await p.isVisible('article #art-156'));
+ await geometry();
+ await p.click('#fit'); await p.click('#close');
+ await p.click('#toc');await p.locator('#choices button').filter({hasText:'Fotografie'}).click();
+ assert(await p.isVisible('article #art-171'));
+ const phone=await browser.newPage({baseURL,hasTouch:true,isMobile:true,viewport:{width:390,height:844}});
+ listen(phone);
+ await phone.goto('/lectura/a42/#p-2/strip',{waitUntil:'domcontentloaded'});
+ await phone.waitForSelector('.leaf');
+ const cdp=await phone.context().newCDPSession(phone);
+ const send=(type,x)=>cdp.send('Input.dispatchTouchEvent',{type,touchPoints:x?[{x,y:280,id:1}]:[]});
+ await send('touchStart',365);
+ for(const x of [300,200,100,20]) await send('touchMove',x);
+ await send('touchEnd');
+ await phone.waitForFunction(()=>document.querySelector('#page').value==='2');
+ assert(await phone.isHidden('#panel'));
+ await phone.selectOption('#page',{value:'1'});
+ await phone.locator('[data-page=p-2] polygon').last().tap();
+ await phone.waitForSelector('article #art-11');
+ await phone.tap('[data-doc=s10]');await phone.tap('[data-doc=a42]');
+ await phone.waitForSelector('article #art-11');
+ for(const [width,height] of [[320,640],[390,844],[768,1024],[844,390]]) {
+   await phone.setViewportSize({width,height});
+   await phone.waitForTimeout(120);
+   assert(await phone.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&
+     [...document.querySelectorAll('footer,header,#tabs,nav')].every(el=>el.scrollWidth<=el.clientWidth+1)), 'Overflow '+width);
+   if(process.env.SHOTS)await phone.screenshot({path:process.env.SHOTS+'/strip'+width+'.png'});
+ }
+ assert.deepEqual(errors,[]);
+ console.log('170 scans, 191 zones, tabs, view state, links, pan, overview and touch OK');
+} finally { await browser.close(); }

@@ -10,7 +10,7 @@ const dest = resolve(root,'static/lectura');
 if (existsSync(dest)) throw new Error('Destination exists: ' + dest);
 const read = file => readFileSync(resolve(src,file),'utf8');
 const catalog = JSON.parse(read('catalog.json'));
-cpSync(src,dest,{recursive:true});
+cpSync(src,dest,{recursive:true,filter:path=>!path.endsWith('.xml')});
 for (const item of catalog) {
   const issue = JSON.parse(read(item.id+'/issue.json'));
   for (const p of issue.pages) for (const asset of [p.scan,p.preview])

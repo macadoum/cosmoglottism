@@ -7,7 +7,9 @@ export function sheet(page, annotations, title, fail) {
   scan.alt = page.label;
   scan.onerror = fail;
   scan.draggable = false;
-  scan.src = page.scan;
+  scan.dataset.scan = page.scan;
+  scan.dataset.preview = page.preview;
+  scan.decoding = 'async';
   const svg = name => document.createElementNS('http://www.w3.org/2000/svg', name);
   const overlay = svg('svg');
   overlay.setAttribute('viewBox', '0 0 1000 1000');

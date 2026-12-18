@@ -17,37 +17,72 @@ function message(text, persist = false) {
 }
 
 async function start() {
-  const [issue, annotations] = await Promise.all([json('issue.json'),json('zones.json')]);
-  const { pages, articles } = issue;
+  const uid = document.body.dataset.edition;
+  const keys = await json('/lectura/'+uid+'/tabs.json');
+  const docs = await Promise.all(keys.map(async key => {
+    const root='/lectura/'+key+'/';
+    const [meta, annotations]=await Promise.all([json(root+'issue.json'),json(root+'zones.json')]);
+    return {...meta,zones:annotations.zones};
+  }));
+  const main=docs[0], saved=new Map(), tabs=$('#tabs');
   const source = $('#source').content, panel = $('#panel'), book = $('#book');
-  const menu = $('#menu'), choices = $('#choices'), mobile = matchMedia('(max-width: 760px)');
+  const menu = $('#menu'), choices = $('#choices'), mobile = matchMedia('(max-width: 760px) and (min-height: 491px), (max-width: 490px) and (orientation: portrait)');
+  let issue, pages, articles, page=-1, focusedPage=0, active, mode='single', outlines=false;
   const title = id => articles.find(a => a.id === id).title;
-  const first = id => pages.findIndex(p => p.id === annotations.zones.find(z => z.article === id)?.page);
-  let page = -1, focusedPage = 0, active, spread = false, outlines = false;
-  function selectZone(zone) {
-    const id = zone.closest('.leaf').dataset.page;
-    go(pages.findIndex(p => p.id === id), zone.dataset.article);
+  const first = id => pages.findIndex(p => p.id === issue.zones.find(z => z.article === id)?.page);
+  const align = n => mode==='double' && n>0 ? n-(n+1)%2 : n;
+  const indices = n => mode==='double' && n>0 && n<pages.length-1 ? [n,n+1] : [n];
+  function hash() {
+    return '#'+[issue===main ? '' : issue.id,active,pages[focusedPage].id,
+      mode==='single' ? '' : mode].filter(Boolean).join('/');
   }
-  const viewer = viewport($('#stage'), book, selectZone);
-  const indices = n => spread && n > 0 && n < pages.length - 1 ? [n,n+1] : [n];
-  const align = n => spread && n > 0 ? n - (n+1)%2 : n;
-  function show(n) {
-    page = align(n);
-    const current = indices(page);
-    viewer.show(current.map(i => sheet(pages[i], annotations.zones, title, () =>
-      message('Li facsimile ne es disponibil.', true))));
-    for (const option of $('#page').options) {
-      const i = Number(option.value);
-      option.hidden = i !== align(i);
-      option.textContent = indices(i).map(n => n+1).join('–');
+  function remember(replace=false) {
+    if (location.hash!==hash()) history[replace?'replaceState':'pushState'](null,'',hash());
+  }
+  function selectZone(zone) {
+    const id=zone.closest('.leaf').dataset.page;
+    go(pages.findIndex(p=>p.id===id),zone.dataset.article,false);
+  }
+  const viewer=viewport($('#stage'),book,selectZone,n=>{
+    if (mode!=='strip' || n===focusedPage) return;
+    page=focusedPage=n;
+    indicate();
+    remember(true);
+  });
+  function indicate() {
+    $('#page').value=page;
+    $('#prev').disabled=!page;
+    $('#next').disabled=indices(page).at(-1)===pages.length-1;
+  }
+  function controls() {
+    const select=$('#page');
+    select.replaceChildren();
+    pages.forEach((p,i)=>{
+      if (align(i)!==i) return;
+      const option=new Option(indices(i).map(n=>n+1).join('–'),i);
+      option.title=p.label;
+      select.add(option);
+    });
+    $('#total').textContent='/ '+pages.length;
+    for(const name of ['single','double','strip']) pressed(name,mode===name);
+    $('#overview').hidden=mode!=='strip';
+    $('#fit').title=mode==='strip' ? 'Adaptar al altore' : 'Adaptar al fenestre';
+    $('#fit').setAttribute('aria-label',$('#fit').title);
+    $('#toc').disabled=!articles.length;
+    $('#zones').disabled=!issue.zones.length;
+    $('#toc').title=articles.length ? 'Sommarie' : issue.notice;
+    for(const el of tabs.children) {
+      const current=el.dataset.doc===issue.id;
+      el.setAttribute('aria-selected',current);
+      el.tabIndex=current ? 0 : -1;
     }
-    $('#page').value = page;
-    $('#prev').disabled = !page;
-    $('#next').disabled = current.at(-1) === pages.length-1;
-    $('#total').textContent = '/ ' + pages.length;
-    pressed('single', !spread);
-    pressed('double', spread);
-    if (pages[page].supplement) message('Suplement nro 7 · Solmen facsimile');
+  }
+  function show(n, state) {
+    page=align(n);
+    const strip=mode==='strip';
+    const current=strip ? pages : indices(page).map(i=>pages[i]);
+    viewer.show(current.map(p=>sheet(p,issue.zones,title,()=>
+      message('Li facsimile ne es disponibil.',true))),strip,n,state);
   }
   function mark(hover) {
     for (const zone of book.querySelectorAll('polygon')) {
@@ -80,51 +115,96 @@ async function start() {
     body.append(fragment);
     $('#reading').scrollTop = 0;
   }
-  function go(n, id, remember = true) {
-    if (n < 0 || n >= pages.length) return;
-    focusedPage = n;
-    if (id !== active) read(id);
-    if (align(n) !== page) show(n);
+
+  function go(n,id,jump=true,historyMode='push',position) {
+    if (n<0 || n>=pages.length) return;
+    focusedPage=n;
+    if (id!==active) read(id);
+    if (page<0 || (mode!=='strip' && page!==align(n))) show(n,position);
+    else if (mode==='strip') {
+      page=n;
+      if(jump) viewer.jump(n);
+    }
     mark();
-    const hash = '#' + (id ? id + '/' : '') + pages[n].id;
-    if (remember && location.hash !== hash) history.pushState(null, '', hash);
+    indicate();
+    if (historyMode!=='none') remember(historyMode==='replace');
+  }
+  function activate(doc,target,back=false) {
+    if (issue && doc!==issue)
+      saved.set(issue.id,{n:focusedPage,id:active,mode,position:viewer.snapshot(),scroll:$('#reading').scrollTop});
+    const old=saved.get(doc.id);
+    const state=target ?? old ?? {n:0,mode};
+    const restore=old && state.n===old.n && state.id===old.id && state.mode===old.mode;
+    issue=doc; pages=doc.pages; articles=doc.articles;
+    mode=state.mode;
+    page=-1;
+    active=undefined;
+    panel.hidden=true;
+    $('article').replaceChildren();
+    document.title=doc.title+' · Facsimile';
+    controls();
+    go(state.n,state.id,false,back?'none':'push',restore ? old.position : undefined);
+    if (restore) $('#reading').scrollTop=old.scroll;
+    message(doc!==main ? doc.notice : '');
   }
   function restore() {
-    const parts = location.hash.slice(1).split('/');
-    const id = articles.find(a => a.id === parts[0])?.id;
-    const n = pages.findIndex(p => p.id === parts.at(-1));
-    go(n >= 0 ? n : id ? first(id) : 0, id, false);
+    const parts=location.hash.slice(1).split('/');
+    let doc=docs.find(d=>d.id===parts[0]) ?? main;
+    const token=parts.find(s=>/^p-\d+$/.test(s));
+    let n=token ? Number(token.slice(2))-1 : -1;
+    // The old A38 links counted supplementary views from 17 onwards.
+    if(doc===main && uid==='a38' && n>=16 && n<24) {doc=docs[1]; n-=16;}
+    const id=doc.articles.find(a=>parts.includes(a.id))?.id;
+    const zone=doc.zones.find(z=>z.article===id);
+    if(n<0 || n>=doc.pages.length) n=Math.max(0,doc.pages.findIndex(p=>p.id===zone?.page));
+    activate(doc,{n,id,mode:parts.includes('strip')?'strip':parts.includes('double')?'double':'single'},true);
   }
-  function openArticle(id) { go(first(id), id); }
+  tabs.hidden=docs.length<2;
+  for(const doc of docs) {
+    const tab=document.createElement('button');
+    tab.dataset.doc=doc.id;
+    tab.textContent=doc.title.replace('Nr. ', 'Nr.\u00a0');
+    tab.setAttribute('role','tab');
+    tab.setAttribute('aria-controls','stage');
+    tab.onclick=()=>{if(doc!==issue) activate(doc);};
+    tabs.append(tab);
+  }
+  tabs.onkeydown=e=>{
+    if(!['ArrowLeft','ArrowRight'].includes(e.key)) return;
+    e.preventDefault(); e.stopPropagation();
+    const i=(docs.indexOf(issue)+(e.key==='ArrowRight'?1:-1)+docs.length)%docs.length;
+    tabs.children[i].click(); tabs.children[i].focus();
+  };
+  function openArticle(id) {
+    const n=first(id);
+    go(n<0?focusedPage:n,id,n>=0);
+    if (n<0) message('Solmen textu · null zone identificat');
+  }
   const adjacent = delta => {
-    const target = articles[articles.findIndex(a => a.id === active) + delta];
+    const target = articles[articles.findIndex(a=>a.id===active)+delta];
     if (target) openArticle(target.id);
   };
-  window.onpopstate = restore;
-  on('before', () => adjacent(-1));
-  on('after', () => adjacent(1));
-  on('close', () => { go(focusedPage); $('#stage').focus(); });
-  on('prev', () => go(align(page-1), active));
-  on('next', () => go(indices(page).at(-1)+1, active));
-  function mode(value) {
-    spread = value;
-    page = -1;
-    go(focusedPage, active, false);
-  }
-  on('single', () => mode(false));
-  on('double', () => mode(true));
-  on('zones', () => {
-    outlines = !outlines;
-    pressed('zones', outlines);
-    book.classList.toggle('outlines', outlines);
+  window.onpopstate=restore;
+  on('before',()=>adjacent(-1));
+  on('after',()=>adjacent(1));
+  on('close',()=>{go(focusedPage,undefined,false);$('#stage').focus();});
+  on('prev',()=>go(align(page-1),active));
+  on('next',()=>go(indices(page).at(-1)+1,active));
+  for (const name of ['single','double','strip']) on(name,()=>{
+    if(mode===name) return;
+    mode=name;
+    controls();
+    show(focusedPage);
+    mark(); indicate(); remember();
   });
-  pressed('zones', false);
-  pages.forEach((p, i) => {
-    const option = new Option(i+1, i);
-    option.title = p.label;
-    $('#page').add(option);
+  on('overview',viewer.overview);
+  on('zones',()=>{
+    outlines=!outlines;
+    pressed('zones',outlines);
+    book.classList.toggle('outlines',outlines);
   });
-  $('#page').onchange = e => { go(Number(e.target.value), active); e.target.value = page; };
+  pressed('zones',false);
+  $('#page').onchange=e=>go(Number(e.target.value),active);
   on('plus', () => viewer.magnify(1.25));
   on('minus', () => viewer.magnify(.8));
   on('fit', viewer.reset);
@@ -140,7 +220,7 @@ async function start() {
     catch { window.prompt('Copiar', value); }
   }
   on('copy', () => copy($('article').innerText));
-  on('link', () => copy(location.href.split('#')[0] + '#' + active));
+  on('link', () => copy(location.href.split('#')[0] + hash()));
   $('article').onclick = e => {
     const link = e.target.closest('a');
     if (!link) return;
@@ -165,7 +245,7 @@ async function start() {
       const button = document.createElement('button');
       button.textContent = entry.title;
       const number = document.createElement('span');
-      number.textContent = first(entry.id) + 1;
+      number.textContent = first(entry.id)<0 ? 'Textu' : first(entry.id)+1;
       button.append(number);
       if (entry.id === active) button.setAttribute('aria-current','true');
       button.onclick = () => { menu.close(); openArticle(entry.id); };
@@ -176,22 +256,29 @@ async function start() {
     dialog('Fontes e comandes');
     choices.append($('#help').content.cloneNode(true));
     $('#original').href = issue.scan;
-    $('#text').href = issue.transcript;
+    $('#text').hidden=!issue.transcript;
+    if(issue.transcript) $('#text').href=issue.transcript;
+    if(issue.evidence) {
+      const link=document.createElement('a');
+      link.href=issue.evidence; link.textContent='Plan de Aparition';
+      $('#notice').after(link);
+    }
     $('#notice').textContent = issue.notice;
   });
   on('issues', async () => {
-    const catalog = await json('navigation.json');
+    const catalog = await json('/lectura/navigation.json');
     dialog('Archives');
     const select = document.createElement('select'), list = document.createElement('div');
     select.setAttribute('aria-label','Serie');
-    for (const s of ['A','B']) select.add(new Option('Serie ' + s, s));
+    for (const s of ['A','B','Supplement']) select.add(new Option(s==='Supplement'?'Supplementes':'Serie '+s,s));
     select.value = issue.series;
     select.onchange = () => {
       list.replaceChildren();
       for (const item of catalog.filter(i => i.series === select.value)) {
         const a = document.createElement('a');
-        a.href = item.id === issue.id ? './' : item.url;
-        a.textContent = 'Nr ' + item.number + ' · ' + item.period + (item.id === issue.id ? ' · Facsimile' : ' ↗');
+        a.href = item.url;
+        a.textContent = 'Nr ' + item.number + ' · ' + item.period + (item.interactive ? ' · Facsimile' : ' ↗');
+        a.onclick=()=>menu.close();
         list.append(a);
       }
     };

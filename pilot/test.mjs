@@ -27,7 +27,11 @@ try {
   await old.goto(original + path);
   const sections = page => page.evaluate(() => {
     const source = document.querySelector('#source')?.content || document;
-    return Object.fromEntries([...source.querySelectorAll('section.review-article')].map(n => [n.id,n.innerHTML]));
+    return Object.fromEntries([...source.querySelectorAll('section.review-article')].map(n => {
+      const copy=n.cloneNode(true);
+      copy.querySelector('#bandeau-suplement')?.remove();
+      return [n.id,copy.innerHTML.trim()];
+    }));
   });
   const reference = await sections(old);
   assert.equal(Object.keys(reference).length,16);
@@ -54,7 +58,7 @@ try {
     })));
   };
   let count = 0;
-  for(let n=1;n<=24;n++) {
+  for(let n=1;n<=16;n++) {
     await p.selectOption('#page',{value:String(n-1)});
     await p.locator('.leaf img').evaluate(img=>img.decode());
     const zones = expected.filter(z=>z.page==='p-'+n);
@@ -72,7 +76,7 @@ try {
     if (zones.length) await p.click('#close');
   }
   assert.equal(count,37);
-  console.log('24 scans decoded, 37 hits, 16 identical article HTML fragments');
+  console.log('A38 main: 16 scans, 37 hits, 16 article bodies');
   await p.selectOption('#page','0');
   await p.click('#double');
   await p.click('#next');
@@ -110,7 +114,7 @@ try {
   assert.equal(await p.inputValue('#page'),'2');
   await p.click('#link');
   const permanent = await p.evaluate(()=>navigator.clipboard.readText());
-  assert.equal(permanent,baseURL+'#art-6');
+  assert.equal(permanent,baseURL+'#art-6/p-3');
   await p.click('#copy');
   assert((await p.evaluate(()=>navigator.clipboard.readText())).includes('Hodiaŭ'));
   await p.goto(permanent);

@@ -33,6 +33,8 @@ for (const uid of Object.keys(plan)) {
   if (uid === 'a38') writeFileSync(resolve(base,'pages/index.md'),withHeading);
 }
 run(process.env.PYTHON_BIN || 'python', ['pilot/import.py'], process.cwd());
+put('pilot/.local/static/lectura/catalog.json','data/readers.json');
+writeFileSync(resolve(base,'pages/lectura/index.md'),'---\ntitle: "Facsimiles"\nlayout: "shelf"\n---\n');
 run(process.env.PHP_BIN || 'php', [resolve('cecil.phar'), 'build','--no-interaction','--no-ansi'], base);
 for (const file of ['reader.css','reader.js','viewport.js','sheet.js'])
   put('themes/cosmoglotta-facsimile/static/'+file,'_site/lectura/'+file);
