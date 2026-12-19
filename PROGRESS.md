@@ -148,3 +148,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - Contrôle local des 30 transcriptions par comparaison des occurrences de mots avec les éditions classiques. Tests Chromium des 647 sélections, décodage de toutes les images, quatre tailles d’écran pour les onglets de B 4 et tests de régression de la série A. Aucune validation philologique ne découle de ces tests.
 - Compilation intégrée de 247 fiches, 48 accès, 225 pages indexées par Pagefind et 21 129 liens locaux vérifiés. Les sources classiques et leurs repères sont conservés.
 - Jalons 50cbde6 et ba129e0 sur cosmoglotta-facsimile.
+
+## Série B · février 1942 à juillet 1944
+
+- Le jalon f33a11f ajoute les trente lecteurs B 31 à B 60, leurs 360 scans et 558 zones provisoires couvrant 335 sections, en-têtes et encarts compris. Les textes rendus correspondent à ceux des éditions classiques après retrait des repères de page, des titres ajoutés par le lecteur et des espaces.
+- La bibliothèque propose désormais 78 accès depuis le catalogue de 247 fiches. Validation de 566 pages HTML et 21 714 liens locaux. Pagefind indexe 225 pages de transcription. Tests de recherche et de navigation en vue mobile sur B 31, B 37, B 42, B 54 et B 60.
+- Le test Chromium de la série B couvre 786 scans, 1 205 zones et 67 publications annexes comprises. Les cas de permaliens ajoutés concernent l’encart SCOED de B 31, le manuel de B 37 et la fin du second article de B 60.

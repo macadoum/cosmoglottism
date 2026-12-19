@@ -19,3 +19,9 @@
 - Les clés de pilot/series-b/bN.json suivent les vues du manifeste de l’édition. Chaque rectangle contient la section puis les coordonnées gauche, haut, droite, bas sur 1 000. Le lecteur numérote les pages par onglet et conserve la clé de provenance et le lien IIIF de chaque image. Les couvertures peuvent venir d’un autre manifeste.
 - L’OCR local et l’inspection des scans ont servi au repérage initial. Les textes viennent des transcriptions existantes. La position des sommaires et les reprises d’articles ont priorité sur les repères approximatifs. Dans la copie destinée au lecteur, B 2 reprend « SVISSIA. » après le bulletin de Prague et B 19 réunit la suite de « Progreso » avec son début, en laissant les notes APIS dans leur section.
 - Les bandeaux de l’Occidental-Bulletin identifient les numéros 1, 3, 7, 10 et 11, joints respectivement à B 1, B 2, B 3 et B 4 pour les deux derniers. B 4 contient également International revúe pedagogic (vues 43 à 46, sans numéro attribué). B 16 annonce « Conversationes inter instructores », série III, feuille 5 (vues 101 à 108). Voir pilot/publications.json.
+
+## Encarts et reprises · B 31 à B 60
+
+Les scans de février 1942 à juillet 1944 montrent trente fascicules de douze pages. Les annonces imprimées dans les fascicules restent dans le même onglet. Une section autonome du lecteur isole l’encart SCOED de B 31, 32, 34, 35, 37 et 38. B 36 possède déjà sa propre section. Dans B 37, l’annonce du manuel de Matejka se poursuit à la page 86. Le lecteur la sépare du bandeau et de l’encart.
+
+Les rectangles suivent l’ordre imprimé, notamment pour les suites de B 35, B 54, B 55, B 59 et B 60. Le lecteur reprend les sections existantes et conserve l’ordre du texte. Les éditions classiques restent intactes. L’OCR Windows a servi au repérage local sur les scans en cache et ne fournit aucun texte au lecteur.

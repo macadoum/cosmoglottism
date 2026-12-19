@@ -10,3 +10,7 @@
 
 - Réviser les limites provisoires, surtout les colonnes, les signatures et les articles interrompus. Vérifier les huit vues sans texte associé avant toute transcription.
 - Contrôler le confort des onglets et le zoom sur appareils physiques. Conserver les réserves sur les conditions de republication des sources.
+
+## Relecture · B 31 à B 60
+
+Contrôler les coordonnées provisoires au niveau des signatures, des encarts et des changements d’article en bas de page. Le scan de la première page de B 33 présente une surimpression SCOED sans section dédiée dans la transcription. Ne pas en déduire un texte manquant sans consulter la source.

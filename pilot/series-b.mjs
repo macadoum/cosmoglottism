@@ -16,7 +16,6 @@ try {
  const p=await browser.newPage({baseURL,viewport:{width:1280,height:800}});
  listen(p);
  const settle=()=>p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r()))));
- const dims=selector=>p.locator(selector).first().boundingBox();
  const geometry=async()=>{
    await settle();
    assert(await p.evaluate(()=>[...document.querySelectorAll('.leaf')].every(el=>{
@@ -35,7 +34,7 @@ try {
  };
  let views=0,zones=0,tabs=0;
  await p.goto('/lectura/',{waitUntil:'domcontentloaded'});
- assert.equal(await p.locator('#serie-b ~ a:not(.extra)[href^="/lectura/b"]').count(),30);
+ assert.equal(await p.locator('#serie-b ~ a:not(.extra)[href^="/lectura/b"]').count(),60);
  for(const [id,extras] of Object.entries(plan).filter(([id])=>id.startsWith('b'))){
    await go('/lectura/'+id+'/#p-1/strip');
    assert.match(await p.innerText('#issues'),new RegExp('Serie B · Nr '+id.slice(1)+'\\b'));
@@ -81,7 +80,19 @@ try {
    assert.equal(seen.size,Object.keys(mapping).length);
    console.log(id,seen.size,'views OK');
  }
- assert.equal(views,426);assert.equal(zones,647);assert.equal(tabs,37);
+ assert.equal(views,786);assert.equal(zones,1205);assert.equal(tabs,67);
+ for(const [id,article,page] of [['b31','art-scoed',1],['b37','art-lehrgang',2],['b60','art-22',12]]){
+   await go('/lectura/'+id+'/#'+article+'/p-'+page+'/strip');
+   await p.waitForSelector('article #'+article);
+   assert.equal(await p.inputValue('#page'),String(page-1));
+   await p.click('#double'); await p.click('#single');
+   await p.waitForSelector('article #'+article);
+   await p.click('#close');
+   await p.click('#toc');
+   assert.equal(await p.locator('#choices button').count(),await p.evaluate(()=>
+     document.querySelector('#source').content.querySelectorAll('section').length));
+   await p.keyboard.press('Escape');
+ }
  await go('/lectura/b4/#pedagogic/art-204/p-2/strip');
  await p.waitForSelector('article #art-204');
  await p.click('#double'); await p.click('#single');

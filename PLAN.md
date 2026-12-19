@@ -54,3 +54,7 @@ Après compilation locale du pilote, exporter la branche dans un répertoire neu
 - Depuis la racine, exécuter `node pilot/test.mjs`, `node pilot/continuous.mjs` et `node pilot/series-b.mjs` avec Chromium et Playwright. Les deux derniers prennent aussi une URL de production dans PUBLIC_URL.
 - Préférer l’export dans une copie propre décrit ci-dessus. Il inclut tous les lecteurs, les vignettes et la liste des accès. Les scans B restent dans static/facsimiles. Construire ensuite la copie avec `node scripts/build.mjs`.
 - Pour un envoi compact, `node pilot/export.mjs DOSSIER_NEUF --compact` produit lectura et readers.json à placer dans static et data du même commit. Reconstruire les images A et les vignettes B avec `python pilot/render.py` et `python pilot/series_b.py`, puis copier scans et preview depuis pilot/.local/static/lectura dans static/lectura avant la compilation classique. Vérifier 340 fichiers d’images A, 426 vignettes B et 48 publications.
+
+## Série B · B 31 à B 60
+
+La même commande `node pilot/build.mjs --serve` dessert désormais B 1 à B 60. Tester les 60 lecteurs, leurs annexes et les permaliens avec `node pilot/series-b.mjs`. Pour ce lot, l’export complet ou compact doit fournir 786 vignettes B, 340 fichiers d’images A et 78 publications. Les commandes de la section précédente restent valables.
