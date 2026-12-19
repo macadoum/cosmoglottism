@@ -37,7 +37,13 @@ try {
    await goCatalog();
    async function goCatalog(){
      await p.goto('/',{waitUntil:'domcontentloaded'});
-     assert.equal(await p.locator('.issue-list li').count(),247);
+     // The eight final B readers supplement the historical archive.
+     const historical=JSON.parse(readFileSync('CATALOGUE.json')).map(e=>e.id);
+     const expected=new Set([...historical,...Object.keys(plan)]);
+     const entries=await p.locator('.issue-list li').evaluateAll(nodes=>
+       nodes.map(li=>li.dataset.series.toLowerCase()+li.dataset.number));
+     assert.equal(entries.length,expected.size);
+     assert.deepEqual(new Set(entries),expected);
      assert.equal(await p.locator('.reader-access').count(),Object.values(plan).reduce((n,tabs)=>n+1+tabs.length,0));
      await p.locator('a[href="/lectura/a39/#s8/p-1"]').click();
      await p.waitForSelector('[data-doc=s8][aria-selected=true]');
