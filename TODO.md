@@ -19,3 +19,7 @@ Contrôler les coordonnées provisoires au niveau des signatures, des encarts et
 
 - Relire les zones provisoires et les titres de 1949–1950. Établir des transcriptions à partir des fac-similés de B 100 à B 107 avant de les inclure dans la recherche de plein texte.
 - Rechercher d’autres exemplaires pour les lacunes de B 80, 83, 84, 86, 89, 90, 92 et 95. Conserver les repères de l’original lors de toute nouvelle collation.
+
+## Relecture · A 44 à A 75
+
+Relire les contours provisoires et compléter les attributions vérifiables. Les 24 vues sans zone correspondent aux feuillets de 1929 dépourvus de section transcrite, notamment les grammaires, listes et annonces. Vérifier les transcriptions avant de les associer à de nouvelles zones. Le prochain fascicule après ce lot est A 76.

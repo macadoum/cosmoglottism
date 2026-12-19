@@ -160,3 +160,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - Ajout des 47 derniers lecteurs. B 61 à B 99 comptent 454 vues et 741 zones pour 502 sections. Le texte en ordre de lecture a été comparé aux éditions classiques, hors repères et titres du lecteur. B 100 à B 107 ajoutent 98 vues et 186 zones pour 154 entrées, bandeaux compris, avec le texte en image.
 - Compilation intégrée de 613 pages HTML et vérification de 22 511 liens locaux. Le catalogue comporte 255 entrées et 125 accès au lecteur. Pagefind indexe les 225 pages de transcription. Contrôles mobiles sur les filtres B, 1949 et 1950, sur six recherches de B 61 à B 99 et sur les extraits de B 105 et B 107.
 - Test Chromium de la série B sur 1 338 vues, 2 132 zones et 114 publications, annexes comprises. Contrôles complémentaires des lecteurs A et de la navigation tactile. Les zones restent provisoires.
+
+## Série A · janvier 1928 à avril 1931
+
+- A 44 à A 75 ajoutent 30 fascicules, 620 vues, 334 sections et 821 zones provisoires. Les numéros 51–52 et 62–63 sont doubles. Les 30 textes rendus dans le lecteur conservent le texte des éditions classiques dans le même ordre, hors espaces, titres ajoutés et repères de page. Les 45 notes et les illustrations restent présentes.
+- Les essais Chromium couvrent les 790 vues et 1 012 zones de la série A, suppléments compris. Les contrôles mobiles utilisent les recherches dans A 44, 51, 56, 58, 61, 62, 67, 70 et 75. Compilation intégrée de 643 pages HTML, 23 411 liens locaux contrôlés et 225 pages de transcription indexées.
+- Les PDF et les transcriptions historiques restent intacts. Les fichiers d’auteurs et de zones sont rangés par fascicule dans `pilot/a44/` à `pilot/a75/`.

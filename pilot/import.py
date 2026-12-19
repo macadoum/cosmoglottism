@@ -46,10 +46,12 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
     views = render(edition, out/"scans")
     common = {k: edition[k] for k in ("scan","pdf","pdf_sha1","scan_provider","reuse")}
     common["iiif"] = "https://iiif.archive.org/iiif/3/"+edition["scan"].split("/")[-1]+"/manifest.json"
-    label = f'Cosmoglotta — Nr. {edition["number"]}'
+    number = edition.get("number_label", edition["number"])
+    label = f'Cosmoglotta — Nr. {number}'
+    navigation[-1]["title"] = label
     main = dict(common, id=uid, title=label, number=edition["number"],series="A",
         period=edition["period"], date=edition["date"],transcript=edition["transcript"],
-        notice=edition.get("notice",""), firstView=1,count=edition["pages"],articles=[],
+        notice=edition.get("notice",""), firstView=1,count=edition["pages"] if plan[uid] else len(views),articles=[],
         evidence=edition["bibliography"]["source"], url=url)
     authors = load(f"pilot/{uid}/authors.json")
     for item in [{"id":"front","title":label}]+fields["toc_entries"]:
@@ -76,8 +78,23 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
         start = doc["firstView"] - 1
         doc["pages"] = []
         for j, view in enumerate(views[start:start+doc["count"]]):
-            folio = fields["printed_pages"][j] if doc is main else doc["firstFolio"]+j
-            label = f"Págine {folio}" if uid!="a41" else f"Image {j+1}"
+            # Covers and unnumbered inserts have their own PDF views.
+            pos = j + 1 - edition.get("pdf_first_view", 1)
+            if doc is not main:
+                label = f'Págine {doc["firstFolio"]+j}'
+            elif uid == "a41":
+                label = f"Image {j+1}"
+            elif 0 <= pos < len(fields["printed_pages"]):
+                folio = fields["printed_pages"][pos]
+                label = edition.get("page_labels", {}).get(str(folio), f"Págine {folio}")
+            elif j == 0:
+                label = "Covriment"
+            elif uid == "a58" and j == 17:
+                label = "Págine 60"
+            elif uid == "a57" and j == 22:
+                label = "Opiniones"
+            else:
+                label = f"Image {j+1}"
             doc["pages"].append(dict(view,id=f"p-{j+1}",label=label))
             covered.append(view["view"])
         zones = load(f"pilot/{uid}/zones.json") if doc is main else dict(
@@ -86,6 +103,8 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
         mapped = {z["article"] for z in zones["zones"]}
         ids = {a["id"] for a in doc["articles"]}
         assert mapped <= ids
+        if doc is main and edition['number'] >= 44 and mapped != ids:
+            raise ValueError(f'{uid}: unmapped sections {ids - mapped}')
         for z in zones["zones"]:
             assert z["page"] in {p["id"] for p in doc["pages"]}
             assert z["status"] in ("draft","reviewed","validated")

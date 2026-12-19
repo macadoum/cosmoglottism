@@ -7,6 +7,7 @@ const baseURL=process.env.PUBLIC_URL||'http://127.0.0.1:8338/';
 const browser=await chromium.launch({executablePath:process.env.CHROMIUM_BIN,args:['--disable-quic']});
 const errors=[];
 const plan=JSON.parse(readFileSync('pilot/publications.json'));
+const catalog=JSON.parse(readFileSync('CATALOGUE.json'));
 const listen=p=>{
   p.setDefaultTimeout(online?60000:6500);
   p.on('pageerror',e=>errors.push(String(e)));
@@ -38,7 +39,7 @@ try {
    async function goCatalog(){
      await p.goto('/',{waitUntil:'domcontentloaded'});
      // The eight final B readers supplement the historical archive.
-     const historical=JSON.parse(readFileSync('CATALOGUE.json')).map(e=>e.id);
+     const historical=catalog.map(e=>e.id);
      const expected=new Set([...historical,...Object.keys(plan)]);
      const entries=await p.locator('.issue-list li').evaluateAll(nodes=>
        nodes.map(li=>li.dataset.series.toLowerCase()+li.dataset.number));
@@ -52,7 +53,17 @@ try {
  let count=0, scans=0;
  for(const [id,extra] of Object.entries(plan).filter(([id])=>id.startsWith("a"))){
    await go('/lectura/'+id+'/#p-1/strip');
-   const total=id==='a41'?30:16;
+   const edition=catalog.find(e=>e.id===id);
+   const total=extra.length ? edition.pages : edition.views;
+   const number=edition.number_label||edition.number;
+   assert.equal(await p.innerText('#issues strong'),'Serie A · Nr '+number);
+   if(edition.pdf_first_view) {
+     const labels=await p.locator('.leaf img').evaluateAll(images=>images.map(i=>i.alt));
+     assert.equal(labels[0],'Covriment');
+     assert.equal(labels[edition.pdf_first_view-1],'Págine '+edition.pdf_print_start);
+     if(id==='a56')assert.deepEqual(labels.slice(28,30),['Opiniones I','Opiniones II']);
+     if(id==='a58')assert.equal(labels.at(-1),'Págine 60');
+   }
    assert.equal(await p.locator('.leaf').count(),total);
    assert.equal(await p.isVisible('#tabs'),!!extra.length);
    const zones=JSON.parse(readFileSync('pilot/'+id+'/zones.json')).zones;
@@ -65,8 +76,8 @@ try {
      return [z.closest('.leaf').dataset.page,z.dataset.article];
    }));
    assert.deepEqual(hits,zones.map(z=>[z.page,z.article]));
-   if(!online) {
-     for(let i=0;i<zones.length;i++) {
+   {
+     for(let i=0;i<zones.length;i+=online?zones.length:1) {
        const z=zones[i], index=Number(z.page.slice(2))-1;
        await p.selectOption('#page',{value:String(index)});
        await settle();
@@ -99,8 +110,20 @@ try {
    }
    console.log(id,total,hits.length,'zones OK');
  }
- assert.equal(scans,170);
- assert.equal(count,191);
+ assert.equal(scans,790);
+ assert.equal(count,1012);
+ for(const [id,key,page] of [['a44','art-102',16],['a51','art-117',19],['a56','art-133',29],
+     ['a61','art-70',17],['a62','art-56',12],['a67','art-162',18],['a75','art-anglic',1]]) {
+   await go('/lectura/'+id+'/#'+key+'/p-'+page+'/strip');
+   await p.waitForSelector('article #'+key);
+   assert.equal(await p.inputValue('#page'),String(page-1));
+   await p.click('#double'); await p.click('#single');
+   await p.waitForSelector('article #'+key);
+   await p.click('#close'); await p.click('#toc');
+   assert.equal(await p.locator('#choices button').count(),await p.evaluate(()=>
+     document.querySelector('#source').content.querySelectorAll('section').length));
+   await p.keyboard.press('Escape');
+ }
  await go('/lectura/a38/#art-91/p-9/strip');
  await p.waitForSelector('article #art-91');
  await p.click('#plus');
@@ -177,5 +200,5 @@ try {
    if(process.env.SHOTS)await phone.screenshot({path:process.env.SHOTS+'/strip'+width+'.png'});
  }
  assert.deepEqual(errors,[]);
- console.log('170 scans, 191 zones, tabs, view state, links, pan, overview and touch OK');
+ console.log('790 scans, 1012 zones, tabs, view state, links, pan, overview and touch OK');
 } finally { await browser.close(); }

@@ -31,3 +31,9 @@ Les rectangles suivent l’ordre imprimé, notamment pour les suites de B 35, B 
 Les numéros B 61 à B 99 reprennent les textes existants. Les titres « Ambition mal plazzat » (B 66) et « Rimarium in Occidental » (B 69) ouvrent des sections distinctes dans le lecteur. Les lacunes des volumes de 1946 et 1947 figurent dans les notices et les sommaires. Les folios absents de B 86 sont bien les pages 7 et 8.
 
 Les fascicules B 100 à B 107 sont décrits individuellement dans ÖNB Digital. Leurs sommaires et contours proviennent des images. Faute de transcription de référence, le panneau réunit les extraits imprimés du même article dans l’ordre des vues et donne accès aux originaux. Les résultats de reconnaissance automatique restent hors du site. L’encart « Ne omisse… » est conservé entre les pages 14 et 15 de B 105. Son verso sans texte reste visible. Deux polygones suivent les colonnes décalées des poèmes de la page 18.
+
+## Série A · pagination et sommaires des 30 fascicules suivants
+
+L’ordre des vues suit chaque PDF, couverture et encarts compris. Les folios imprimés de 1929 démarrent à la vue 5 dans A 56 et à la vue 3 dans les numéros suivants. Les deux feuillets « Opiniones » de A 56 gardent leurs propres libellés. La page 60 du catalogue imprimé en fin de A 58 reste accessible en image.
+
+Les sommaires du lecteur réunissent les titres, préfaces ou signatures isolés de leur article dans A 53, 61 et 67. Dans A 75, ils distinguent le sommaire, « Anglic » et les quatre annonces finales. Ces ajustements sont limités à la copie de lecture. Les textes et les identifiants classiques sont conservés. Les titres lus sur les scans et le texte de positionnement des PDF servent à placer les zones. Aucune transcription n’est remplacée par l’OCR.

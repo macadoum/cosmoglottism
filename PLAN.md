@@ -62,3 +62,7 @@ La même commande `node pilot/build.mjs --serve` dessert désormais B 1 à B 60.
 ## Série B · B 61 à B 107
 
 Construire avec `node pilot/build.mjs --serve`, puis tester avec `node pilot/series-b.mjs`. L’export comporte 125 publications dont 107 numéros B et sept annexes B, 1 338 vignettes B et 340 fichiers d’images A. Conserver les huit notices de 1949–1950 et les 247 fiches historiques. Le catalogue intégré ajoute les huit accès aux fascicules sans transcription à partir de `data/readers.json`.
+
+## Série A · 1928 à avril 1931
+
+Les lecteurs A 44 à A 75 prolongent les six fascicules de 1927. Les deux livraisons doubles sont classées sous a51 et a62. La liste des publications de `pilot/publications.json` pilote également le rendu autonome des PDF par `python pilot/render.py`. Un export comporte 155 publications, 1 580 images WebP pour la série A (790 vues et leurs aperçus) et 1 338 vignettes B. Tester avec `node pilot/continuous.mjs` après compilation et lancement du serveur local.

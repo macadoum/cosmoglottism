@@ -29,8 +29,17 @@ def render(edition, out):
                 source=edition["pdf"]+f"#page={n}"))
     return views
 
+def render_issue(edition):
+    render(edition, Path("pilot/.local/static/lectura/scans"))
+    return edition["id"]
+
+
 if __name__ == "__main__":
-    for e in json.loads(Path("CATALOGUE.json").read_text(encoding="utf-8")):
-        if e["series"] == "A" and 38 <= e["number"] <= 43:
-            print(e["id"],flush=True)
-            render(e,Path("pilot/.local/static/lectura/scans"))
+    from concurrent.futures import ProcessPoolExecutor
+    plan = json.loads(Path("pilot/publications.json").read_text(encoding="utf-8"))
+    catalog = json.loads(Path("CATALOGUE.json").read_text(encoding="utf-8"))
+    # PDFium must run in separate processes for parallel rendering.
+    issues = [e for e in catalog if e["series"] == "A" and e["id"] in plan]
+    with ProcessPoolExecutor(max_workers=3) as pool:
+        for uid in pool.map(render_issue, issues):
+            print(uid, flush=True)

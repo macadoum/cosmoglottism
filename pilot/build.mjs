@@ -56,9 +56,10 @@ for (const uid of Object.keys(plan)) {
     if (!(insert>0 && start>insert && end>start)) throw Error('Review B19');
     md = md.slice(0,insert)+md.slice(start,end)+md.slice(insert,start)+md.slice(end);
   }
-  const heading = '<section markdown="1" id="front">\n\n<h2>Cosmoglotta · Nr ' + issue.number
+  const number = issue.number_label || issue.number;
+  const heading = '<section markdown="1" id="front">\n\n<h2>Cosmoglotta · Nr ' + number
     + '</h2>\n\n<img src="' + issue.cover.web + '" alt="' + issue.cover.alt + '">\n\n';
-  let withHeading = md.replace('layout: "issue"', 'layout: "reader"\nseries_code: "'+issue.series+'"\nperiod: "'+issue.period+'"\nnumber: '+issue.number)
+  let withHeading = md.replace('layout: "issue"', 'layout: "reader"\nseries_code: "'+issue.series+'"\nperiod: "'+issue.period+'"\nnumber: '+JSON.stringify(number))
     .replace(/<figure [^>]*id="bandeau-suplement"[^>]*>.*?<\/figure>/s,'');
   if (md.indexOf('<div class="page-marker"') < md.indexOf(first))
     withHeading = withHeading.replace('<div class="page-marker"',heading+'<div class="page-marker"')
@@ -78,6 +79,29 @@ for (const uid of Object.keys(plan)) {
         return 'toc_entries: '+JSON.stringify(toc);
       })
       .replace(/^sections: (\d+)/m, (_, count) => 'sections: '+(Number(count)+1));
+  }
+  // In the transcription a signature can divide a title or a preface from its text.
+  // Keep the original headings and IDs inside one continuous reader section.
+  const continuations = {a53:[94], a61:[71,75], a67:[164,166]};
+  for (const n of continuations[uid] || []) {
+    const id = 'art-'+n;
+    const at = withHeading.indexOf(first+' id="'+id+'"');
+    const end = withHeading.lastIndexOf('</section>',at);
+    const title = withHeading.indexOf('<h2 ',at);
+    if (at<0 || end<0 || title<0 || withHeading.slice(end+10,at).trim())
+      throw Error('Review '+uid+' '+id);
+    withHeading = (withHeading.slice(0,end)+'<span id="'+id+'"></span>\n\n'+withHeading.slice(title))
+      .replace(/^toc_entries: (.+)$/m, (_, json) =>
+        'toc_entries: '+JSON.stringify(JSON.parse(json).filter(item=>item.id!==id)))
+      .replace(/^sections: (\d+)/m, (_, count) => 'sections: '+(Number(count)-1));
+  }
+  if (uid === 'a75') {
+    separate('art-contene','Contene','CONTENE: Anglic,');
+    separate('art-anglic','Anglic','ANGLIC\\.');
+    separate('art-abonnamentes','Abonnamentes e subventiones','Abonnamentes e subventiones a Cosmoglotta recivet:');
+    separate('art-subvention','Subvention ad Occidental-Union','Subvention ad Occidental\\-Union:');
+    separate('art-abonnament','Abonnament de Cosmoglotta por 1931','ABONNAMENT DE COSMOGLOTTA POR 1931:');
+    separate('art-ovre','Ovre, Biblioteca in Occidental','OVRE, BIBLIOTECA IN OCCIDENTAL');
   }
   if (uid === 'b37') separate('art-lehrgang','JUST APARIT LI 25 JULÍ 1942','JUST APARIT LI 25 JULÍ 1942');
   if (['b31','b32','b34','b35','b37','b38'].includes(uid))
