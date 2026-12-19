@@ -40,7 +40,7 @@
     "facsimile_path": "/facsimile/b86/",
     "page_marker_accuracy": "Repères à la phrase ou au bloc. La navigation reprend les folios imprimés, y compris les sauts de pagination.",
     "verified_edits": [
-      "Les p. 5 et 6 manquent dans la numérisation."
+      "Les vues 5 et 6 portent les folios 5 et 6. Les p. 7 et 8 manquent avant le folio 9, comme le signale aussi la transcription."
     ]
   }
 }

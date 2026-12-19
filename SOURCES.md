@@ -48,7 +48,7 @@
 | B 54 à B 65 | Pages 1 à 144 du [volume de 1944](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6D), par fascicules de douze pages. |
 | B 66 à B 77 | 144 vues du [volume de 1945](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6E), par fascicules de douze pages. |
 | B 78 à B 85 | 92 vues du [volume de 1946](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6F). Les pages imprimées 35–36 et 63–64 manquent. Le haut de la page 80 est lacunaire. |
-| B 86 à B 95 | 110 vues du [volume de 1947](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A70). Les pages imprimées 5–6, 45–46, 57–58, 81–82 et 117–118 manquent dans les scans. L’index annuel figure en page 120. |
+| B 86 à B 95 | 110 vues du [volume de 1947](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A70). Les pages imprimées 7–8, 45–46, 57–58, 81–82 et 117–118 manquent dans les scans. L’index annuel figure en page 120. |
 | B 96 à B 99 | 48 vues du [volume de 1948](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A71). Le dernier fascicule occupe les pages imprimées 97 à 108. |
 
 Les prospectus sans date restent consultables dans les recueils de la bibliothèque. Leur rattachement à un fascicule précis reste à établir. [Recueil de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A62), [recueil de 1939](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A68).
