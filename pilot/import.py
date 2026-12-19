@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 from render import render
-from series_b import compile_b
+from series_b import compile_b, scans, preview
 
 def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
@@ -43,9 +43,17 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
     if edition["series"] == "B":
         compile_b(edition, plan[uid], fields, md, navigation, out, save)
         continue
-    views = render(edition, out/"scans")
-    common = {k: edition[k] for k in ("scan","pdf","pdf_sha1","scan_provider","reuse")}
-    common["iiif"] = "https://iiif.archive.org/iiif/3/"+edition["scan"].split("/")[-1]+"/manifest.json"
+    if edition.get("iiif_pages"):
+        originals = scans(uid)
+        if [v["page"] for v in originals] != edition["iiif_pages"] or len(originals) != edition["views"]:
+            raise ValueError(f"{uid}: changed IIIF sequence")
+        common = {k: edition[k] for k in ("scan","scan_provider","reuse","iiif","iiif_pages")}
+        views = [dict(view=j, key=v["page"], scan=v["file"], width=v["width"], height=v["height"],
+                      source=v["source"], preview=preview(v,out)) for j,v in enumerate(originals,1)]
+    else:
+        views = render(edition, out/"scans")
+        common = {k: edition[k] for k in ("scan","pdf","pdf_sha1","scan_provider","reuse")}
+        common["iiif"] = "https://iiif.archive.org/iiif/3/"+edition["scan"].split("/")[-1]+"/manifest.json"
     number = edition.get("number_label", edition["number"])
     label = f'Cosmoglotta — Nr. {number}'
     navigation[-1]["title"] = label
@@ -82,6 +90,9 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
             pos = j + 1 - edition.get("pdf_first_view", 1)
             if doc is not main:
                 label = f'Págine {doc["firstFolio"]+j}'
+            elif edition.get("iiif_pages"):
+                folio = originals[j].get("label", view["key"])
+                label = f"Págine {folio}" if isinstance(folio, int) else folio
             elif uid == "a41":
                 label = f"Image {j+1}"
             elif 0 <= pos < len(fields["printed_pages"]):
@@ -99,7 +110,16 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
             covered.append(view["view"])
         zones = load(f"pilot/{uid}/zones.json") if doc is main else dict(
             version=1,issue=key,pdf_sha1=doc["pdf_sha1"],viewBox=[0,0,1000,1000],zones=[])
-        assert zones["issue"] == key and zones["pdf_sha1"] == doc["pdf_sha1"]
+        assert zones["issue"] == key
+        if edition.get("iiif_pages"):
+            if zones["iiif"] != doc["iiif"] or zones["iiif_pages"] != doc["iiif_pages"]:
+                raise ValueError(f"{key}: changed IIIF source")
+            # Leave inserted foreign-language pages in place, without unrelated text.
+            expected = {p["id"] for p in doc["pages"] if p["key"] not in edition.get("iiif_scan_only", [])}
+            if {z["page"] for z in zones["zones"]} != expected:
+                raise ValueError(f"{key}: check transcribed pages and inserts")
+        else:
+            assert zones["pdf_sha1"] == doc["pdf_sha1"]
         mapped = {z["article"] for z in zones["zones"]}
         ids = {a["id"] for a in doc["articles"]}
         assert mapped <= ids

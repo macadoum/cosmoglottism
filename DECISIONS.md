@@ -37,3 +37,9 @@ Les fascicules B 100 à B 107 sont décrits individuellement dans ÖNB Digital. 
 L’ordre des vues suit chaque PDF, couverture et encarts compris. Les folios imprimés de 1929 démarrent à la vue 5 dans A 56 et à la vue 3 dans les numéros suivants. Les deux feuillets « Opiniones » de A 56 gardent leurs propres libellés. La page 60 du catalogue imprimé en fin de A 58 reste accessible en image.
 
 Les sommaires du lecteur réunissent les titres, préfaces ou signatures isolés de leur article dans A 53, 61 et 67. Dans A 75, ils distinguent le sommaire, « Anglic » et les quatre annonces finales. Ces ajustements sont limités à la copie de lecture. Les textes et les identifiants classiques sont conservés. Les titres lus sur les scans et le texte de positionnement des PDF servent à placer les zones. Aucune transcription n’est remplacée par l’OCR.
+
+## Série A · sources et encarts de 1931 à 1935
+
+Les fascicules A 77 à A 96 réutilisent les images de l’ÖNB avec leur ordre dans le volume IIIF et leurs folios imprimés. Les 336 vues comprennent les feuillets insérés dans A 91 à A 94. Ces documents en espéranto, anglais, allemand et espagnol occupent les vues 9 à 12. Ils gardent les libellés de l’édition classique et restent en image seule. Les 164 autres vues du lot proviennent des PDF de A 76 et A 97 à A 105.
+
+Le sommaire de lecture distingue 17 rubriques supplémentaires, dont « Complet grammatica » dans A 77, les vues de villes et « Heróes » dans A 82, ainsi que « Li equip de Vienna » dans A 99. Les titres imprimés, les signatures et les sommaires des originaux servent de repères. La reconnaissance de caractères aide au placement des zones sans modifier les transcriptions. Les mentions de reproduction de A 101 et A 104 restent dans le texte.

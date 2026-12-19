@@ -64,6 +64,13 @@ try {
      if(id==='a56')assert.deepEqual(labels.slice(28,30),['Opiniones I','Opiniones II']);
      if(id==='a58')assert.equal(labels.at(-1),'Págine 60');
    }
+   if(edition.iiif_pages) {
+     const labels=await p.locator('.leaf img').evaluateAll(images=>images.map(i=>i.alt));
+     const folios=edition.iiif_pages.map(key=>edition.page_labels?.[key]??key);
+     assert.deepEqual(labels,folios.map(f=>typeof f==='number'?'Págine '+f:f));
+     const unmapped=await p.locator('.leaf:not(:has(polygon)) img').evaluateAll(images=>images.map(i=>i.alt));
+     assert.deepEqual(unmapped,(edition.iiif_scan_only||[]).map(k=>edition.page_labels[k]));
+   }
    assert.equal(await p.locator('.leaf').count(),total);
    assert.equal(await p.isVisible('#tabs'),!!extra.length);
    const zones=JSON.parse(readFileSync('pilot/'+id+'/zones.json')).zones;
@@ -110,10 +117,12 @@ try {
    }
    console.log(id,total,hits.length,'zones OK');
  }
- assert.equal(scans,790);
- assert.equal(count,1012);
+ assert.equal(scans,1290);
+ assert.equal(count,1718);
  for(const [id,key,page] of [['a44','art-102',16],['a51','art-117',19],['a56','art-133',29],
-     ['a61','art-70',17],['a62','art-56',12],['a67','art-162',18],['a75','art-anglic',1]]) {
+     ['a61','art-70',17],['a62','art-56',12],['a67','art-162',18],['a75','art-anglic',1],
+     ['a77','art-grammatica',8],['a82','art-heroes',10],['a91','art-154',13],['a99','art-vienna',1],
+     ['a101','art-61',6],['a105','art-162',15]]) {
    await go('/lectura/'+id+'/#'+key+'/p-'+page+'/strip');
    await p.waitForSelector('article #'+key);
    assert.equal(await p.inputValue('#page'),String(page-1));
@@ -200,5 +209,5 @@ try {
    if(process.env.SHOTS)await phone.screenshot({path:process.env.SHOTS+'/strip'+width+'.png'});
  }
  assert.deepEqual(errors,[]);
- console.log('790 scans, 1012 zones, tabs, view state, links, pan, overview and touch OK');
+ console.log('1290 scans, 1718 zones, tabs, view state, links, pan, overview and touch OK');
 } finally { await browser.close(); }

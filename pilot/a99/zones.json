@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "issue": "a99",
+  "viewBox": [
+    0,
+    0,
+    1000,
+    1000
+  ],
+  "pdf_sha1": "e2875cc7bb3bb7f680b57942e68989719c5816f0",
+  "zones": [
+    {"page":"p-1","article":"front","status":"draft","points":[[17,23],[983,23],[983,72],[17,72]]},
+    {"page":"p-1","article":"art-vienna","status":"draft","points":[[17,75],[983,75],[983,979],[17,979]]},
+    {"page":"p-2","article":"art-6","status":"draft","points":[[17,24],[983,24],[983,979],[17,979]]},
+    {"page":"p-3","article":"art-22","status":"draft","points":[[17,37],[983,37],[983,979],[17,979]]},
+    {"page":"p-4","article":"art-22","status":"draft","points":[[17,23],[983,23],[983,453],[17,453]]},
+    {"page":"p-4","article":"art-33","status":"draft","points":[[17,456],[983,456],[983,979],[17,979]]},
+    {"page":"p-5","article":"art-35","status":"draft","points":[[17,30],[983,30],[983,979],[17,979]]},
+    {"page":"p-6","article":"art-35","status":"draft","points":[[17,23],[983,23],[983,979],[17,979]]},
+    {"page":"p-7","article":"art-44","status":"draft","points":[[17,30],[983,30],[983,979],[17,979]]},
+    {"page":"p-8","article":"art-44","status":"draft","points":[[17,23],[983,23],[983,979],[17,979]]},
+    {"page":"p-9","article":"art-44","status":"draft","points":[[17,23],[983,23],[983,389],[17,389]]},
+    {"page":"p-9","article":"art-74","status":"draft","points":[[17,392],[983,392],[983,770],[17,770]]},
+    {"page":"p-9","article":"art-79","status":"draft","points":[[17,773],[983,773],[983,979],[17,979]]},
+    {"page":"p-10","article":"art-82","status":"draft","points":[[17,30],[983,30],[983,751],[17,751]]},
+    {"page":"p-10","article":"art-86","status":"draft","points":[[17,754],[983,754],[983,979],[17,979]]},
+    {"page":"p-11","article":"art-89","status":"draft","points":[[17,31],[983,31],[983,979],[17,979]]},
+    {"page":"p-12","article":"art-89","status":"draft","points":[[17,23],[983,23],[983,979],[17,979]]},
+    {"page":"p-13","article":"art-110","status":"draft","points":[[17,36],[983,36],[983,979],[17,979]]}
+  ]
+}

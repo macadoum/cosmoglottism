@@ -166,3 +166,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - A 44 à A 75 ajoutent 30 fascicules, 620 vues, 334 sections et 821 zones provisoires. Les numéros 51–52 et 62–63 sont doubles. Les 30 textes rendus dans le lecteur conservent le texte des éditions classiques dans le même ordre, hors espaces, titres ajoutés et repères de page. Les 45 notes et les illustrations restent présentes.
 - Les essais Chromium couvrent les 790 vues et 1 012 zones de la série A, suppléments compris. Les contrôles mobiles utilisent les recherches dans A 44, 51, 56, 58, 61, 62, 67, 70 et 75. Compilation intégrée de 643 pages HTML, 23 411 liens locaux contrôlés et 225 pages de transcription indexées.
 - Les PDF et les transcriptions historiques restent intacts. Les fichiers d’auteurs et de zones sont rangés par fascicule dans `pilot/a44/` à `pilot/a75/`.
+
+## Série A · mai 1931 à décembre 1935
+
+- A 76 à A 105 ajoutent 500 vues, 415 rubriques, bandeaux compris, et 706 zones provisoires. Les 30 transcriptions gardent le texte des éditions classiques dans le même ordre, hors espaces, titres ajoutés et repères de page. Les 13 notes et les illustrations restent présentes. Les fichiers d’auteurs documentent 137 rubriques.
+- Compilation intégrée de 673 pages HTML, 24 269 liens locaux vérifiés, 225 pages de transcription indexées. Les 13 recherches sur écran étroit ouvrent les éditions attendues et leurs lecteurs. Le catalogue contient 255 entrées et 185 accès aux publications interactives.
+- Le contrôle de la série A couvre désormais 1 290 vues et 1 718 zones, suppléments compris. Les contrôles portent aussi sur les quatre langues des encarts et sur la reprise de la pagination à la vue 13.

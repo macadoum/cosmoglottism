@@ -66,3 +66,7 @@ Construire avec `node pilot/build.mjs --serve`, puis tester avec `node pilot/ser
 ## Série A · 1928 à avril 1931
 
 Les lecteurs A 44 à A 75 prolongent les six fascicules de 1927. Les deux livraisons doubles sont classées sous a51 et a62. La liste des publications de `pilot/publications.json` pilote également le rendu autonome des PDF par `python pilot/render.py`. Un export comporte 155 publications, 1 580 images WebP pour la série A (790 vues et leurs aperçus) et 1 338 vignettes B. Tester avec `node pilot/continuous.mjs` après compilation et lancement du serveur local.
+
+## Série A · mai 1931 à décembre 1935
+
+Les 30 lecteurs de A 76 à A 105 utilisent deux sources d’images. Pour reconstruire les aperçus d’un export compact, exécuter `python pilot/render.py` pour les PDF et `python pilot/series_b.py` pour les deux séries de fac-similés IIIF. Le site compte 185 publications dans le lecteur, 1 908 images WebP issues des PDF et 1 674 aperçus IIIF. Vérifier la série A avec `node pilot/continuous.mjs` après `node pilot/build.mjs --serve`.

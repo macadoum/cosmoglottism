@@ -108,7 +108,8 @@ def compile_b(edition, extras, fields, md, navigation, out, save):
 
 
 if __name__ == "__main__":
+    iiif = {e["id"] for e in json.loads(Path("CATALOGUE.json").read_text(encoding="utf-8")) if e.get("iiif_pages")}
     for uid in json.loads(Path("pilot/publications.json").read_text(encoding="utf-8")):
-        if uid.startswith("b"):
+        if uid in iiif or uid.startswith("b"):
             for view in scans(uid):
                 preview(view, Path("pilot/.local/static/lectura"))

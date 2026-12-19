@@ -23,3 +23,7 @@ Contrôler les coordonnées provisoires au niveau des signatures, des encarts et
 ## Relecture · A 44 à A 75
 
 Relire les contours provisoires et compléter les attributions vérifiables. Les 24 vues sans zone correspondent aux feuillets de 1929 dépourvus de section transcrite, notamment les grammaires, listes et annonces. Vérifier les transcriptions avant de les associer à de nouvelles zones. Le prochain fascicule après ce lot est A 76.
+
+## Relecture · A 76 à A 105
+
+Relire les contours provisoires et compléter les attributions vérifiables. Les 16 pages des encarts de A 91 à A 94 restent à transcrire. L’annexe musicale annoncée dans A 99 manque dans l’exemplaire disponible. La rechercher dans un autre exemplaire avant de l’ajouter. Le prochain fascicule est A 106.

@@ -40,7 +40,7 @@ for (const uid of Object.keys(plan)) {
     continue;
   }
   put('static/illustrationes/' + uid);
-  if (issue.series === "B") put("static/facsimiles/" + uid);
+  if (issue.series === "B" || issue.iiif_pages) put("static/facsimiles/" + uid);
   let md = read('pages' + issue.path.slice(0,-1) + '.md');
   const first = '<section markdown="1" class="review-article"';
   // Split the Prague insert from the resumption of the Swiss chronicle.
@@ -103,6 +103,31 @@ for (const uid of Object.keys(plan)) {
     separate('art-abonnament','Abonnament de Cosmoglotta por 1931','ABONNAMENT DE COSMOGLOTTA POR 1931:');
     separate('art-ovre','Ovre, Biblioteca in Occidental','OVRE, BIBLIOTECA IN OCCIDENTAL');
   }
+  if (uid === 'a76') {
+    separate('art-contene','Contene',"\\(CONTENE: Li chimera");
+    separate('art-pantheon','Pál Ligeti: Pantheon',"PÁL LIGETI: PANTHEON");
+    separate('art-ovre','Ovre, Biblioteca in Occidental',"\nOVRE\n");
+  }
+  if (uid === 'a77') {
+    separate('art-contene','Contene',"CONTENE: Pri li metodes");
+    separate('art-grammatica','Complet grammatica',"COMPLET GRAMMATICA\\.");
+  }
+  if (uid === 'a78') separate('art-principies','Li cardinal principies de Occidental',"Li cardinal principies de Occidental es maximum");
+  if (uid === 'a79') separate('art-contene','Contene',"CONTENE: Hans Hoerbiger");
+  if (uid === 'a80') {
+    separate('art-adresse','Change de adresse',"Change de adresse\\.");
+    separate('art-weltsprache','Occidental, die Weltsprache',"\nOccidental, die Weltsprache\n");
+  }
+  if (uid === 'a82') {
+    separate('art-carte','Un part de Europa — un masse de lingues',"Un part de Europa \\-\\- un masse de lingues");
+    separate('art-vienna','Vienna',"VIENNA \\-\\- li grand centre");
+    separate('art-helsingfors','Helsingfors',"HELSINGFORS \\-\\- li bell metropole");
+    separate('art-heroes','Heróes',"Heróes\\.");
+  }
+  if (uid === 'a88') separate('art-avis','Esque vu ha ja payat vor abonnament?',"ESQUE VU HA JA PAYAT VOR ABONNAMENT?");
+  if (uid === 'a91') separate('art-avis','Grav avis a nor letores',"GRAV AVIS A NOR LETORES");
+  if (uid === 'a97') separate('art-dessin','Didactique du dessin',"Just aparit:");
+  if (uid === 'a99') separate('art-vienna','Li equip de Vienna',"E\\. PIGAL, K\\. JANOTTA");
   if (uid === 'b37') separate('art-lehrgang','JUST APARIT LI 25 JULÍ 1942','JUST APARIT LI 25 JULÍ 1942');
   if (['b31','b32','b34','b35','b37','b38'].includes(uid))
     separate('art-scoed','SCOED','Devenir membre del SCOED');

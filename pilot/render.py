@@ -39,7 +39,7 @@ if __name__ == "__main__":
     plan = json.loads(Path("pilot/publications.json").read_text(encoding="utf-8"))
     catalog = json.loads(Path("CATALOGUE.json").read_text(encoding="utf-8"))
     # PDFium must run in separate processes for parallel rendering.
-    issues = [e for e in catalog if e["series"] == "A" and e["id"] in plan]
+    issues = [e for e in catalog if e["series"] == "A" and e["id"] in plan and e.get("pdf")]
     with ProcessPoolExecutor(max_workers=3) as pool:
         for uid in pool.map(render_issue, issues):
             print(uid, flush=True)
