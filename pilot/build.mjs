@@ -18,8 +18,27 @@ mkdirSync(resolve(base, 'pages/lectura'), { recursive: true });
 put('pilot/cecil.yml','cecil.yml');
 put('themes/cosmoglotta-facsimile');
 put('static/fonts');
+put('pages/serie-b-1949-1950.md');
 for (const uid of Object.keys(plan)) {
   const issue = catalog.find(n => n.id === uid);
+  if (!issue) {
+    // The final eight B issues have independent IIIF records, without a classic edition.
+    const {titles,period,views} = JSON.parse(read('pilot/series-b/'+uid+'.json'));
+    const number = Number(uid.slice(1));
+    if (!/^b10[0-7]$/.test(uid) || !views.length) throw Error(uid);
+    put('static/facsimiles/'+uid);
+    const entries = Object.entries(titles).map(([id,title]) => ({id,title}));
+    const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+    const sections = entries.map(({id,title}) =>
+      '<section id="'+id+'"><h2>'+escape(title)+'</h2></section>');
+    const front = ['---', 'title: "Cosmoglotta B '+number+'"', 'layout: "reader"',
+      'series_code: "B"', 'period: '+JSON.stringify(period), 'number: '+number,
+      'issue_id: "'+uid+'"', 'toc_entries: '+JSON.stringify(entries.slice(1)),
+      'printed_pages: '+JSON.stringify(views.map(v=>v.label)), '---'];
+    writeFileSync(resolve(base,'pages/lectura/'+uid+'.md'),
+      front.join('\n')+'\n\n'+sections.join('\n\n')+'\n');
+    continue;
+  }
   put('static/illustrationes/' + uid);
   if (issue.series === "B") put("static/facsimiles/" + uid);
   let md = read('pages' + issue.path.slice(0,-1) + '.md');
@@ -63,6 +82,8 @@ for (const uid of Object.keys(plan)) {
   if (uid === 'b37') separate('art-lehrgang','JUST APARIT LI 25 JULÍ 1942','JUST APARIT LI 25 JULÍ 1942');
   if (['b31','b32','b34','b35','b37','b38'].includes(uid))
     separate('art-scoed','SCOED','Devenir membre del SCOED');
+  if (uid === 'b66') separate('art-ambition','Ambition mal plazzat','AMBITION MAL PLAZZAT');
+  if (uid === 'b69') separate('art-rimarium','Rimarium in Occidental','RIMARIUM IN OCCIDENTAL');
   writeFileSync(resolve(base,'pages/lectura/'+uid+'.md'), withHeading);
   if (uid === 'a38') writeFileSync(resolve(base,'pages/index.md'),withHeading);
 }

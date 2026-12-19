@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ie">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · Cosmoglotta</title>
+  <link rel="stylesheet" href="/lectura/reader.css">
+</head>
+<body class="shelf">
+  <section>
+    <a href="/lectura/#serie-b">← Serie B</a>
+    <h1>{{ page.title }}</h1>
+    {% for reader in site.data.readers %}
+      {% if reader.extracts|default(false) %}
+        <a href="{{ reader.url }}">Facsimile B {{ reader.number }}</a>
+      {% endif %}
+    {% endfor %}
+    {{ page.content|raw }}
+  </section>
+</body>
+</html>

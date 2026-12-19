@@ -58,3 +58,7 @@ Après compilation locale du pilote, exporter la branche dans un répertoire neu
 ## Série B · B 31 à B 60
 
 La même commande `node pilot/build.mjs --serve` dessert désormais B 1 à B 60. Tester les 60 lecteurs, leurs annexes et les permaliens avec `node pilot/series-b.mjs`. Pour ce lot, l’export complet ou compact doit fournir 786 vignettes B, 340 fichiers d’images A et 78 publications. Les commandes de la section précédente restent valables.
+
+## Série B · B 61 à B 107
+
+Construire avec `node pilot/build.mjs --serve`, puis tester avec `node pilot/series-b.mjs`. L’export comporte 125 publications dont 107 numéros B et sept annexes B, 1 338 vignettes B et 340 fichiers d’images A. Conserver les huit notices de 1949–1950 et les 247 fiches historiques. Le catalogue intégré ajoute les huit accès aux fascicules sans transcription à partir de `data/readers.json`.

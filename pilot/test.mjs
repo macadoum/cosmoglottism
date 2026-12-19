@@ -133,7 +133,7 @@ try {
   assert(await p.locator('#nota-8').evaluate(n=>n.getBoundingClientRect().bottom<=innerHeight));
   await p.click('#issues');
   await p.selectOption('#choices select','B');
-  assert.equal(await p.locator('#choices a').count(),99);
+  assert.equal(await p.locator('#choices a').count(),107);
   await p.keyboard.press('Escape');
   await p.click('#info');
   await p.locator('#original[href]').waitFor();

@@ -5,6 +5,8 @@ from PIL import Image
 
 
 def scans(uid):
+    if not Path(f"pages/facsimile/{uid}.md").exists():
+        return json.loads(Path(f"pilot/series-b/{uid}.json").read_text(encoding="utf-8"))["views"]
     md = Path(f"pages/facsimile/{uid}.md").read_text(encoding="utf-8")
     return json.loads(next(l[7:] for l in md.splitlines() if l.startswith("scans: ")))
 
@@ -29,7 +31,7 @@ def compile_b(edition, extras, fields, md, navigation, out, save):
     title = f'{edition["edition"]} — B {edition["number"]}'
     navigation[-1]["title"] = title
     data = json.loads(Path(f"pilot/series-b/{uid}.json").read_text(encoding="utf-8"))
-    for name in ("source_sha256", "iiif"):
+    for name in (("iiif",) if edition.get("extracts") else ("source_sha256", "iiif")):
         if data[name] != edition[name]:
             raise ValueError(f"{uid}: changed {name}")
     views = scans(uid)
@@ -45,6 +47,18 @@ def compile_b(edition, extras, fields, md, navigation, out, save):
     common = {k: edition[k] for k in ("scan","scan_provider","reuse","transcript","iiif")}
     common.update(notice=edition.get("notice",""))
     tab = dict(id=uid, series="B", title=title, number=edition["number"], period=edition["period"], url=url)
+    if edition.get("extracts"):
+        tab.update(extracts=True, date=edition["date"], year=int(edition["date"][:4]),
+                   cover=views[0]["file"])
+        navigation[-1].update(tab)
+    # These are printed folios, independent of the continuous IIIF view keys.
+    if data.get("missing_folios"):
+        left, right = data["missing_folios"]
+        if any(left <= v.get("label",v["page"]) <= right for v in views):
+            raise ValueError(f"{uid}: recheck the missing folios")
+        tab["gap"] = f"Li págines {left}–{right} manca in li facsimile."
+    if data.get("partial_folio"):
+        tab["gap"] = f'Li superior parte del págine {data["partial_folio"]} manca in li facsimile.'
     pubs = [dict(common, **tab, pages=[], articles=[])]
     page_tab, article_tab = {}, {}
     for extra in extras:
@@ -79,8 +93,12 @@ def compile_b(edition, extras, fields, md, navigation, out, save):
             for a,x,y,r,b in data["rectangles"][str(page["key"])]:
                 if a not in ids or not (0 <= x < r <= 1000 and 0 <= y < b <= 1000):
                     raise ValueError(f'{uid}: {page["key"]} {a}')
-                zones.append(dict(article=a, page=page["id"], status=data["status"],
-                                  points=[[x,y],[r,y],[r,b],[x,b]]))
+                # The two poem bylines on B105 p.18 have a different column break.
+                contours = data.get("polygons", {}).get(str(page["key"]), {})
+                points = contours.get(a, [[x,y],[r,y],[r,b],[x,b]])
+                if len(points) < 3 or any(not (x <= u <= r and y <= v <= b) for u,v in points):
+                    raise ValueError(f"{uid}: invalid outline for {a}")
+                zones.append(dict(article=a, page=page["id"], status=data["status"], points=points))
         unmapped = ids - {z["article"] for z in zones}
         name = doc["id"]
         print(name,len(doc["pages"]),"views",len(zones),"zones, text only",sorted(unmapped))

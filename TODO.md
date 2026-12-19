@@ -14,3 +14,8 @@
 ## Relecture · B 31 à B 60
 
 Contrôler les coordonnées provisoires au niveau des signatures, des encarts et des changements d’article en bas de page. Le scan de la première page de B 33 présente une surimpression SCOED sans section dédiée dans la transcription. Ne pas en déduire un texte manquant sans consulter la source.
+
+## Relecture · B 61 à B 107
+
+- Relire les zones provisoires et les titres de 1949–1950. Établir des transcriptions à partir des fac-similés de B 100 à B 107 avant de les inclure dans la recherche de plein texte.
+- Rechercher d’autres exemplaires pour les lacunes de B 80, 83, 84, 86, 89, 90, 92 et 95. Conserver les repères de l’original lors de toute nouvelle collation.

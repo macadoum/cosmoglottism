@@ -215,3 +215,7 @@ body.shelf:has(#nl-badge-frame) section {padding-bottom:72px}
   #tabs:has(button:nth-child(4)) {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   #tabs button {justify-content:center}
 }
+
+
+.scan-extract {display:block;overflow:hidden;margin:6px 0 22px}
+article .scan-extract img {max-width:none;margin:0}

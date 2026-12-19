@@ -1,5 +1,10 @@
 {% extends 'base.html.twig' %}
 {% set collection = site.data.catalogue %}
+{% for reader in site.data.readers|default([]) %}
+  {% if reader.extracts|default(false) %}
+    {% set collection = collection|merge([reader|merge({path: reader.url, style: 'institute', facsimile_path: reader.url})]) %}
+  {% endif %}
+{% endfor %}
 {% block body_class %}archive-page{% endblock %}
 {% block head %}<script defer src="/js/archive.js"></script>{% endblock %}
 {% block main %}
@@ -31,14 +36,16 @@
         <label>Órdine <select name="ordine"><option value="date">Cronologic</option><option value="series">Per serie</option><option value="number">Per númere</option></select></label>
       </form>
     </div>
-    <p><a href="/serie-b-1949-1950/">Serie B · Notices del nros 100–107 (1949–1950)</a></p>
+    <p><a href="/serie-b-1949-1950/">Serie B · Fontes del nros 100–107 (1949–1950)</a></p>
     <p class="no-results" role="status" hidden>Null númere por ti selection.</p>
     <ol class="issue-list">
       {% for issue in collection %}
       <li data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-number="{{ issue.number }}" data-date="{{ issue.date }}">
         <a class="archive-item" href="{{ issue.path }}">
           <div class="item-image {{ issue.style }}">
-            {% if issue.cover %}
+            {% if issue.extracts|default(false) %}
+              <img src="/lectura/preview/{{ issue.id }}/p001-s.webp" alt="{{ issue.title }}" loading="lazy">
+            {% elseif issue.cover %}
               <img src="/illustrationes/{{ issue.id }}/{{ issue.cover.id }}.webp"
                    alt="{{ issue.cover.alt }}" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" loading="lazy">
             {% endif %}

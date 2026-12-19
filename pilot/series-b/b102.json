@@ -1,0 +1,300 @@
+{
+  "issue": "b102",
+  "period": "August 1949",
+  "date": "1949-08-01",
+  "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131867AB",
+  "status": "draft",
+  "titles": {
+    "front": "Cosmoglotta · Nr 102",
+    "art-1": "Nostre e vostre",
+    "art-2": "Mancar",
+    "art-3": "Li question del formates",
+    "art-4": "Scienties",
+    "art-5": "Interlingue in omne landes del munde !",
+    "art-6": "Li nomine de nostre lingue",
+    "art-7": "Strange desdigna de un historiano",
+    "art-8": "Un congresse international",
+    "art-9": "Apelle al stenografes e dactilografes del tot munde",
+    "art-10": "Vocabularium filatelic",
+    "art-11": "Krasina",
+    "art-12": "Cronica",
+    "art-13": "Li parlat Interlingue",
+    "art-14": "Contenete"
+  },
+  "views": [
+    {
+      "page": 1,
+      "label": 25,
+      "file": "/facsimiles/b102/p001.webp",
+      "width": 1400,
+      "height": 1988,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRnB2UX2n/full/max/0/default.jpg",
+      "sha256": "afaa368b56234d802e887000cc1b0712ca7f3863b4791408d9409d0de10552b5"
+    },
+    {
+      "page": 2,
+      "label": 26,
+      "file": "/facsimiles/b102/p002.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRnHa1MB4/full/max/0/default.jpg",
+      "sha256": "939defc5c90b4741e7ffb6d3057a4616e8846432a623811880b0937f78e06701"
+    },
+    {
+      "page": 3,
+      "label": 27,
+      "file": "/facsimiles/b102/p003.webp",
+      "width": 1400,
+      "height": 1988,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRnQ7YBKL/full/max/0/default.jpg",
+      "sha256": "75128a586fbd1397cec5f4e593d42ed865e1718b6f0c233ded8b53eea385acad"
+    },
+    {
+      "page": 4,
+      "label": 28,
+      "file": "/facsimiles/b102/p004.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRnWf51Tc/full/max/0/default.jpg",
+      "sha256": "61898cb85d5b22e599b47cba476e7175adfcff42932730280db63866a52eee5d"
+    },
+    {
+      "page": 5,
+      "label": 29,
+      "file": "/facsimiles/b102/p005.webp",
+      "width": 1400,
+      "height": 1976,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRndCbqbt/full/max/0/default.jpg",
+      "sha256": "e0c563b942b67d4dab4f3ccc9f8cef085258a50f4f388904fd7417d779c0ecd7"
+    },
+    {
+      "page": 6,
+      "label": 30,
+      "file": "/facsimiles/b102/p006.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRnjk8fkA/full/max/0/default.jpg",
+      "sha256": "16a3ebd0ac8e8bede8b7b6d9effa82924e2e1934c2f2c836b1a4bbedf0f86e7c"
+    },
+    {
+      "page": 7,
+      "label": 31,
+      "file": "/facsimiles/b102/p007.webp",
+      "width": 1400,
+      "height": 1976,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRnrHfVtS/full/max/0/default.jpg",
+      "sha256": "ad33594dedbb7bc68618ddb6527792008439da796c2435d5950a6f959644e603"
+    },
+    {
+      "page": 8,
+      "label": 32,
+      "file": "/facsimiles/b102/p008.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRnxqCL2i/full/max/0/default.jpg",
+      "sha256": "6728eed1c14871dfda544de0aebb266bbffd01d755a58532281da7a13e591bc1"
+    },
+    {
+      "page": 9,
+      "label": 33,
+      "file": "/facsimiles/b102/p009.webp",
+      "width": 1400,
+      "height": 1976,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRo5NjAAz/full/max/0/default.jpg",
+      "sha256": "91ec34eae314f5bcbe2768b5acddc52a9f589108b2f9c71cbf2d38033fc18880"
+    },
+    {
+      "page": 10,
+      "label": 34,
+      "file": "/facsimiles/b102/p010.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kRoBvFzKG/full/max/0/default.jpg",
+      "sha256": "6fee5f27855a2f718498676c7560553c7d22aedd5576623386231a5677fa80a1"
+    },
+    {
+      "page": 11,
+      "label": 35,
+      "file": "/facsimiles/b102/p011.webp",
+      "width": 1400,
+      "height": 1976,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kSH4CZ1ZQ/full/max/0/default.jpg",
+      "sha256": "f4e84b72e30a0c6776a89f47250162e007c44176e4dde5fd6916e0bed7e67c69"
+    },
+    {
+      "page": 12,
+      "label": 36,
+      "file": "/facsimiles/b102/p012.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867AB/uk4nGb4kSHAk5qhg/full/max/0/default.jpg",
+      "sha256": "efbd81387f208fa4ec150b753a81ebbce40b42f246315fc9526c4c40d30d362c"
+    }
+  ],
+  "rectangles": {
+    "1": [
+      [
+        "front",
+        36,
+        34,
+        945,
+        247
+      ],
+      [
+        "art-1",
+        36,
+        248,
+        945,
+        595
+      ],
+      [
+        "art-2",
+        36,
+        596,
+        945,
+        944
+      ]
+    ],
+    "2": [
+      [
+        "art-3",
+        59,
+        62,
+        971,
+        944
+      ]
+    ],
+    "3": [
+      [
+        "art-4",
+        36,
+        57,
+        945,
+        944
+      ]
+    ],
+    "4": [
+      [
+        "art-5",
+        59,
+        56,
+        971,
+        467
+      ],
+      [
+        "art-6",
+        59,
+        468,
+        971,
+        944
+      ]
+    ],
+    "5": [
+      [
+        "art-7",
+        36,
+        60,
+        945,
+        944
+      ]
+    ],
+    "6": [
+      [
+        "art-7",
+        59,
+        34,
+        971,
+        944
+      ]
+    ],
+    "7": [
+      [
+        "art-7",
+        36,
+        34,
+        945,
+        229
+      ],
+      [
+        "art-8",
+        36,
+        230,
+        945,
+        944
+      ]
+    ],
+    "8": [
+      [
+        "art-8",
+        59,
+        34,
+        971,
+        282
+      ],
+      [
+        "art-9",
+        59,
+        283,
+        971,
+        549
+      ],
+      [
+        "art-10",
+        59,
+        550,
+        971,
+        664
+      ],
+      [
+        "art-11",
+        59,
+        665,
+        971,
+        944
+      ]
+    ],
+    "9": [
+      [
+        "art-12",
+        36,
+        62,
+        945,
+        944
+      ]
+    ],
+    "10": [
+      [
+        "art-12",
+        59,
+        34,
+        971,
+        944
+      ]
+    ],
+    "11": [
+      [
+        "art-13",
+        36,
+        59,
+        945,
+        944
+      ]
+    ],
+    "12": [
+      [
+        "art-13",
+        59,
+        34,
+        971,
+        664
+      ],
+      [
+        "art-14",
+        59,
+        665,
+        971,
+        944
+      ]
+    ]
+  }
+}

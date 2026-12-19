@@ -154,3 +154,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - Le jalon f33a11f ajoute les trente lecteurs B 31 à B 60, leurs 360 scans et 558 zones provisoires couvrant 335 sections, en-têtes et encarts compris. Les textes rendus correspondent à ceux des éditions classiques après retrait des repères de page, des titres ajoutés par le lecteur et des espaces.
 - La bibliothèque propose désormais 78 accès depuis le catalogue de 247 fiches. Validation de 566 pages HTML et 21 714 liens locaux. Pagefind indexe 225 pages de transcription. Tests de recherche et de navigation en vue mobile sur B 31, B 37, B 42, B 54 et B 60.
 - Le test Chromium de la série B couvre 786 scans, 1 205 zones et 67 publications annexes comprises. Les cas de permaliens ajoutés concernent l’encart SCOED de B 31, le manuel de B 37 et la fin du second article de B 60.
+
+## Série B · août 1944 à novembre 1950
+
+- Ajout des 47 derniers lecteurs. B 61 à B 99 comptent 454 vues et 741 zones pour 502 sections. Le texte en ordre de lecture a été comparé aux éditions classiques, hors repères et titres du lecteur. B 100 à B 107 ajoutent 98 vues et 186 zones pour 154 entrées, bandeaux compris, avec le texte en image.
+- Compilation intégrée de 613 pages HTML et vérification de 22 511 liens locaux. Le catalogue comporte 255 entrées et 125 accès au lecteur. Pagefind indexe les 225 pages de transcription. Contrôles mobiles sur les filtres B, 1949 et 1950, sur six recherches de B 61 à B 99 et sur les extraits de B 105 et B 107.
+- Test Chromium de la série B sur 1 338 vues, 2 132 zones et 114 publications, annexes comprises. Contrôles complémentaires des lecteurs A et de la navigation tactile. Les zones restent provisoires.

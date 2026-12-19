@@ -15,6 +15,18 @@ def save(name, value):
 
 plan = load("pilot/publications.json")
 catalog = load("CATALOGUE.json")
+# Complete the shelf without changing the historical transcription catalogue.
+for uid in plan.keys() - {e["id"] for e in catalog}:
+    data = load(f"pilot/series-b/{uid}.json")
+    if uid != data["issue"] or not data["views"] or not data["titles"]:
+        raise ValueError(uid)
+    catalog.append(dict(id=uid, series="B", edition="Cosmoglotta", number=int(uid[1:]),
+        period=data["period"], date=data["date"], extracts=True, transcript=None,
+        iiif=data["iiif"], iiif_pages=list(range(1, len(data["views"])+1)),
+        scan="https://onb.digital/result/"+data["iiif"].split("/")[-1],
+        scan_provider="ANNO / Österreichische Nationalbibliothek",
+        reuse={"public":"Conditions de republication à clarifier auprès de digital@onb.ac.at."},
+        notice="Extractes del facsimile. Null transcription disponibil."))
 navigation = []
 for edition in sorted(catalog,key=lambda i:i["number"]):
     uid = edition["id"]

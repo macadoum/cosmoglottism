@@ -50,6 +50,10 @@
 | B 78 à B 85 | 92 vues du [volume de 1946](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A6F). Les pages imprimées 35–36 et 63–64 manquent. Le haut de la page 80 est lacunaire. |
 | B 86 à B 95 | 110 vues du [volume de 1947](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A70). Les pages imprimées 7–8, 45–46, 57–58, 81–82 et 117–118 manquent dans les scans. L’index annuel figure en page 120. |
 | B 96 à B 99 | 48 vues du [volume de 1948](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A71). Le dernier fascicule occupe les pages imprimées 97 à 108. |
+| B 100 à B 103 | 48 vues de 1949. [B 100](https://api.onb.ac.at/iiif/presentation/v3/manifest/131867A9), [B 101](https://api.onb.ac.at/iiif/presentation/v3/manifest/131867AA), [B 102](https://api.onb.ac.at/iiif/presentation/v3/manifest/131867AB), [B 103](https://api.onb.ac.at/iiif/presentation/v3/manifest/131867AC). |
+| B 104 à B 107 | 50 vues de 1950. [B 104](https://api.onb.ac.at/iiif/presentation/v3/manifest/13185011), [B 105](https://api.onb.ac.at/iiif/presentation/v3/manifest/13185012), [B 106](https://api.onb.ac.at/iiif/presentation/v3/manifest/13185013), [B 107](https://api.onb.ac.at/iiif/presentation/v3/manifest/13185014). Encart recto verso après la page 14 de B 105. |
+
+Les huit fascicules de 1949–1950 ont été identifiés par leurs bandeaux. Les manifestes créditent l’Österreichische Nationalbibliothek et invitent à contacter digital@onb.ac.at pour les droits des images. Aucune licence explicite de republication n’y est indiquée. Chaque notice `pilot/series-b/b100.json` à `b107.json` conserve le lien IIIF de chaque vue et l’empreinte SHA-256 du JPEG original. Les fichiers WebP sont produits avec Pillow, dans un cadre maximal de 1 400 × 2 100 pixels, qualité 86 et méthode 4.
 
 Les prospectus sans date restent consultables dans les recueils de la bibliothèque. Leur rattachement à un fascicule précis reste à établir. [Recueil de 1938](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A62), [recueil de 1939](https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A68).
 

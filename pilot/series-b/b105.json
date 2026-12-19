@@ -1,0 +1,402 @@
+{
+  "issue": "b105",
+  "period": "May 1950",
+  "date": "1950-05-01",
+  "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13185012",
+  "status": "draft",
+  "titles": {
+    "front": "Cosmoglotta · Nr 105",
+    "art-1": "Nove auxilia",
+    "art-2": "Corespondentie",
+    "art-3": "Ne omisse…",
+    "art-4": "Svissia · Asemble general del «Sviss Association por Interlingue»",
+    "art-5": "Interlingue-Presse",
+    "art-6": "Concurse por li composition de marcas glutinabil",
+    "art-7": "Il me amat",
+    "art-8": "Eros",
+    "art-9": "On sercha mill vocabules",
+    "art-10": "Sufixes de persones",
+    "art-11": "Rational usation del articul «li»",
+    "art-12": "Libertá in li usation",
+    "art-13": "Mundial action por pace e reforma",
+    "art-14": "Por li scoutes",
+    "art-15": "Qui posse prender scolano ?",
+    "art-16": "Scrupul mal recompensat",
+    "art-17": "Cane sin pulces",
+    "art-18": "Contenete"
+  },
+  "views": [
+    {
+      "page": 1,
+      "label": 13,
+      "file": "/facsimiles/b105/p001.webp",
+      "width": 1400,
+      "height": 1960,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTHVotyUJ/full/max/0/default.jpg",
+      "sha256": "48536d897d4717417d77f52f9f9cb1be46276ae31b98f9d6dd1c20d673fd9306"
+    },
+    {
+      "page": 2,
+      "label": 14,
+      "file": "/facsimiles/b105/p002.webp",
+      "width": 1400,
+      "height": 1996,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTHcMRoca/full/max/0/default.jpg",
+      "sha256": "644d9ccfa474afe4dc9180cf381f99c1c4c5afca56fe2457e499830c383b4fd7"
+    },
+    {
+      "page": 3,
+      "label": "Ne omisse… · recto",
+      "file": "/facsimiles/b105/p003.webp",
+      "width": 1400,
+      "height": 1014,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTHitxdkr/full/max/0/default.jpg",
+      "sha256": "d248a34ecba036f8280689369f1d1921e8d54553bcf1f863239abb152f5c470e"
+    },
+    {
+      "page": 4,
+      "label": "Ne omisse… · verso",
+      "file": "/facsimiles/b105/p004.webp",
+      "width": 1400,
+      "height": 1017,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTHqSVTu8/full/max/0/default.jpg",
+      "sha256": "06e3998a3156e5de7f0feff8f54fbada500681191663a5b8c723e590766d17aa"
+    },
+    {
+      "page": 5,
+      "label": 15,
+      "file": "/facsimiles/b105/p005.webp",
+      "width": 1400,
+      "height": 1988,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTmhinV9G/full/max/0/default.jpg",
+      "sha256": "181ffe33f300260b9aa7fb5e28fe626028570ff100622078b02a859662098a4f"
+    },
+    {
+      "page": 6,
+      "label": 16,
+      "file": "/facsimiles/b105/p006.webp",
+      "width": 1400,
+      "height": 2026,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTmpGKKHY/full/max/0/default.jpg",
+      "sha256": "bebd16e33fb04ca0083e35878a7cdce30ff1bc2aff8294ddf28b1b67f2614389"
+    },
+    {
+      "page": 7,
+      "label": 17,
+      "file": "/facsimiles/b105/p007.webp",
+      "width": 1400,
+      "height": 2010,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTmvor9Rp/full/max/0/default.jpg",
+      "sha256": "57a87eae34fad83f609205bc5a1c8da8d2b837b0dc99bbdbb3ca36cc746e5e9b"
+    },
+    {
+      "page": 8,
+      "label": 18,
+      "file": "/facsimiles/b105/p008.webp",
+      "width": 1400,
+      "height": 2001,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTn3MNya6/full/max/0/default.jpg",
+      "sha256": "7cb3fd17f6501b703eb741fe6293172ce1946b50338636ee051e2bf3d998ee54"
+    },
+    {
+      "page": 9,
+      "label": 19,
+      "file": "/facsimiles/b105/p009.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTn9tuoiN/full/max/0/default.jpg",
+      "sha256": "163f6749c3f713e81c1c9da213d919b88ed90140c3fcff4023e87ff468bc4b5c"
+    },
+    {
+      "page": 10,
+      "label": 20,
+      "file": "/facsimiles/b105/p010.webp",
+      "width": 1400,
+      "height": 2001,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTnGSSdre/full/max/0/default.jpg",
+      "sha256": "a05ce37420c161e1fdd9fc78b61734ae547a7bf1d6b6f21a0866f220a8172d7f"
+    },
+    {
+      "page": 11,
+      "label": 21,
+      "file": "/facsimiles/b105/p011.webp",
+      "width": 1400,
+      "height": 1981,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTnNyyTzv/full/max/0/default.jpg",
+      "sha256": "d2e14206117dbf954ea70d8b7220fc50838f77624e4a7018148ef4715812efd9"
+    },
+    {
+      "page": 12,
+      "label": 22,
+      "file": "/facsimiles/b105/p012.webp",
+      "width": 1400,
+      "height": 1980,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTnVXWJ9C/full/max/0/default.jpg",
+      "sha256": "4be1b085c00c36337ea7c70c07ac2782c2c745be639ebdbe9f60ec4c7ce6699e"
+    },
+    {
+      "page": 13,
+      "label": 23,
+      "file": "/facsimiles/b105/p013.webp",
+      "width": 1400,
+      "height": 1959,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTnc538HU/full/max/0/default.jpg",
+      "sha256": "d39c583f39e96b4852714dfad167ad005136636616a3f6ecc565cd5e1cd8995c"
+    },
+    {
+      "page": 14,
+      "label": 24,
+      "file": "/facsimiles/b105/p014.webp",
+      "width": 1400,
+      "height": 1980,
+      "source": "https://api.onb.ac.at/iiif/image/v3/13185012/uk4nGb4kTnicZxRk/full/max/0/default.jpg",
+      "sha256": "0370478d1ccc249d08142aee149dc95f358841d93fd7b10afcde8b94bcb447a7"
+    }
+  ],
+  "rectangles": {
+    "1": [
+      [
+        "front",
+        36,
+        34,
+        945,
+        272
+      ],
+      [
+        "art-1",
+        36,
+        273,
+        945,
+        944
+      ]
+    ],
+    "2": [
+      [
+        "art-2",
+        59,
+        76,
+        971,
+        944
+      ]
+    ],
+    "3": [
+      [
+        "art-3",
+        24,
+        13,
+        977,
+        944
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "art-4",
+        36,
+        73,
+        945,
+        944
+      ]
+    ],
+    "6": [
+      [
+        "art-4",
+        59,
+        34,
+        971,
+        944
+      ]
+    ],
+    "7": [
+      [
+        "art-5",
+        36,
+        76,
+        945,
+        557
+      ],
+      [
+        "art-6",
+        36,
+        558,
+        945,
+        944
+      ]
+    ],
+    "8": [
+      [
+        "art-7",
+        93,
+        70,
+        523,
+        565
+      ],
+      [
+        "art-8",
+        465,
+        70,
+        921,
+        565
+      ],
+      [
+        "art-9",
+        59,
+        569,
+        971,
+        944
+      ]
+    ],
+    "9": [
+      [
+        "art-10",
+        36,
+        68,
+        945,
+        944
+      ]
+    ],
+    "10": [
+      [
+        "art-10",
+        59,
+        34,
+        971,
+        944
+      ]
+    ],
+    "11": [
+      [
+        "art-11",
+        36,
+        73,
+        945,
+        944
+      ]
+    ],
+    "12": [
+      [
+        "art-11",
+        59,
+        34,
+        971,
+        218
+      ],
+      [
+        "art-12",
+        59,
+        219,
+        971,
+        944
+      ]
+    ],
+    "13": [
+      [
+        "art-13",
+        36,
+        73,
+        945,
+        352
+      ],
+      [
+        "art-14",
+        36,
+        353,
+        945,
+        487
+      ],
+      [
+        "art-15",
+        36,
+        488,
+        945,
+        944
+      ]
+    ],
+    "14": [
+      [
+        "art-15",
+        59,
+        34,
+        971,
+        272
+      ],
+      [
+        "art-16",
+        59,
+        273,
+        971,
+        445
+      ],
+      [
+        "art-17",
+        59,
+        446,
+        971,
+        630
+      ],
+      [
+        "art-18",
+        59,
+        631,
+        971,
+        944
+      ]
+    ]
+  },
+  "polygons": {
+    "8": {
+      "art-7": [
+        [
+          93,
+          70
+        ],
+        [
+          523,
+          70
+        ],
+        [
+          523,
+          136
+        ],
+        [
+          464,
+          136
+        ],
+        [
+          464,
+          565
+        ],
+        [
+          93,
+          565
+        ]
+      ],
+      "art-8": [
+        [
+          524,
+          70
+        ],
+        [
+          921,
+          70
+        ],
+        [
+          921,
+          565
+        ],
+        [
+          465,
+          565
+        ],
+        [
+          465,
+          136
+        ],
+        [
+          524,
+          136
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "issue": "b100",
+  "period": "Februar 1949",
+  "date": "1949-02-01",
+  "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/131867A9",
+  "status": "draft",
+  "titles": {
+    "front": "Cosmoglotta · Nr 100",
+    "art-1": "Cronica",
+    "art-2": "Quo deveni IALA ?",
+    "art-3": "Micri enciclopedie del Interlingue Occidental",
+    "art-4": "Apelle al coidealistes ovreres",
+    "art-5": "Al membres del Interlingue-Union (Occidental)",
+    "art-6": "Edition de Cosmoglotta",
+    "art-7": "Vocabularium del publicitá",
+    "art-8": "Union pedagogic international",
+    "art-9": "Formate normal",
+    "art-10": "Li naturalitá in L.I.",
+    "art-11": "Li prenomines",
+    "art-12": "Ex li aforismes de Søren Kierkegaard",
+    "art-13": "Academie",
+    "art-14": "Al poetes",
+    "art-15": "Lexico francais-occidental",
+    "art-16": "Li nomine de Occidental",
+    "art-17": "Nor concurses",
+    "art-18": "Ovres perdit",
+    "art-19": "Opinion de un episcop",
+    "art-20": "Li max grand deficientie",
+    "art-21": "Un reveniente apari · Li principie de suficentie",
+    "art-22": "Contenete"
+  },
+  "views": [
+    {
+      "page": 1,
+      "label": 1,
+      "file": "/facsimiles/b100/p001.webp",
+      "width": 1400,
+      "height": 2030,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQJCmS2Ja/full/max/0/default.jpg",
+      "sha256": "340faec0912a9b826a66946f3711247f851bf52402e1c2c063a21f427b4b45ea"
+    },
+    {
+      "page": 2,
+      "label": 2,
+      "file": "/facsimiles/b100/p002.webp",
+      "width": 1400,
+      "height": 1997,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQJKJxrSr/full/max/0/default.jpg",
+      "sha256": "b2209cef307b8b9915006b4816b020295bc2990baa4e4545333ff97e09c56488"
+    },
+    {
+      "page": 3,
+      "label": 3,
+      "file": "/facsimiles/b100/p003.webp",
+      "width": 1400,
+      "height": 2030,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQJRrVgb8/full/max/0/default.jpg",
+      "sha256": "3958cb1eab4a9e957ee49fcecfeb9dd25e67bb0b8fc84e02e233ed55fbc4e125"
+    },
+    {
+      "page": 4,
+      "label": 4,
+      "file": "/facsimiles/b100/p004.webp",
+      "width": 1400,
+      "height": 1997,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQJYQ2WjQ/full/max/0/default.jpg",
+      "sha256": "14cc0947935e2321faee3bfe02b95a652425a95df53677433236323f4d36e176"
+    },
+    {
+      "page": 5,
+      "label": 5,
+      "file": "/facsimiles/b100/p005.webp",
+      "width": 1400,
+      "height": 2030,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQnQgKXyY/full/max/0/default.jpg",
+      "sha256": "c271bff66db9199942073ca4cdaadb1cf752e50942f10ad420a427a24af4fcae"
+    },
+    {
+      "page": 6,
+      "label": 6,
+      "file": "/facsimiles/b100/p006.webp",
+      "width": 1400,
+      "height": 1997,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQnXDrN7p/full/max/0/default.jpg",
+      "sha256": "802bfcc4518264079c756be24be7a28f534cdaae3b4638392f709951d67e0ec7"
+    },
+    {
+      "page": 7,
+      "label": 7,
+      "file": "/facsimiles/b100/p007.webp",
+      "width": 1400,
+      "height": 2030,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQndmPCG6/full/max/0/default.jpg",
+      "sha256": "dd4678ca2127bc5a4591cba6e5895ff2bfb1ac75dd6496147c0b40657be48a67"
+    },
+    {
+      "page": 8,
+      "label": 8,
+      "file": "/facsimiles/b100/p008.webp",
+      "width": 1400,
+      "height": 1997,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQnkJv2QN/full/max/0/default.jpg",
+      "sha256": "7222ad9104d41f9000fd5814a80353ff9f663f920524cce648c7155ca9dd6056"
+    },
+    {
+      "page": 9,
+      "label": 9,
+      "file": "/facsimiles/b100/p009.webp",
+      "width": 1400,
+      "height": 2030,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQnrrSrYe/full/max/0/default.jpg",
+      "sha256": "6471e4e7be6365ba6ee504004c9ac8e1e4cc97d12dafe8b58707db803086daa2"
+    },
+    {
+      "page": 10,
+      "label": 10,
+      "file": "/facsimiles/b100/p010.webp",
+      "width": 1400,
+      "height": 1997,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQnyPyggv/full/max/0/default.jpg",
+      "sha256": "6d5c5fbda3237764c9ed40667abd8568f15022647f4fefd92a44900b004c59d9"
+    },
+    {
+      "page": 11,
+      "label": 11,
+      "file": "/facsimiles/b100/p011.webp",
+      "width": 1400,
+      "height": 2030,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQo5wWWqC/full/max/0/default.jpg",
+      "sha256": "8c2afb342c898dc3159ea45e13307ebeba8a5849945fe8e7976574e6a05116b9"
+    },
+    {
+      "page": 12,
+      "label": 12,
+      "file": "/facsimiles/b100/p012.webp",
+      "width": 1400,
+      "height": 2008,
+      "source": "https://api.onb.ac.at/iiif/image/v3/131867A9/uk4nGb4kQoCV3LyU/full/max/0/default.jpg",
+      "sha256": "674c83b18e030aa335d5b109c7cd9b957831c6e4352ed3ab0781fb64ac1425c5"
+    }
+  ],
+  "rectangles": {
+    "1": [
+      [
+        "front",
+        36,
+        34,
+        945,
+        255
+      ],
+      [
+        "art-1",
+        36,
+        256,
+        945,
+        944
+      ]
+    ],
+    "2": [
+      [
+        "art-1",
+        59,
+        34,
+        971,
+        944
+      ]
+    ],
+    "3": [
+      [
+        "art-1",
+        36,
+        34,
+        945,
+        287
+      ],
+      [
+        "art-2",
+        36,
+        288,
+        945,
+        600
+      ],
+      [
+        "art-3",
+        36,
+        601,
+        945,
+        802
+      ],
+      [
+        "art-4",
+        36,
+        803,
+        945,
+        944
+      ]
+    ],
+    "4": [
+      [
+        "art-5",
+        59,
+        64,
+        971,
+        535
+      ],
+      [
+        "art-6",
+        59,
+        536,
+        971,
+        764
+      ],
+      [
+        "art-7",
+        59,
+        765,
+        971,
+        944
+      ]
+    ],
+    "5": [
+      [
+        "art-8",
+        36,
+        59,
+        945,
+        745
+      ],
+      [
+        "art-9",
+        36,
+        746,
+        945,
+        944
+      ]
+    ],
+    "6": [
+      [
+        "art-10",
+        59,
+        64,
+        971,
+        540
+      ],
+      [
+        "art-11",
+        59,
+        541,
+        971,
+        944
+      ]
+    ],
+    "7": [
+      [
+        "art-11",
+        36,
+        34,
+        945,
+        944
+      ]
+    ],
+    "8": [
+      [
+        "art-12",
+        59,
+        55,
+        971,
+        739
+      ],
+      [
+        "art-13",
+        59,
+        740,
+        971,
+        944
+      ]
+    ],
+    "9": [
+      [
+        "art-14",
+        36,
+        60,
+        945,
+        357
+      ],
+      [
+        "art-15",
+        36,
+        358,
+        945,
+        654
+      ],
+      [
+        "art-16",
+        36,
+        655,
+        945,
+        944
+      ]
+    ],
+    "10": [
+      [
+        "art-17",
+        59,
+        64,
+        971,
+        265
+      ],
+      [
+        "art-18",
+        59,
+        266,
+        971,
+        614
+      ],
+      [
+        "art-19",
+        59,
+        615,
+        971,
+        944
+      ]
+    ],
+    "11": [
+      [
+        "art-20",
+        36,
+        63,
+        945,
+        626
+      ],
+      [
+        "art-21",
+        36,
+        627,
+        945,
+        944
+      ]
+    ],
+    "12": [
+      [
+        "art-21",
+        59,
+        34,
+        971,
+        625
+      ],
+      [
+        "art-22",
+        59,
+        626,
+        971,
+        944
+      ]
+    ]
+  }
+}

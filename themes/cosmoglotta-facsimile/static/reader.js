@@ -68,6 +68,8 @@ async function start() {
     $('#overview').hidden=mode!=='strip';
     $('#fit').title=mode==='strip' ? 'Adaptar al altore' : 'Adaptar al fenestre';
     $('#fit').setAttribute('aria-label',$('#fit').title);
+    $('#copy').hidden=!!issue.extracts;
+    panel.setAttribute('aria-label',issue.extracts ? 'Extractes del facsimile' : 'Transcription');
     $('#toc').disabled=!articles.length;
     $('#zones').disabled=!issue.zones.length;
     $('#toc').title=articles.length ? 'Sommarie' : issue.notice;
@@ -112,6 +114,33 @@ async function start() {
     $('#byline').textContent = entry.authors.join(' · ');
     const fragment = source.querySelector('#' + entry.section).cloneNode(true);
     fragment.querySelectorAll('.page-marker').forEach(node => node.remove());
+    // With no reference transcription, show the printed text of every matching zone.
+    if (issue.extracts) {
+      const note=document.createElement('p');
+      note.textContent=issue.notice;
+      fragment.append(note);
+      for (const zone of issue.zones.filter(z=>z.article===id)) {
+        const p=pages.find(p=>p.id===zone.page);
+        const xs=zone.points.map(pt=>pt[0]), ys=zone.points.map(pt=>pt[1]);
+        const x=Math.min(...xs), y=Math.min(...ys), r=Math.max(...xs), b=Math.max(...ys);
+        const link=document.createElement('a'), crop=document.createElement('span'), img=new Image();
+        link.href=p.source;
+        link.target='_blank';
+        link.rel='noopener';
+        link.textContent=p.label+' ↗';
+        crop.className='scan-extract';
+        crop.style.aspectRatio=(r-x)*p.width+' / '+(b-y)*p.height;
+        img.style.width=100000/(r-x)+'%';
+        img.style.transform='translate('+(-x/10)+'%, '+(-y/10)+'%)';
+        if (zone.points.length>4)
+          img.style.clipPath='polygon('+zone.points.map(([u,v])=>u/10+'% '+v/10+'%').join(',')+')';
+        img.src=p.scan;
+        img.alt=entry.title+' · '+p.label;
+        crop.append(img);
+        link.append(crop);
+        fragment.append(link);
+      }
+    }
     body.append(fragment);
     $('#reading').scrollTop = 0;
   }
@@ -145,7 +174,7 @@ async function start() {
     controls();
     go(state.n,state.id,false,back?'none':'push',restore ? old.position : undefined);
     if (restore) $('#reading').scrollTop=old.scroll;
-    message(doc!==main ? doc.notice : '');
+    message(doc.gap || (doc!==main ? doc.notice : ''));
   }
   function restore() {
     const parts=location.hash.slice(1).split('/');
@@ -241,6 +270,11 @@ async function start() {
   }
   on('toc', () => {
     dialog('Sommarie');
+    if(issue.gap) {
+      const note=document.createElement('p');
+      note.textContent=issue.gap;
+      choices.append(note);
+    }
     for (const entry of articles) {
       const button = document.createElement('button');
       button.textContent = entry.title;
@@ -255,6 +289,8 @@ async function start() {
   on('info', () => {
     dialog('Fontes e comandes');
     choices.append($('#help').content.cloneNode(true));
+    if (issue.extracts) choices.querySelector('p').textContent =
+      'Selecte un articul sur li págine o in li sommarie por vider li extractes del facsimile. Li zones es provisori.';
     $('#original').href = issue.scan;
     $('#original').textContent = 'Facsimile · '+issue.scan_provider;
     if (pages[focusedPage].source) {
@@ -270,7 +306,7 @@ async function start() {
       link.href=issue.evidence; link.textContent='Plan de Aparition';
       $('#notice').after(link);
     }
-    $('#notice').textContent = issue.notice;
+    $('#notice').textContent = [issue.gap,issue.notice].filter(Boolean).join(' ');
   });
   on('issues', async () => {
     const catalog = await json('/lectura/navigation.json');

@@ -25,3 +25,9 @@
 Les scans de février 1942 à juillet 1944 montrent trente fascicules de douze pages. Les annonces imprimées dans les fascicules restent dans le même onglet. Une section autonome du lecteur isole l’encart SCOED de B 31, 32, 34, 35, 37 et 38. B 36 possède déjà sa propre section. Dans B 37, l’annonce du manuel de Matejka se poursuit à la page 86. Le lecteur la sépare du bandeau et de l’encart.
 
 Les rectangles suivent l’ordre imprimé, notamment pour les suites de B 35, B 54, B 55, B 59 et B 60. Le lecteur reprend les sections existantes et conserve l’ordre du texte. Les éditions classiques restent intactes. L’OCR Windows a servi au repérage local sur les scans en cache et ne fournit aucun texte au lecteur.
+
+## Série B · fin de série
+
+Les numéros B 61 à B 99 reprennent les textes existants. Les titres « Ambition mal plazzat » (B 66) et « Rimarium in Occidental » (B 69) ouvrent des sections distinctes dans le lecteur. Les lacunes des volumes de 1946 et 1947 figurent dans les notices et les sommaires. Les folios absents de B 86 sont bien les pages 7 et 8.
+
+Les fascicules B 100 à B 107 sont décrits individuellement dans ÖNB Digital. Leurs sommaires et contours proviennent des images. Faute de transcription de référence, le panneau réunit les extraits imprimés du même article dans l’ordre des vues et donne accès aux originaux. Les résultats de reconnaissance automatique restent hors du site. L’encart « Ne omisse… » est conservé entre les pages 14 et 15 de B 105. Son verso sans texte reste visible. Deux polygones suivent les colonnes décalées des poèmes de la page 18.

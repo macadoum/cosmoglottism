@@ -34,11 +34,28 @@ try {
  };
  let views=0,zones=0,tabs=0;
  await p.goto('/lectura/',{waitUntil:'domcontentloaded'});
- assert.equal(await p.locator('#serie-b ~ a:not(.extra)[href^="/lectura/b"]').count(),60);
+ assert.equal(await p.locator('#serie-b ~ a:not(.extra)[href^="/lectura/b"]').count(),107);
+ const notices='a[href="/serie-b-1949-1950/"]';
+ await p.locator(notices).click();
+ assert.equal(await p.locator('li').filter({hasText:/Nr 10[0-7] ·/}).count(),8);
  for(const [id,extras] of Object.entries(plan).filter(([id])=>id.startsWith('b'))){
    await go('/lectura/'+id+'/#p-1/strip');
    assert.match(await p.innerText('#issues'),new RegExp('Serie B · Nr '+id.slice(1)+'\\b'));
-   const mapping=JSON.parse(readFileSync('pilot/series-b/'+id+'.json')).rectangles;
+   const data=JSON.parse(readFileSync('pilot/series-b/'+id+'.json'));
+   const mapping=data.rectangles;
+   if (data.missing_folios || data.partial_folio) {
+     const gap=data.missing_folios?.join('–') || String(data.partial_folio);
+     await p.click('#toc');
+     assert((await p.innerText('#choices p')).includes(gap));
+     await p.keyboard.press('Escape');
+     await p.click('#info');
+     assert((await p.innerText('#notice')).includes(gap));
+     await p.keyboard.press('Escape');
+   }
+   if(id==='b86' || id==='b99') {
+     const start=id==='b86'?[1,2,3,4,5,6,9,10,11,12]:Array.from({length:12},(_,i)=>i+97);
+     assert.deepEqual(await p.locator('.leaf img').evaluateAll(imgs=>imgs.map(im=>im.alt)),start.map(n=>'Págine '+n));
+   }
    const seen=new Set();
    for(const tab of [id,...extras.map(e=>e.id)]){
      tabs++;
@@ -59,7 +76,7 @@ try {
      assert.deepEqual(hits.map(h=>h[0]),expected);
      zones+=hits.length;
      await p.evaluate(async ({urls,online})=>{
-       for(const url of online?[urls[0],urls.at(-1)]:urls){
+       for(const url of online&&!urls[0].match(/\/b10[0-7]\//)?[urls[0],urls.at(-1)]:urls){
          const im=new Image();im.src=url;await im.decode();
        }
      },{urls:imgs,online});
@@ -72,6 +89,13 @@ try {
        assert.equal(await p.locator('article section').first().getAttribute('id'),key);
        assert.equal(await zone.getAttribute('aria-pressed'),'true');
      }
+     if (data.views) {
+       assert(await p.locator('#copy').isHidden());
+       const extracts = p.locator('article .scan-extract img');
+       assert(await extracts.count()>0);
+       await extracts.first().evaluate(im=>im.decode());
+       assert(await extracts.first().evaluate(im=>im.naturalWidth>0 && im.closest('a').href.startsWith("https://api.onb.ac.at/")));
+     }
      await p.click('#close');
      await p.click('#info');
      assert.match(await p.innerText('#original'),/Nationalbibliothek/);
@@ -80,8 +104,16 @@ try {
    assert.equal(seen.size,Object.keys(mapping).length);
    console.log(id,seen.size,'views OK');
  }
- assert.equal(views,786);assert.equal(zones,1205);assert.equal(tabs,67);
- for(const [id,article,page] of [['b31','art-scoed',1],['b37','art-lehrgang',2],['b60','art-22',12]]){
+ assert.equal(views,1338);assert.equal(zones,2132);assert.equal(tabs,114);
+ await p.click('#issues');
+ await p.waitForSelector('#choices select');
+ assert.equal(await p.inputValue('#choices select'),'B');
+ assert.equal(await p.locator('#choices a').count(),107);
+ assert.equal(await p.locator('#choices a[href="/lectura/b107/"]').count(),1);
+ await p.keyboard.press('Escape');
+ for(const [id,article,page] of [['b31','art-scoed',1],['b37','art-lehrgang',2],['b60','art-22',12],
+   ['b66','art-ambition',1],['b69','art-rimarium',1],['b95','art-131',10],['b99','art-205',12],
+   ['b105','art-7',8],['b105','art-8',8],['b107','art-23',12]]){
    await go('/lectura/'+id+'/#'+article+'/p-'+page+'/strip');
    await p.waitForSelector('article #'+article);
    assert.equal(await p.inputValue('#page'),String(page-1));
