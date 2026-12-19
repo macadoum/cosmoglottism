@@ -44,6 +44,25 @@ for (const uid of Object.keys(plan)) {
   if (md.indexOf('<div class="page-marker"') < md.indexOf(first))
     withHeading = withHeading.replace('<div class="page-marker"',heading+'<div class="page-marker"')
       .replace(first, '</section>\n\n' + first);
+  // Some printed inserts have no independent heading in the transcription.
+  // Split only the reader copy, leaving the text and the classic anchors intact.
+  function separate(id, title, marker) {
+    const start = withHeading.indexOf(marker);
+    if (start < 0 || start !== withHeading.lastIndexOf(marker)) throw Error('Review '+uid+' '+id);
+    const previous = [...withHeading.slice(0,start).matchAll(/<section [^>]*?id="([^"]+)"/g)].at(-1)[1];
+    withHeading = withHeading.replace(marker,'</section>\n\n'+first+' id="'+id+'">\n\n'+marker)
+      .replace(/^toc_entries: (.+)$/m, (_, json) => {
+        const toc = JSON.parse(json);
+        const pos = toc.findIndex(item => item.id === previous);
+        if (pos < 0 && previous !== 'front') throw Error('Missing section '+previous);
+        toc.splice(pos+1, 0, { id, title });
+        return 'toc_entries: '+JSON.stringify(toc);
+      })
+      .replace(/^sections: (\d+)/m, (_, count) => 'sections: '+(Number(count)+1));
+  }
+  if (uid === 'b37') separate('art-lehrgang','JUST APARIT LI 25 JULÍ 1942','JUST APARIT LI 25 JULÍ 1942');
+  if (['b31','b32','b34','b35','b37','b38'].includes(uid))
+    separate('art-scoed','SCOED','Devenir membre del SCOED');
   writeFileSync(resolve(base,'pages/lectura/'+uid+'.md'), withHeading);
   if (uid === 'a38') writeFileSync(resolve(base,'pages/index.md'),withHeading);
 }
