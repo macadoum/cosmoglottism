@@ -2,7 +2,7 @@
 {% set collection = site.data.catalogue %}
 {% set issue = collection|filter(n => n.id == page.issue_id)|first %}
 {% block body_class %}issue-page {{ issue.style }}{% endblock %}
-{% block head %}{% if issue.transcript is defined %}<script type="module" src="/js/issue.js"></script>{% endif %}{% endblock %}
+{% block head %}{% if issue.transcript is defined %}<script type="module" src="/js/issue.js"></script>{% endif %}{% if site.data.ocr[issue.id] is defined %}<script type="module" src="/js/ocr.js"></script>{% endif %}{% endblock %}
 {% block main %}
 <main id="contenete" class="frame">
   <header class="issue-masthead">
@@ -81,7 +81,10 @@
   </div>
   {% else %}
   <div class="facsimile">
-    <p class="editorial-note">{{ issue.notice }}</p>
+    {% for reader in site.data.readers|default([]) %}
+      {% if reader.id == issue.id %}<p><a class="reader-access" href="{{ reader.url }}">Facsimile interactiv</a></p>{% endif %}
+    {% endfor %}
+    {% if site.data.ocr[issue.id] is not defined %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
     {% if issue.facsimile_path|default %}
     <p><a class="primary-link" href="{{ issue.facsimile_path }}">Aperter li facsimile <span aria-hidden="true">↗</span></a></p>
     {% endif %}
@@ -93,6 +96,20 @@
     {% endif %}
     <p><a href="{{ issue.scan|default(issue.bibliography.source) }}">{{ issue.scan_provider|default('Plan de aparition') }}</a></p>
   </div>
+  {% endif %}
+  {% if site.data.ocr[issue.id] is defined %}
+    <div class="reading ocr-supplement" data-pagefind-body data-title="{{ issue.title }}" data-period="{{ issue.period }}"
+         data-series="{{ issue.series }}" data-year="{{ issue.year }}"
+         data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">
+      <h2 data-pagefind-ignore="all">OCR · Transcription provisori</h2>
+      <p class="editorial-note" data-pagefind-ignore="all">Ples verificar li textu per li facsimile.</p>
+      {% for article in site.data.ocr[issue.id].articles %}
+        <details class="references" id="ocr-{{ article.id }}">
+          <summary>{{ article.title|e }}</summary>
+          {% for paragraph in article.paragraphs %}<p>{{ paragraph|e|nl2br }}</p>{% endfor %}
+        </details>
+      {% endfor %}
+    </div>
   {% endif %}
   <nav class="issue-navigation" aria-label="Navigation inter númeres">
     {% for entry in collection %}

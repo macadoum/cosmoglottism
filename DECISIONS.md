@@ -51,3 +51,11 @@ Dans A 110, quatre pages intercalées suivent le folio 70. Dans A 126, la planch
 A 127 et A 128 partagent un PDF original. Les deux PDF locaux ont leur propre empreinte `published_pdf_sha1`. Les liens vers les originaux suivent les vues sélectionnées et, pour A 127, les couvertures du fichier complémentaire. Les libellés de période et les crédits ÖNB mal encodés ont été corrigés dans le registre des sources.
 
 La copie de lecture regroupe les signatures isolées avec leur texte et distingue notamment les poèmes de A 106, la lettre à la rédaction de A 133 et la chanson de A 135. Dans le menu, « Occidental 1939–1945 » et « Li crocodil » suivent les titres imprimés. Les transcriptions classiques restent inchangées.
+
+## Compléments de lecture · A 1 à A 7–8 et A 136 à A 158
+
+La série A est celle du catalogue. Le lot réunit les 23 fascicules suivants jusqu’à décembre 1950 et les sept premiers de 1922, dont le double 7–8. Les images et PDF sont ceux du fonds existant. Les textes OCR provisoires ont leur propre source dans `data/ocr.json`. Les éditions et empreintes des transcriptions historiques restent indépendantes de ces ajouts.
+
+La reconnaissance des pages de Kosmoglott a été effectuée localement avec Tesseract sur les régions du PDF, en séparant notamment les colonnes en parallèle. Les rubriques ont été rapprochées des scans. Les corrections ponctuelles portent notamment sur les noms, les fins de page, la comparaison des alphabets et les passages cyrilliques. A 1 reprend les passages existants et complète le texte de Pinth et les pages finales. Le lecteur reproduit le bandeau des numéros sans édition de référence en image.
+
+Les ajouts modernes suivent les originaux de l’ÖNB. A 139 reçoit le début de « Qui es Barnum ? » avant le passage conservé, A 151 l’article de Karl Krogstad et les légendes, A 156 « Nor future » et la brève en pied de page. La table manuscrite du folio 93 est liée à la rubrique de sténographie, en conservant ses signes en image. Dans le catalogue classique, les compléments sont regroupés sous une mention OCR et inclus dans la recherche. Les lecteurs distinguent les passages OCR des transcriptions existantes.

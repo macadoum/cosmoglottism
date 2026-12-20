@@ -13,6 +13,7 @@ const run = (binary, args, cwd) => {
   if (r.status) process.exit(r.status);
 };
 const plan = JSON.parse(read('pilot/publications.json'));
+const ocr = JSON.parse(read('data/ocr.json'));
 const catalog = JSON.parse(read('CATALOGUE.json'));
 mkdirSync(resolve(base, 'pages/lectura'), { recursive: true });
 put('pilot/cecil.yml','cecil.yml');
@@ -57,7 +58,7 @@ for (const uid of Object.keys(plan)) {
     md = md.slice(0,insert)+md.slice(start,end)+md.slice(insert,start)+md.slice(end);
   }
   const number = issue.number_label || issue.number;
-  const heading = '<section markdown="1" id="front">\n\n<h2>Cosmoglotta · Nr ' + number
+  const heading = '<section markdown="1" id="front">\n\n<h2>' + issue.edition + ' · Nr ' + number
     + '</h2>\n\n<img src="' + issue.cover.web + '" alt="' + issue.cover.alt + '">\n\n';
   let withHeading = md.replace('layout: "issue"', 'layout: "reader"\nseries_code: "'+issue.series+'"\nperiod: "'+issue.period+'"\nnumber: '+JSON.stringify(number))
     .replace(/<figure [^>]*id="bandeau-suplement"[^>]*>.*?<\/figure>/s,'');
@@ -83,7 +84,8 @@ for (const uid of Object.keys(plan)) {
   // In the transcription a signature can divide a title or a preface from its text.
   // Keep the original headings and IDs inside one continuous reader section.
   const continuations = {a53:[94], a61:[71,75], a67:[164,166],
-    a121:[29,31], a133:[31,391,397], a135:[63]};
+    a121:[29,31], a133:[31,391,397], a135:[63],
+    a136:[7,13], a137:[114,115], a140:[10,16], a144:[11], a150:[9], a151:[131], a152:[334], a153:[29,91,210], a154:[187], a155:[233]};
   for (const n of continuations[uid] || []) {
     const id = 'art-'+n;
     const at = withHeading.indexOf(first+' id="'+id+'"');
@@ -175,6 +177,80 @@ for (const uid of Object.keys(plan)) {
     separate('art-venus','Li insul de Venus',"Li insul de Venus");
     separate('art-orfane','Li Orfane',"\nLi Orfane\n");
     separate('art-pipe','Mi canne e mi pipe',"\nMi canne e mi pipe\n");
+  }
+  if (uid === 'a1') separate('art-letores',"A nor letores","A nor letores\\. 1\\)");
+  if (uid === 'a1') separate('art-liga',"Kosmoglott e li Liga de Nationes","KOSMOGLOTT e li Liga de Nationes\\.");
+  if (uid === 'a1') separate('art-nitobe',"Société des Nations · Inazo Nitobé","\nSociété des Nations\\.\n");
+  if (uid === 'a136') separate('art-autonomie',"Autonomie e Regularitá in li lingue international","Autonomie e Regularitá in li lingue international");
+  if (uid === 'a137') separate('art-projecte',"Un projecte de P. Mitrouich","UN PROJECTE de P\\. MITROUICH");
+  if (uid === 'a139') separate('art-guste',"Question de guste","QUESTION de GUSTE\\.");
+  if (uid === 'a139') separate('art-barnum',"Qui es Barnum?","Moriente, Barnum lassat");
+  if (uid === 'a141') separate('art-morte',"Morte de E. de Wahl","MORTE de E\\. de WAHL");
+  if (uid === 'a142') separate('art-manders',"Dr Manders criticat!","Dr MANDERS CRITICAT\\!");
+  if (uid === 'a143') separate('art-post',"Sviss post-marcas pro Juventute","SVISS POST\\-MARCAS PRO JUVENTUTE");
+  if (uid === 'a144') separate('art-concurse',"Concurse del erras de dessin","CONCURSE del ERRAS de DESSIN");
+  if (uid === 'a145') separate('art-invasion',"Invasion de nov lingues international","INVASION de NOV LINGUES INTERNATIONAL");
+  if (uid === 'a145') separate('art-finale',"Li finale -i del adjectives","LI FINALE \\-I del ADJECTIVES");
+  if (uid === 'a145') separate('art-graham',"Sra Graham, de Gainsborough","Sra GRAHAM, de GAINSBOROUGH");
+  if (uid === 'a146') separate('art-poete',"Li poete","LI POETE, de William Wordsworth");
+  if (uid === 'a147') separate('art-articul',"Li question del articul","Li QUESTION del ARTICUL");
+  if (uid === 'a148') separate('art-latin',"Latin e Interlingue","LATIN e INTERLINGUE");
+  if (uid === 'a149') separate('art-expressiones',"Expressiones national in L.I.","EXPRESSIONES NATIONAL in L\\.I\\.");
+  if (uid === 'a149') separate('art-labores',"Li labores de IALA","Li LABORES DE IALA\n");
+  if (uid === 'a149') separate('art-gulliver',"Gulliver in Lagado","GULLIVER in LAGADO");
+  if (uid === 'a151') separate('art-picto',"Pictografie e Interlingue","PICTOGRAFIE e INTERLINGUE");
+  if (uid === 'a151') separate('art-jazz',"Musica e Jazz","MUSICA e Jazz");
+  if (uid === 'a153') separate('art-occitan',"Li lingue Occitan","\nLi lingue Occitan\n");
+  // OCR supplements are kept separate from the historical transcription.
+  const supplement = ocr[uid];
+  if (supplement) {
+    const escape = s => s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+    const {articles,first: start} = supplement;
+    const body = ({paragraphs}) => '<div class="ocr"><p class="edition-credit">OCR · Transcription provisori</p>\n'
+      + paragraphs.map(t=>'<p>'+escape(t).replaceAll('\n','<br>')+'</p>').join('\n')+'\n</div>';
+    const section = item => '<section id="'+item.id+'"><h2>'+escape(item.title)+'</h2>\n'+body(item)+'</section>\n\n';
+    const replaceOnce = (before,after) => {
+      if (!withHeading.includes(before) || withHeading.indexOf(before)!==withHeading.lastIndexOf(before))
+        throw Error('Review OCR insertion '+uid+' '+before);
+      withHeading=withHeading.replace(before,()=>after);
+    };
+    const append = (id,html) => {
+      const tag = 'id="'+id+'"';
+      const from = withHeading.indexOf(tag);
+      const end = withHeading.indexOf('</section>',from);
+      if (from<0 || end<0) throw Error(uid+' '+id);
+      withHeading=withHeading.slice(0,end)+html+'\n\n'+withHeading.slice(end);
+    };
+    let toc=JSON.parse(withHeading.match(/^toc_entries: (.+)$/m)[1]);
+    const entries = articles.map(({id,title})=>({id,title}));
+    if (start) {
+      const folios=Array.from({length:issue.views},(_,j)=>start+j);
+      withHeading=withHeading.replace(/^printed_pages: .+$/m,'printed_pages: '+JSON.stringify(folios));
+    }
+    if (!issue.transcript) {
+      if (!start || toc.length) throw Error('Review '+uid);
+      withHeading+='\n<div markdown="1" class="transcription" data-pagefind-body>\n\n'
+        + heading + '</section>\n\n' + articles.map(section).join('') + '</div>\n';
+      toc=entries;
+    } else if (uid==='a1') {
+      // The reference stops on page 6 and marks the Interlingua article as omitted.
+      replaceOnce('\\(Articul scrit in Interlingua \\- ne tipat\\)',body(articles[0]));
+      append('art-202',body(articles[1]));
+      replaceOnce('</section>\n\n</div>','</section>\n\n'+articles.slice(2).map(section).join('')+'</div>');
+      toc=toc.map(t=>({...t,title:t.title.replace(/^## /,'')})).concat(entries.slice(2));
+    } else if (uid==='a139') {
+      const marker='Moriente, Barnum lassat';
+      replaceOnce(marker,'<h2>Qui es Barnum?</h2>\n\n'+body(articles[0])+'\n\n'+marker);
+    } else {
+      const anchor={a151:'art-167',a156:'art-307'}[uid];
+      const at=toc.findIndex(t=>t.id===anchor);
+      if (at<0) throw Error('Review '+uid);
+      toc.splice(at,0,...entries);
+      const tag=first+' id="'+anchor+'"';
+      replaceOnce(tag,articles.map(section).join('')+tag);
+    }
+    withHeading=withHeading.replace(/^toc_entries: .+$/m,()=> 'toc_entries: '+JSON.stringify(toc))
+      .replace(/^sections: \d+/m,'sections: '+toc.length);
   }
   if (uid === 'b37') separate('art-lehrgang','JUST APARIT LI 25 JULÍ 1942','JUST APARIT LI 25 JULÍ 1942');
   if (['b31','b32','b34','b35','b37','b38'].includes(uid))

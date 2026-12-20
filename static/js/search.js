@@ -1,4 +1,4 @@
-import { findMatches, phrase } from './matches.js';
+import { issueMatches, phrase } from './matches.js';
 
 const form = document.querySelector('.search-form');
 const input = document.querySelector('#q');
@@ -41,7 +41,7 @@ async function loadMatches(result, query) {
   const response = await fetch(data.url);
   if (!response.ok) throw new Error('Edition ínaccessibil');
   const issue = new DOMParser().parseFromString(await response.text(), 'text/html');
-  return { data, matches: findMatches(issue.querySelector('.transcription'), query) };
+  return { data, matches: issueMatches(issue, query) };
 }
 
 function renderIssue(data, matches, query) {

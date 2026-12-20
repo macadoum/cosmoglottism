@@ -31,3 +31,7 @@ Relire les contours provisoires et compléter les attributions vérifiables. Les
 ## Relecture · A 106 à A 135
 
 Relire les contours provisoires et les attributions. Les couvertures, catalogues, encarts et fragments sans transcription restent en image. Rechercher un exemplaire de A 132 avec les pages 55 à 58, 61 et 62 complètes et la page 64. Le prochain fascicule est A 136.
+
+## Relecture · A 1 à A 7–8 et A 136 à A 158
+
+Relire les textes OCR de 1922 mot à mot sur les PDF, notamment les signes phonétiques, tableaux, noms et abréviations. Vérifier les signatures, les césures et les contours provisoires. Les couvertures et catalogues annexes sans transcription restent en image. Le prochain fascicule de la série A sans lecteur est A 9. Les numéros postérieurs à décembre 1950 nécessitent des sources supplémentaires.

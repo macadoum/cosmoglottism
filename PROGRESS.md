@@ -178,3 +178,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - A 106 à A 135 ajoutent 589 vues et 404 rubriques, bandeaux compris. Les 668 zones provisoires couvrent les 466 vues numérotées avec transcription. Les autres vues restent accessibles en image. Les fichiers d’auteurs renseignent 148 rubriques.
 - Les 30 textes du lecteur concordent avec les éditions classiques après retrait des espaces, des repères de page et du titre du bandeau. Les 23 notes, les illustrations et les identifiants sont conservés. Le catalogue régénéré passe le contrôle de `scripts/import_editions.py --check`.
 - Cecil a produit 703 pages HTML. Le contrôle porte sur 25 066 liens locaux. Pagefind indexe 225 pages de transcription. Les tests sur écran étroit couvrent 14 recherches, les encarts de A 110 et A 126, les renvois aux originaux de A 127 et A 128 et les fragments de A 132.
+
+## Série A · Kosmoglott de 1922 et Cosmoglotta de mars 1948 à décembre 1950
+
+- 30 fascicules ajoutés, 423 vues, 469 rubriques incluant les bandeaux et 670 zones provisoires. Les fichiers d’auteurs renseignent 112 rubriques. Les 21 vues sans zone sont des couvertures et pages annexes de catalogue, de grammaire ou d’annonces.
+- Le texte des 24 éditions existantes a été comparé aux lecteurs après retrait des ajouts OCR, des espaces et des éléments de navigation. Les 65 compléments OCR de dix fascicules sont distincts des sources historiques. Les crédits ÖNB de A 136 à A 140 et le mois de A 139 ont été rétablis dans les métadonnées.
+- Cecil a produit 733 pages HTML. Le contrôle porte sur 25 721 liens locaux. Pagefind indexe 231 pages. Les essais mobiles couvrent les 245 accès du catalogue, 15 recherches dont les compléments OCR, les sommaires et les liens directs.

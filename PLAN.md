@@ -74,3 +74,9 @@ Les 30 lecteurs de A 76 à A 105 utilisent deux sources d’images. Pour reconst
 ## Série A · janvier 1936 à janvier 1948
 
 Les 30 lecteurs de A 106 à A 135 reprennent les 454 vues de 23 PDF et les 135 vues de sept fascicules IIIF. Le lecteur compte 215 publications. L’export des images comporte 2 816 fichiers WebP issus des PDF et 1 809 aperçus IIIF. Après compilation, vérifier les 1 879 vues de la série A et leurs 2 386 zones avec `node pilot/continuous.mjs`.
+
+## Série A · 1922 et fin du catalogue historique
+
+A 136 à A 158 terminent la période de Cosmoglotta couverte par le catalogue. Le lot comprend aussi les sept premiers fascicules de Kosmoglott, de A 1 à A 7–8. Il porte le lecteur à 245 publications, suppléments compris. Les 48 nouvelles vues PDF et les 375 nouvelles vues IIIF portent l’export à 2 912 fichiers WebP issus des PDF et 2 184 aperçus IIIF. Le test `node pilot/continuous.mjs` couvre 2 302 vues et 3 056 zones de la série A.
+
+Pour corriger un complément OCR, modifier `data/ocr.json` puis reconstruire le lecteur et le site. Contrôler la concordance des identifiants avec les zones du fascicule. Vérifier la recherche dans les passages OCR et dans le texte de référence.

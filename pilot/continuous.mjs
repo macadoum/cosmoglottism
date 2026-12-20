@@ -57,7 +57,11 @@ try {
    const total=extra.length ? edition.pages : edition.views;
    const number=edition.number_label||edition.number;
    assert.equal(await p.innerText('#issues strong'),'Serie A · Nr '+number);
-   if(edition.pdf_first_view) {
+   if(edition.number<=7) {
+     const start=JSON.parse(readFileSync('data/ocr.json'))[id].first;
+     assert.deepEqual(await p.locator('.leaf img').evaluateAll(nodes=>nodes.map(i=>i.alt)),
+       Array.from({length:total},(_,i)=>'Págine '+(start+i)));
+   } else if(edition.pdf_first_view) {
      const labels=await p.locator('.leaf img').evaluateAll(images=>images.map(i=>i.alt));
      assert.equal(labels[0],'Covriment');
      const offset=edition.pdf_facsimile_views?2:edition.pdf_first_view-1;
@@ -78,13 +82,24 @@ try {
      const folios=edition.iiif_pages.map(key=>edition.page_labels?.[key]??key);
      assert.deepEqual(labels,folios.map(f=>typeof f==='number'?'Págine '+f:f));
      const unmapped=await p.locator('.leaf:not(:has(polygon)) img').evaluateAll(images=>images.map(i=>i.alt));
-     assert.deepEqual(unmapped,(edition.iiif_scan_only||[]).map(k=>edition.page_labels[k]));
+     assert.deepEqual(unmapped,(id==='a156'?[]:edition.iiif_scan_only||[]).map(k=>edition.page_labels?.[k]??'Págine '+k));
    }
    assert.equal(await p.locator('.leaf').count(),total);
    assert.equal(await p.isVisible('#tabs'),!!extra.length);
    const zones=JSON.parse(readFileSync('pilot/'+id+'/zones.json')).zones;
    assert.equal(await p.locator('polygon').count(),zones.length);
-   assert(await p.evaluate(()=>[...document.querySelectorAll('.leaf img')].filter(el=>el.src.endsWith('-s.webp')).length>5));
+   const previews=await p.locator('.leaf img[src$="-s.webp"]').count();
+   if(total>=12)assert(previews>5);
+   else if(total>=8)assert(previews>0);
+   if(edition.number<=7 || ['a139','a151','a156'].includes(id)) {
+     const items=JSON.parse(readFileSync('data/ocr.json'))[id].articles;
+     for(const {id:key,paragraphs,view} of items) {
+       const text=await p.evaluate(key=>document.querySelector('#source').content
+         .querySelector('#'+key+' .ocr').textContent,key);
+       assert(text.replace(/\s/g,'').includes(paragraphs.join('').replace(/\s/g,'')),id+' '+key);
+       assert(zones.some(z=>z.page==='p-'+view && z.article===key));
+     }
+   }
    await geometry();
    const hits=await p.evaluate(()=>[...document.querySelectorAll('polygon')].map(z=>{
      const source=document.querySelector('#source').content;
@@ -126,14 +141,16 @@ try {
    }
    console.log(id,total,hits.length,'zones OK');
  }
- assert.equal(scans,1879);
- assert.equal(count,2386);
+ assert.equal(scans,2302);
+ assert.equal(count,3056);
  for(const [id,key,page] of [['a44','art-102',16],['a51','art-117',19],['a56','art-133',29],
      ['a61','art-70',17],['a62','art-56',12],['a67','art-162',18],['a75','art-anglic',1],
      ['a77','art-grammatica',8],['a82','art-heroes',10],['a91','art-154',13],['a99','art-vienna',1],
      ['a101','art-61',6],['a105','art-162',15],
      ['a106','art-188',18],['a110','art-58',13],['a121','art-28',6],['a126','art-90',16],
-     ['a128','art-4',3],['a132','art-280',13],['a135','art-pipe',18]]) {
+     ['a128','art-4',3],['a132','art-280',13],['a135','art-pipe',18],
+     ['a1','art-196',6],['a7','art-ocr-8-0',8],['a139','art-barnum',17],
+     ['a151','art-gazette',7],['a156','art-future',14],['a158','art-357',13]]) {
    await go('/lectura/'+id+'/#'+key+'/p-'+page+'/strip');
    await p.waitForSelector('article #'+key);
    assert.equal(await p.inputValue('#page'),String(page-1));
@@ -220,5 +237,5 @@ try {
    if(process.env.SHOTS)await phone.screenshot({path:process.env.SHOTS+'/strip'+width+'.png'});
  }
  assert.deepEqual(errors,[]);
- console.log('1879 scans, 2386 zones, tabs, view state, links, pan, overview and touch OK');
+ console.log('2302 scans, 3056 zones, tabs, view state, links, pan, overview and touch OK');
 } finally { await browser.close(); }

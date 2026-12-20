@@ -14,6 +14,7 @@ def save(name, value):
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
 
 plan = load("pilot/publications.json")
+ocr = load("data/ocr.json")
 catalog = load("CATALOGUE.json")
 # Complete the shelf without changing the historical transcription catalogue.
 for uid in plan.keys() - {e["id"] for e in catalog}:
@@ -63,15 +64,17 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
                 raise ValueError(f"{uid}: duplicate folio position")
         common["iiif"] = "https://iiif.archive.org/iiif/3/"+edition["scan"].split("/")[-1]+"/manifest.json"
     number = edition.get("number_label", edition["number"])
-    label = f'Cosmoglotta — Nr. {number}'
+    label = f'{edition["edition"]} — Nr. {number}'
     navigation[-1]["title"] = label
     main = dict(common, id=uid, title=label, number=edition["number"],series="A",
-        period=edition["period"], date=edition["date"],transcript=edition["transcript"],
+        period=edition["period"], date=edition["date"],transcript=edition.get("transcript"),
         notice=edition.get("notice",""), firstView=1,count=edition["pages"] if plan[uid] else len(views),articles=[],
         evidence=edition["bibliography"]["source"], url=url)
+    if uid in ocr:
+        main["notice"] = "OCR · Transcription provisori. Ples verificar li textu per li facsimile."
     authors = load(f"pilot/{uid}/authors.json")
     # Use the printed titles in the reader menu, retaining the original transcription.
-    printed_titles = {("a129", "art-7"): "Occidental 1939–1945", ("a135", "art-218"): "Li crocodil"}
+    printed_titles = {("a154","art-7"): "Universal-Latein", ("a136","art-6"): "Autonomie e regularitá in li lingue international", ("a129", "art-7"): "Occidental 1939–1945", ("a135", "art-218"): "Li crocodil"}
     for item in [{"id":"front","title":label}]+fields["toc_entries"]:
         key = item["id"]
         if md.count(f'id="{key}"') != 1:
@@ -138,6 +141,9 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
                 raise ValueError(f"{key}: changed IIIF source")
             # Leave inserted foreign-language pages in place, without unrelated text.
             expected = {p["id"] for p in doc["pages"] if p["key"] not in edition.get("iiif_scan_only", [])}
+            if uid == "a156":
+                # Table of shorthand on p. 93 and the OCR supplement on p. 94.
+                expected.update(p["id"] for p in doc["pages"] if p["key"] in (93,94))
             if {z["page"] for z in zones["zones"]} != expected:
                 raise ValueError(f"{key}: check transcribed pages and inserts")
         else:
@@ -147,7 +153,7 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
         mapped = {z["article"] for z in zones["zones"]}
         ids = {a["id"] for a in doc["articles"]}
         assert mapped <= ids
-        if doc is main and edition['number'] >= 44 and mapped != ids:
+        if doc is main and (edition['number'] >= 44 or uid in ocr) and mapped != ids:
             raise ValueError(f'{uid}: unmapped sections {ids - mapped}')
         for z in zones["zones"]:
             assert z["page"] in {p["id"] for p in doc["pages"]}

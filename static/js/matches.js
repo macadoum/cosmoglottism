@@ -1,4 +1,4 @@
-const blockSelector = 'h2, h3, h4, h5, h6, p, li, th, td, pre, blockquote, .footnote';
+const blockSelector = 'summary, h2, h3, h4, h5, h6, p, li, th, td, pre, blockquote, .footnote';
 const ignored = '[data-edition], [data-pagefind-ignore="all"], .printed-page-end';
 
 function fold(character) {
@@ -62,15 +62,21 @@ export function findMatches(root, query) {
     if (block.closest(ignored) || block.querySelector(blockSelector)) continue;
     const { text, runs } = blockText(block);
     const { value, starts, ends } = foldedText(text);
-    const article = block.closest('.review-article');
+    const article = block.closest('.review-article, .ocr-supplement details');
     for (const match of value.matchAll(pattern)) {
       matches.push({ text, runs, start: starts[match.index],
         end: ends[match.index + match[0].length - 1],
         anchor: article?.id || 'edition',
-        title: article?.querySelector('h2')?.textContent.trim() || '' });
+        title: article?.querySelector('h2, summary')?.textContent.trim() || '' });
     }
   }
   return matches;
+}
+
+// The editorial transcription always precedes any provisional OCR additions.
+export function issueMatches(doc, query) {
+  return [...doc.querySelectorAll('.transcription, .ocr-supplement')]
+    .flatMap(root => findMatches(root, query));
 }
 
 export function markMatch(match, id) {
