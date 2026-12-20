@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "issue": "a130",
+  "viewBox": [
+    0,
+    0,
+    1000,
+    1000
+  ],
+  "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
+  "iiif_pages": [
+    203,
+    204,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    303,
+    304
+  ],
+  "zones": [
+    {"page":"p-3","article":"front","status":"draft","points":[[14,9],[986,9],[986,101],[14,101]]},
+    {"page":"p-3","article":"art-3","status":"draft","points":[[14,104],[986,104],[986,966],[14,966]]},
+    {"page":"p-4","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-5","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-6","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-7","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-8","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-9","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-10","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-11","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-12","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-13","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-14","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-15","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-16","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-17","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]},
+    {"page":"p-18","article":"art-3","status":"draft","points":[[14,9],[986,9],[986,966],[14,966]]}
+  ]
+}

@@ -172,3 +172,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - A 76 à A 105 ajoutent 500 vues, 415 rubriques, bandeaux compris, et 706 zones provisoires. Les 30 transcriptions gardent le texte des éditions classiques dans le même ordre, hors espaces, titres ajoutés et repères de page. Les 13 notes et les illustrations restent présentes. Les fichiers d’auteurs documentent 137 rubriques.
 - Compilation intégrée de 673 pages HTML, 24 269 liens locaux vérifiés, 225 pages de transcription indexées. Les 13 recherches sur écran étroit ouvrent les éditions attendues et leurs lecteurs. Le catalogue contient 255 entrées et 185 accès aux publications interactives.
 - Le contrôle de la série A couvre désormais 1 290 vues et 1 718 zones, suppléments compris. Les contrôles portent aussi sur les quatre langues des encarts et sur la reprise de la pagination à la vue 13.
+
+## Série A · janvier 1936 à janvier 1948
+
+- A 106 à A 135 ajoutent 589 vues et 404 rubriques, bandeaux compris. Les 668 zones provisoires couvrent les 466 vues numérotées avec transcription. Les autres vues restent accessibles en image. Les fichiers d’auteurs renseignent 148 rubriques.
+- Les 30 textes du lecteur concordent avec les éditions classiques après retrait des espaces, des repères de page et du titre du bandeau. Les 23 notes, les illustrations et les identifiants sont conservés. Le catalogue régénéré passe le contrôle de `scripts/import_editions.py --check`.
+- Cecil a produit 703 pages HTML. Le contrôle porte sur 25 066 liens locaux. Pagefind indexe 225 pages de transcription. Les tests sur écran étroit couvrent 14 recherches, les encarts de A 110 et A 126, les renvois aux originaux de A 127 et A 128 et les fragments de A 132.

@@ -17091,7 +17091,7 @@
     "year": 1939,
     "number": 127,
     "date": "1939-07-01",
-    "period": "JulÃƒÂ­ 1939",
+    "period": "Julí 1939",
     "edition": "Cosmoglotta",
     "style": "magazine",
     "transcript": "https://occidental-lang.com/cosmoglotta/nro/127.html",
@@ -17104,6 +17104,7 @@
     "pdf_first_view": 3,
     "pdf_print_start": 49,
     "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "published_pdf_sha1": "0c7e61c2c016feb23a6fdadf72593bce2b11e9ad",
     "pdf_facsimile_views": [
       3,
       4,
@@ -17209,7 +17210,7 @@
     "year": 1939,
     "number": 128,
     "date": "1939-09-01",
-    "period": "SeptembreÃ¢â‚¬â€œDecembre 1939",
+    "period": "Septembre–Decembre 1939",
     "edition": "Cosmoglotta",
     "style": "magazine",
     "transcript": "https://occidental-lang.com/cosmoglotta/nro/128.html",
@@ -17222,6 +17223,7 @@
     "pdf_first_view": 19,
     "pdf_print_start": 65,
     "notice": "Li págines de covriment e li catalog final es in li facsimile.",
+    "published_pdf_sha1": "74d8adfd8a5c6ac35d6d6b2fd86ac64fc7333a55",
     "pdf_facsimile_views": [
       1,
       2,
@@ -17325,7 +17327,7 @@
     "pages": 16,
     "views": 20,
     "scan": "https://data.onb.ac.at/rep/13191A4B",
-    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
     "iiif_pages": [
       201,
@@ -17450,7 +17452,7 @@
     "pages": 16,
     "views": 20,
     "scan": "https://data.onb.ac.at/rep/13191A4B",
-    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
     "iiif_pages": [
       203,
@@ -17572,7 +17574,7 @@
     "pages": 16,
     "views": 20,
     "scan": "https://data.onb.ac.at/rep/13191A4B",
-    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
     "iiif_pages": [
       205,
@@ -17694,7 +17696,7 @@
     "pages": 9,
     "views": 15,
     "scan": "https://data.onb.ac.at/rep/13191A4B",
-    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4B",
     "iiif_pages": [
       207,
@@ -17742,7 +17744,7 @@
       309,
       310
     ],
-    "notice": "Li fontes consultat omisse li fÃƒÂ³lios 55Ã¢â‚¬â€œ58 e 61Ã¢â‚¬â€œ62. Li foliÃƒÂ² 64 ne es visibil in li fonte.",
+    "notice": "Li págines 55–58 e 64 manca in li fonte. Del págines 61 e 62 solmen fragmentes es visibil in li facsimile.",
     "facsimile_path": "/facsimile/a132/",
     "page_marker_accuracy": "Les repÃƒÂ¨res suivent les folios de la source, avec une coupure au bloc ou ÃƒÂ  la phrase le plus proche lorsque nÃƒÂ©cessaire.",
     "missing": [
@@ -17815,7 +17817,7 @@
     "pages": 16,
     "views": 20,
     "scan": "https://data.onb.ac.at/rep/13191A4E",
-    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4E",
     "iiif_pages": [
       201,
@@ -17937,7 +17939,7 @@
     "pages": 16,
     "views": 20,
     "scan": "https://data.onb.ac.at/rep/13191A4E",
-    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A4E",
     "iiif_pages": [
       203,
@@ -18059,7 +18061,7 @@
     "pages": 16,
     "views": 20,
     "scan": "https://data.onb.ac.at/rep/13191A52",
-    "scan_provider": "ANNO / Ãƒâ€“sterreichische Nationalbibliothek",
+    "scan_provider": "ANNO / Österreichische Nationalbibliothek",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13191A52",
     "iiif_pages": [
       201,

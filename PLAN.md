@@ -70,3 +70,7 @@ Les lecteurs A 44 à A 75 prolongent les six fascicules de 1927. Les deux livrai
 ## Série A · mai 1931 à décembre 1935
 
 Les 30 lecteurs de A 76 à A 105 utilisent deux sources d’images. Pour reconstruire les aperçus d’un export compact, exécuter `python pilot/render.py` pour les PDF et `python pilot/series_b.py` pour les deux séries de fac-similés IIIF. Le site compte 185 publications dans le lecteur, 1 908 images WebP issues des PDF et 1 674 aperçus IIIF. Vérifier la série A avec `node pilot/continuous.mjs` après `node pilot/build.mjs --serve`.
+
+## Série A · janvier 1936 à janvier 1948
+
+Les 30 lecteurs de A 106 à A 135 reprennent les 454 vues de 23 PDF et les 135 vues de sept fascicules IIIF. Le lecteur compte 215 publications. L’export des images comporte 2 816 fichiers WebP issus des PDF et 1 809 aperçus IIIF. Après compilation, vérifier les 1 879 vues de la série A et leurs 2 386 zones avec `node pilot/continuous.mjs`.

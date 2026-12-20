@@ -82,7 +82,8 @@ for (const uid of Object.keys(plan)) {
   }
   // In the transcription a signature can divide a title or a preface from its text.
   // Keep the original headings and IDs inside one continuous reader section.
-  const continuations = {a53:[94], a61:[71,75], a67:[164,166]};
+  const continuations = {a53:[94], a61:[71,75], a67:[164,166],
+    a121:[29,31], a133:[31,391,397], a135:[63]};
   for (const n of continuations[uid] || []) {
     const id = 'art-'+n;
     const at = withHeading.indexOf(first+' id="'+id+'"');
@@ -128,6 +129,53 @@ for (const uid of Object.keys(plan)) {
   if (uid === 'a91') separate('art-avis','Grav avis a nor letores',"GRAV AVIS A NOR LETORES");
   if (uid === 'a97') separate('art-dessin','Didactique du dessin',"Just aparit:");
   if (uid === 'a99') separate('art-vienna','Li equip de Vienna',"E\\. PIGAL, K\\. JANOTTA");
+  if (uid === 'a107') {
+    separate('art-contene','Contene',"Contene \\-\\- Li musica");
+    separate('art-musica','Li musica e li capilles',"\nLi musica e li capilles\n");
+    separate('art-gumme','Li invention del gumme',"Li invention del gumme\\. \\-\\- Til");
+    separate('art-gallery','Li National Gallery',"Save vu que li National Gallery");
+    separate('art-truc','Un truc',"Un truc: Un amator");
+    separate('art-gustes','U li gustes es mutabil',"U li gustes es mutabil\\. \\-\\- Quande");
+    separate('art-baston','Li baston de chef de orchestre',"\nLi baston de chef de orchestre\n");
+  }
+  if (uid === 'a129') {
+    separate('art-contene','Contenete',"CONTENETE : Lagnel");
+    separate('art-esperanto','Esperanto o Occidental?',"ESPERANTO O OCCIDENTAL?");
+    separate('art-italic','Li 450-im anniversarie del invention del italic caracteres',"Li 450\\-im anniversarie");
+    separate('art-abonnament','Cosmoglotta',"\nCOSMOGLOTTA\n\nLi");
+  }
+  if (uid === 'a131') {
+    separate('art-contene','Contenete',"CONTENETE: Matejka");
+  }
+  if (uid === 'a132') {
+    separate('art-contene','Contenete',"CONTENETE: Berger");
+    separate('art-atom','Misterie e potentie del atom (fragment)',"It es talmen solmen pro que li equilibrie");
+    separate('art-express','Li Express Nr. 13',"LI EXPRESS Nr\\. 13");
+  }
+  if (uid === 'a133') {
+    separate('art-contene','Contenete',"CONTENETE: Martinet");
+    separate('art-nota','Nota del redaction',"Nota del redaction\\. Noi nota");
+    separate('art-lettre','Un lettre de Sr. Waringhien',"UN LETTRE DE Sr\\. WARINGHIEN");
+    separate('art-facil','Quel es li max facil lingue auxiliari?',"QUEL ES LI MAX FACIL LINGUE AUXILIARI?");
+    separate('art-labor','Un long labor',"\nUn long labor\n");
+  }
+  if (uid === 'a134') {
+    separate('art-contene','Contenete',"CONTENETE: De Guesnet");
+    separate('art-chaucer','Geoffrey Chaucer',"Ples examinar ti liste de paroles:");
+    separate('art-image','Un image tre difuset',"Un image tre difuset\\.");
+    separate('art-radar','Un nov aplication del radar',"Un nov aplication del radar\\.");
+    separate('art-billet','Orígine del billet de ferrovia',"Orígine del billet de ferrovia\\.");
+  }
+  if (uid === 'a135') {
+    separate('art-contene','Contenete',"CONTENETE: \\- AIKES");
+    separate('art-rubi','Li rubi-pectores',"\nLi rubi\\-pectores\n");
+    separate('art-apostrofat','Li apostrofat lítteres de Esperanto',"\nLi apostrofat lítteres de Esperanto\n");
+    separate('art-feder','Kurt Feder',"<figure class=\"historical-figure\" id=\"feder\"");
+    separate('art-liga','Esperanto e li Liga del Nationes',"ESPERANTO e li LIGA del NATIONES");
+    separate('art-venus','Li insul de Venus',"Li insul de Venus");
+    separate('art-orfane','Li Orfane',"\nLi Orfane\n");
+    separate('art-pipe','Mi canne e mi pipe',"\nMi canne e mi pipe\n");
+  }
   if (uid === 'b37') separate('art-lehrgang','JUST APARIT LI 25 JULÍ 1942','JUST APARIT LI 25 JULÍ 1942');
   if (['b31','b32','b34','b35','b37','b38'].includes(uid))
     separate('art-scoed','SCOED','Devenir membre del SCOED');

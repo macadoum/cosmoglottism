@@ -60,7 +60,16 @@ try {
    if(edition.pdf_first_view) {
      const labels=await p.locator('.leaf img').evaluateAll(images=>images.map(i=>i.alt));
      assert.equal(labels[0],'Covriment');
-     assert.equal(labels[edition.pdf_first_view-1],'Págine '+edition.pdf_print_start);
+     const offset=edition.pdf_facsimile_views?2:edition.pdf_first_view-1;
+     assert.equal(labels[offset],'Págine '+edition.pdf_print_start);
+     if(edition.number>=106) {
+       const folios=labels.filter(l=>l.startsWith('Págine '));
+       assert.deepEqual(folios,Array.from({length:edition.pages},(_,i)=>'Págine '+(edition.pdf_print_start+i)));
+       const mapped=await p.locator('.leaf:has(polygon) img').evaluateAll(nodes=>nodes.map(i=>i.alt));
+       assert.deepEqual(mapped,folios);
+       if(id==='a110')assert.deepEqual(labels.slice(8,12),[1,2,3,4].map(i=>'Suplement · '+i));
+       if(id==='a126')assert.equal(labels[14],'Figures 4 e 5');
+     }
      if(id==='a56')assert.deepEqual(labels.slice(28,30),['Opiniones I','Opiniones II']);
      if(id==='a58')assert.equal(labels.at(-1),'Págine 60');
    }
@@ -117,12 +126,14 @@ try {
    }
    console.log(id,total,hits.length,'zones OK');
  }
- assert.equal(scans,1290);
- assert.equal(count,1718);
+ assert.equal(scans,1879);
+ assert.equal(count,2386);
  for(const [id,key,page] of [['a44','art-102',16],['a51','art-117',19],['a56','art-133',29],
      ['a61','art-70',17],['a62','art-56',12],['a67','art-162',18],['a75','art-anglic',1],
      ['a77','art-grammatica',8],['a82','art-heroes',10],['a91','art-154',13],['a99','art-vienna',1],
-     ['a101','art-61',6],['a105','art-162',15]]) {
+     ['a101','art-61',6],['a105','art-162',15],
+     ['a106','art-188',18],['a110','art-58',13],['a121','art-28',6],['a126','art-90',16],
+     ['a128','art-4',3],['a132','art-280',13],['a135','art-pipe',18]]) {
    await go('/lectura/'+id+'/#'+key+'/p-'+page+'/strip');
    await p.waitForSelector('article #'+key);
    assert.equal(await p.inputValue('#page'),String(page-1));
@@ -209,5 +220,5 @@ try {
    if(process.env.SHOTS)await phone.screenshot({path:process.env.SHOTS+'/strip'+width+'.png'});
  }
  assert.deepEqual(errors,[]);
- console.log('1290 scans, 1718 zones, tabs, view state, links, pan, overview and touch OK');
+ console.log('1879 scans, 2386 zones, tabs, view state, links, pan, overview and touch OK');
 } finally { await browser.close(); }

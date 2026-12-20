@@ -43,3 +43,11 @@ Les sommaires du lecteur réunissent les titres, préfaces ou signatures isolés
 Les fascicules A 77 à A 96 réutilisent les images de l’ÖNB avec leur ordre dans le volume IIIF et leurs folios imprimés. Les 336 vues comprennent les feuillets insérés dans A 91 à A 94. Ces documents en espéranto, anglais, allemand et espagnol occupent les vues 9 à 12. Ils gardent les libellés de l’édition classique et restent en image seule. Les 164 autres vues du lot proviennent des PDF de A 76 et A 97 à A 105.
 
 Le sommaire de lecture distingue 17 rubriques supplémentaires, dont « Complet grammatica » dans A 77, les vues de villes et « Heróes » dans A 82, ainsi que « Li equip de Vienna » dans A 99. Les titres imprimés, les signatures et les sommaires des originaux servent de repères. La reconnaissance de caractères aide au placement des zones sans modifier les transcriptions. Les mentions de reproduction de A 101 et A 104 restent dans le texte.
+
+## Série A · assemblages et pagination de A 106 à A 135
+
+Dans A 110, quatre pages intercalées suivent le folio 70. Dans A 126, la planche des figures 4 et 5 se situe entre les folios 44 et 45. La numérotation reprend après chaque encart. A 132 conserve les fragments des folios 61 et 62 entre les pages 60 et 63.
+
+A 127 et A 128 partagent un PDF original. Les deux PDF locaux ont leur propre empreinte `published_pdf_sha1`. Les liens vers les originaux suivent les vues sélectionnées et, pour A 127, les couvertures du fichier complémentaire. Les libellés de période et les crédits ÖNB mal encodés ont été corrigés dans le registre des sources.
+
+La copie de lecture regroupe les signatures isolées avec leur texte et distingue notamment les poèmes de A 106, la lettre à la rédaction de A 133 et la chanson de A 135. Dans le menu, « Occidental 1939–1945 » et « Li crocodil » suivent les titres imprimés. Les transcriptions classiques restent inchangées.

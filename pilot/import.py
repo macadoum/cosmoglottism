@@ -1,7 +1,7 @@
 """Compile independent publications, retaining source PDF view numbers."""
 import json
 from pathlib import Path
-from render import render
+from render import render, numbered_views
 from series_b import compile_b, scans, preview
 
 def load(path):
@@ -53,6 +53,14 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
     else:
         views = render(edition, out/"scans")
         common = {k: edition[k] for k in ("scan","pdf","pdf_sha1","scan_provider","reuse")}
+        if "published_pdf_sha1" in edition:
+            common["source_pdf_sha1"] = common["pdf_sha1"]
+            common["pdf_sha1"] = edition["published_pdf_sha1"]
+        if edition["number"] >= 106:
+            positions = numbered_views(edition)
+            folios = dict(zip(positions, fields["printed_pages"], strict=True))
+            if len(folios) != edition["pages"]:
+                raise ValueError(f"{uid}: duplicate folio position")
         common["iiif"] = "https://iiif.archive.org/iiif/3/"+edition["scan"].split("/")[-1]+"/manifest.json"
     number = edition.get("number_label", edition["number"])
     label = f'Cosmoglotta — Nr. {number}'
@@ -62,10 +70,13 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
         notice=edition.get("notice",""), firstView=1,count=edition["pages"] if plan[uid] else len(views),articles=[],
         evidence=edition["bibliography"]["source"], url=url)
     authors = load(f"pilot/{uid}/authors.json")
+    # Use the printed titles in the reader menu, retaining the original transcription.
+    printed_titles = {("a129", "art-7"): "Occidental 1939–1945", ("a135", "art-218"): "Li crocodil"}
     for item in [{"id":"front","title":label}]+fields["toc_entries"]:
         key = item["id"]
         if md.count(f'id="{key}"') != 1:
             raise ValueError(f"{uid} {key}")
+        item["title"] = printed_titles.get((uid, key), item["title"])
         main["articles"].append(dict(**item,section=key,authors=authors.get(key,[]),
             kind="masthead" if key=="front" else "section"))
     pubs = [main]
@@ -93,6 +104,17 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
             elif edition.get("iiif_pages"):
                 folio = originals[j].get("label", view["key"])
                 label = f"Págine {folio}" if isinstance(folio, int) else folio
+            elif edition["number"] >= 106:
+                if j+1 in folios:
+                    label = f"Págine {folios[j+1]}"
+                elif j+1 < positions[0]:
+                    label = "Covriment" if j == 0 else "Covriment interior"
+                elif j+1 > positions[-1]:
+                    label = "Catalog" if j+1 == positions[-1]+1 else "Publicationes"
+                elif uid == "a126":
+                    label = "Figures 4 e 5"
+                else:
+                    label = f"Suplement · {j+1 - max(i for i in positions if i < j+1)}"
             elif uid == "a41":
                 label = f"Image {j+1}"
             elif 0 <= pos < len(fields["printed_pages"]):
@@ -120,6 +142,8 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
                 raise ValueError(f"{key}: check transcribed pages and inserts")
         else:
             assert zones["pdf_sha1"] == doc["pdf_sha1"]
+            if edition["number"] >= 106 and {z["page"] for z in zones["zones"]} != {f"p-{i}" for i in positions}:
+                raise ValueError(f"{uid}: check covers, numbered folios and inserts")
         mapped = {z["article"] for z in zones["zones"]}
         ids = {a["id"] for a in doc["articles"]}
         assert mapped <= ids

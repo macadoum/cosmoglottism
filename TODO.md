@@ -27,3 +27,7 @@ Relire les contours provisoires et compléter les attributions vérifiables. Les
 ## Relecture · A 76 à A 105
 
 Relire les contours provisoires et compléter les attributions vérifiables. Les 16 pages des encarts de A 91 à A 94 restent à transcrire. L’annexe musicale annoncée dans A 99 manque dans l’exemplaire disponible. La rechercher dans un autre exemplaire avant de l’ajouter. Le prochain fascicule est A 106.
+
+## Relecture · A 106 à A 135
+
+Relire les contours provisoires et les attributions. Les couvertures, catalogues, encarts et fragments sans transcription restent en image. Rechercher un exemplaire de A 132 avec les pages 55 à 58, 61 et 62 complètes et la page 64. Le prochain fascicule est A 136.
