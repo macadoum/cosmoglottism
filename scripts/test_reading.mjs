@@ -17,6 +17,10 @@ try {
     assert.deepEqual(errors,[]);
     console.log(name, page.url());
   };
+  const waitForPassage = selector => page.waitForFunction(selector => {
+    const rect = document.querySelector(selector)?.getBoundingClientRect();
+    return rect && rect.top < innerHeight && rect.bottom > 0;
+  }, selector);
   const wait = () => page.waitForSelector('#book .leaf img');
   const theme = () => page.locator('html').getAttribute('data-theme');
   const view = name => page.locator('.reading-bar').getByText(name,{exact:true}).click();
@@ -49,7 +53,7 @@ try {
   assert.equal(await page.textContent('#scale'),zoom);
   for (const id of ['double','zones','resume']) assert.equal(await page.getAttribute('#'+id,'aria-pressed'),'true');
   await view('Letura continuat');
-  await page.waitForSelector('.transcription');
+  await waitForPassage('#art-4');
   await check('continuous');
   assert.equal(await theme(),'dark');
   assert(await page.locator('#art-4').evaluate(el=>el.getBoundingClientRect().top < innerHeight));
@@ -72,7 +76,7 @@ try {
   await wait();
   await check('mobile');
   await view('Letura continuat');
-  await page.waitForSelector('#theme');
+  await waitForPassage('#art-195');
   await check('supplement');
   await view('Facsimile');
   await wait();
@@ -80,7 +84,7 @@ try {
   await page.goto('/lectura/a32/#art-ocr-1-0/p-1');
   await wait();
   await view('Letura continuat');
-  await page.waitForSelector('.ocr-supplement');
+  await waitForPassage('#ocr-art-ocr-1-0');
   await check('ocr');
   assert(await page.locator('#ocr-art-ocr-1-0').evaluate(el => el.open && el.getBoundingClientRect().top<innerHeight));
   await page.goto('/lectura/b107/#p-2');
