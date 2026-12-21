@@ -57,10 +57,10 @@ try {
    const total=extra.length ? edition.pages : edition.views;
    const number=edition.number_label||edition.number;
    assert.equal(await p.innerText('#issues strong'),'Serie A · Nr '+number);
-   if(edition.number<=7) {
-     const start=JSON.parse(readFileSync('data/ocr.json'))[id].first;
+   if(edition.number<=37) {
+     const {first:start,labels}=JSON.parse(readFileSync('data/ocr.json'))[id];
      assert.deepEqual(await p.locator('.leaf img').evaluateAll(nodes=>nodes.map(i=>i.alt)),
-       Array.from({length:total},(_,i)=>'Págine '+(start+i)));
+       labels ?? Array.from({length:total},(_,i)=>'Págine '+(start+i)));
    } else if(edition.pdf_first_view) {
      const labels=await p.locator('.leaf img').evaluateAll(images=>images.map(i=>i.alt));
      assert.equal(labels[0],'Covriment');
@@ -91,7 +91,7 @@ try {
    const previews=await p.locator('.leaf img[src$="-s.webp"]').count();
    if(total>=12)assert(previews>5);
    else if(total>=8)assert(previews>0);
-   if(edition.number<=7 || ['a139','a151','a156'].includes(id)) {
+   if(edition.number<=37 || ['a139','a151','a156'].includes(id)) {
      const items=JSON.parse(readFileSync('data/ocr.json'))[id].articles;
      for(const {id:key,paragraphs,view} of items) {
        const text=await p.evaluate(key=>document.querySelector('#source').content
@@ -141,15 +141,16 @@ try {
    }
    console.log(id,total,hits.length,'zones OK');
  }
- assert.equal(scans,2302);
- assert.equal(count,3056);
+ assert.equal(scans,2539);
+ assert.equal(count,3566);
  for(const [id,key,page] of [['a44','art-102',16],['a51','art-117',19],['a56','art-133',29],
      ['a61','art-70',17],['a62','art-56',12],['a67','art-162',18],['a75','art-anglic',1],
      ['a77','art-grammatica',8],['a82','art-heroes',10],['a91','art-154',13],['a99','art-vienna',1],
      ['a101','art-61',6],['a105','art-162',15],
      ['a106','art-188',18],['a110','art-58',13],['a121','art-28',6],['a126','art-90',16],
      ['a128','art-4',3],['a132','art-280',13],['a135','art-pipe',18],
-     ['a1','art-196',6],['a7','art-ocr-8-0',8],['a139','art-barnum',17],
+     ['a1','art-196',6],['a7','art-ocr-8-0',8],['a9','art-ocr-2-0',2],['a23','art-ocr-5-0',5],
+     ['a32','art-30',10],['a34','art-paneuropa',11],['a37','art-96',16],['a139','art-barnum',17],
      ['a151','art-gazette',7],['a156','art-future',14],['a158','art-357',13]]) {
    await go('/lectura/'+id+'/#'+key+'/p-'+page+'/strip');
    await p.waitForSelector('article #'+key);
@@ -237,5 +238,5 @@ try {
    if(process.env.SHOTS)await phone.screenshot({path:process.env.SHOTS+'/strip'+width+'.png'});
  }
  assert.deepEqual(errors,[]);
- console.log('2302 scans, 3056 zones, tabs, view state, links, pan, overview and touch OK');
+ console.log('2539 scans, 3566 zones, tabs, view state, links, pan, overview and touch OK');
 } finally { await browser.close(); }

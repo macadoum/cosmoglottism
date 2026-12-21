@@ -80,3 +80,7 @@ Les 30 lecteurs de A 106 à A 135 reprennent les 454 vues de 23 PDF et les 135 v
 A 136 à A 158 terminent la période de Cosmoglotta couverte par le catalogue. Le lot comprend aussi les sept premiers fascicules de Kosmoglott, de A 1 à A 7–8. Il porte le lecteur à 245 publications, suppléments compris. Les 48 nouvelles vues PDF et les 375 nouvelles vues IIIF portent l’export à 2 912 fichiers WebP issus des PDF et 2 184 aperçus IIIF. Le test `node pilot/continuous.mjs` couvre 2 302 vues et 3 056 zones de la série A.
 
 Pour corriger un complément OCR, modifier `data/ocr.json` puis reconstruire le lecteur et le site. Contrôler la concordance des identifiants avec les zones du fascicule. Vérifier la recherche dans les passages OCR et dans le texte de référence.
+
+## Derniers fac-similés disponibles de Kosmoglott
+
+Les 27 fascicules numérisés de 1922 à 1926 ont un lecteur. Les deux notices sans exemplaire, A 13 et A 15, restent dans le catalogue. La prochaine étape éditoriale est la relecture des transcriptions provisoires à partir des fac-similés.

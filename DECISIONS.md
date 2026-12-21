@@ -59,3 +59,9 @@ La série A est celle du catalogue. Le lot réunit les 23 fascicules suivants ju
 La reconnaissance des pages de Kosmoglott a été effectuée localement avec Tesseract sur les régions du PDF, en séparant notamment les colonnes en parallèle. Les rubriques ont été rapprochées des scans. Les corrections ponctuelles portent notamment sur les noms, les fins de page, la comparaison des alphabets et les passages cyrilliques. A 1 reprend les passages existants et complète le texte de Pinth et les pages finales. Le lecteur reproduit le bandeau des numéros sans édition de référence en image.
 
 Les ajouts modernes suivent les originaux de l’ÖNB. A 139 reçoit le début de « Qui es Barnum ? » avant le passage conservé, A 151 l’article de Karl Krogstad et les légendes, A 156 « Nor future » et la brève en pied de page. La table manuscrite du folio 93 est liée à la rubrique de sténographie, en conservant ses signes en image. Dans le catalogue classique, les compléments sont regroupés sous une mention OCR et inclus dans la recherche. Les lecteurs distinguent les passages OCR des transcriptions existantes.
+
+## Kosmoglott · fascicules principaux et suppléments de 1926
+
+- Les numéros doubles restent regroupés. Les 22 fiches de A 9 à A 37 représentent 29 numéros, dont deux sans scan. On conserve pour ces derniers le lien vers la notice historique.
+- Les étiquettes de vue dans `data/ocr.json` distinguent les couvertures, les pages liminaires, la pagination des cahiers principaux et celle des six suppléments. La vue PDF reste la référence pour les coordonnées et les liens vers l’original.
+- Le texte de référence des suppléments suit les articles OCR dans le lecteur. Les intitulés isolés accompagnent les poèmes et articles concernés. La transcription de référence, sa pagination et ses ancres restent intactes dans les éditions classiques.

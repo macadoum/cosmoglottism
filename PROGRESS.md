@@ -184,3 +184,10 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - 30 fascicules ajoutés, 423 vues, 469 rubriques incluant les bandeaux et 670 zones provisoires. Les fichiers d’auteurs renseignent 112 rubriques. Les 21 vues sans zone sont des couvertures et pages annexes de catalogue, de grammaire ou d’annonces.
 - Le texte des 24 éditions existantes a été comparé aux lecteurs après retrait des ajouts OCR, des espaces et des éléments de navigation. Les 65 compléments OCR de dix fascicules sont distincts des sources historiques. Les crédits ÖNB de A 136 à A 140 et le mois de A 139 ont été rétablis dans les métadonnées.
 - Cecil a produit 733 pages HTML. Le contrôle porte sur 25 721 liens locaux. Pagefind indexe 231 pages. Les essais mobiles couvrent les 245 accès du catalogue, 15 recherches dont les compléments OCR, les sommaires et les liens directs.
+
+## Série A · Kosmoglott d’octobre 1922 à novembre 1926
+
+- 20 lecteurs ajoutés pour 27 numéros, avec 237 vues et 350 rubriques, bandeaux compris. Les 510 zones sont provisoires. Les fichiers d’auteurs renseignent 68 rubriques.
+- Les 215 vues des fascicules principaux ont été traitées par OCR. Les 287 rubriques provisoires sont indexées. Les 22 pages des six suppléments conservent leur texte de référence, vérifié hors espaces et repères de navigation.
+- Le catalogue conserve 255 entrées. Les 265 accès aux publications comprennent 146 fascicules A, 107 fascicules B et 12 suppléments distincts. Les deux lacunes de 1923 restent documentées.
+- Tests de navigation sur les 2 539 vues et les 3 566 zones de la série A, avec les suppléments. Les contrôles mobiles portent aussi sur une recherche par nouveau fascicule, le sommaire, les liens profonds et l’ouverture des transcriptions OCR.

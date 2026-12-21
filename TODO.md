@@ -35,3 +35,8 @@ Relire les contours provisoires et les attributions. Les couvertures, catalogues
 ## Relecture · A 1 à A 7–8 et A 136 à A 158
 
 Relire les textes OCR de 1922 mot à mot sur les PDF, notamment les signes phonétiques, tableaux, noms et abréviations. Vérifier les signatures, les césures et les contours provisoires. Les couvertures et catalogues annexes sans transcription restent en image. Le prochain fascicule de la série A sans lecteur est A 9. Les numéros postérieurs à décembre 1950 nécessitent des sources supplémentaires.
+
+## Relecture des cahiers de Kosmoglott
+
+- Retrouver un exemplaire numérisable de A 13 (mars 1923) et A 15 (juillet 1923). Ne déduire aucune présence individuelle des dates extrêmes d’un fonds.
+- Comparer chaque ligne de l’OCR aux scans, en priorité les caractères diacrités, les exemples linguistiques, les listes, tableaux et signatures. Contrôler les limites des zones avant validation.

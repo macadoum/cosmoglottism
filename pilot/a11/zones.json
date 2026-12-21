@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "issue": "a11",
+  "pdf_sha1": "ffac1028725515e4764ba220399a927e9cbe101d",
+  "viewBox": [
+    0,
+    0,
+    1000,
+    1000
+  ],
+  "zones": [
+    {"page":"p-1","article":"front","status":"draft","points":[[32,15],[969,15],[969,315],[32,315]]},
+    {"page":"p-1","article":"art-ocr-1-0","status":"draft","points":[[32,316],[969,316],[969,785],[32,785]]},
+    {"page":"p-1","article":"art-ocr-1-1","status":"draft","points":[[32,786],[969,786],[969,974],[32,974]]},
+    {"page":"p-2","article":"art-ocr-1-1","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-3","article":"art-ocr-3-0","status":"draft","points":[[32,70],[969,70],[969,712],[32,712]]},
+    {"page":"p-3","article":"art-ocr-3-1","status":"draft","points":[[32,713],[969,713],[969,974],[32,974]]},
+    {"page":"p-4","article":"art-ocr-3-1","status":"draft","points":[[32,15],[969,15],[969,190],[32,190]]},
+    {"page":"p-4","article":"art-ocr-4-0","status":"draft","points":[[32,191],[969,191],[969,974],[32,974]]},
+    {"page":"p-5","article":"art-ocr-4-0","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-6","article":"art-ocr-4-0","status":"draft","points":[[32,15],[969,15],[969,699],[32,699]]},
+    {"page":"p-6","article":"art-ocr-6-0","status":"draft","points":[[32,700],[969,700],[969,974],[32,974]]},
+    {"page":"p-7","article":"art-ocr-6-0","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-8","article":"art-ocr-8-0","status":"draft","points":[[32,60],[969,60],[969,336],[32,336]]},
+    {"page":"p-8","article":"art-ocr-8-1","status":"draft","points":[[32,337],[969,337],[969,539],[32,539]]},
+    {"page":"p-8","article":"art-ocr-8-2","status":"draft","points":[[32,540],[969,540],[969,974],[32,974]]}
+  ]
+}

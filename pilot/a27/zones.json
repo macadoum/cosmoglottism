@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "issue": "a27",
+  "pdf_sha1": "7f71478a5de244be23845b90b843037cc35e9d86",
+  "viewBox": [
+    0,
+    0,
+    1000,
+    1000
+  ],
+  "zones": [
+    {"page":"p-1","article":"front","status":"draft","points":[[32,15],[969,15],[969,414],[32,414]]},
+    {"page":"p-1","article":"art-ocr-1-0","status":"draft","points":[[32,415],[969,415],[969,693],[32,693]]},
+    {"page":"p-1","article":"art-ocr-1-1","status":"draft","points":[[32,694],[969,694],[969,974],[32,974]]},
+    {"page":"p-2","article":"art-ocr-2-0","status":"draft","points":[[32,80],[969,80],[969,974],[32,974]]},
+    {"page":"p-3","article":"art-ocr-2-0","status":"draft","points":[[32,15],[969,15],[969,227],[32,227]]},
+    {"page":"p-3","article":"art-ocr-3-0","status":"draft","points":[[32,228],[969,228],[969,974],[32,974]]},
+    {"page":"p-4","article":"art-ocr-3-0","status":"draft","points":[[32,15],[969,15],[969,826],[32,826]]},
+    {"page":"p-4","article":"art-ocr-4-0","status":"draft","points":[[32,827],[969,827],[969,974],[32,974]]},
+    {"page":"p-5","article":"art-ocr-4-0","status":"draft","points":[[32,15],[969,15],[969,559],[32,559]]},
+    {"page":"p-5","article":"art-ocr-5-0","status":"draft","points":[[32,560],[969,560],[969,974],[32,974]]},
+    {"page":"p-6","article":"art-ocr-5-0","status":"draft","points":[[32,15],[969,15],[969,340],[32,340]]},
+    {"page":"p-6","article":"art-ocr-6-0","status":"draft","points":[[32,341],[969,341],[969,974],[32,974]]},
+    {"page":"p-7","article":"art-ocr-6-0","status":"draft","points":[[32,15],[969,15],[969,574],[32,574]]},
+    {"page":"p-7","article":"art-ocr-7-0","status":"draft","points":[[32,575],[969,575],[969,974],[32,974]]},
+    {"page":"p-8","article":"art-ocr-7-0","status":"draft","points":[[32,15],[969,15],[969,715],[32,715]]},
+    {"page":"p-8","article":"art-ocr-8-0","status":"draft","points":[[32,716],[969,716],[969,974],[32,974]]},
+    {"page":"p-9","article":"art-ocr-8-0","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-10","article":"art-ocr-8-0","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-11","article":"art-ocr-8-0","status":"draft","points":[[32,15],[969,15],[969,387],[32,387]]},
+    {"page":"p-11","article":"art-ocr-11-0","status":"draft","points":[[32,388],[969,388],[969,974],[32,974]]},
+    {"page":"p-12","article":"art-ocr-11-0","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-13","article":"art-ocr-13-0","status":"draft","points":[[32,120],[969,120],[969,211],[32,211]]},
+    {"page":"p-13","article":"art-ocr-13-1","status":"draft","points":[[32,212],[969,212],[969,921],[32,921]]},
+    {"page":"p-13","article":"art-ocr-13-2","status":"draft","points":[[32,922],[969,922],[969,974],[32,974]]}
+  ]
+}

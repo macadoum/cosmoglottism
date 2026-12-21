@@ -118,6 +118,8 @@ for edition in sorted(catalog,key=lambda i:i["number"]):
                     label = "Figures 4 e 5"
                 else:
                     label = f"Suplement · {j+1 - max(i for i in positions if i < j+1)}"
+            elif "labels" in ocr.get(uid, {}):
+                label = ocr[uid]["labels"][j]
             elif uid == "a41":
                 label = f"Image {j+1}"
             elif 0 <= pos < len(fields["printed_pages"]):

@@ -227,11 +227,49 @@ for (const uid of Object.keys(plan)) {
       const folios=Array.from({length:issue.views},(_,j)=>start+j);
       withHeading=withHeading.replace(/^printed_pages: .+$/m,'printed_pages: '+JSON.stringify(folios));
     }
+    if (supplement.labels && supplement.labels.length !== issue.views) throw Error('Review folios '+uid);
     if (!issue.transcript) {
-      if (!start || toc.length) throw Error('Review '+uid);
+      if ((!start && !supplement.labels) || toc.length) throw Error('Review '+uid);
       withHeading+='\n<div markdown="1" class="transcription" data-pagefind-body>\n\n'
         + heading + '</section>\n\n' + articles.map(section).join('') + '</div>\n';
       toc=entries;
+    } else if (issue.edition==='Kosmoglott' && issue.number>=32 && issue.number<=37) {
+      // The reference transcribes only the supplement following the main issue.
+      const marker='<div class="page-marker"';
+      const at=withHeading.indexOf(marker);
+      if (at<0 || !withHeading.includes(heading+marker)) throw Error('Review supplement '+uid);
+      withHeading=withHeading.slice(0,at)+'</section>\n\n'+articles.map(section).join('')
+        +first+' id="art-suplement">\n\n'+withHeading.slice(at);
+      toc=[...entries,{id:'art-suplement',title:'Suplement al Kosmoglott · Nr '+(issue.number-31)},
+        ...toc.map(t=>({...t,title:t.title.replace(/^#+\s*/,'').trim()}))];
+      // Keep isolated author lines and subheadings together with the text they introduce.
+      const groups={
+        a32:[[30,26,28,30],[75,73,75],[138,138,140],[162,162,164],[217,217,219],[275,273,275],[305,303,305]],
+        a33:[['suplement','suplement',6],[12,12,14]],
+        a34:[[48,48,50]], a36:[[8,8,10]], a37:[[68,68,69]]
+      };
+      for (const [keep,...ids] of groups[uid]??[]) {
+        const keys=ids.map(id=>'art-'+id);
+        const pos=toc.findIndex(t=>t.id===keys[0]);
+        if (pos<0 || keys.some((key,i)=>toc[pos+i]?.id!==key)) throw Error(uid+' '+keys);
+        const block=key=>first+' id="'+key+'"';
+        const start=withHeading.indexOf(block(keys[0]));
+        const end=withHeading.indexOf('</section>',withHeading.indexOf(block(keys.at(-1))));
+        if (start<0 || end<=start) throw Error(uid+' '+keys);
+        const text=withHeading.slice(start,end).replace(/<\/section>\s*(?=<section )/g,'')
+          .replace(/<section [^>]+>/g,'');
+        const id='art-'+keep;
+        withHeading=withHeading.slice(0,start)+block(id)+'>'+text+withHeading.slice(end);
+        const title=toc.slice(pos,pos+keys.length).map(t=>t.title).join(' · ');
+        toc.splice(pos,keys.length,{id,title});
+      }
+      if(uid==='a34') {
+        const text='Paneuropa del vidpunctu economic';
+        const pos=toc.findIndex(t=>t.id==='art-48');
+        if(pos<0) throw Error(uid);
+        toc.splice(pos,0,{id:'art-paneuropa',title:text});
+        replaceOnce(text+'\\.', '</section>\n\n'+first+' id="art-paneuropa">\n\n<h2>'+text+'.</h2>');
+      }
     } else if (uid==='a1') {
       // The reference stops on page 6 and marks the Interlingua article as omitted.
       replaceOnce('\\(Articul scrit in Interlingua \\- ne tipat\\)',body(articles[0]));

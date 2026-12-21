@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "issue": "a30",
+  "pdf_sha1": "a8ece3ba6ea735eac9e38c932686c92adf3d0f4a",
+  "viewBox": [
+    0,
+    0,
+    1000,
+    1000
+  ],
+  "zones": [
+    {"page":"p-1","article":"front","status":"draft","points":[[32,15],[969,15],[969,399],[32,399]]},
+    {"page":"p-1","article":"art-ocr-1-0","status":"draft","points":[[32,400],[969,400],[969,679],[32,679]]},
+    {"page":"p-1","article":"art-ocr-1-1","status":"draft","points":[[32,680],[969,680],[969,974],[32,974]]},
+    {"page":"p-2","article":"art-ocr-2-0","status":"draft","points":[[32,79],[969,79],[969,702],[32,702]]},
+    {"page":"p-2","article":"art-ocr-2-1","status":"draft","points":[[32,703],[969,703],[969,974],[32,974]]},
+    {"page":"p-3","article":"art-ocr-2-1","status":"draft","points":[[32,15],[969,15],[969,531],[32,531]]},
+    {"page":"p-3","article":"art-ocr-3-0","status":"draft","points":[[32,532],[969,532],[969,826],[32,826]]},
+    {"page":"p-3","article":"art-ocr-3-1","status":"draft","points":[[32,827],[969,827],[969,974],[32,974]]},
+    {"page":"p-4","article":"art-ocr-3-1","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-5","article":"art-ocr-3-1","status":"draft","points":[[32,15],[969,15],[969,974],[32,974]]},
+    {"page":"p-6","article":"art-ocr-3-1","status":"draft","points":[[32,15],[969,15],[969,315],[32,315]]},
+    {"page":"p-6","article":"art-ocr-6-0","status":"draft","points":[[32,316],[969,316],[969,974],[32,974]]},
+    {"page":"p-7","article":"art-ocr-6-0","status":"draft","points":[[32,15],[969,15],[969,251],[32,251]]},
+    {"page":"p-7","article":"art-ocr-7-0","status":"draft","points":[[32,252],[969,252],[969,974],[32,974]]},
+    {"page":"p-8","article":"art-ocr-7-0","status":"draft","points":[[32,15],[969,15],[969,451],[32,451]]},
+    {"page":"p-8","article":"art-ocr-8-0","status":"draft","points":[[32,452],[969,452],[969,974],[32,974]]},
+    {"page":"p-9","article":"art-ocr-8-0","status":"draft","points":[[32,15],[969,15],[969,731],[32,731]]},
+    {"page":"p-9","article":"art-ocr-9-0","status":"draft","points":[[32,732],[969,732],[969,808],[32,808]]},
+    {"page":"p-9","article":"art-ocr-9-1","status":"draft","points":[[32,809],[969,809],[969,898],[32,898]]},
+    {"page":"p-9","article":"art-ocr-9-2","status":"draft","points":[[32,899],[969,899],[969,974],[32,974]]}
+  ]
+}
