@@ -2,6 +2,7 @@ import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
+import { phar } from '../scripts/cecil.mjs';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 const base = resolve('pilot/.local');
@@ -301,7 +302,7 @@ for (const uid of Object.keys(plan)) {
 run(process.env.PYTHON_BIN || 'python', ['pilot/import.py'], process.cwd());
 put('pilot/.local/static/lectura/catalog.json','data/readers.json');
 writeFileSync(resolve(base,'pages/lectura/index.md'),'---\ntitle: "Facsimiles"\nlayout: "shelf"\n---\n');
-run(process.env.PHP_BIN || 'php', [resolve('cecil.phar'), 'build','--no-interaction','--no-ansi'], base);
+run(process.env.PHP_BIN || 'php', [phar, 'build','--no-interaction','--no-ansi'], base);
 for (const file of ['reader.css','reader.js','viewport.js','sheet.js'])
   put('themes/cosmoglotta-facsimile/static/'+file,'_site/lectura/'+file);
 if (process.argv.includes('--serve'))

@@ -26,7 +26,7 @@ Le sommaire indique l’article en cours. En mode paginé, le sélecteur, les fl
 
 ## Construire
 
-La compilation utilise Node.js, npm et PHP 8.3 ou ultérieur avec `fileinfo`, `gd` et `mbstring`. Sur Windows, `PHP_BIN` peut contenir le chemin de `php.exe`. Le script vérifie le SHA-256 du PHAR de Cecil 9.38.0 et le télécharge si nécessaire. Pagefind 1.6.0 est verrouillé par npm.
+La compilation utilise Node.js, npm et PHP 8.3 ou ultérieur avec `fileinfo`, `gd` et `mbstring`. Sur Windows, `PHP_BIN` peut contenir le chemin de `php.exe`. Le catalogue (`npm run build`) et les lecteurs (`node pilot/build.mjs`) utilisent Cecil 9.39.0. Le module commun [scripts/cecil.mjs](scripts/cecil.mjs) vérifie le SHA-256 de `cecil.phar` et télécharge la version indiquée si le fichier manque ou diffère. Pagefind 1.6.0 est verrouillé par npm.
 
 ```powershell
 npm ci

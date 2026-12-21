@@ -1,22 +1,7 @@
-import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, readFileSync, renameSync, writeFileSync } from 'node:fs';
+import { copyFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
-
-const version = '9.38.0';
-const digest = '6d05e10768acbdc50e01a75147b24d18e3dc2e8b5df174501f0836bf3ee2863b';
-const phar = 'cecil.phar';
-const valid = bytes => createHash('sha256').update(bytes).digest('hex') === digest;
-if (!existsSync(phar) || !valid(readFileSync(phar))) {
-  const url = `https://github.com/Cecilapp/Cecil/releases/download/${version}/cecil.phar`;
-  const response = await fetch(url);
-  if (!response.ok) throw new Error(`Cecil ${version}: HTTP ${response.status}`);
-  const bytes = Buffer.from(await response.arrayBuffer());
-  if (!valid(bytes)) throw new Error('Empreinte SHA-256 de Cecil incorrecte');
-  const temporary = `${phar}.${process.pid}.tmp`;
-  writeFileSync(temporary, bytes, { flag: 'wx' });
-  renameSync(temporary, phar);
-}
+import { phar } from './cecil.mjs';
 
 function run(tool, args) {
   const result = spawnSync(tool, args, { stdio: 'inherit' });
