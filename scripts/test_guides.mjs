@@ -52,6 +52,7 @@ try {
     await page.click('.clear-guide');
     await page.fill('#issue-query','1940');
     await page.click('.gap-year a');
+    await page.waitForSelector('.time-controls:not([hidden])');
     await page.waitForSelector('#t-1940');
     assert.equal(await page.locator('.event:visible').count(), 1);
     await page.click('[data-step="1"]');
@@ -95,6 +96,7 @@ try {
     assert.equal(await page.inputValue('#page'),'2');
   }
   await go('/cronologie/#t-1923');
+  await page.waitForSelector('.time-controls:not([hidden])');
   await page.click('#t-1923 .source');
   await page.waitForSelector('details#ocr-art-ocr-1-0[open]');
   assert.deepEqual(errors,[]);
