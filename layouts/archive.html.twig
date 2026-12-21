@@ -2,65 +2,85 @@
 {% set collection = site.data.catalogue %}
 {% for reader in site.data.readers|default([]) %}
   {% if reader.extracts|default(false) %}
-    {% set collection = collection|merge([reader|merge({path: reader.url, style: 'institute', facsimile_path: reader.url})]) %}
+    {% set collection = collection|merge([reader|merge({path: reader.url})]) %}
   {% endif %}
 {% endfor %}
 {% block body_class %}archive-page{% endblock %}
-{% block head %}<script defer src="/js/archive.js"></script>{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="/css/archive.css">
+<script defer src="/js/archive.js"></script>{% endblock %}
 {% block main %}
-<main id="contenete" class="frame">
-  <section class="archive-intro">
+<main id="contenete">
+  <section class="archive-intro frame">
     <div class="intro-copy">
-      <p class="eyebrow">Jurnal in Occidental-Interlingue</p>
-      <h1>Archives de<br>Cosmoglotta</h1>
-      <p class="lede">Leer li númeres del revúe con lor illustrationes original o consultar li facsimiles.</p>
-      <a class="primary-link" href="#numeros">Consultar li archives <span aria-hidden="true">↓</span></a>
-    </div>
-    {% set feature = collection|filter(n => n.id == 'a100')|first %}
-    {% if feature.cover %}
-      <figure class="feature">
-        <a href="{{ feature.path }}" aria-label="Leer Cosmoglotta A 100">
-          <img src="/illustrationes/{{ feature.id }}/{{ feature.cover.id }}.webp"
-               alt="{{ feature.cover.alt }}" width="{{ feature.cover.width }}" height="{{ feature.cover.height }}">
-        </a>
-        <figcaption><a href="{{ feature.path }}">Serie A · Nr 100</a><span>{{ feature.period }}</span></figcaption>
-      </figure>
-    {% endif %}
-  </section>
-  <section id="numeros" class="catalogue" aria-labelledby="catalogue-title">
-    <div class="catalogue-head">
-      <h2 id="catalogue-title">Númeres</h2>
-      <form class="catalogue-controls" hidden aria-label="Ordinar e filtrar li númeres">
-        <label>Serie <select name="serie"><option value="">Omni</option><option>A</option><option>B</option></select></label>
-        <label>Annu <select name="annu"><option value="">Omni</option>{% for year in collection|map(n => n.year)|reduce((years, year) => year in years ? years : years|merge([year]), []) %}<option>{{ year }}</option>{% endfor %}</select></label>
-        <label>Órdine <select name="ordine"><option value="date">Cronologic</option><option value="series">Per serie</option><option value="number">Per númere</option></select></label>
+      <p class="archive-period">1922 – 1950</p>
+      <h1>Archives digital</h1>
+      <p class="archive-description">Li revúe Cosmoglotta in Occidental-Interlingue.</p>
+      <form class="archive-search" role="search" method="get" action="/sercha/">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+        <input type="search" name="q" aria-label="Serchar in li archives" placeholder="Parol o frase…" maxlength="250" required pattern=".*\S.*">
+        <button type="submit">Serchar</button>
       </form>
     </div>
-    <p><a href="/serie-b-1949-1950/">Serie B · Fontes del nros 100–107 (1949–1950)</a></p>
-    <p class="no-results" role="status" hidden>Null númere por ti selection.</p>
-    <ol class="issue-list">
-      {% for issue in collection %}
-      <li data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-number="{{ issue.number }}" data-date="{{ issue.date }}">
-        <a class="archive-item" href="{{ issue.path }}">
-          <div class="item-image {{ issue.style }}">
-            {% if issue.extracts|default(false) %}
-              <img src="/lectura/preview/{{ issue.id }}/p001-s.webp" alt="{{ issue.title }}" loading="lazy">
-            {% elseif issue.cover %}
-              <img src="/illustrationes/{{ issue.id }}/{{ issue.cover.id }}.webp"
-                   alt="{{ issue.cover.alt }}" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" loading="lazy">
-            {% endif %}
-          </div>
-          <h3>{{ issue.title }}</h3>
-          <p>{{ issue.period }}{% if issue.transcript is not defined %} · {{ issue.facsimile_path is defined ? 'Facsimile' : 'Notice' }}{% endif %}</p>
+    <div class="archive-covers">
+      {% for id in ['a56', 'a109', 'a112'] %}
+        {% set issue = collection|filter(n => n.id == id)|first %}
+        <a href="{{ issue.path }}" aria-label="Leer {{ issue.title }} · {{ issue.period }}">
+          <img src="{{ issue.cover.web }}" alt="" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}">
         </a>
-        {% for reader in site.data.readers|default([]) %}
-          {% if reader.id == issue.id or reader.parent|default('') == issue.id %}
-            <a class="reader-access" href="{{ reader.url }}">{{ reader.parent is defined ? reader.title|default('Supplement al Cosmoglotta — Nr. ' ~ reader.number) : 'Facsimile interactiv' }}</a><br>
-          {% endif %}
-        {% endfor %}
-      </li>
       {% endfor %}
-    </ol>
+    </div>
+  </section>
+  <section id="numeros" class="archive-shelf" aria-labelledby="catalogue-title">
+    <div class="frame">
+      <div class="catalogue-head">
+        <h2 id="catalogue-title" tabindex="-1">Númeres</h2>
+        <form class="catalogue-controls" hidden aria-label="Ordinar e filtrar li númeres">
+          <select name="serie" aria-label="Serie">
+            <option value="">Omni series</option><option value="A">Serie A</option><option value="B">Serie B</option>
+          </select>
+          <select name="annu" aria-label="Annu">
+            <option value="">Omni annus</option>
+            {% for year in collection|map(n => n.year)|reduce((years, year) => year in years ? years : years|merge([year]), [])|sort %}<option>{{ year }}</option>{% endfor %}
+          </select>
+          <select name="ordine" aria-label="Órdine">
+            <option value="date">Cronologic</option><option value="series">Per serie</option><option value="number">Per númere</option>
+          </select>
+        </form>
+      </div>
+      <p class="no-results" role="status" hidden>Null númere por ti selection.</p>
+      <ol class="issue-list">
+        {% for issue in collection %}
+          {% set readers = site.data.readers|default([])|filter(r => r.id == issue.id or r.parent|default('') == issue.id) %}
+          <li data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-number="{{ issue.number }}" data-date="{{ issue.date }}">
+            <a class="archive-item" href="{{ issue.path }}" aria-label="{{ issue.title }} · {{ issue.period }}">
+              <span class="issue-code">{{ issue.series }} {{ issue.title|split(' ' ~ issue.series ~ ' ')|last }}</span>
+              <h3>{{ issue.title|split(' ')|first }}</h3>
+              <span class="issue-period">{{ issue.period }}</span>
+            </a>
+            {% for reader in readers %}
+              {% if reader.id == issue.id %}
+                <a class="reader-access" href="{{ reader.url }}" aria-label="Facsimile interactiv · {{ issue.title }}">
+                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>Facsimile
+                </a>
+              {% endif %}
+            {% endfor %}
+            {% if not readers and issue.facsimile_path is defined %}
+              <a class="scan-link" href="{{ issue.facsimile_path }}">Facsimile</a>
+            {% elseif not readers and issue.transcript is not defined %}
+              <span class="issue-notice">Notice</span>
+            {% endif %}
+            {% for reader in readers %}
+              {% if reader.parent is defined %}
+                <div class="supplement-link"><a class="reader-access" href="{{ reader.url }}">{{ reader.title|default('Supplement al Cosmoglotta — Nr. ' ~ reader.number|default('')) }}</a></div>
+              {% endif %}
+            {% endfor %}
+          </li>
+        {% endfor %}
+      </ol>
+      <nav class="archive-pages" aria-label="Págines del archives" hidden></nav>
+      <p class="archive-sources"><a href="/serie-b-1949-1950/">Serie B · Fontes del nros 100–107 (1949–1950)</a></p>
+    </div>
   </section>
 </main>
 {% endblock %}

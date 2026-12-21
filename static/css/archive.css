@@ -1,0 +1,144 @@
+.archive-page {
+  --paper: #f7f4ec;
+  --surface: #fffefa;
+  --ink: #192f29;
+  --accent: #205849;
+  --soft-rule: #e1e2d9;
+  background: var(--surface);
+}
+.archive-page .frame { max-width: 1040px; }
+.archive-page .site-header { background: var(--paper); border: 0; }
+.archive-page .header-inner { min-height: 76px; border-bottom: 1px solid #dcdcd1; }
+.archive-page .site-wordmark {
+  display: flex; align-items: center; gap: .55rem;
+  font-size: 1.55rem; letter-spacing: -.028em;
+}
+.archive-page .site-wordmark::before {
+  content: ""; width: 1.8rem; height: 1.8rem;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23205849' stroke-width='1.5'%3E%3Cg transform='rotate(-25 16 16)'%3E%3Ccircle cx='16' cy='16' r='14'/%3E%3Cellipse cx='16' cy='16' rx='7.4' ry='14'/%3E%3Cpath d='M2 16h28M16 2v28M4.6 8q11.4 4 22.8 0M4.6 24q11.4-4 22.8 0'/%3E%3C/g%3E%3C/svg%3E");
+}
+.archive-page .site-header nav a { font-size: .9rem; font-weight: 550; letter-spacing: .01em; text-underline-offset: .5em; }
+.archive-intro {
+  display: grid; grid-template-columns: 1.36fr 1fr; align-items: center; gap: 2rem;
+  padding-block: clamp(2.6rem, 5vw, 4.2rem);
+  background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax);
+}
+.archive-period {
+  display: flex; align-items: center; gap: .85rem;
+  font: 650 .85rem/1.3 var(--sans); letter-spacing: .15em; color: #99532f;
+}
+.archive-period::before { content: ""; width: 2.4rem; height: 2px; background: currentColor; }
+.archive-intro h1 { margin: .64rem 0 .7rem; font-size: clamp(3rem, 6vw, 4.85rem); letter-spacing: -.038em; }
+.archive-description { font-size: clamp(1.05rem, 1.75vw, 1.35rem); line-height: 1.5; color: var(--muted); }
+.archive-search {
+  display: flex; align-items: center; gap: .7rem; width: min(100%, 27rem); margin-top: 1.75rem;
+  padding: .25rem .25rem .25rem .95rem; background: var(--surface); border: 1px solid #c9cabe;
+  border-radius: .55rem; box-shadow: 0 2px 5px #34230808; font-family: var(--sans);
+}
+.archive-page svg { width: 1.2rem; height: 1.2rem; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.archive-search svg { color: var(--muted); }
+.archive-search:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.archive-search input { font-size: 1rem; color: var(--ink); background: transparent; padding: 0; min-width: 0; flex: 1; height: 2.5rem; border: 0; outline: none; }
+.archive-search input::placeholder { color: #676f67; }
+.archive-search button {
+  background: var(--accent); color: white; font-size: .9rem; font-weight: 600; border: none;
+  padding: 0 1.2rem; height: 2.5rem; border-radius: .36rem; cursor: pointer;
+}
+.archive-search button:hover { background: var(--ink); }
+.archive-covers { width: min(100%, 24rem); justify-self: center; aspect-ratio: 1.44; position: relative; }
+.archive-covers a {
+  position: absolute; width: 46%; top: 4%; left: 27%; z-index: 1;
+  background: #fcf6e8; box-shadow: 0 10px 24px #3427142e, 0 2px 4px #34271426;
+  transform: rotate(1.5deg); transition: translate .18s ease;
+}
+.archive-covers a:first-child { left: 4%; top: 10%; transform: rotate(-12deg); z-index: 0; }
+.archive-covers a:last-child { left: 50%; top: 9%; transform: rotate(12deg); z-index: 0; }
+.archive-covers img { mix-blend-mode: multiply; }
+.archive-covers a:hover, .archive-covers a:focus-visible { translate: 0 -.5rem; }
+.archive-covers a:focus-visible { z-index: 2; }
+@media (prefers-reduced-motion: reduce) {
+  .archive-covers a { transition: none; }
+}
+.archive-shelf { border-top: 1px solid var(--soft-rule); padding-top: 2.25rem; }
+.catalogue-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.2rem; }
+.catalogue-head h2 { font-size: clamp(1.85rem, 3vw, 2.3rem); letter-spacing: -.04em; }
+.catalogue-controls { display: flex; gap: .65rem; }
+.catalogue-controls select {
+  font: .9rem var(--sans); min-height: 2.5rem; border-color: #d3d7ce; cursor: pointer;
+  appearance: none; padding: 0 2.1rem 0 .85rem;
+  background: var(--surface) right .75rem center / .72rem no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23205849' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+.catalogue-controls select:hover { border-color: var(--accent); }
+.issue-list { padding: 0; list-style: none; border-top: 1px solid #bec9bf; }
+.issue-list li {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  column-gap: .8rem; border-bottom: 1px solid var(--soft-rule);
+}
+.archive-item {
+  display: grid; grid-template-columns: 5.2rem minmax(0, 1fr) minmax(0, 1.28fr);
+  align-items: center; gap: 1rem; padding-block: 1rem;
+  color: var(--ink); text-decoration: none;
+}
+.issue-code {
+  background: #eaf0e9; color: var(--accent); text-align: center;
+  padding: .36rem .45rem; border-radius: .25rem; font: 600 .85rem var(--sans);
+  width: fit-content; min-width: 3.8rem; font-variant-numeric: tabular-nums;
+}
+[data-series="B"] .issue-code { background: #f7ede2; color: #854925; }
+.archive-item h3 { font-size: 1.25rem; font-weight: 700; letter-spacing: -.02em; }
+.archive-item:hover h3 { color: var(--accent); text-decoration: underline; }
+.issue-period { font-size: 1.1rem; color: var(--muted); }
+.issue-list .reader-access, .scan-link, .issue-notice {
+  display: inline-flex; gap: .5rem; align-items: center; min-height: 2.75rem;
+  font: 550 .9rem/1.45 var(--sans); text-decoration: none;
+}
+.issue-list .reader-access:hover, .scan-link:hover { text-decoration: underline; }
+.supplement-link { grid-column: 1 / -1; margin-inline-start: 6.2rem; }
+.supplement-link .reader-access { font-weight: 400; }
+.archive-pages { display: flex; justify-content: center; align-items: center; gap: .8rem; padding: 1.8rem 0; font: .95rem var(--sans); }
+.archive-pages a {
+  display: grid; place-items: center; min-width: 2.6rem; height: 2.6rem;
+  border-radius: .35rem; text-decoration: none; font-weight: 550;
+}
+.archive-pages a:hover { background: var(--accent-surface); }
+.archive-pages [aria-current] { color: var(--surface); background: var(--accent); pointer-events: none; }
+.no-results, .archive-sources { margin-top: 1rem; color: var(--muted); }
+.archive-sources a { font: .85rem var(--sans); color: var(--muted); }
+.archive-page .site-footer { margin-top: 2rem; }
+
+@media (max-width: 760px) {
+  .archive-page .header-inner { min-height: 64px; }
+  .archive-page .site-wordmark { font-size: 1.25rem; gap: .35rem; }
+  .archive-page .site-wordmark::before { width: 1.45rem; height: 1.45rem; }
+  .archive-page .site-header nav { gap: .9rem; }
+  .archive-page .site-header nav a { font-size: .79rem; }
+  .archive-intro { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; padding-block: 2rem 2.5rem; }
+  .intro-copy { text-align: center; }
+  .archive-period { justify-content: center; font-size: .75rem; }
+  .archive-period::after { content: ""; width: 2.4rem; height: 2px; background: currentColor; }
+  .archive-intro h1 { margin: .55rem 0 .4rem; font-size: clamp(2.42rem, 11vw, 3.65rem); }
+  .archive-description { text-wrap: balance; }
+  .archive-search { margin: 1.15rem auto 0; }
+  .archive-search button { padding: 0 .85rem; }
+  .archive-covers { width: 12rem; }
+  .archive-shelf { padding-top: 1.5rem; }
+  .catalogue-head { margin-bottom: 1rem; }
+  .catalogue-controls { gap: .4rem; width: 100%; }
+  .catalogue-controls select { flex: 1; min-width: 0; font-size: .82rem; padding: 0 1.35rem 0 .45rem; background-position: right .45rem center; background-size: .6rem; }
+  .archive-item { grid-template-columns: 4.85rem 1fr; gap: .25rem .5rem; padding-block: .9rem; }
+  .issue-code { grid-row: span 2; font-size: .78rem; min-width: 3.2rem; }
+  .archive-item h3 { font-size: 1.1rem; }
+  .issue-period { line-height: 1.35; font-size: .94rem; }
+  .issue-list .reader-access, .scan-link, .issue-notice { font-size: .81rem; gap: .35rem; }
+  .supplement-link { margin-inline-start: 5.35rem; }
+  .archive-pages { gap: .25rem; }
+  .archive-pages a { min-width: 2.15rem; }
+}
+@media (max-width: 410px) {
+  .catalogue-controls select { font-size: .75rem; padding-left: .35rem; padding-right: 1rem; background-position: right .3rem center; }
+  .archive-item { grid-template-columns: auto 1fr; }
+  .issue-code { grid-row: 1; font-size: .72rem; min-width: 2.6rem; padding: .23rem .32rem; }
+  .issue-period { grid-column: 1 / -1; }
+  .supplement-link { margin-inline-start: 0; }
+  .archive-pages a { min-width: 1.93rem; }
+}
