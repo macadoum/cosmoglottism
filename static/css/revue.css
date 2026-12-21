@@ -166,15 +166,53 @@ figcaption { line-height: 1.35; }
 .issue-navigation a { color: var(--ink); text-decoration: none; display: inline-grid; gap: .15rem; font-weight: 700; }
 .issue-navigation a span { color: var(--accent); font: .8rem var(--sans); }
 .search, .facsimile { min-height: 57vh; }
-.search { padding-top: 2.5rem; }
+.search { max-width: 52rem; padding-top: clamp(1.6rem, 5vw, 3.25rem); }
 .search h1, .facsimile h1 { font-size: clamp(2rem, 6vw, 4rem); letter-spacing: -.06em; margin-bottom: 1rem; }
-.search-form { display: grid; grid-template-columns: minmax(0, 32rem) max-content; gap: .4rem; margin-bottom: 1.25rem; }
-.search-form label { grid-column: 1/-1; font-weight: 700; }
-.search-form input, .search-form button { padding: .65rem .85rem; border: 1px solid var(--rule); border-radius: .4rem; color: var(--ink); background: var(--surface); }
-.search-form button { background: var(--accent); border-color: var(--accent); color: var(--surface); cursor: pointer; }
-#search-results { list-style: none; padding: 0; }
-#search-results > li { max-width: 47rem; margin-top: 1.2rem; border-top: 3px double var(--rule); padding-top: .65rem; }
-#search-results h2 { font-size: 1.52rem; margin-bottom: .35rem; }
+.search-form { margin: 1.65rem 0 1.35rem; }
+.search-form label { display: grid; gap: .35rem; font: 650 .85rem var(--sans); color: var(--muted); }
+.search-query { display: flex; gap: .55rem; margin-block: .4rem 1rem; }
+.search-query input, .search-query button {
+  min-width: 0; padding: .68rem .9rem; border: 1px solid var(--rule);
+  border-radius: .4rem; color: var(--ink); background: var(--surface);
+}
+.search-query input { flex: 1; font-size: 1.2rem; }
+.search-query button {
+  background: var(--accent); border-color: var(--accent); color: var(--surface);
+  cursor: pointer; font: 650 .95rem var(--sans); padding-inline: clamp(.85rem, 3vw, 1.8rem);
+}
+.search-query button:hover { background: var(--ink); }
+.search-filters { display: flex; flex-wrap: wrap; align-items: end; gap: .8rem 1rem; }
+.search-filters select { min-width: 7rem; font: 1rem var(--serif); color: var(--ink); height: 2.55rem; }
+.reset-filters {
+  border: none; padding: 0; min-height: 2.55rem; background: none;
+  color: var(--accent); text-decoration: underline; text-underline-offset: .2rem;
+  font: 600 .85rem var(--sans); cursor: pointer;
+}
+#search-intro { color: var(--muted); line-height: 1.5; }
+#search-status:not(:empty) { border-top: 3px double var(--rule); padding-top: 1rem; font: 600 .95rem/1.6 var(--sans); }
+.search-pages { display: flex; flex-wrap: wrap; gap: .32rem; align-items: center; color: var(--muted); margin: 1rem 0; }
+.search-pages a {
+  display: grid; place-items: center; min-width: 2.6rem; height: 2.6rem;
+  border: 1px solid var(--soft-rule); border-radius: .4rem; background: var(--surface);
+  text-decoration: none; font: 600 .93rem var(--sans);
+}
+.search-pages a:hover { border-color: var(--accent); }
+.search-pages a[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+#search-results { list-style: none; padding: 0; overflow-wrap: anywhere; }
+#search-results > li { margin-block: 1.6rem; border-top: 1px solid var(--rule); padding-top: .75rem; }
+#search-results h2 { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem .8rem; font-size: 1.52rem; margin-bottom: .6rem; }
+#search-results h2 span { color: var(--muted); font: .9rem var(--sans); }
+#search-results h2 span:last-child { margin-left: auto; }
+.ocr-label { display: inline-block; border: 1px solid currentColor; padding: .04rem .28rem; font: 650 .68rem var(--sans); margin-right: .4rem; vertical-align: .1rem; }
+@media (max-width: 540px) {
+  .search-filters { display: grid; grid-template-columns: 1fr 1fr; gap: .65rem; }
+  .search-filters label:last-of-type { grid-column: 1/-1; }
+  .reset-filters { grid-column: 1/-1; justify-self: start; min-height: 2rem; }
+  .search-pages { gap: .15rem; }
+  .search-pages a { min-width: clamp(2rem, 10.1vw, 2.55rem); }
+  #search-results h2 span:last-child { margin-left: 0; }
+  #search-results h2 span:first-child { flex-basis: 100%; }
+}
 .search-occurrences { list-style: none; padding: 0; }
 .search-occurrences a { display: block; color: var(--ink); padding: .55rem 0; text-decoration: none; border-top: 1px solid var(--soft-rule); }
 .search-article, .search-excerpt { display: block; }

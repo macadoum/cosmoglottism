@@ -15,3 +15,4 @@ run(process.env.PHP_BIN || 'php', [phar, 'build', '--no-interaction', '--no-ansi
 copyFileSync('_site/404/index.html', '_site/404.html');
 const pagefind = fileURLToPath(new URL('../node_modules/pagefind/lib/runner/bin.cjs', import.meta.url));
 run(process.execPath, [pagefind, '--site', '_site']);
+run(process.execPath, ['scripts/search-index.mjs']);

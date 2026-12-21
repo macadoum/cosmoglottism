@@ -16,6 +16,10 @@ Ouvrir [Cosmoglotta en local](http://127.0.0.1:8314/). Le serveur écoute sur la
 
 Le menu `Letura` des numéros propose la lecture continue, les pages de l’original et le cabinet nocturne. En mode paginé, les illustrations reprennent leurs coordonnées sur le scan et le texte reste sélectionnable. La composition du texte s’adapte à la largeur d’écran et certains débuts de page restent calés sur le paragraphe le plus proche. Le choix du thème est mémorisé par le navigateur. Les extraits de recherche ouvrent l’occurrence correspondante et la surlignent dans le numéro.
 
+La page `/sercha/` recherche un mot ou une expression sans distinction de casse ni d’accents. Elle classe les numéros par nombre d’occurrences décroissant, puis par date, et en affiche dix par page. Les filtres de série, d’année et de provenance du texte se combinent. Dans un numéro mixte, le dernier filtre s’applique à chaque passage. Les scans sans texte ne sont pas interrogeables. L’adresse conserve la recherche, par exemple `/sercha/?q=Occidental&serie=A&annu=1926&textu=ocr`.
+
+Après Pagefind, `scripts/search-index.mjs` extrait le texte des éditions avec LinkeDOM et produit un fichier `_site/sercha/AAAA.json` par année. Le décompte et le surlignage partagent les règles de `static/js/matches.js`. Pour tester la pagination et les liens avec Playwright et Chromium, lancer `node scripts/test_search.mjs` pendant que le site est servi. La variable `COSMOGLOTTA_URL` permet de viser une autre adresse que `http://127.0.0.1:8314/`.
+
 ## Règle typographique
 
 Les trois modes composent le texte en Georgia, avec Source Serif Pro comme police de repli. La lecture continue et le cabinet nocturne limitent la largeur de la colonne. Dans les pages de l’original, le retrait de première ligne marque les paragraphes. La taille et l’interligne restent lisibles sur écran étroit.

@@ -2,15 +2,41 @@
 {% block body_class %}search-page{% endblock %}
 {% block head %}<script type="module" src="/js/search.js"></script>{% endblock %}
 {% block main %}
+{% set issues = site.data.catalogue|filter(n => n.transcript is defined or site.data.ocr[n.id] is defined) %}
+{% set years = issues|map(n => n.year)|reduce((years, year) => year in years ? years : years|merge([year]), [])|sort %}
 <main id="contenete" class="frame search">
   <h1>Sercha in li archives</h1>
-  <form role="search" class="search-form">
+  <form role="search" class="search-form" method="get" action="/sercha/">
     <label for="q">Parol o frase</label>
-    <input type="search" name="q" id="q" required maxlength="250">
-    <button type="submit">Serchar</button>
+    <div class="search-query">
+      <input type="search" name="q" id="q" required maxlength="250" spellcheck="false">
+      <button type="submit">Serchar</button>
+    </div>
+    <div class="search-filters">
+      <label>Serie
+        <select name="serie"><option value="">Omni</option><option>A</option><option>B</option></select>
+      </label>
+      <label>Annu
+        <select name="annu">
+          <option value="">Omni</option>
+          {% for year in years %}<option>{{ year }}</option>{% endfor %}
+        </select>
+      </label>
+      <label>Textu
+        <select name="textu">
+          <option value="">Omni textus</option>
+          <option value="editorial">Transcription editorial</option>
+          <option value="ocr">OCR provisori</option>
+        </select>
+      </label>
+      <button type="button" class="reset-filters" hidden>Anullar filtres</button>
+    </div>
   </form>
-  <p id="search-status" role="status"></p>
+  <p id="search-intro">Sercha in li textus de {{ issues|length }} númeres, includente li transcriptiones provisori per OCR.</p>
+  <p id="search-status" role="status" tabindex="-1"></p>
+  <nav class="search-pages" aria-label="Págines del resultates" hidden></nav>
   <ol id="search-results"></ol>
+  <nav class="search-pages" aria-label="Págines pos li resultates" hidden></nav>
   <noscript><p>Activa JavaScript por serchar in li textus.</p></noscript>
 </main>
 {% endblock %}

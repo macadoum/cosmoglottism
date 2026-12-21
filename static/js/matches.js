@@ -32,11 +32,11 @@ function blockText(block) {
   let text = '';
   const runs = [];
   function visit(node) {
-    if (node.nodeType === Node.TEXT_NODE) {
+    if (node.nodeType === 3 /* TEXT_NODE */) {
       const start = text.length;
       text += node.data;
       runs.push({ node, start, end: text.length });
-    } else if (node.nodeType === Node.ELEMENT_NODE && !node.matches(ignored)) {
+    } else if (node.nodeType === 1 /* ELEMENT_NODE */ && !node.matches(ignored)) {
       if (node.tagName === 'BR') text += ' ';
       for (const child of node.childNodes) visit(child);
     }
@@ -49,17 +49,34 @@ export function phrase(query) {
   return query.replaceAll('"', '').trim().replace(/\s+/gu, ' ');
 }
 
-export function findMatches(root, query) {
+export function matchPattern(query) {
   const needle = foldedText(phrase(query)).value;
-  if (!needle) return [];
+  if (!needle) return null;
   const literal = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const word = /[\p{L}\p{N}\p{M}]/u;
   const left = word.test(needle[0]) ? '(?<![\\p{L}\\p{N}\\p{M}])' : '';
   const right = word.test(needle.at(-1)) ? '(?![\\p{L}\\p{N}\\p{M}])' : '';
-  const pattern = new RegExp(left + literal + right, 'gu');
-  const matches = [];
+  return new RegExp(left + literal + right, 'gu');
+}
+
+function* blocks(root) {
   for (const block of root.querySelectorAll(blockSelector)) {
-    if (block.closest(ignored) || block.querySelector(blockSelector)) continue;
+    if (!block.closest(ignored) && !block.querySelector(blockSelector)) yield block;
+  }
+}
+
+// The index and the reader must agree on boundaries, accents and skipped markup.
+// Newlines separate blocks and cannot match spaces inside a normalized query.
+export function searchText(root) {
+  if (!root) return '';
+  return Array.from(blocks(root), block => foldedText(blockText(block).text).value).join('\n');
+}
+
+export function findMatches(root, query) {
+  const pattern = matchPattern(query);
+  if (!pattern) return [];
+  const matches = [];
+  for (const block of blocks(root)) {
     const { text, runs } = blockText(block);
     const { value, starts, ends } = foldedText(text);
     const article = block.closest('.review-article, .ocr-supplement details');

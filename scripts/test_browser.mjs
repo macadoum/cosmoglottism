@@ -39,6 +39,12 @@ async function search(page, query, expected) {
   await page.getByRole('button', { name: 'Serchar' }).click();
   if (expected) {
     const resultLink = page.locator(`#search-results a[href^="${expected}?trova="]`).first();
+    const next = page.locator('.search-pages').first().getByLabel('Págine secuent');
+    await page.waitForSelector('#search-results > li');
+    while (!await resultLink.count() && await next.count()) {
+      await next.click();
+      await page.waitForSelector('#search-results > li');
+    }
     await resultLink.waitFor();
     const word = await resultLink.locator('mark').textContent();
     const address = await resultLink.getAttribute('href');
