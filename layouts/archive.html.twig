@@ -1,5 +1,6 @@
 {% extends 'base.html.twig' %}
 {% set collection = site.data.catalogue %}
+{% set available = site.data.readers|default([])|map(r => r.id) %}
 {% for reader in site.data.readers|default([]) %}
   {% if reader.extracts|default(false) %}
     {% set collection = collection|merge([reader|merge({path: reader.url})]) %}
@@ -25,7 +26,7 @@
     <div class="archive-covers">
       {% for id in ['a56', 'a109', 'a112'] %}
         {% set issue = collection|filter(n => n.id == id)|first %}
-        <a href="{{ issue.path }}" aria-label="Leer {{ issue.title }} · {{ issue.period }}">
+        <a href="{{ issue.id in available ? '/lectura/' ~ issue.id ~ '/' : issue.path }}" aria-label="Leer {{ issue.title }} · {{ issue.period }}">
           <img src="{{ issue.cover.web }}" alt="" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}">
         </a>
       {% endfor %}
@@ -56,18 +57,14 @@
         {% for issue in collection %}
           {% set readers = site.data.readers|default([])|filter(r => r.id == issue.id or r.parent|default('') == issue.id) %}
           <li data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-number="{{ issue.number }}" data-date="{{ issue.date }}">
-            <a class="archive-item" href="{{ issue.path }}" aria-label="{{ issue.title }} · {{ issue.period }}">
+            <a class="archive-item" href="{{ issue.id in available ? '/lectura/' ~ issue.id ~ '/' : issue.path }}" aria-label="{{ issue.title }} · {{ issue.period }}">
               <span class="issue-code">{{ issue.series }} {{ issue.title|split(' ' ~ issue.series ~ ' ')|last }}</span>
               <h3>{{ issue.title|split(' ')|first }}</h3>
               <span class="issue-period">{{ issue.period }}</span>
             </a>
-            {% for reader in readers %}
-              {% if reader.id == issue.id %}
-                <a class="reader-access" href="{{ reader.url }}" aria-label="Facsimile interactiv · {{ issue.title }}">
-                  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></svg>Facsimile
-                </a>
-              {% endif %}
-            {% endfor %}
+            {% if readers and issue.transcript is defined or readers and site.data.ocr[issue.id] is defined %}
+              <a class="reader-access" href="{{ issue.path }}?letura=continuat" aria-label="Letura continuat · {{ issue.title }}">Letura continuat</a>
+            {% endif %}
             {% if not readers and issue.facsimile_path is defined %}
               <a class="scan-link" href="{{ issue.facsimile_path }}">Facsimile</a>
             {% elseif not readers and issue.transcript is not defined %}

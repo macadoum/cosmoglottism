@@ -1,4 +1,5 @@
 import { viewport } from './viewport.js';
+import { readingBar, preference } from '/js/reading.js';
 import { sheet } from './sheet.js';
 
 const $ = selector => document.querySelector(selector);
@@ -27,7 +28,110 @@ async function start() {
   const main=docs[0], saved=new Map(), tabs=$('#tabs');
   const source = $('#source').content, panel = $('#panel'), book = $('#book');
   const menu = $('#menu'), choices = $('#choices'), mobile = matchMedia('(max-width: 760px) and (min-height: 491px), (max-width: 490px) and (orientation: portrait)');
-  let issue, pages, articles, page=-1, focusedPage=0, active, mode='single', outlines=false;
+  let issue, pages, articles, page=-1, focusedPage=0, active, mode='single', outlines=preference('zones') === 'on';
+  const bar = document.createElement('nav');
+  $('header').after(bar);
+  const { facsimile, continuous } = readingBar(bar, location.pathname, '#', 'Facsimile');
+  const resume = document.createElement('button');
+  resume.id = 'resume';
+  resume.type = 'button';
+  resume.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4Z"/></svg>';
+  const caption = document.createElement('span');
+  caption.textContent = 'Memorar li position';
+  resume.append(caption);
+  bar.append(resume);
+  let saving = preference('resume') !== 'off';
+  const positionKey = 'position-' + uid;
+  function refreshResume() {
+    pressed('resume', saving);
+    resume.title = saving ? 'Desactivar e efaciar li positiones memorat' : 'Memorar li position de letura';
+    resume.setAttribute('aria-label', 'Memorar li position de letura');
+  }
+  refreshResume();
+  on('resume', () => {
+    saving = !saving;
+    preference('resume', saving ? 'on' : 'off');
+    refreshResume();
+    if (saving) save();
+    else {
+      try {
+        for (const key of Object.keys(localStorage)) {
+          if (key.startsWith('cosmoglotta-position-')) localStorage.removeItem(key);
+        }
+      } catch { /* Private browsing. */ }
+    }
+    message(saving ? 'Position memorat in ti aparate.' : 'Positiones de letura efaciat.');
+  });
+  function save() {
+    if (!saving || !issue || preference('resume') === 'off') return;
+    preference(positionKey, JSON.stringify({hash:hash(), position:viewer.snapshot(), scroll:$('#reading').scrollTop}));
+  }
+  window.addEventListener('pagehide', save);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) save(); });
+  function lastView() {
+    if (!saving) return;
+    try {
+      const state = JSON.parse(preference(positionKey));
+      if (typeof state?.hash === 'string' && (!location.hash || state.hash === location.hash)) return state;
+    } catch { /* Ignore incomplete bookmarks. */ }
+  }
+
+  // The last B issues and several supplements have images but no transcription.
+  const sequence = document.createElement('div');
+  sequence.id = 'sequence';
+  sequence.hidden = true;
+  sequence.tabIndex = 0;
+  $('main').append(sequence);
+  let fallback = false;
+  function updateViews() {
+    fallback = !main.reading || issue.extracts || !issue.articles.length;
+    const url = new URL(main.reading || location.pathname, location.origin);
+    url.searchParams.set('letura','continuat');
+    if (active || focusedPage || issue !== main || mode !== 'single') url.searchParams.set('de',hash().slice(1));
+    facsimile.href = hash();
+    continuous.href = fallback ? hash() + '/continuat' : url.href;
+  }
+  function showSequence(open) {
+    if (open === !sequence.hidden) return;
+    sequence.hidden = !open;
+    $('footer').hidden = open;
+    $('#toc').disabled = open || !articles.length;
+    $('#stage').inert = panel.inert = open;
+    (open ? facsimile : continuous).removeAttribute('aria-current');
+    (open ? continuous : facsimile).setAttribute('aria-current','page');
+    sequence.replaceChildren();
+    if (!open) return;
+    const notice = document.createElement('p');
+    notice.textContent = issue.notice || 'Facsimile · Letura continuat';
+    sequence.append(notice);
+    for (const p of pages) {
+      const image = new Image();
+      image.width = p.width;
+      image.height = p.height;
+      image.loading = 'lazy';
+      image.alt = p.label;
+      image.src = p.scan;
+      const link = document.createElement('a');
+      link.href = '#' + [issue === main ? '' : issue.id, p.id, mode].filter(Boolean).join('/');
+      link.append(image);
+      sequence.append(link);
+    }
+    sequence.focus();
+    if (focusedPage) sequence.children[focusedPage+1].scrollIntoView();
+  }
+  sequence.onscroll = () => {
+    if (sequence.hidden) return;
+    const mid = sequence.getBoundingClientRect().top + sequence.clientHeight / 2;
+    const index = [...sequence.children].findLastIndex(el => el.getBoundingClientRect().top <= mid) - 1;
+    if (index >= 0 && index !== focusedPage) {
+      focusedPage = index;
+      active = undefined;
+      updateViews();
+      history.replaceState(null, '', continuous.href);
+    }
+  };
+  facsimile.onclick = e => { if (sequence.hidden) e.preventDefault(); };
+
   const title = id => articles.find(a => a.id === id).title;
   const first = id => pages.findIndex(p => p.id === issue.zones.find(z => z.article === id)?.page);
   const align = n => mode==='double' && n>0 ? n-(n+1)%2 : n;
@@ -37,6 +141,8 @@ async function start() {
       mode==='single' ? '' : mode].filter(Boolean).join('/');
   }
   function remember(replace=false) {
+    updateViews();
+    save();
     if (location.hash!==hash()) history[replace?'replaceState':'pushState'](null,'',hash());
   }
   function selectZone(zone) {
@@ -167,6 +273,7 @@ async function start() {
     if (historyMode!=='none') remember(historyMode==='replace');
   }
   function activate(doc,target,back=false) {
+    if (!sequence.hidden) showSequence(false);
     if (issue && doc!==issue)
       saved.set(issue.id,{n:focusedPage,id:active,mode,position:viewer.snapshot(),scroll:$('#reading').scrollTop});
     const old=saved.get(doc.id);
@@ -180,13 +287,19 @@ async function start() {
     $('article').replaceChildren();
     document.title=doc.title+' · Facsimile';
     controls();
-    go(state.n,state.id,false,back?'none':'push',restore ? old.position : undefined);
-    if (restore) $('#reading').scrollTop=old.scroll;
+    go(state.n,state.id,false,back?'none':'push',state.position ?? (restore ? old.position : undefined));
+    updateViews();
+    if (restore || state.scroll) $('#reading').scrollTop=state.scroll ?? old.scroll;
     message(doc.gap || (doc!==main ? doc.notice : ''));
   }
-  function restore() {
-    const parts=location.hash.slice(1).split('/');
+  function restore(event) {
+    // Back to the initial bare URL must recover the opening view, not the last click.
+    const last = event?.state?.opening ?? lastView();
+    const parts=(last?.hash || location.hash).slice(1).split('/');
     let doc=docs.find(d=>d.id===parts[0]) ?? main;
+    if (doc===main && parts[0]?.startsWith('art-')) {
+      doc=docs.find(d=>d.articles.some(a=>a.id===parts[0])) ?? main;
+    }
     const token=parts.find(s=>/^p-\d+$/.test(s));
     let n=token ? Number(token.slice(2))-1 : -1;
     // The old A38 links counted supplementary views from 17 onwards.
@@ -194,7 +307,15 @@ async function start() {
     const id=doc.articles.find(a=>parts.includes(a.id))?.id;
     const zone=doc.zones.find(z=>z.article===id);
     if(n<0 || n>=doc.pages.length) n=Math.max(0,doc.pages.findIndex(p=>p.id===zone?.page));
-    activate(doc,{n,id,mode:parts.includes('strip')?'strip':parts.includes('double')?'double':'single'},true);
+    const layouts=['single','double','strip'];
+    const layout=layouts.find(name=>parts.includes(name)) ??
+      (!parts[0] && layouts.includes(preference('layout')) ? preference('layout') : 'single');
+    const position=last?.position;
+    const valid=position && [position.zoom,position.cx,position.cy].every(Number.isFinite) && position.zoom>0;
+    activate(doc,{n,id,mode:layout,position:valid ? position : undefined,scroll:last?.scroll},true);
+    if(fallback && parts.includes('continuat')) showSequence(true);
+    if (!location.hash) history.replaceState({opening:{hash:hash(),position:viewer.snapshot()}}, '');
+    save();
   }
   tabs.hidden=docs.length<2;
   for(const doc of docs) {
@@ -228,6 +349,7 @@ async function start() {
   on('prev',()=>go(align(page-1),active));
   on('next',()=>go(indices(page).at(-1)+1,active));
   for (const name of ['single','double','strip']) on(name,()=>{
+    preference('layout',name);
     if(mode===name) return;
     mode=name;
     controls();
@@ -237,10 +359,12 @@ async function start() {
   on('overview',viewer.overview);
   on('zones',()=>{
     outlines=!outlines;
+    preference('zones',outlines?'on':'off');
     pressed('zones',outlines);
     book.classList.toggle('outlines',outlines);
   });
-  pressed('zones',false);
+  pressed('zones',outlines);
+  book.classList.toggle('outlines',outlines);
   $('#page').onchange=e=>go(Number(e.target.value),active);
   on('plus', () => viewer.magnify(1.25));
   on('minus', () => viewer.magnify(.8));
@@ -299,6 +423,9 @@ async function start() {
     choices.append($('#help').content.cloneNode(true));
     if (issue.extracts) choices.querySelector('p').textContent =
       'Selecte un articul sur li págine o in li sommarie por vider li extractes del facsimile. Li zones es provisori.';
+    const local=document.createElement('p');
+    local.textContent='Li marca de libres memora li position de chascun númere in ti aparate. Desactivar it efacia li positiones. Li mode clar o obscur, li disposition del págines e li zones es memorat sin conto.';
+    $('#notice').before(local);
     $('#original').href = issue.scan;
     $('#original').textContent = 'Facsimile · '+issue.scan_provider;
     if (pages[focusedPage].source) {
@@ -353,7 +480,7 @@ async function start() {
     size(mobile.matches ? $('main').getBoundingClientRect().bottom - e.clientY : e.clientX);
   };
   document.addEventListener('keydown', e => {
-    if (menu.open || e.ctrlKey || e.metaKey || e.altKey || e.target.matches('select')) return;
+    if (!sequence.hidden || menu.open || e.ctrlKey || e.metaKey || e.altKey || e.target.matches('select')) return;
     const dir = {ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
     if (dir && e.target === gutter) {
       size(mobile.matches ? panel.offsetHeight - dir[1]*24 : panel.offsetWidth + dir[0]*24);

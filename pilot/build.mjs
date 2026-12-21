@@ -20,6 +20,8 @@ mkdirSync(resolve(base, 'pages/lectura'), { recursive: true });
 put('pilot/cecil.yml','cecil.yml');
 put('themes/cosmoglotta-facsimile');
 put('static/fonts');
+put('static/js/reading.js');
+put('static/css/reading.css');
 put('pages/serie-b-1949-1950.md');
 for (const uid of Object.keys(plan)) {
   const issue = catalog.find(n => n.id === uid);

@@ -1,0 +1,32 @@
+.reading-bar {
+  display:flex; align-items:center; gap:4px; padding:3px 2vw;
+  border-bottom:1px solid var(--line, var(--soft-rule)); background:var(--paper);
+  font:600 14px/1.2 system-ui,sans-serif; flex:none;
+}
+.reading-bar a {
+  text-decoration:none; padding:11px 15px; color:var(--muted);
+  border-radius:5px; white-space:nowrap;
+}
+.reading-bar a:hover {color:var(--ink); text-decoration:underline}
+.reading-bar a[aria-current] {background:#205348; color:#fff}
+.reading-bar button {
+  display:grid; place-items:center; padding:0; width:39px; height:39px;
+  color:var(--ink); border:0; border-radius:6px; background:none; cursor:pointer;
+}
+.reading-bar button:hover {background:#74897d24}
+.reading-bar svg {
+  width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.75;
+  stroke-linejoin:round; stroke-linecap:round;
+}
+#theme {margin-left:auto}
+.reading-bar .sun, [data-theme=dark] .moon {display:none}
+[data-theme=dark] .sun {display:block}
+[data-theme=dark] .reading-bar a[aria-current] {background:#acd8c6; color:#112f27}
+@media (max-width:575px), (max-height:490px) {
+  .reading-bar {padding:2px 6px; gap:1px; font-size:13px}
+  .reading-bar a {padding:10px 8px}
+}
+@media (max-width:350px) {
+  .reading-bar {font-size:12px}
+  .reading-bar a {padding-inline:6px}
+}

@@ -14,7 +14,11 @@ node scripts/serve.mjs 8314
 
 Ouvrir [Cosmoglotta en local](http://127.0.0.1:8314/). Le serveur écoute sur la boucle locale.
 
-Le menu `Letura` des numéros propose la lecture continue, les pages de l’original et le cabinet nocturne. En mode paginé, les illustrations reprennent leurs coordonnées sur le scan et le texte reste sélectionnable. La composition du texte s’adapte à la largeur d’écran et certains débuts de page restent calés sur le paragraphe le plus proche. Le choix du thème est mémorisé par le navigateur. Les extraits de recherche ouvrent l’occurrence correspondante et la surlignent dans le numéro. Dans la version avec lecteur intégré, le lien `Facsimile` de chaque extrait ouvre l’article sur le scan, y compris dans les suppléments. La page est choisie d’après les repères de transcription ou la vue OCR, à défaut d’après la première zone connue de l’article. Quand aucune zone n’est disponible, `Sin zone` signale que seul le texte est mis en évidence.
+Les numéros disponibles s’ouvrent dans le fac-similé interactif. Les onglets `Facsimile` et `Letura continuat` permettent de changer de vue. Les liens vers le texte utilisent `?letura=continuat`. Le passage courant est retrouvé grâce aux correspondances de `lectura/<id>/reading.json`. Pour les publications sans transcription, la lecture continue affiche les scans à la suite.
+
+La lune et le soleil alternent entre les modes clair et sombre. Le navigateur conserve ce choix, la disposition des pages et l’affichage des zones. Le signet actif mémorise pour chaque numéro la page, le supplément, l’article, le zoom et la position. Le désactiver efface les positions de ce navigateur. Un lien précis reste prioritaire. Ces fonctions utilisent le stockage local, sans compte.
+
+Les extraits de recherche ouvrent l’occurrence correspondante et la surlignent dans le numéro. Dans la version avec lecteur intégré, le lien `Facsimile` de chaque extrait ouvre l’article sur le scan, y compris dans les suppléments. La page est choisie d’après les repères de transcription ou la vue OCR, à défaut d’après la première zone connue de l’article. Quand aucune zone n’est disponible, `Sin zone` signale que seul le texte est mis en évidence.
 
 La page `/sercha/` recherche un mot ou une expression sans distinction de casse ni d’accents. Elle classe les numéros par nombre d’occurrences décroissant, puis par date, et en affiche dix par page. Les filtres de série, d’année et de provenance du texte se combinent. Dans un numéro mixte, le dernier filtre s’applique à chaque passage. Les scans sans texte ne sont pas interrogeables. L’adresse conserve la recherche, par exemple `/sercha/?q=Occidental&serie=A&annu=1926&textu=ocr`.
 
@@ -28,15 +32,15 @@ Après Pagefind, `scripts/search-index.mjs` extrait le texte des éditions avec 
 
 Pour actualiser l’index après une modification de ces données, lancer `python scripts/index_authors.py` depuis la racine, puis `npm run build`. Le script utilise les lecteurs précédemment compilés dans `_site/lectura` pour les titres propres aux fac-similés. Un autre répertoire de lecteurs peut être fourni en argument. L’index généré `data/autores.json` est versionné pour permettre la compilation du catalogue seul. Les 8 dernières publications B et les liens vers les lecteurs apparaissent dans la version qui inclut `data/readers.json` et `static/lectura`.
 
-Le test `node scripts/test_guides.mjs` utilise Playwright et la même variable `COSMOGLOTTA_URL` que le test de recherche. Un chemin de dossier en argument active les captures.
+Le test `node scripts/test_reading.mjs` vérifie les deux vues et la reprise sur le site intégré. Le test `node scripts/test_guides.mjs` utilise Playwright et la même variable `COSMOGLOTTA_URL` que le test de recherche. Un chemin de dossier en argument active les captures.
 
 ## Règle typographique
 
-Les trois modes composent le texte en Georgia, avec Source Serif Pro comme police de repli. La lecture continue et le cabinet nocturne limitent la largeur de la colonne. Dans les pages de l’original, le retrait de première ligne marque les paragraphes. La taille et l’interligne restent lisibles sur écran étroit.
+La lecture continue utilise Georgia avec Source Serif Pro en secours. La colonne s’adapte à la largeur de l’écran.
 
 Le gras distingue les titres et les mises en relief déjà présentes dans la transcription. Les lignes introduites par un tiret simple ont un retrait suspendu. Les signatures et mentions de provenance reconnues sont en italique. Les suites de tirets qui servent de séparateurs deviennent des filets. Ces règles sont appliquées à l’import et par la feuille de style commune. Le texte éditorial conserve son empreinte.
 
-Le sommaire indique l’article en cours. En mode paginé, le sélecteur, les flèches et l’accès au scan de la page sont regroupés dans la barre de lecture. Le fac-similé du numéro complet est aussi accessible avec les sources.
+Le sommaire indique l’article en cours. Les repères de page et les sources restent accessibles en lecture continue.
 
 ## Construire
 
@@ -60,7 +64,7 @@ Les transcriptions préparées et les médias Web figurent dans le dépôt. La c
 | `illustrations/originales/` | Recadrages PNG issus des scans, sans colorisation |
 | `static/illustrationes/` | Recadrages WebP et légendes associées via le catalogue |
 | `static/facsimiles/` | PDF d’Internet Archive et vues Web issues de l’API IIIF |
-| `static/pagines/` | Dimensions des pages et coordonnées des images pour la lecture paginée |
+| `static/pagines/` | Dimensions des pages et coordonnées des images pour le contrôle éditorial |
 | `pages/numeros/` | Éditions Markdown par série, année et numéro, avec composants HTML |
 | `data/`, `CATALOGUE.json` | Inventaires générés pour Twig et le suivi |
 | `layouts/`, `static/css/`, `static/js/` | Modèles Twig et interface en Interlingue |

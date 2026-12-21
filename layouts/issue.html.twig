@@ -2,7 +2,14 @@
 {% set collection = site.data.catalogue %}
 {% set issue = collection|filter(n => n.id == page.issue_id)|first %}
 {% block body_class %}issue-page {{ issue.style }}{% endblock %}
-{% block head %}{% if issue.transcript is defined %}<script type="module" src="/js/issue.js"></script>{% endif %}{% if site.data.ocr[issue.id] is defined %}<script type="module" src="/js/ocr.js"></script>{% endif %}{% endblock %}
+{% set available = site.data.readers|default([])|map(r => r.id) %}
+{% set reader = site.data.readers|default([])|filter(r => r.id == issue.id)|first %}
+{% block head %}
+{% if issue.transcript is defined or site.data.ocr[issue.id] is defined %}
+  <link rel="stylesheet" href="/css/reading.css">
+  <script type="module" src="/js/issue.js"></script>
+{% endif %}
+{% endblock %}
 {% block main %}
 <main id="contenete" class="frame">
   <header class="issue-masthead">
@@ -12,12 +19,14 @@
       <p>{{ issue.period }}</p>
     </div>
   </header>
+  {% if issue.transcript is defined or site.data.ocr[issue.id] is defined %}
+  <nav class="reading-modes" data-reader="{{ reader.url|default('') }}">
+    <a href="{{ reader.url|default(issue.facsimile_path) }}">Facsimile</a>
+  </nav>
+  {% endif %}
   {% if issue.transcript is defined %}
   <div class="issue-body">
     <aside class="issue-side">
-      {% for reader in site.data.readers|default([]) %}
-        {% if reader.id == issue.id %}<p><a class="reader-access" href="{{ reader.url }}">Facsimile interactiv</a></p>{% endif %}
-      {% endfor %}
       <details class="contents" open>
         <summary>Contenete</summary>
         <nav aria-label="Contenete del númere">
@@ -32,27 +41,7 @@
       {% endif %}
     </aside>
     <div class="reading">
-      <nav class="reading-modes" aria-label="Control de letura">
-        <label class="theme-menu" hidden>Letura
-          <select class="theme-choice">
-            <option value="continu">Letura continuat</option>
-            <option value="original">Págines del original</option>
-            <option value="gabinete">Gabinete nocturn</option>
-          </select>
-        </label>
-        <div class="print-controls" role="group" aria-label="Navigation inter págines" hidden>
-          <button type="button" data-print-direction="-1" aria-label="Págine precedent" title="Págine precedent">←</button>
-          <label>Págine <select class="print-jump"></select></label>
-          <span class="print-current" aria-live="polite"></span>
-          <button type="button" data-print-direction="1" aria-label="Págine secuent" title="Págine secuent">→</button>
-        </div>
-        <a class="reader-facsimile" href="{{ issue.facsimile_path|default(issue.scan) }}">
-          <span class="facsimile-issue">Facsimile</span><span class="facsimile-page">Scan del págine</span>
-          <span aria-hidden="true">↗</span>
-        </a>
-      </nav>
       {% if issue.status.transcription == 'partielle' and issue.notice|default %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
-      <p class="theme-status" role="status" hidden></p>
       <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
            data-series="{{ issue.series }}" data-year="{{ issue.year }}"
            data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">
@@ -64,9 +53,6 @@
         </figure>
         {% endif %}
         {{ page.content|raw }}
-        <div class="print-reader" data-pages="/pagines/{{ issue.id }}.json" hidden>
-          <div class="print-canvas"></div>
-        </div>
       </div>
       <details class="references">
         <summary>{% if issue.notice|default %}Fontes e notas{% else %}Fontes del númere{% endif %}</summary>
@@ -81,16 +67,13 @@
   </div>
   {% else %}
   <div class="facsimile">
-    {% for reader in site.data.readers|default([]) %}
-      {% if reader.id == issue.id %}<p><a class="reader-access" href="{{ reader.url }}">Facsimile interactiv</a></p>{% endif %}
-    {% endfor %}
     {% if site.data.ocr[issue.id] is not defined %}<p class="editorial-note">{{ issue.notice }}</p>{% endif %}
-    {% if issue.facsimile_path|default %}
+    {% if not reader and issue.facsimile_path|default %}
     <p><a class="primary-link" href="{{ issue.facsimile_path }}">Aperter li facsimile <span aria-hidden="true">↗</span></a></p>
     {% endif %}
     {% if issue.cover %}
     <figure class="lead-figure">
-      <a href="{{ issue.facsimile_path }}"><img src="{{ issue.cover.web }}" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" alt="{{ issue.cover.alt }}"></a>
+      <a href="{{ reader.url|default(issue.facsimile_path) }}"><img src="{{ issue.cover.web }}" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" alt="{{ issue.cover.alt }}"></a>
       <figcaption><a href="{{ issue.cover.source }}">Original · {{ issue.cover.label }}</a></figcaption>
     </figure>
     {% endif %}
@@ -104,7 +87,7 @@
       <h2 data-pagefind-ignore="all">OCR · Transcription provisori</h2>
       <p class="editorial-note" data-pagefind-ignore="all">Ples verificar li textu per li facsimile.</p>
       {% for article in site.data.ocr[issue.id].articles %}
-        <details class="references" id="ocr-{{ article.id }}">
+        <details class="references" open id="ocr-{{ article.id }}">
           <summary>{{ article.title|e }}</summary>
           {% for paragraph in article.paragraphs %}<p>{{ paragraph|e|nl2br }}</p>{% endfor %}
         </details>
@@ -116,8 +99,8 @@
       {% if entry.id == issue.id %}
         {% set previous = loop.first ? null : collection[loop.index0 - 1] %}
         {% set next = loop.last ? null : collection[loop.index0 + 1] %}
-        <div>{% if previous %}<a rel="prev" href="{{ previous.path }}"><span>← Precedent</span>{{ previous.title }}</a>{% endif %}</div>
-        <div>{% if next %}<a rel="next" href="{{ next.path }}"><span>Secuent →</span>{{ next.title }}</a>{% endif %}</div>
+        <div>{% if previous %}<a rel="prev" href="{{ previous.id in available ? '/lectura/' ~ previous.id ~ '/' : previous.path }}"><span>← Precedent</span>{{ previous.title }}</a>{% endif %}</div>
+        <div>{% if next %}<a rel="next" href="{{ next.id in available ? '/lectura/' ~ next.id ~ '/' : next.path }}"><span>Secuent →</span>{{ next.title }}</a>{% endif %}</div>
       {% endif %}
     {% endfor %}
   </nav>

@@ -1,6 +1,7 @@
 {% extends 'guide.html.twig' %}
 {% block guide %}
 {% set collection = site.data.catalogue %}
+{% set available = site.data.readers|default([])|map(r => r.id) %}
 {% for reader in site.data.readers|default([]) %}
   {% if reader.extracts|default(false) %}
     {% set collection = collection|merge([reader|merge({path: reader.url})]) %}
@@ -54,7 +55,7 @@
             {% endif %}
             <td colspan="{{ span }}">{% for issue in group %}
               {% set label = issue.number_label|default(issue.number) %}
-              <a class="calendar-issue" data-number="{{ label }}" href="{{ issue.path }}" title="{{ issue.title }} · {{ issue.period }}" aria-label="{{ issue.title }} · {{ issue.period }}{% if issue.id in ['a13','a15'] %} · Notice{% endif %}">
+              <a class="calendar-issue" data-number="{{ label }}" href="{{ issue.id in available ? '/lectura/' ~ issue.id ~ '/' : issue.path }}" title="{{ issue.title }} · {{ issue.period }}" aria-label="{{ issue.title }} · {{ issue.period }}{% if issue.id in ['a13','a15'] %} · Notice{% endif %}">
                 <span>{{ label }}{% if issue.id in ['a13','a15'] %}*{% endif %}</span><small>{{ issue.period|split(' ')|first }}</small>
               </a>
             {% endfor %}</td>

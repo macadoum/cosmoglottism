@@ -84,7 +84,7 @@ try {
     assert.equal(await page.locator('.works a:visible').count(),3);
     await page.click('#ric-berger .works a:visible');
     await page.waitForSelector('#art-5');
-    assert(page.url().endsWith('/049/#art-5'),page.url());
+    assert(/\/(?:049|b49)\/#art-5$/.test(page.url()),page.url());
     console.log(width,count,'entries, timeline, authors OK');
   }
   await go('/autores/#edgar-de-wahl');
@@ -98,6 +98,6 @@ try {
   await go('/cronologie/#t-1923');
   await page.waitForSelector('.time-controls:not([hidden])');
   await page.click('#t-1923 .source');
-  await page.waitForSelector('details#ocr-art-ocr-1-0[open]');
+  await page.waitForSelector('details#ocr-art-ocr-1-0[open], article #art-ocr-1-0');
   assert.deepEqual(errors,[]);
 } finally { await browser.close(); }

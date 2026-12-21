@@ -7,7 +7,7 @@ const text = block => block.textContent.replace(/\s+/gu, ' ').trim();
 
 // A reader may divide a section, combine several headings, or open a supplement
 // in another tab. Resolve this once per build, never by downloading scans at search time.
-export function readerLinks(id, document, ocr) {
+export function readerLinks(id, document, ocr, citations) {
   const tabs = JSON.parse(read(id + '/tabs.json'));
   const sections = new Map();
   for (const tab of tabs) {
@@ -64,6 +64,8 @@ export function readerLinks(id, document, ocr) {
       const entry = sections.get(key);
       if (!entry) throw Error('Missing reader article: ' + id + '/' + key);
       const { pages, target } = entry;
+      const citation = provisional ? 'ocr-' + anchor : anchor;
+      if (citations && !citations.has(citation)) citations.set(citation, target.split('/').at(-1));
       const number = marks.get(block);
       const view = provisional && ocr.articles.find(a => a.id === key)?.view;
       const page = pages.find(p => provisional ? p.view === view :

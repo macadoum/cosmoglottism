@@ -10,6 +10,7 @@ const catalogue = JSON.parse(readFileSync('data/catalogue.json', 'utf8'));
 const supplements = JSON.parse(readFileSync('data/ocr.json', 'utf8'));
 const readers = existsSync('data/readers.json');
 const years = new Map();
+const destinations = new Map();
 let count = 0;
 for (const { id, path, series, year, date, transcript } of catalogue) {
   const { document } = parseHTML(readFileSync(join('_site', path, 'index.html'), 'utf8'));
@@ -20,7 +21,19 @@ for (const { id, path, series, year, date, transcript } of catalogue) {
   }
   if (!transcription && !ocr) continue;
   if (!years.has(year)) years.set(year, []);
-  const reader = readers ? readerLinks(id, document, supplements[id]) : undefined;
+  const citations = new Map();
+  const reader = readers ? readerLinks(id, document, supplements[id], citations) : undefined;
+  if (reader) {
+    for (const [anchor, article] of citations) {
+      destinations.set(path + '#' + anchor, '/lectura/' + id + '/#' + article);
+    }
+    const dir = join('_site', 'lectura', id);
+    const file = join(dir, 'issue.json');
+    const meta = JSON.parse(readFileSync(file, 'utf8'));
+    meta.reading = path;
+    writeFileSync(file, JSON.stringify(meta));
+    writeFileSync(join(dir, 'reading.json'), JSON.stringify(reader));
+  }
   years.get(year).push({ path, series, date, transcription, ocr, reader });
   count++;
 }
@@ -29,3 +42,14 @@ for (const [year, issues] of years) {
   writeFileSync(`_site/sercha/${year}.json`, JSON.stringify(issues));
 }
 console.log(`Exact search: ${count} issues across ${years.size} years`);
+
+// The same article may have a different identifier in the source and in the viewer.
+// Only rewrite exact, verified citations. Search excerpts still address the full text.
+if (readers) {
+  for (const guide of ['autores','cronologie']) {
+    const file = join('_site', guide, 'index.html');
+    const html = readFileSync(file, 'utf8');
+    writeFileSync(file, html.replace(/href="(\/numeros\/[^"]+#[^"]+)"/g,
+      (link, url) => destinations.has(url) ? 'href="' + destinations.get(url) + '"' : link));
+  }
+}

@@ -1,6 +1,7 @@
 {% extends 'guide.html.twig' %}
 {% block guide %}
 {% set collection = site.data.catalogue %}
+{% set available = site.data.readers|default([])|map(r => r.id) %}
 {% for reader in site.data.readers|default([]) %}
   {% if reader.extracts|default(false) %}
     {% set collection = collection|merge([reader|merge({path: reader.url})]) %}
@@ -33,10 +34,10 @@
         <p class="event-year">{{ event.year }}</p>
         <h2>{{ event.title }}</h2>
         <p>{{ event.body }}</p>
-        <a class="source" href="{{ source.path }}{% if event.anchor %}#{{ event.anchor }}{% endif %}">Fonte · {{ source.title }}</a>
+        <a class="source" href="{{ not event.anchor and source.id in available ? '/lectura/' ~ source.id ~ '/' : source.path }}{% if event.anchor %}#{{ event.anchor }}{% endif %}">Fonte · {{ source.title }}</a>
         <p><a class="table-link" href="/annus/#annu-{{ event.year }}">Tabella de {{ event.year }} →</a></p>
       </div>
-      <figure><a href="{{ sample.path }}"><img src="{{ sample.cover.web }}" alt="{{ sample.title }}" width="{{ sample.cover.width }}" height="{{ sample.cover.height }}" loading="lazy"></a>
+      <figure><a href="{{ sample.id in available ? '/lectura/' ~ sample.id ~ '/' : sample.path }}"><img src="{{ sample.cover.web }}" alt="{{ sample.title }}" width="{{ sample.cover.width }}" height="{{ sample.cover.height }}" loading="lazy"></a>
         <figcaption>{{ sample.title }} · {{ sample.period }}</figcaption>
       </figure>
     </article>

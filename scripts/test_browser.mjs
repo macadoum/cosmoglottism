@@ -70,28 +70,6 @@ async function search(page, query, expected) {
   }
 }
 
-async function checkNoOverlap(sheet) {
-  const overlap = await sheet.evaluate(element => {
-    const pictures = [...element.querySelectorAll('.print-illustration')]
-      .map(figure => figure.getBoundingClientRect());
-    const walker = document.createTreeWalker(element.querySelector('.print-flow'), NodeFilter.SHOW_TEXT);
-    for (let text; text = walker.nextNode();) {
-      if (!text.data.trim()) continue;
-      const range = document.createRange();
-      range.selectNodeContents(text);
-      for (const rect of range.getClientRects()) {
-        if (pictures.some(picture =>
-          Math.min(picture.right, rect.right) - Math.max(picture.left, rect.left) > 2 &&
-          Math.min(picture.bottom, rect.bottom) - Math.max(picture.top, rect.top) > 2)) {
-          return text.data.trim().slice(0, 60);
-        }
-      }
-    }
-    return null;
-  });
-  assert.equal(overlap, null, `Texte sur une illustration de ${await sheet.getAttribute('id')}`);
-}
-
 try {
   for (const [profile, settings] of profiles) {
     const context = await browser.newContext({ baseURL, ...settings });
@@ -135,14 +113,13 @@ try {
     await page.locator('.archive-search button').click();
     await page.waitForURL(new URL('/sercha/?q=lingue+international', baseURL).href);
     await page.locator('#search-results > li').first().waitFor();
-    let printedPages = 0;
     for (const [index, issue] of catalogue.entries()) {
-      await load(page, issue.path);
+      await load(page, issue.path + '?letura=continuat');
       if (issue.number_label) assert.ok((await page.locator('h1').textContent()).includes(issue.number_label));
       if (!issue.transcript) {
         assert.equal(await page.locator('.theme-choice').count(), 0);
         assert.equal(await page.locator('.editorial-note:visible').count(), 1);
-        if (issue.facsimile_path) {
+        if (issue.facsimile_path && !(await page.locator('.reading-modes[data-reader^="/lectura/"]').count())) {
           await page.getByRole('link', { name: 'Aperter li facsimile' }).click();
           await page.waitForURL(new URL(issue.facsimile_path, baseURL).href);
           const pdf = await page.locator('object').getAttribute('data');
@@ -180,7 +157,11 @@ try {
       assert.equal(await printed.textContent(), String(issue.page_labels?.[lastPage] ?? lastPage));
       await printed.click();
       assert.equal(new URL(page.url()).hash, pageHash);
-      await page.locator('.reading-modes a').last().click();
+      await page.locator('#theme').click();
+      const theme = await page.getAttribute('html', 'data-theme');
+      await page.reload({waitUntil:'networkidle'});
+      assert.equal(await page.getAttribute('html', 'data-theme'), theme);
+      assert.equal(await page.locator('.theme-choice, .print-reader').count(),0);
       await load(page, issue.facsimile_path);
       if (issue.pdf) {
         const pdf = await page.locator('object').getAttribute('data');
@@ -203,96 +184,14 @@ try {
           assert.equal(await page.locator('#scan-301 a[href*="13191A60"]').count(), 1);
         }
       }
-      await page.getByRole('link', {name: 'Edition digital'}).click();
-      await page.waitForURL(new URL(issue.path, baseURL).href);
+      const source = page.getByRole('link', {name:'Edition digital'});
+      assert.equal(await source.getAttribute('href'),issue.path);
+      await load(page, issue.path + '?letura=continuat');
       if (index < catalogue.length - 1) {
-        await page.locator('[rel=next]').click();
-        await page.waitForURL(new URL(catalogue[index + 1].path, baseURL).href);
+        const next = catalogue[index+1];
+        const dest = await page.getAttribute('[rel=next]', 'href');
+        assert([next.path, '/lectura/'+next.id+'/'].includes(dest));
       }
-      await load(page, issue.path + '?tema=original');
-      const chooser = page.locator('select.print-jump');
-      await chooser.waitFor();
-      assert.equal(await page.locator('.page-index').isVisible(), false);
-      const first = issue.page_markers[0];
-      const last = issue.page_markers.at(-1);
-      assert.equal(await chooser.inputValue(), String(first));
-      assert.equal(await page.locator('[data-print-direction="-1"]').isDisabled(), true);
-      const response = await context.request.get(`/pagines/${issue.id}.json`);
-      const frames = await response.json();
-      assert.equal(frames.length, issue.page_markers.length);
-      printedPages += frames.length;
-      for (const frame of frames) {
-        await chooser.selectOption({ value: String(frame.page) });
-        const sheet = page.locator(`#p-${frame.page}.print-sheet`);
-        assert.equal(await page.locator('.print-sheet').count(), 1);
-        assert.equal(await page.locator('.reader-facsimile').getAttribute('href'), frame.source);
-        assert.ok(await sheet.evaluate(element => element.scrollWidth <= element.clientWidth + 1),
-          `Débordement sur ${issue.id}, p. ${frame.page}`);
-        const label = issue.page_labels?.[frame.page] ?? frame.page;
-        assert.equal(await chooser.locator('option:checked').textContent(), String(label));
-        if (typeof label === 'number') {
-          assert.equal(await sheet.locator('.print-folio').textContent(), String(label));
-        } else {
-          assert.equal(await sheet.locator('.print-folio').count(), 0);
-        }
-        assert.equal(await sheet.locator('.print-illustration').count(), frame.figures.length);
-        assert.ok((await sheet.locator('.print-flow').textContent()).trim().length);
-        for (const figure of frame.figures) {
-          const measurements = await sheet.locator(`#${figure.id}`).evaluate(async element => {
-            const image = element.querySelector('img');
-            await image.decode();
-            const box = element.getBoundingClientRect();
-            const canvas = element.parentElement.getBoundingClientRect();
-            return { x: (box.x - canvas.x) / canvas.width, y: (box.y - canvas.y) / canvas.width };
-          });
-          assert.ok(Math.abs(measurements.x - figure.box[0]) < .003);
-          assert.ok(Math.abs(measurements.y - figure.box[1] * frame.ratio) < .003);
-        }
-        if (frame.figures.length) await checkNoOverlap(sheet);
-      }
-      assert.equal(await chooser.inputValue(), String(last));
-      assert.equal(await page.locator('[data-print-direction="1"]').isDisabled(), true);
-      await page.locator('[data-print-direction="-1"]').click();
-      assert.equal(await chooser.inputValue(), String(issue.page_markers.at(-2)));
-      await page.locator('[data-print-direction="1"]').click();
-      assert.equal(await chooser.inputValue(), String(last));
-      const illustratedPage = {
-        a100: ['11', 'a100-pages-originales'],
-        a101: ['28', 'a101-dessines'],
-        b1: ['3', 'b1-insignes'],
-        b2: ['14', 'b2-insignes'],
-      }[issue.id];
-      if (profile === 'ordinateur' && illustratedPage) {
-        const [printedPage, filename] = illustratedPage;
-        await chooser.selectOption(printedPage);
-        await page.evaluate(() => window.scrollTo(0, 0));
-        await page.screenshot({path: `${screenshots}/${filename}.png`});
-      }
-      if (issue.id === 'a158') {
-        await chooser.selectOption('121');
-        const page121 = page.locator('#p-121');
-        assert.equal(await page121.locator('.edition-divider').count(), 2);
-        assert.equal(await page121.locator('.edition-credit').count(), 2);
-        assert.equal(await page121.locator('.dash-line').count(), 10);
-        assert.equal(await page121.getByRole('heading', { name: 'Lingual Complication in Koréa' }).count(), 1);
-        if (profile !== 'tablette') {
-          await page.evaluate(() => window.scrollTo(0, 0));
-          await page.screenshot({path: `${screenshots}/a158-page121-${profile}.png`});
-        }
-        if (profile === 'ordinateur') {
-          await page121.screenshot({path: `${screenshots}/a158-page121-integrale.png`});
-        }
-      }
-      await page.locator('.theme-choice').selectOption('gabinete');
-      assert.equal(await page.locator('html').getAttribute('data-reading-theme'), 'gabinete');
-      assert.equal(await page.locator('.transcription:visible').count(), 1);
-      if (profile === 'ordinateur' && issue.id === 'a158') {
-        await page.evaluate(() => window.scrollTo(0, 0));
-        await page.screenshot({path: `${screenshots}/a158-gabinete-nocturn.png`});
-      }
-      await page.reload({waitUntil:'networkidle'});
-      assert.equal(await page.locator('.theme-choice').inputValue(), 'gabinete');
-      await page.locator('.theme-choice').selectOption('continu');
     }
     const queries = [
       ['transtemporanes', 'a38'], ['wapiti', 'a100'],
@@ -378,11 +277,11 @@ try {
       await search(page, query, id ? editionsById.get(id) : null);
     }
     await load(page, editionsById.get('a100') + '?tema=original&trova=compatre&occ=2#art-93');
-    assert.equal(await page.locator('#p-11 #occurrence-trovat').textContent(), 'compatre');
+    assert.equal(await page.locator('#occurrence-trovat').textContent(), 'compatre');
     await load(page, '/verification-inconnue/', 404);
     result.push({ profile, editions: catalogue.filter(issue => issue.transcript).length,
       facsimiles: catalogue.filter(issue => issue.facsimile_path).length,
-      pagesOriginales: printedPages, recherches: queries.length });
+      recherches: queries.length });
     await context.close();
   }
   assert.deepEqual(errors, []);
