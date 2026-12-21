@@ -62,6 +62,8 @@ article {font:18px/1.62 var(--serif);color:#242d28;overflow-wrap:anywhere}
 article h2,article h3 {line-height:1.18;color:var(--ink);text-wrap:pretty}
 article h2 {margin:0 0 24px;font-size:1.63em;letter-spacing:-.45px}
 article p {margin:0 0 1em}
+article .text-only-note {font:600 .94rem/1.5 "Segoe UI",sans-serif;color:var(--accent)}
+article .text-only {background:#eab62e22;border-left:3px solid #935b05;padding:.85rem}
 article hr {border:none;border-top:1px solid var(--line);width:25%;margin:1em auto}
 article [lang=eo] {padding-left:1em;border-left:2px solid var(--line);color:#42554f}
 article img {display:block;width:100%;height:auto;margin:15px 0}

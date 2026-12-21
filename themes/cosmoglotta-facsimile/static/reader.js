@@ -141,6 +141,14 @@ async function start() {
         fragment.append(link);
       }
     }
+    if (first(id) < 0) {
+      // Some editorial entries, including contents lists, have no printed zone.
+      const notice = document.createElement('p');
+      notice.className = 'text-only-note';
+      notice.textContent = 'Solmen textu · null zone identificat in li facsimile.';
+      fragment.classList.add('text-only');
+      body.append(notice);
+    }
     body.append(fragment);
     $('#reading').scrollTop = 0;
   }

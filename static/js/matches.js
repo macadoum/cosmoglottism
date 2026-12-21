@@ -59,7 +59,7 @@ export function matchPattern(query) {
   return new RegExp(left + literal + right, 'gu');
 }
 
-function* blocks(root) {
+export function* blocks(root) {
   for (const block of root.querySelectorAll(blockSelector)) {
     if (!block.closest(ignored) && !block.querySelector(blockSelector)) yield block;
   }
@@ -76,12 +76,14 @@ export function findMatches(root, query) {
   const pattern = matchPattern(query);
   if (!pattern) return [];
   const matches = [];
+  let blockIndex = -1;
   for (const block of blocks(root)) {
+    blockIndex++;
     const { text, runs } = blockText(block);
     const { value, starts, ends } = foldedText(text);
     const article = block.closest('.review-article, .ocr-supplement details');
     for (const match of value.matchAll(pattern)) {
-      matches.push({ text, runs, start: starts[match.index],
+      matches.push({ blockIndex, text, runs, start: starts[match.index],
         end: ends[match.index + match[0].length - 1],
         anchor: article?.id || 'edition',
         title: article?.querySelector('h2, summary')?.textContent.trim() || '' });

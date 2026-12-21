@@ -18,6 +18,7 @@ try {
       document.querySelector('#search-status')?.textContent.replaceAll('\u202f', '') === label, label);
     assert.equal(await results.count(), count);
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    assert.equal(await results.locator('a.search-facsimile').count(), await results.locator('mark').count());
     console.log(label);
   };
   const full = n => '10224 occurrenties in 244 númeres · Págine ' + n + ' de 25';
@@ -29,7 +30,22 @@ try {
     assert.match(await page.textContent('#occurrence-trovat'), /occidental/i);
     await page.goBack();
   };
+  const checkScan = async link => {
+    const href = await link.getAttribute('href');
+    if (!href.startsWith('/lectura/')) return; // Standalone builds use the classic viewer.
+    const [article, folio] = href.split('#')[1].split('/').slice(-2);
+    await link.click();
+    await page.waitForURL(new URL(href, baseURL).href);
+    const zone = page.locator('#book polygon[aria-pressed="true"]').first();
+    await zone.waitFor();
+    assert.equal(await zone.getAttribute('data-article'), article);
+    assert.equal(await page.inputValue('#page'), String(Number(folio.slice(2)) - 1));
+    await page.locator('.leaf img').first().evaluate(img => img.decode());
+    await page.goBack();
+  };
   await page.goto('/sercha/?q=Occidental');
+  await check(full(1), 10);
+  await checkScan(results.first().locator('.search-facsimile').first());
   await check(full(1), 10);
   await nav.getByRole('link', {name:'Págine 25', exact:true}).click();
   await check(full(25), 4);
@@ -60,15 +76,18 @@ try {
   await check('120 occurrenties in 6 númeres', 6);
   assert(!new URL(page.url()).searchParams.has('page'));
   const a32 = results.filter({ hasText: 'Kosmoglott A 32' });
-  assert.match(await a32.locator('a').first().getAttribute('href'), /occ=3#ocr-/);
+  assert.match(await a32.locator('a:has(mark)').first().getAttribute('href'), /occ=3#ocr-/);
   await a32.locator('summary').click();
   await a32.locator('details a').last().waitFor();
-  assert.equal(await a32.locator('a').count(), 10);
-  await checkLink(a32.locator('a').last());
+  assert.equal(await a32.locator('a:has(mark)').count(), 10);
+  await checkLink(a32.locator('a:has(mark)').last());
+  await check('120 occurrenties in 6 númeres', 6);
+  if (!(await a32.locator('details').evaluate(d => d.open))) await a32.locator('summary').click();
+  await checkScan(a32.locator('details .search-facsimile').last());
   await check('120 occurrenties in 6 númeres', 6);
   await select('textu','editorial');
   await check('12 occurrenties in 6 númeres', 6);
-  assert.equal(await a32.locator('a').count(), 2);
+  assert.equal(await a32.locator('a:has(mark)').count(), 2);
   assert.equal(await page.locator('.ocr-label').count(), 0);
   await page.setViewportSize({width:320,height:700});
   await page.goto('/sercha/?q=lingue+international&page=11');
@@ -76,6 +95,20 @@ try {
   await page.fill('#q','xyztrouvaillexyz');
   await page.click('button[type=submit]');
   await check('Null resultate.', 0);
+  await page.goto('/sercha/?q=Co+je+Occidental&serie=B&annu=1935');
+  const bulletin = results.locator('.search-facsimile').first();
+  await bulletin.waitFor();
+  if ((await bulletin.getAttribute('href')).startsWith('/lectura/')) {
+    assert.equal(await bulletin.getAttribute('href'), '/lectura/b2/#praha3/art-195/p-1');
+    await checkScan(bulletin);
+    await page.goto('/sercha/?q=Contenete&annu=1927');
+    const contents = results.locator('.search-facsimile[href="/lectura/a39/#art-6"]').first();
+    assert.match(await contents.innerText(), /Sin zone/i);
+    await contents.click();
+    await page.waitForSelector('article .text-only-note');
+    assert.equal(await page.locator('article .text-only').getAttribute('id'), 'art-6');
+    assert.equal(await page.locator('#book polygon[aria-pressed=true]').count(), 0);
+  }
   assert.deepEqual(errors, []);
 } finally {
   await browser.close();

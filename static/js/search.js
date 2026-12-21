@@ -45,6 +45,21 @@ function addOccurrence(destination, url, query, occurrence) {
   if (title.textContent) link.append(title);
   link.append(excerpt);
   item.append(link);
+  if (occurrence.facsimile) {
+    const scan = document.createElement('a');
+    scan.className = 'search-facsimile';
+    scan.href = occurrence.facsimile;
+    scan.textContent = 'Facsimile';
+    const unlocated = occurrence.facsimile.includes('/lectura/') && !/\/p-\d+$/.test(scan.hash);
+    if (unlocated) {
+      const note = document.createElement('small');
+      note.textContent = 'Sin zone';
+      scan.append(note);
+    }
+    scan.setAttribute('aria-label', ['Facsimile', occurrence.title || 'Númere',
+      'occurrentie ' + (occurrence.index + 1), unlocated ? 'sin zone' : ''].filter(Boolean).join(' · '));
+    item.append(scan);
+  }
   destination.append(item);
 }
 
@@ -74,7 +89,7 @@ async function search(filters, signal) {
       const editorial = filters.textu === 'ocr' ? 0 : (issue.transcription.match(pattern)?.length || 0);
       const ocr = filters.textu === 'editorial' ? 0 : (issue.ocr.match(pattern)?.length || 0);
       const count = editorial + ocr;
-      if (count) hits.push({ url: issue.path, date: issue.date, count });
+      if (count) hits.push({ url: issue.path, date: issue.date, reader: issue.reader, count });
     }
   }
   hits.sort((a, b) => b.count - a.count || a.date.localeCompare(b.date) || a.url.localeCompare(b.url));
@@ -92,10 +107,19 @@ async function loadMatches(hit, filters, signal) {
   // Resolve the global occurrence number before filtering: the reader counts
   // the transcription first, then any OCR blocks appended to this issue.
   const matches = [];
-  issueMatches(doc, filters.q).forEach(({ text, start, end, anchor, title }, index) => {
+  const fallback = doc.querySelector('a[href^="/facsimile/"]')?.getAttribute('href');
+  const cursor = { text: 0, ocr: 0 };
+  issueMatches(doc, filters.q).forEach(({ text, start, end, anchor, title, blockIndex }, index) => {
     const ocr = anchor.startsWith('ocr-');
     if (!filters.textu || ocr === (filters.textu === 'ocr')) {
-      matches.push({ text, start, end, anchor, title, ocr, index });
+      let facsimile = fallback;
+      if (hit.reader) {
+        const type = ocr ? 'ocr' : 'text';
+        const ranges = hit.reader[type];
+        while (ranges[cursor[type] + 1]?.[0] <= blockIndex) cursor[type]++;
+        facsimile = '/lectura/' + hit.reader.id + '/#' + ranges[cursor[type]][1];
+      }
+      matches.push({ text, start, end, anchor, title, ocr, index, facsimile });
     }
   });
   if (matches.length !== hit.count) throw Error('Índex e edition ne concorda: ' + hit.url);

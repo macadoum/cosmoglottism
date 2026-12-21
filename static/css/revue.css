@@ -194,7 +194,26 @@ figcaption { line-height: 1.35; }
   #search-results h2 span:first-child { flex-basis: 100%; }
 }
 .search-occurrences { list-style: none; padding: 0; }
-.search-occurrences a { display: block; color: var(--ink); padding: .55rem 0; text-decoration: none; border-top: 1px solid var(--soft-rule); }
+.search-occurrences li {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center;
+  column-gap: 1.25rem; border-top: 1px solid var(--soft-rule); padding-block: .72rem;
+}
+.search-occurrences a { color: var(--ink); text-decoration: none; }
+.search-occurrences .search-facsimile {
+  display: grid; grid-template-columns: 1.1rem auto; align-items: center; gap: .1rem .42rem;
+  padding: .5rem .7rem; min-height: 2.65rem; border: 1px solid #bec9bf; border-radius: .4rem;
+  background: var(--surface); color: var(--accent); font: 600 .87rem/1.35 var(--sans);
+}
+.search-facsimile::before {
+  content: ""; width: 1.1rem; height: 1.1rem;
+  background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23215745' stroke-linejoin='round' stroke-width='1.7'%3E%3Cpath d='M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14'/%3E%3C/svg%3E");
+}
+.search-facsimile small { grid-column: 2; font-weight: 400; }
+.search-facsimile:hover { border-color: var(--accent); background: var(--accent-surface); }
+@media (max-width: 580px) {
+  .search-occurrences li { grid-template-columns: 1fr; gap: .55rem; }
+  .search-facsimile { justify-self: start; }
+}
 .search-article, .search-excerpt { display: block; }
 .search-article { color: var(--accent); font-weight: 700; margin-bottom: .16rem; }
 .search-excerpt { line-height: 1.47; }
