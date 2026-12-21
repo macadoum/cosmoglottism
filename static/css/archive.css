@@ -62,6 +62,9 @@
 .archive-shelf { border-top: 1px solid var(--soft-rule); padding-top: 2.25rem; }
 .catalogue-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.2rem; }
 .catalogue-head h2 { font-size: clamp(1.85rem, 3vw, 2.3rem); letter-spacing: -.04em; }
+.catalogue-title { display: flex; gap: .75rem 1.4rem; align-items: baseline; flex-wrap: wrap; }
+.catalogue-title a { font: 550 .9rem var(--sans); text-decoration: none; }
+.catalogue-title a:hover { text-decoration: underline; }
 .catalogue-controls { display: flex; gap: .65rem; }
 .catalogue-controls select {
   font: .9rem var(--sans); min-height: 2.5rem; border-color: #d3d7ce; cursor: pointer;
@@ -110,8 +113,8 @@
   .archive-page .header-inner { min-height: 64px; }
   .archive-page .site-wordmark { font-size: 1.25rem; gap: .35rem; }
   .archive-page .site-wordmark::before { width: 1.45rem; height: 1.45rem; }
-  .archive-page .site-header nav { gap: .9rem; }
-  .archive-page .site-header nav a { font-size: .79rem; }
+  .archive-page .site-header nav { gap: .6rem; }
+  .archive-page .site-header nav a { font-size: clamp(.72rem, 3.2vw, .85rem); }
   .archive-intro { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; padding-block: 2rem 2.5rem; }
   .intro-copy { text-align: center; }
   .archive-period { justify-content: center; font-size: .75rem; }

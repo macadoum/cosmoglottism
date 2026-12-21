@@ -1,0 +1,45 @@
+{% extends 'guide.html.twig' %}
+{% block guide %}
+{% set collection = site.data.catalogue %}
+{% for reader in site.data.readers|default([]) %}
+  {% if reader.extracts|default(false) %}
+    {% set collection = collection|merge([reader|merge({path: reader.url})]) %}
+  {% endif %}
+{% endfor %}
+<header class="guide-head">
+  <p class="kicker">1922 – 1950</p>
+  <h1>De Kosmoglott a Cosmoglotta</h1>
+  <p>Selecte un annu. Li columnes monstra quant fascicules apari in li catalog.</p>
+</header>
+<nav class="year-track" aria-label="Cronologie per annu">
+  {% for event in site.data.cronologie %}
+    {% set total = collection|filter(m => m.year == event.year)|length %}
+    <a href="#t-{{ event.year }}" title="{{ event.year }} · {{ total }} fascicules" aria-label="{{ event.year }} · {{ total }} fascicules">
+      <span style="--total:{{ total }}"></span>{{ event.year }}
+    </a>
+  {% endfor %}
+</nav>
+<div class="time-controls" hidden>
+  <button type="button" aria-label="Annu precedent" data-step="-1">←</button>
+  <select aria-label="Annu">{% for event in site.data.cronologie %}<option>{{ event.year }}</option>{% endfor %}</select>
+  <button type="button" aria-label="Annu secuent" data-step="1">→</button>
+</div>
+<div class="events" aria-live="polite">
+  {% for event in site.data.cronologie %}
+    {% set source = collection|filter(n => n.id == event.id)|first %}
+    {% set sample = collection|filter(n => n.id == event.image)|first %}
+    <article id="t-{{ event.year }}" class="event">
+      <div>
+        <p class="event-year">{{ event.year }}</p>
+        <h2>{{ event.title }}</h2>
+        <p>{{ event.body }}</p>
+        <a class="source" href="{{ source.path }}{% if event.anchor %}#{{ event.anchor }}{% endif %}">Fonte · {{ source.title }}</a>
+        <p><a class="table-link" href="/annus/#annu-{{ event.year }}">Tabella de {{ event.year }} →</a></p>
+      </div>
+      <figure><a href="{{ sample.path }}"><img src="{{ sample.cover.web }}" alt="{{ sample.title }}" width="{{ sample.cover.width }}" height="{{ sample.cover.height }}" loading="lazy"></a>
+        <figcaption>{{ sample.title }} · {{ sample.period }}</figcaption>
+      </figure>
+    </article>
+  {% endfor %}
+</div>
+{% endblock %}

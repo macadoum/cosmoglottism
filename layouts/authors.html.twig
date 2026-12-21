@@ -1,0 +1,70 @@
+{% extends 'guide.html.twig' %}
+{% block guide %}
+{% set directory = site.data.autores %}
+<header class="guide-head">
+  <p class="kicker">Índex · 1922–1950</p>
+  <h1>Autores e signatures</h1>
+  <p>Trova li articules, traductiones e rubricas per nómine o signatura. Li índex es partial. Initiales íncert resta separat.</p>
+</header>
+<nav class="portrait-strip" aria-label="Biografies">
+  {% for slug in ['edgar-de-wahl', 'ric-berger', 'ilmari-federn', 'fred-lagnel', 'engelbert-pigal', 'bertil-blome'] %}
+    {% set person = directory|filter(p => p.slug == slug)|first %}
+    <a href="#{{ slug }}"><img src="{{ person.portrait.path }}" alt="" width="96" height="96">{{ person.name }}</a>
+  {% endfor %}
+</nav>
+<div class="guide-tools" hidden>
+  <input type="search" id="author-query" placeholder="Nómine, signatura o titul…" aria-label="Nómine, signatura o titul">
+  <select id="author-filter" aria-label="Filtrar li índex">
+    <option value="">Omni signatures</option>
+    <option value="bio">Con biografie</option>
+    <option value="portrait">Con portrete</option>
+    <option value="A">Serie A</option>
+    <option value="B">Serie B</option>
+  </select>
+  <button type="button" class="clear-guide" hidden>Anullar filtres</button>
+</div>
+<nav class="alphabet" aria-label="Per inicial">
+  {% for letter in directory|map(p => p.letter)|reduce((ls,l) => l in ls ? ls : ls|merge([l]), []) %}
+    <a href="#lit-{{ letter }}">{{ letter }}</a>
+  {% endfor %}
+</nav>
+<p class="guide-count" role="status">{{ directory|length }} signatures</p>
+<div class="author-index">
+{% set letter = '' %}
+{% for p in directory %}
+  {% if p.letter != letter %}
+    {% set letter = p.letter %}
+    <h2 id="lit-{{ letter }}">{{ letter }}</h2>
+  {% endif %}
+  <details id="{{ p.slug }}" class="person" data-letter="{{ p.letter }}">
+    <summary>
+      <span class="by-name">{{ p.name }}</span>
+      {% if p.bio is defined %}<span class="bio-mark">Biografie</span>{% endif %}
+      <span class="work-count">{{ p.works|length }}</span>
+    </summary>
+    {% if p.bio is defined %}
+      <div class="biography">
+        {% if p.portrait is defined %}
+          <figure><img src="{{ p.portrait.path }}" loading="lazy" alt="{{ p.name }}">
+            <figcaption><a href="{{ p.portrait.url }}">{{ p.portrait.label }} · p. {{ p.portrait.page }}<br>{{ p.portrait.credit }}</a></figcaption>
+          </figure>
+        {% endif %}
+        <div><p>{{ p.bio }}</p><a class="source" href="{{ p.source.url }}">Fonte · {{ p.source.label }}</a></div>
+      </div>
+    {% endif %}
+    <ol class="works">
+      {% for work in p.works %}
+        {% set reader = work.kind == 'reader' and site.data.readers is defined %}
+        {% set target = reader ? '/lectura/' ~ work.issue ~ '/#' ~ work.anchor : (work.kind == 'reader' ? work.path : work.path ~ '#' ~ work.anchor) %}
+        <li data-series="{{ work.code|first }}"><a href="{{ target }}">
+          <span class="reference">{{ work.year }} · {{ work.code }}</span>
+          <span class="work-title">{{ work.title }}</span>
+          <span class="signature">{{ work.signed }}{% if work.kind == 'ocr' %} · OCR{% elseif reader %} · Facsimile{% endif %}</span>
+        </a></li>
+      {% endfor %}
+    </ol>
+    <a class="permalink" href="#{{ p.slug }}">Ligament a ti signatura</a>
+  </details>
+{% endfor %}
+</div>
+{% endblock %}

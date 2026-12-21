@@ -20,6 +20,16 @@ La page `/sercha/` recherche un mot ou une expression sans distinction de casse 
 
 Après Pagefind, `scripts/search-index.mjs` extrait le texte des éditions avec LinkeDOM et produit un fichier `_site/sercha/AAAA.json` par année. Le décompte et le surlignage partagent les règles de `static/js/matches.js`. Pour tester la pagination et les liens avec Playwright et Chromium, lancer `node scripts/test_search.mjs` pendant que le site est servi. La variable `COSMOGLOTTA_URL` permet de viser une autre adresse que `http://127.0.0.1:8314/`.
 
+## Explorer les archives
+
+- [Tableau annuel](/annus/) — le mois de départ vient de la date du catalogue, le dernier mois de la période imprimée. Chaque fascicule double répond aux deux numéros. Les notices A 13 et A 15 sont marquées d’un astérisque. Les deux B de septembre 1941 restent distincts.
+- [Chronologie](/cronologie/) — chaque année de `data/cronologie.json` renvoie à une source de la revue. Les colonnes comptent les fiches par année de couverture, y compris les notices. A 128 est classé en 1939 bien que sa distribution ait été retardée jusque début 1940, comme le précise B 26.
+- [Auteurs et signatures](/autores/) — le relevé partiel combine `pilot/a*/authors.json` et une sélection de signatures de la série B dans `sources/signatures-b.json`. Un renvoi indique une contribution dans la rubrique et peut concerner un traducteur ou une lettre. Les noms et les initiales restent visibles tels que relevés. Les notices de `sources/persones.json` citent leur source et réemploient les portraits déjà crédités dans les numéros.
+
+Pour actualiser l’index après une modification de ces données, lancer `python scripts/index_authors.py` depuis la racine, puis `npm run build`. Le script utilise les lecteurs précédemment compilés dans `_site/lectura` pour les titres propres aux fac-similés. Un autre répertoire de lecteurs peut être fourni en argument. L’index généré `data/autores.json` est versionné pour permettre la compilation du catalogue seul. Les 8 dernières publications B et les liens vers les lecteurs apparaissent dans la version qui inclut `data/readers.json` et `static/lectura`.
+
+Le test `node scripts/test_guides.mjs` utilise Playwright et la même variable `COSMOGLOTTA_URL` que le test de recherche. Un chemin de dossier en argument active les captures.
+
 ## Règle typographique
 
 Les trois modes composent le texte en Georgia, avec Source Serif Pro comme police de repli. La lecture continue et le cabinet nocturne limitent la largeur de la colonne. Dans les pages de l’original, le retrait de première ligne marque les paragraphes. La taille et l’interligne restent lisibles sur écran étroit.

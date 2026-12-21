@@ -1,0 +1,134 @@
+.guide-page {
+  --ink: #192f29; --accent: #205849; --rust: #934d2b;
+  --paper: #f7f4ec; --surface: #fffefa; background: var(--surface);
+}
+.guide-page .site-header { background: var(--paper); }
+.guide-page .header-inner, .guide-page .footer-inner, .guide { max-width: 1040px; }
+.guide-head { margin: clamp(2rem,4vw,3rem) 0 1.65rem; }
+.kicker, .guide-count, .guide-note, .source, .permalink, .table-link { font: .9rem/1.5 var(--sans); }
+.kicker { color: var(--rust); font-size: .79rem; letter-spacing: .12em; font-weight: 650; text-transform: uppercase; }
+.guide-head h1 { margin: .55rem 0; font-size: clamp(2.15rem,4.7vw,3.8rem); letter-spacing: -.042em; text-wrap: balance; }
+.guide-head p:last-child { color: var(--muted); font-size: 1.17rem; line-height: 1.48; max-width: 76ch; }
+.guide-tools { display: flex; flex-wrap: wrap; gap: .6rem; }
+.guide-tools :is(input,select,button), .time-controls > * {
+  padding: .6rem .8rem; border: 1px solid #bec9bf; border-radius: .45rem;
+  background: var(--surface); color: var(--ink); min-height: 2.8rem; font: .95rem var(--sans);
+}
+.guide-tools input { flex: 1 1 19rem; min-width: 0; max-width: 34rem; font-size: 1rem; }
+.guide :is(button,select,summary) { cursor: pointer; }
+.guide-tools .clear-guide { color: var(--accent); border: none; text-decoration: underline; text-underline-offset: .25em; }
+.guide-count, .guide-note { margin: 1.1rem 0; color: var(--muted); }
+.guide a:hover { text-decoration: underline; }
+.portrait-strip { display: grid; grid-template-columns: repeat(6,1fr); gap: .6rem; margin-block: 1.6rem; }
+.portrait-strip a { display: grid; gap: .6rem; justify-items: center; align-content: start; text-align: center; text-decoration: none; font-weight: 700; }
+.portrait-strip img { width: clamp(4.5rem,9vw,6.8rem); height: auto; aspect-ratio: 1; border-radius: 50%; object-fit: cover; object-position: 50% 28%; background: var(--paper); }
+.alphabet { display: flex; flex-wrap: wrap; gap: .22rem; margin-top: 1rem; }
+.alphabet a {
+  display: grid; place-items: center; min-width: 2.1rem; min-height: 2.3rem;
+  text-decoration: none; font: 600 .95rem var(--sans); border-radius: .25rem;
+}
+.alphabet a:hover { background: var(--accent-surface); }
+.author-index h2 { font-size: 2rem; color: var(--rust); border-bottom: 1px solid var(--rule); padding: 1rem 0 .45rem; }
+.person { border-bottom: 1px solid var(--soft-rule); }
+.person summary { display: flex; gap: .75rem; align-items: center; list-style: none; padding: 1rem .25rem; }
+.person summary::-webkit-details-marker { display: none; }
+.person summary::after { content: '+'; color: var(--accent); font: 1.35rem var(--sans); }
+.person[open] summary::after { content: '−'; }
+.person[open] .by-name, .person summary:hover { color: var(--accent); }
+.by-name { font-size: 1.24rem; font-weight: bold; }
+.bio-mark, .work-count { font: .85rem var(--sans); color: var(--muted); }
+.work-count { margin-left: auto; }
+.biography { display: flex; align-items: center; gap: 1.6rem; padding: 1.35rem; background: var(--paper); line-height: 1.58; }
+.biography p { font-size: 1.15rem; max-width: 58ch; }
+.source { display: inline-block; margin-top: .68rem; }
+.biography figure { flex: 0 0 9rem; }
+.biography img { width: 100%; max-height: 12rem; object-fit: contain; mix-blend-mode: multiply; }
+.biography figcaption, .event figcaption { margin-top: .55rem; font: .79rem/1.4 var(--sans); text-align: center; color: var(--muted); overflow-wrap: anywhere; }
+.works { list-style: none; padding: 0; }
+.works a { display: grid; grid-template-columns: 8.6rem 1fr minmax(7rem,20%); align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--soft-rule); padding: .95rem .25rem; text-decoration: none; }
+.reference, .signature { color: var(--muted); font: .89rem/1.45 var(--sans); }
+.work-title { font-size: 1.1rem; line-height: 1.35; overflow-wrap: anywhere; }
+.permalink { display: inline-block; margin: 1rem 0; }
+
+.year-track { position: relative; display: flex; overflow: auto; gap: 2px; padding: .35rem .15rem .65rem; }
+.year-track a {
+  min-width: 2.1rem; flex: 1; color: var(--muted); text-decoration: none; text-align: center;
+  font: .76rem/1.5 var(--sans); display: flex; flex-direction: column; justify-content: end;
+}
+.year-track span { background: #b7cfc2; height: calc(var(--total) * .32rem + 4px); margin: 0 2px .4rem; border-radius: .2rem .2rem 0 0; }
+.year-track [aria-current] { color: var(--rust); font-weight: 700; }
+.year-track [aria-current] span { background: var(--rust); }
+.year-track a:hover span { background: var(--accent); }
+.year-track a:focus-visible { outline-offset: -2px; }
+.time-controls { display: flex; align-items: center; gap: .45rem; justify-content: center; margin: .8rem auto 1.2rem; }
+.time-controls button { width: 2.9rem; }
+.time-controls button:disabled { opacity: .4; cursor: default; }
+.time-controls button:enabled:hover { background: var(--accent-surface); }
+.event {
+  background: var(--paper); padding: clamp(1.3rem,4vw,3.4rem); margin-bottom: 2rem; scroll-margin-top: 12rem;
+  display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: clamp(1.25rem,4vw,3.2rem);
+}
+.event-year { font-size: clamp(3rem,6vw,5rem); letter-spacing: -.05em; color: var(--rust); line-height: 1; }
+.event h2 { margin: .75rem 0; font-size: clamp(1.6rem,3vw,2.4rem); letter-spacing: -.036em; }
+.event h2 + p { font-size: 1.14rem; line-height: 1.52; }
+.event img { margin: auto; width: auto; max-height: 20rem; mix-blend-mode: multiply; }
+.table-link { display: inline-block; font-weight: 600; margin-top: 1.5rem; text-decoration: none; }
+
+.calendar { width: 100%; table-layout: fixed; border-spacing: 0; font: .9rem var(--sans); }
+.calendar caption { text-align: left; font-size: .9rem; color: var(--muted); padding-bottom: 1.15rem; }
+.calendar thead th { position: sticky; top: 0; z-index: 1; background: var(--paper); color: var(--muted); padding: .8rem 0; font-weight: 600; }
+.calendar th:first-child { width: 4.2rem; }
+.calendar th:nth-child(2) { width: 3.25rem; }
+.calendar tbody tr:first-child > * { border-top: 1px solid var(--soft-rule); }
+.calendar td { padding: .22rem .14rem; text-align: center; }
+.calendar tbody th a { display: block; font: bold 1.13rem var(--serif); color: var(--ink); text-decoration: none; padding: .65rem 0; }
+.calendar tbody { scroll-margin-block-start: 3.75rem; }
+.calendar tbody:target { background: #f7eedc; }
+.calendar .gap-year { text-align: left; padding-left: 1rem; }
+.calendar [data-series] { --series-ink: var(--accent); --tint: #e7f0e9; }
+.calendar [data-series="B"] { --series-ink: var(--rust); --tint: #f8ecdf; }
+.calendar .series { color: var(--series-ink); }
+.calendar-issue {
+  display: grid; align-content: center; gap: .15rem; background: var(--tint);
+  color: var(--series-ink); min-height: 2.45rem; border-radius: .26rem;
+  text-decoration: none; font-weight: 600; font-variant-numeric: tabular-nums;
+}
+.calendar-issue + .calendar-issue { margin-top: .2rem; }
+.calendar-issue small { display: none; }
+.calendar-issue:hover, .calendar-issue:focus-visible { color: white; background: var(--series-ink); }
+@media (max-width: 860px) {
+  .guide-tools input { flex-basis: 100%; max-width: none; }
+  .calendar, .calendar tbody, .calendar caption { display: block; }
+  .calendar thead { display: none; }
+  .calendar tbody { padding: .25rem 0 1.2rem; scroll-margin-block-start: .25rem; }
+  .calendar tbody tr { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%, 8.2rem),1fr)); gap: .4rem; }
+  .calendar tbody tr:first-child > * { border-top: none; }
+  .calendar tbody th:first-child { width: auto; grid-row: 1; grid-column: 1 / -1; display: flex; align-items: center; }
+  .calendar tbody th.series { display: flex; align-items: center; margin-left: 4.25rem; grid-row: 1; grid-column: 1 / -1; pointer-events: none; width: auto; color: var(--series-ink); }
+  .calendar .series::before { content: "Serie "; font-weight: 400; }
+  .calendar tbody th a { font-size: 1.4rem; }
+  .calendar td:not(:has(a:not([hidden]))) { display: none; }
+  .calendar td { padding: 0; }
+  .calendar-issue { min-height: 3.4rem; }
+  .calendar-issue small { display: block; font-size: .77rem; font-weight: 400; }
+  .calendar .gap-year { grid-column: 1/-1; padding-left: 0; }
+  .portrait-strip { grid-template-columns: repeat(3,1fr); gap: 1rem .5rem; }
+  .works a { grid-template-columns: 1fr auto; gap: .3rem; }
+  .work-title { grid-row: 2; grid-column: 1/-1; }
+  .guide-head p:last-child { font-size: 1.08rem; }
+  .event { grid-template-columns: 1fr; }
+  .event img { max-height: 14rem; }
+  .year-track a { min-width: 2.85rem; font-size: .9rem; }
+}
+@media (max-width: 530px) {
+  .guide-tools select { flex: 1; min-width: 0; padding-inline: .5rem; }
+  .portrait-strip a { font-size: .92rem; }
+  .biography { display: grid; padding: 1rem; gap: .85rem; }
+  .biography img { max-height: 9.5rem; }
+  .biography p { font-size: 1.05rem; }
+  .by-name { font-size: 1.1rem; }
+  .bio-mark { font-size: .75rem; }
+  .guide-head { margin: 1.6rem 0 1.25rem; }
+  .alphabet a { min-width: 2.2rem; }
+  .event h2 + p { font-size: 1.05rem; }
+}
