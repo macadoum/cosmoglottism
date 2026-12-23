@@ -140,3 +140,9 @@ Les [fac-similés de l’ÖNB](https://anno.onb.ac.at/cgi-content/anno-plus?aid=
 Les [14 transcriptions PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage) s’arrêtent en cours de fascicule en juillet–août 1930. Elles sont complétées par une lecture provisoire, vue par vue, avec Windows OCR. Voir le [relevé de collation](sources/annotations/helvetia.md) et les métadonnées de [chaque numéro](data/helvetia.json). Les onze renvois dans l’index des auteurs comprennent deux traductions. L’attribution des articles reste partielle.
 
 Les mentions d’origine sont conservées. PBworks indique un usage non commercial et les manifestes de la bibliothèque renvoient à digital@onb.ac.at pour les informations sur les droits des images. L’édition ne confère pas de licence supplémentaire sur les sources.
+
+## Cosmoglotta moderne et IE-Munde
+
+Les douze fascicules modernes de [Cosmoglotta](https://archive.org/search?query=creator%3A%22Interlingue-Union%22&sort=-date) sont classés d’après les dates et les numéros imprimés. Les deux dépôts du n° 338 sont comptés une seule fois. La liste des onze numéros d’[IE-Munde](https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html) a été rapprochée des fichiers du [fonds iemunde11](https://archive.org/details/iemunde11) qui fournit les PDF.
+
+Le [manifeste](sources/periodica.json) donne la provenance des documents et les mentions de licence disponibles. Le [relevé de collation](sources/annotations/periodica.md) décrit les particularités des PDF, les doublons, le traitement OCR et les limites des attributions. Les textes OCR doivent être vérifiés sur les fac-similés.

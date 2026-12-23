@@ -1,0 +1,496 @@
+{
+  "valodnieks": [
+    {
+      "year": 2010,
+      "code": "IE-Munde · Nr 1",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie1",
+      "signed": "Valodnieks",
+      "anchor": "art-2",
+      "path": "/lectura/ie1/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2010,
+      "code": "IE-Munde · Nr 2",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie2",
+      "signed": "Valodnieks",
+      "anchor": "art-2",
+      "path": "/lectura/ie2/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2011,
+      "code": "IE-Munde · Nr 3",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie3",
+      "signed": "Valodnieks",
+      "anchor": "art-2",
+      "path": "/lectura/ie3/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2011,
+      "code": "IE-Munde · Nr 4",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie4",
+      "signed": "Valodnieks",
+      "anchor": "art-2",
+      "path": "/lectura/ie4/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2012,
+      "code": "IE-Munde · Nr 5",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie5",
+      "signed": "Valodnieks",
+      "anchor": "art-2",
+      "path": "/lectura/ie5/",
+      "title": "Articul redactori"
+    }
+  ],
+  "thomas-schmidt": [
+    {
+      "year": 2013,
+      "code": "IE-Munde · Nr 6",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie6",
+      "signed": "Thomas Schmidt",
+      "anchor": "art-2",
+      "path": "/lectura/ie6/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2013,
+      "code": "IE-Munde · Nr 7",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie7",
+      "signed": "Thomas Schmidt",
+      "anchor": "art-2",
+      "path": "/lectura/ie7/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2014,
+      "code": "IE-Munde · Nr 8",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie8",
+      "signed": "Thomas Schmidt",
+      "anchor": "art-2",
+      "path": "/lectura/ie8/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2014,
+      "code": "IE-Munde · Nr 9",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie9",
+      "signed": "Thomas Schmidt",
+      "anchor": "art-2",
+      "path": "/lectura/ie9/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2015,
+      "code": "IE-Munde · Nr 10",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie10",
+      "signed": "Thomas Schmidt",
+      "anchor": "art-2",
+      "path": "/lectura/ie10/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2015,
+      "code": "IE-Munde · Nr 11",
+      "series": "I",
+      "kind": "bulletin",
+      "issue": "ie11",
+      "signed": "Thomas Schmidt",
+      "anchor": "art-2",
+      "path": "/lectura/ie11/",
+      "title": "Articul redactori"
+    },
+    {
+      "year": 2022,
+      "code": "Cosmoglotta · Nr 330",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm330",
+      "signed": "Thomas Schmidt",
+      "anchor": "art-4",
+      "path": "/lectura/cm330/",
+      "title": "Li tunnel"
+    }
+  ],
+  "evgeny-a-khvalkov": [
+    {
+      "year": 2021,
+      "code": "Cosmoglotta · Nr 327",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm327",
+      "signed": "Evgeny A. Khvalkov",
+      "anchor": "art-2",
+      "path": "/lectura/cm327/",
+      "title": "Alrond e li magic fox"
+    }
+  ],
+  "edgar-de-wahl": [
+    {
+      "year": 2021,
+      "code": "Cosmoglotta · Nr 328",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm328",
+      "signed": "Edgar de Wahl",
+      "anchor": "art-2",
+      "path": "/lectura/cm328/",
+      "title": "Lege natural e etica"
+    }
+  ],
+  "hannes-marmsoler": [
+    {
+      "year": 2021,
+      "code": "Cosmoglotta · Nr 328",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm328",
+      "signed": "Hannes Marmsoler",
+      "anchor": "art-4",
+      "path": "/lectura/cm328/",
+      "title": "Lacerte prehistoric surprisa scientistes"
+    },
+    {
+      "year": 2023,
+      "code": "Cosmoglotta · Nr 331",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm331",
+      "signed": "Hannes Marmsoler",
+      "anchor": "art-3",
+      "path": "/lectura/cm331/",
+      "title": "1848 e li natur-poesie pri li revolution"
+    },
+    {
+      "year": 2023,
+      "code": "Cosmoglotta · Nr 332",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm332",
+      "signed": "Trad. Hannes Marmsoler",
+      "anchor": "art-3",
+      "path": "/lectura/cm332/",
+      "title": "Viage in li étere"
+    },
+    {
+      "year": 2024,
+      "code": "Cosmoglotta · Nr 333",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm333",
+      "signed": "Hannes Marmsoler",
+      "anchor": "art-2",
+      "path": "/lectura/cm333/",
+      "title": "Li paradox del steppe eurasiatic"
+    },
+    {
+      "year": 2025,
+      "code": "Cosmoglotta · Nr 336",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm336",
+      "signed": "Hannes Marmsoler",
+      "anchor": "art-3",
+      "path": "/lectura/cm336/",
+      "title": "Contributes del lingue etrusc al vocabularium international"
+    },
+    {
+      "year": 2026,
+      "code": "Cosmoglotta · Nr 337",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm337",
+      "signed": "Hannes Marmsoler",
+      "anchor": "art-2",
+      "path": "/lectura/cm337/",
+      "title": "Un lingue inter du continentes"
+    }
+  ],
+  "vicente-costalago": [
+    {
+      "year": 2022,
+      "code": "Cosmoglotta · Nr 329",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm329",
+      "signed": "Vicente Costalago",
+      "anchor": "art-2",
+      "path": "/lectura/cm329/",
+      "title": "Litteratura in Occidental"
+    },
+    {
+      "year": 2022,
+      "code": "Cosmoglotta · Nr 329",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm329",
+      "signed": "Vicente Costalago",
+      "anchor": "art-3",
+      "path": "/lectura/cm329/",
+      "title": "Bibliografie de ovres e textus litterari in Occidental"
+    },
+    {
+      "year": 2022,
+      "code": "Cosmoglotta · Nr 330",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm330",
+      "signed": "Vicente Costalago",
+      "anchor": "art-2",
+      "path": "/lectura/cm330/",
+      "title": "Al lingue"
+    },
+    {
+      "year": 2023,
+      "code": "Cosmoglotta · Nr 331",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm331",
+      "signed": "Vicente Costalago",
+      "anchor": "art-1",
+      "path": "/lectura/cm331/",
+      "title": "Situation actual de nor lingue · Esque it es plu bon o plu mal?"
+    },
+    {
+      "year": 2024,
+      "code": "Cosmoglotta · Nr 334",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm334",
+      "signed": "Vicente Costalago",
+      "anchor": "art-3",
+      "path": "/lectura/cm334/",
+      "title": "Claude Gacond"
+    },
+    {
+      "year": 2024,
+      "code": "Cosmoglotta · Nr 334",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm334",
+      "signed": "Vicente Costalago",
+      "anchor": "art-4",
+      "path": "/lectura/cm334/",
+      "title": "Li beson del viage del heróe in nor vives"
+    },
+    {
+      "year": 2025,
+      "code": "Cosmoglotta · Nr 336",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm336",
+      "signed": "Vicente Costalago",
+      "anchor": "art-2",
+      "path": "/lectura/cm336/",
+      "title": "Un lingue es un dialecte con un armé e un marine"
+    },
+    {
+      "year": 2025,
+      "code": "Cosmoglotta · Nr 336",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm336",
+      "signed": "Vicente Costalago",
+      "anchor": "art-5",
+      "path": "/lectura/cm336/",
+      "title": "On ne save quo on have til quande on perdi it"
+    },
+    {
+      "year": 2026,
+      "code": "Cosmoglotta · Nr 337",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm337",
+      "signed": "Vicente Costalago",
+      "anchor": "art-4",
+      "path": "/lectura/cm337/",
+      "title": "Li chimere de atinger pace per un lingue universal neutral"
+    }
+  ],
+  "dorlota-burdon": [
+    {
+      "year": 2022,
+      "code": "Cosmoglotta · Nr 330",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm330",
+      "signed": "Dorlota Burdon",
+      "anchor": "art-5",
+      "path": "/lectura/cm330/",
+      "title": "Li unesim impression"
+    },
+    {
+      "year": 2023,
+      "code": "Cosmoglotta · Nr 331",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm331",
+      "signed": "Dorlota Burdon",
+      "anchor": "art-4",
+      "path": "/lectura/cm331/",
+      "title": "Li balansuore"
+    }
+  ],
+  "tazio-carlevaro": [
+    {
+      "year": 2023,
+      "code": "Cosmoglotta · Nr 332",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm332",
+      "signed": "Tazio Carlevaro",
+      "anchor": "art-2",
+      "path": "/lectura/cm332/",
+      "title": "Li situation actual del movementes por li lingue artificial"
+    }
+  ],
+  "waldemar-napora": [
+    {
+      "year": 2023,
+      "code": "Cosmoglotta · Nr 332",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm332",
+      "signed": "Waldemar Napora",
+      "anchor": "art-4",
+      "path": "/lectura/cm332/",
+      "title": "Li borgo de montes e gufes"
+    }
+  ],
+  "josef-kresina": [
+    {
+      "year": 2024,
+      "code": "Cosmoglotta · Nr 333",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm333",
+      "signed": "Trad. Josef Křesina",
+      "anchor": "art-3",
+      "path": "/lectura/cm333/",
+      "title": "Bell verdi forestes"
+    }
+  ],
+  "karl-may": [
+    {
+      "year": 2024,
+      "code": "Cosmoglotta · Nr 334",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm334",
+      "signed": "Karl May",
+      "anchor": "art-6",
+      "path": "/lectura/cm334/",
+      "title": "Li heróes del vapor · Robert Fulton"
+    }
+  ],
+  "leo-stief": [
+    {
+      "year": 2025,
+      "code": "Cosmoglotta · Nr 335",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm335",
+      "signed": "Leo Stief",
+      "anchor": "art-2",
+      "path": "/lectura/cm335/",
+      "title": "Un regul alternativ por li derivation"
+    }
+  ],
+  "ludwig-hasler": [
+    {
+      "year": 2025,
+      "code": "Cosmoglotta · Nr 335",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm335",
+      "signed": "Ludwig Hasler",
+      "anchor": "art-4",
+      "path": "/lectura/cm335/",
+      "title": "Credentes noi es in omni casu"
+    }
+  ],
+  "patricia-schmidt": [
+    {
+      "year": 2025,
+      "code": "Cosmoglotta · Nr 336",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm336",
+      "signed": "Patricia Schmidt",
+      "anchor": "art-6",
+      "path": "/lectura/cm336/",
+      "title": "Li Calme del Autun"
+    }
+  ],
+  "bedrich-plavec": [
+    {
+      "year": 2026,
+      "code": "Cosmoglotta · Nr 338",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm338",
+      "signed": "Bedřich Plavec",
+      "anchor": "art-1",
+      "path": "/lectura/cm338/",
+      "title": "Car letores"
+    },
+    {
+      "year": 2026,
+      "code": "Cosmoglotta · Nr 338",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm338",
+      "signed": "Bedřich Plavec",
+      "anchor": "art-2",
+      "path": "/lectura/cm338/",
+      "title": "Alquó pri vor departent redactores · Bedřich Plavec"
+    }
+  ],
+  "erich-werner": [
+    {
+      "year": 2026,
+      "code": "Cosmoglotta · Nr 338",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm338",
+      "signed": "Erich Werner",
+      "anchor": "art-1",
+      "path": "/lectura/cm338/",
+      "title": "Car letores"
+    },
+    {
+      "year": 2026,
+      "code": "Cosmoglotta · Nr 338",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm338",
+      "signed": "Erich Werner",
+      "anchor": "art-3",
+      "path": "/lectura/cm338/",
+      "title": "Erich Werner"
+    }
+  ]
+}

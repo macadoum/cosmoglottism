@@ -4,14 +4,14 @@ const read = file => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file, data) => writeFileSync(file, JSON.stringify(data));
 
 export function publishBulletins() {
-  const catalogue = read('data/helvetia.json');
-  const content = read('data/bulletins.json');
+  const catalogue = [...read('data/helvetia.json'), ...read('data/periodica.json')];
+  const content = {...read('data/bulletins.json'), ...read('data/periodica_text.json')};
   const base = '_site/lectura/';
   for (const asset of ['reader.js','reader.css','viewport.js','sheet.js']) {
     copyFileSync('themes/cosmoglotta-facsimile/static/' + asset,base + asset);
   }
   const nav = base + 'navigation.json';
-  const navigation = existsSync(nav) ? read(nav).filter(item => item.series !== 'H') : [];
+  const navigation = existsSync(nav) ? read(nav).filter(item => !['H','M','I'].includes(item.series)) : [];
   for (const issue of catalogue) {
     const {id, title, series, period, number, url} = issue;
     const {pages, articles, zones} = content[id];

@@ -12,12 +12,7 @@
 .swiss-years {position:sticky;top:0;z-index:2;display:flex;background:var(--paper);border-block:1px solid var(--rule)}
 .swiss-years a {flex:1;text-align:center;padding:1rem 0;font:650 clamp(.87rem,2.4vw,1.08rem) var(--sans);text-decoration:none}
 .swiss-years a:hover,.swiss-years a:focus-visible {background:var(--accent-surface)}
-.swiss:has(#annu-1928:target) [href="#annu-1928"],
-.swiss:has(#annu-1929:target) [href="#annu-1929"],
-.swiss:has(#annu-1930:target) [href="#annu-1930"],
-.swiss:has(#annu-1931:target) [href="#annu-1931"],
-.swiss:has(#annu-1932:target) [href="#annu-1932"],
-.swiss:has(#annu-1933:target) [href="#annu-1933"] {background:var(--accent);color:white}
+.swiss-years [aria-current] {background:var(--accent);color:white}
 .swiss-line {margin-left:7px;border-left:1px solid var(--rule)}
 .swiss-line section {position:relative;scroll-margin-top:3rem;padding:2.6rem 0 2.6rem 2rem;display:grid;grid-template-columns:21% 1fr;gap:4%}
 .swiss-line section::before {content:"";position:absolute;top:3.55rem;left:-7px;width:13px;height:13px;border-radius:50%;background:var(--red);outline:6px solid var(--paper)}
@@ -45,4 +40,16 @@
   .swiss-line ol {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem .85rem}
   .swiss-number,.swiss-source {font-size:.72rem}
   .swiss-head button {padding-inline:.75rem}
+}
+
+.periodical .swiss-head h1 {font-size:clamp(2.6rem,6.1vw,5.1rem);text-wrap:balance}
+.periodical .swiss-lead {max-width:235px;justify-self:center}
+.periodical .swiss-line ol {grid-template-columns:repeat(2,minmax(0,1fr));max-width:38rem;gap:2rem clamp(1rem,4vw,3rem)}
+.periodical .swiss-line li img {aspect-ratio:3/4;background:transparent;object-fit:contain;box-shadow:none;filter:drop-shadow(0 3px 4px #30240e26)}
+.periodical .swiss-line li a {text-align:center}
+.periodical .swiss-line strong {font-size:clamp(1rem,1.9vw,1.33rem)}
+@media(max-width:520px) {
+  .periodical .swiss-line ol {gap:1.55rem .7rem}
+  .periodical .swiss-line strong {overflow-wrap:normal;font-size:clamp(.88rem,3.8vw,1.06rem)}
+  .periodical .swiss-number {letter-spacing:.02em}
 }

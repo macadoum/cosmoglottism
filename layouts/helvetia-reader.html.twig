@@ -1,5 +1,6 @@
-{% set issue = site.data.helvetia|filter(n => n.id == page.issue_id)|first %}
-{% set bulletin = site.data.bulletins[page.issue_id] %}
+{% set historic = page.series_code == 'H' %}
+{% set issue = (historic ? site.data.helvetia : site.data.periodica)|filter(n => n.id == page.issue_id)|first %}
+{% set bulletin = historic ? site.data.bulletins[page.issue_id] : site.data.periodica_text[page.issue_id] %}
 <!doctype html>
 <html lang="ie">
 <head>

@@ -19,6 +19,7 @@ try {
   await page.goto('/annus/');
   assert.equal(await page.locator('.calendar-issue').count(),255);
   assert.equal(await page.locator('.calendar-issue[href*="helvetia"],.calendar-issue[href^="/lectura/h"]').count(),0);
+  await page.click('.publications summary');
   await page.click('.site-header a[href="/helvetia/"]');
   assert.equal(await page.locator('.swiss-line li').count(),34);
   assert.equal(await page.locator('.swiss-line section').count(),6);

@@ -1,6 +1,7 @@
 {% extends 'base.html.twig' %}
-{% set issue = site.data.helvetia|filter(n => n.id == page.issue_id)|first %}
-{% set bulletin = site.data.bulletins[page.issue_id] %}
+{% set historic = page.series_code == 'H' %}
+{% set issue = (historic ? site.data.helvetia : site.data.periodica)|filter(n => n.id == page.issue_id)|first %}
+{% set bulletin = historic ? site.data.bulletins[page.issue_id] : site.data.periodica_text[page.issue_id] %}
 {% block head %}
   <link rel="stylesheet" href="/css/reading.css">
   <script type="module" src="/js/issue.js"></script>
@@ -11,7 +12,7 @@
   <header class="issue-masthead">
     <h1>{{ issue.title }}</h1>
     <div class="issue-deck">
-      <a href="/helvetia/#annu-{{ issue.year }}">Helvetia · {{ issue.year }}</a>
+      <a href="{{ issue.home|default('/helvetia/') }}#annu-{{ issue.year }}">{{ issue.collection|default('Helvetia') }} · {{ issue.year }}</a>
       <p>{{ issue.period }}</p>
     </div>
   </header>
@@ -28,16 +29,20 @@
       </details>
     </aside>
     <div class="reading">
-      <p class="editorial-note">{% if issue.transcript %}PBworks · {% endif %}{{ issue.notice }}</p>
+      <p class="editorial-note">{% if issue.transcript %}PBworks · {% elseif not historic %}{{ issue.status }} · {% endif %}{{ issue.notice }}</p>
       <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
-           data-series="H" data-year="{{ issue.year }}" data-pagefind-meta="title[data-title], periode[data-period]"
+           data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-pagefind-meta="title[data-title], periode[data-period]"
            data-pagefind-filter="Serie[data-series], Annu[data-year]">
         {% include 'bulletin-text.html.twig' with { viewer:false } %}
       </div>
       <details class="references">
         <summary>Fontes del númere</summary>
         <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
-        <a href="{{ issue.iiif }}">Manifest IIIF</a>
+        {% if historic %}<a href="{{ issue.iiif }}">Manifest IIIF</a>{% else %}
+          <a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'M' ? 'Interlingue-Union' : 'IE-Munde' }}</a>
+          {% if issue.license|default %}<a href="{{ issue.license }}">{{ 'publicdomain/mark' in issue.license ? 'Public Domain Mark 1.0' : 'CC ' ~ (issue.license|split('/')|slice(-3,1)|first|upper) ~ ' 4.0' }}</a>{% endif %}
+          {% if issue.ocrSource|default %}<a href="{{ issue.ocrSource }}">OCR · Internet Archive</a>{% endif %}
+        {% endif %}
         {% if issue.transcript %}<a href="{{ issue.transcript }}">Transcription · PBworks</a>{% endif %}
       </details>
     </div>

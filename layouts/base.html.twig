@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }}{% if page.title != 'Cosmoglotta' %} · Cosmoglotta{% endif %}</title>
-  <meta name="description" content="Archives digital de Cosmoglotta, Helvetia e Svissia in Occidental-Interlingue.">
+  <meta name="description" content="Archives digital de Cosmoglotta, Helvetia, Svissia e IE-Munde in Occidental-Interlingue.">
   <link rel="stylesheet" href="/css/revue.css">
+  <script defer src="/js/publications.js"></script>
   {% block head %}{% endblock %}
 </head>
 <body class="{% block body_class %}{% endblock %}">
@@ -18,7 +19,15 @@
         <a href="/annus/"{% if page.layout == 'years' %} aria-current="page"{% endif %}>Annus</a>
         <a href="/cronologie/"{% if page.layout == 'timeline' %} aria-current="page"{% endif %}>Cronologie</a>
         <a href="/autores/"{% if page.layout == 'authors' %} aria-current="page"{% endif %}>Autores</a>
-        <a href="/helvetia/"{% if page.layout in ['helvetia','bulletin'] %} aria-current="page"{% endif %}>Helvetia</a>
+        <details class="publications">
+          <summary>Revúes</summary>
+          <div>
+            <a href="/#numeros">Kosmoglott e Cosmoglotta <small>1922–1950</small></a>
+            <a href="/helvetia/">Helvetia e Svissia <small>1928–1933</small></a>
+            <a href="/ie-munde/">IE-Munde <small>2010–2015</small></a>
+            <a href="/cosmoglotta-modern/">Cosmoglotta modern <small>2021–2026</small></a>
+          </div>
+        </details>
         <a href="/sercha/"{% if page.layout == 'search' %} aria-current="page"{% endif %}>Sercha</a>
       </nav>
     </div>

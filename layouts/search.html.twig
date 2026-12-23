@@ -2,7 +2,7 @@
 {% block body_class %}search-page{% endblock %}
 {% block head %}<script type="module" src="/js/search.js"></script>{% endblock %}
 {% block main %}
-{% set issues = site.data.catalogue|filter(n => n.transcript is defined or site.data.ocr[n.id] is defined) %}
+{% set issues = site.data.catalogue|filter(n => n.transcript is defined or site.data.ocr[n.id] is defined)|merge(site.data.periodica) %}
 {% set years = issues|map(n => n.year)|reduce((years, year) => year in years ? years : years|merge([year]), [])|sort %}
 <main id="contenete" class="frame search">
   <h1>Sercha in li archives</h1>
@@ -14,7 +14,7 @@
     </div>
     <div class="search-filters">
       <label>Publication
-        <select name="serie"><option value="">Omni</option><option>A</option><option>B</option><option value="H">Helvetia · Svissia</option></select>
+        <select name="serie"><option value="">Omni</option><option>A</option><option>B</option><option value="H">Helvetia · Svissia</option><option value="M">Cosmoglotta modern</option><option value="I">IE-Munde</option></select>
       </label>
       <label>Annu
         <select name="annu">
@@ -25,7 +25,7 @@
       <label>Textu
         <select name="textu">
           <option value="">Omni textus</option>
-          <option value="editorial">Transcription editorial</option>
+          <option value="editorial">Transcription o textu del PDF</option>
           <option value="ocr">OCR provisori</option>
         </select>
       </label>

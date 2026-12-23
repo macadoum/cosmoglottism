@@ -1,29 +1,39 @@
 {% extends 'base.html.twig' %}
-{% block body_class %}swiss{% endblock %}
-{% block head %}<link rel="stylesheet" href="/css/helvetia.css">{% endblock %}
+{% block body_class %}swiss{% if page.series_code|default('H') != 'H' %} periodical{% endif %}{% endblock %}
+{% block head %}<link rel="stylesheet" href="/css/helvetia.css"><script defer src="/js/periodica.js"></script>{% endblock %}
 {% block main %}
-{% set issues = site.data.helvetia %}
+{% set series = page.series_code|default('H') %}
+{% set issues = series == 'H' ? site.data.helvetia : site.data.periodica|filter(n => n.series == series) %}
+{% set years = issues|map(n => n.year)|reduce((years,y) => y in years ? years : years|merge([y]),[]) %}
+{% set last = issues|last %}
+{% set name = series == 'H' ? 'Svissia e Helvetia' : page.title %}
 <main class="frame" id="contenete">
   <header class="swiss-head">
     <div>
-      <p class="swiss-label">Svissia e Helvetia · 1928–1933</p>
-      <h1>Helvetia</h1>
+      <p class="swiss-label">{{ name }} · {{ years|first }}–{{ years|last }}</p>
+      <h1>{{ series == 'H' ? 'Helvetia' : name }}</h1>
+      {% if series == 'M' %}
+      <p>Organ oficial del Interlingue-Union. Li {{ issues|length }} semestral númeres del collection, de nr 327 a nr 338, continua li historie de <a href="/#numeros">Cosmoglotta</a>.</p>
+      {% elseif series == 'I' %}
+      <p>Revúe in Interlingue-Occidental publicat in li internet. Li {{ issues|length }} númeres reuni novas, litteratura, lectiones de conversation e articules pri li munde.</p>
+      {% else %}
       <p>Organ del Sviss Association por Occidental. Li collection contene {{ issues|length }} númeres, del unesim exemplares de <em>Svissia</em> in ti archives til li fusion con <em>Cosmoglotta</em>.</p>
+      {% endif %}
       <form method="get" action="/sercha/" role="search">
-        <input type="hidden" name="serie" value="H">
-        <input type="search" name="q" aria-label="Serchar in Svissia e Helvetia" placeholder="Parol o frase…" required maxlength="250">
+        <input type="hidden" name="serie" value="{{ series }}">
+        <input type="search" name="q" aria-label="Serchar in {{ name }}" placeholder="Parol o frase…" required maxlength="250">
         <button type="submit">Serchar</button>
       </form>
     </div>
-    <a class="swiss-lead" href="/lectura/h193311/" aria-label="Helvetia · Novembre–Decembre 1933">
-      <img src="{{ (issues|last).cover }}" width="525" height="429" alt="Helvetia · Novembre–Decembre 1933">
+    <a class="swiss-lead" href="{{ last.url }}" aria-label="{{ last.title }} · {{ last.period }}">
+      <img src="{{ last.cover }}" alt="{{ last.title }} · {{ last.period }}">
     </a>
   </header>
   <nav class="swiss-years" aria-label="Ear al annu">
-    {% for year in 1928..1933 %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
+    {% for year in years %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
   </nav>
   <div class="swiss-line">
-    {% for year in 1928..1933 %}
+    {% for year in years %}
     <section id="annu-{{ year }}" aria-labelledby="tit-{{ year }}">
       <div class="swiss-date">
         <h2 id="tit-{{ year }}">{{ year }}</h2>
@@ -31,6 +41,18 @@
         {% elseif year == 1929 %}<p><a href="/lectura/h192902/#art-8">Li nov titul <em>Helvetia</em></a> apari in nr 9. Li númeres 8, 10 e 11 manca in ti collection.</p>
         {% elseif year == 1930 %}<p>Un númere por chascun periode de du mensus.</p>
         {% elseif year == 1933 %}<p><a href="/lectura/h193311/#art-ocr-3">Fusion con <em>Cosmoglotta</em></a> in li ultim númere.</p>
+        {% elseif year == 2010 %}<p><a href="/lectura/ie1/#art-2">Li unesim editorial</a> de Valodnieks.</p>
+        {% elseif year == 2011 %}<p><a href="/lectura/ie3/#art-5">Li munde in li futur</a> in nr 3.</p>
+        {% elseif year == 2012 %}<p><a href="/lectura/ie5/#art-7">Li munde in li futur</a>, duesim parte.</p>
+        {% elseif year == 2013 %}<p><a href="/lectura/ie7/#art-7">Conversation in Interlingue</a>, settim parte.</p>
+        {% elseif year == 2014 %}<p><a href="/lectura/ie8/#art-7">Esque Interlingue have du ortografies?</a></p>
+        {% elseif year == 2015 %}<p><a href="/lectura/ie11/#art-7">Li Tunnel</a>, raconta original.</p>
+        {% elseif year == 2021 %}<p>80-im annu de publication. <a href="/lectura/cm327/#art-2">Alrond e li magic fox</a> de Evgeny A. Khvalkov.</p>
+        {% elseif year == 2022 %}<p><a href="/lectura/cm329/#art-1">100-im anniversarie</a> de Occidental.</p>
+        {% elseif year == 2023 %}<p>Vicente Costalago e Tazio Carlevaro discusse <a href="/lectura/cm332/#art-2">li situation del lingues artificial</a>.</p>
+        {% elseif year == 2024 %}<p><a href="/lectura/cm334/#art-2">Ultim adío a Claude Gacond</a>.</p>
+        {% elseif year == 2025 %}<p><a href="/lectura/cm336/#art-1">Li aparition de Cosmoglotta Comunité</a>.</p>
+        {% elseif year == 2026 %}<p><a href="/lectura/cm338/#art-1">Li ultim editorial</a> de Bedřich Plavec e Erich Werner.</p>
         {% endif %}
       </div>
       <ol>
@@ -50,9 +72,15 @@
   </div>
   <aside class="swiss-foot">
     <h2>Fontes</h2>
+    {% if series == 'M' %}
+    <p>PDF del Interlingue-Union che <a href="https://archive.org/search?query=creator%3A%22Interlingue-Union%22&amp;sort=-date">Internet Archive</a>. Li dates seque li númeres printat. Del nr 331 li textu per OCR es provisori. Ples verificar it in li facsimile.</p>
+    {% elseif series == 'I' %}
+    <p><a href="https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html">Índex original de IE-Munde</a> · <a href="https://archive.org/details/iemunde11">PDF che Internet Archive</a>. Li textu es extraet del PDF. Li sommarie seque li comense del articules.</p>
+    {% else %}
     <p>Facsimiles del <a href="https://anno.onb.ac.at/cgi-content/anno-plus?aid=e1e&amp;">Österreichische Nationalbibliothek</a>.
       Transcriptiones de <a href="https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage">PBworks</a> til julí–august 1930 (págine 76).
       Li textus per OCR es provisori e posse contener erras. Ples consultar li images original.</p>
+    {% endif %}
   </aside>
 </main>
 {% endblock %}

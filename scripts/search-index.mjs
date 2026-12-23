@@ -8,6 +8,7 @@ import { searchText } from '../static/js/matches.js';
 // because some issues also contain an editorial transcription.
 const catalogue = JSON.parse(readFileSync('data/catalogue.json', 'utf8'));
 catalogue.push(...JSON.parse(readFileSync('data/helvetia.json','utf8')));
+catalogue.push(...JSON.parse(readFileSync('data/periodica.json','utf8')));
 const supplements = JSON.parse(readFileSync('data/ocr.json', 'utf8'));
 const readers = existsSync('data/readers.json');
 const years = new Map();
@@ -23,7 +24,7 @@ for (const { id, path, series, year, date, transcript } of catalogue) {
   if (!transcription && !ocr) continue;
   if (!years.has(year)) years.set(year, []);
   const citations = new Map();
-  const reader = readers || series === 'H' ? readerLinks(id, document, supplements[id], citations) : undefined;
+  const reader = readers || ['H','M','I'].includes(series) ? readerLinks(id, document, supplements[id], citations) : undefined;
   if (reader) {
     for (const [anchor, article] of citations) {
       destinations.set(path + '#' + anchor, '/lectura/' + id + '/#' + article);

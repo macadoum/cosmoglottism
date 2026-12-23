@@ -1,8 +1,8 @@
 {% extends 'guide.html.twig' %}
 {% block guide %}
-{% set directory = site.data.autores %}
+{% set directory = site.data.autores|merge(site.data.periodica_authors)|sort((a,b) => a.letter <=> b.letter) %}
 <header class="guide-head">
-  <p class="kicker">Índex · 1922–1950</p>
+  <p class="kicker">Índex · 1922–2026</p>
   <h1>Autores e signatures</h1>
   <p>Trova li articules, traductiones e rubricas per nómine o signatura. Li índex es partial. Initiales íncert resta separat.</p>
 </header>
@@ -21,6 +21,8 @@
     <option value="A">Serie A</option>
     <option value="B">Serie B</option>
     <option value="H">Helvetia · Svissia</option>
+    <option value="M">Cosmoglotta modern</option>
+    <option value="I">IE-Munde</option>
   </select>
   <button type="button" class="clear-guide" hidden>Anullar filtres</button>
 </div>
@@ -37,7 +39,7 @@
     {% set letter = p.letter %}
     <h2 id="lit-{{ letter }}">{{ letter }}</h2>
   {% endif %}
-  {% set works = p.works|merge(site.data.helvetia_works[p.slug]|default([])) %}
+  {% set works = p.works|merge(site.data.helvetia_works[p.slug]|default([]))|merge(site.data.periodica_works[p.slug]|default([])) %}
   <details id="{{ p.slug }}" class="person" data-letter="{{ p.letter }}">
     <summary>
       <span class="by-name">{{ p.name }}</span>
@@ -58,7 +60,7 @@
       {% for work in works %}
         {% set reader = work.kind == 'reader' and site.data.readers is defined %}
         {% set target = reader ? '/lectura/' ~ work.issue ~ '/#' ~ work.anchor : (work.kind == 'reader' ? work.path : work.path ~ '#' ~ work.anchor) %}
-        <li data-series="{{ work.kind == 'bulletin' ? 'H' : work.code|first }}"><a href="{{ target }}">
+        <li data-series="{{ work.kind == 'bulletin' ? work.series|default('H') : work.code|first }}"><a href="{{ target }}">
           <span class="reference">{{ work.year }} · {{ work.code }}</span>
           <span class="work-title">{{ work.title }}</span>
           <span class="signature">{{ work.signed }}{% if work.kind == 'ocr' %} · OCR{% elseif reader %} · Facsimile{% endif %}</span>

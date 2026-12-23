@@ -20,13 +20,15 @@
 {% endmacro %}
 {% import _self as ui %}
 <header>
-  {% if page.series_code == 'H' %}
+  {% if page.series_code in ['M','I'] %}
+  <a class="brand" href="{{ issue.home }}" title="{{ issue.collection }}">{{ ui.icon('book') }}{{ issue.publication }}</a>
+  {% elseif page.series_code == 'H' %}
   <a class="brand" href="/helvetia/" title="Helvetia">{{ ui.icon('book') }}Helvetia</a>
   {% else %}
   <a class="brand" href="/" title="Cosmoglotta">{{ ui.icon('book') }}Cosmoglotta</a>
   {% endif %}
   <button id="issues" aria-haspopup="dialog" title="Archives">
-    <strong>{% if page.series_code != 'H' %}Serie {{ page.series_code }} · {% elseif issue.publication == 'Svissia' %}Svissia · {% endif %}Nr {{ page.number }}</strong><span>{{ page.period }}</span>{{ ui.icon('down') }}
+    <strong>{% if page.series_code not in ['H','I','M'] %}Serie {{ page.series_code }} · {% elseif page.series_code == 'H' and issue.publication == 'Svissia' %}Svissia · {% endif %}Nr {{ page.number }}</strong><span>{{ page.period }}</span>{{ ui.icon('down') }}
   </button>
   <button id="toc" aria-label="Sommarie" aria-haspopup="dialog">{{ ui.icon('list') }}<span>Sommarie</span></button>
   {{ ui.control('info','info','Fontes e comandes') }}
@@ -87,6 +89,10 @@
   <p id="notice"></p>
   <p><a id="original">Facsimile</a><br>
   <a id="text">Transcription · {{ page.series_code == 'H' ? 'PBworks' : 'Occidental-lang.com' }}</a></p>
-  <p>Li jures de republication resta a verificar.</p>
+  {% if page.series_code in ['M','I'] %}
+  <p><a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'M' ? 'Interlingue-Union' : 'IE-Munde' }}</a>
+    {% if issue.license|default %}<br><a href="{{ issue.license }}">{{ 'publicdomain/mark' in issue.license ? 'Public Domain Mark 1.0' : 'CC ' ~ (issue.license|split('/')|slice(-3,1)|first|upper) ~ ' 4.0' }}</a>{% endif %}
+  </p>
+  {% else %}<p>Li jures de republication resta a verificar.</p>{% endif %}
   <a href="https://cecil.app/">Creat con Cecil</a>
 </template>

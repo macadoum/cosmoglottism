@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "valodnieks",
+    "name": "Valodnieks",
+    "letter": "V",
+    "works": []
+  },
+  {
+    "slug": "thomas-schmidt",
+    "name": "Thomas Schmidt",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "evgeny-a-khvalkov",
+    "name": "Evgeny A. Khvalkov",
+    "letter": "K",
+    "works": []
+  },
+  {
+    "slug": "hannes-marmsoler",
+    "name": "Hannes Marmsoler",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "vicente-costalago",
+    "name": "Vicente Costalago",
+    "letter": "C",
+    "works": []
+  },
+  {
+    "slug": "dorlota-burdon",
+    "name": "Dorlota Burdon",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "tazio-carlevaro",
+    "name": "Tazio Carlevaro",
+    "letter": "C",
+    "works": []
+  },
+  {
+    "slug": "waldemar-napora",
+    "name": "Waldemar Napora",
+    "letter": "N",
+    "works": []
+  },
+  {
+    "slug": "josef-kresina",
+    "name": "Josef Křesina",
+    "letter": "K",
+    "works": []
+  },
+  {
+    "slug": "karl-may",
+    "name": "Karl May",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "leo-stief",
+    "name": "Leo Stief",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "ludwig-hasler",
+    "name": "Ludwig Hasler",
+    "letter": "H",
+    "works": []
+  },
+  {
+    "slug": "patricia-schmidt",
+    "name": "Patricia Schmidt",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "bedrich-plavec",
+    "name": "Bedřich Plavec",
+    "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "erich-werner",
+    "name": "Erich Werner",
+    "letter": "W",
+    "works": []
+  }
+]

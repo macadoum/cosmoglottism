@@ -1,0 +1,190 @@
+[
+  {
+    "id": "ie1",
+    "number": "1",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde01.pdf",
+    "sha256": "1262065c494c3e4d5f65732d0282192ad2b94bbe8289cb89ed0a6f058034e0e4",
+    "original": "https://web.archive.org/web/20231211032038/https://ie-munde.hpage.com/get_file.php?id=23540522&vnr=979228"
+  },
+  {
+    "id": "ie2",
+    "number": "2",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde2.pdf",
+    "sha256": "1b04e31815d360bb26bf15e0ab289fec01e4b366b32c044d62b0c84a8adcb595",
+    "original": "https://web.archive.org/web/20231211032038/https://ie-munde.hpage.com/get_file.php?id=23540523&vnr=699506"
+  },
+  {
+    "id": "ie3",
+    "number": "3",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde3.pdf",
+    "sha256": "0dfb2c2f27f1af833541d9db705a4ab0dcc7d1c8177c70d31d25f4298b85f229",
+    "original": "https://web.archive.org/web/20231211032038/https://ie-munde.hpage.com/get_file.php?id=23540524&vnr=828381"
+  },
+  {
+    "id": "ie4",
+    "number": "4",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde4.pdf",
+    "sha256": "b96dfa3083a7e1274647d33639e0da7d37ac2e21d936777b7a5e150b8f2e844c",
+    "original": "https://web.archive.org/web/20231211032038/https://ie-munde.hpage.com/get_file.php?id=23540527&vnr=301058"
+  },
+  {
+    "id": "ie5",
+    "number": "5",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde5.pdf",
+    "sha256": "4c834d7729fddfe191c51d15d2fb43e04e4b24644a719f7f7c2088dd8bc75c07",
+    "original": "https://web.archive.org/web/20231211032038/https://ie-munde.hpage.com/get_file.php?id=23540526&vnr=693525"
+  },
+  {
+    "id": "ie6",
+    "number": "6",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde6.pdf",
+    "sha256": "6c55cbaaa3613d4fc7e40d5cd245cae5d775e28a9519b4005b173d701def23ef",
+    "original": "https://web.archive.org/web/20231211032038/https://ie-munde.hpage.com/get_file.php?id=23864307&vnr=189579"
+  },
+  {
+    "id": "ie7",
+    "number": "7",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde7.pdf",
+    "sha256": "5ab20b32f927ab85a7ccd110a7987e126715807e0240b717f8a3c1b1398e0d8a",
+    "original": "https://web.archive.org/web/20231211032038/https://ie-munde.hpage.com/get_file.php?id=25152598&vnr=683875"
+  },
+  {
+    "id": "ie8",
+    "number": "8",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde8.pdf",
+    "sha256": "0b00976467e88673198c972c4b9503a060d053c9392dc401e8681a4b62429546",
+    "original": "https://web.archive.org/web/20231211032038/https://www.ie-munde.com/get_file.php?id=26214802&vnr=187809"
+  },
+  {
+    "id": "ie9",
+    "number": "9",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde9.pdf",
+    "sha256": "555729ecb7cf8eed963d109ad63593def9e0f226798e2a6f6d25d9fb168acfa2",
+    "original": "https://web.archive.org/web/20231211032038/https://www.ie-munde.com/get_file.php?id=27875709&vnr=644921"
+  },
+  {
+    "id": "ie10",
+    "number": "10",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/iemunde10.pdf",
+    "sha256": "1b63d66203400f1f036f82a2a177a0b3cade40e73d995f5f6d6b9a48cab3c349",
+    "original": "https://web.archive.org/web/20231211032038/https://www.ie-munde.com/get_file.php?id=28664798&vnr=961937"
+  },
+  {
+    "id": "ie11",
+    "number": "11",
+    "scan": "https://archive.org/details/iemunde11",
+    "pdf": "https://archive.org/download/iemunde11/IE-Munde11.pdf",
+    "sha256": "9465cad228823aebc9955cc4556f0991b7876de6cda5ac832fa728fbcc5ecf14",
+    "original": "https://web.archive.org/web/20231211032038/https://www.ie-munde.com/get_file.php?id=29931939&vnr=906163"
+  },
+  {
+    "id": "cm327",
+    "number": "327",
+    "scan": "https://archive.org/details/cg-327-2021-1",
+    "pdf": "https://archive.org/download/cg-327-2021-1/Cg_327_2021-1.pdf",
+    "sha256": "81a1cfd3f9663c663cc3e434653ef30c92164dd94ad62c0214bed07a289781ff",
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+  },
+  {
+    "id": "cm328",
+    "number": "328",
+    "scan": "https://archive.org/details/cosmoglotta-328-2021",
+    "pdf": "https://archive.org/download/cosmoglotta-328-2021/Cosmoglotta328_2021.pdf",
+    "sha256": "7e19514e53b77ffab882e6c6ccbd139626d11543b0d7ff76680df7bb5ccf7714"
+  },
+  {
+    "id": "cm329",
+    "number": "329",
+    "scan": "https://archive.org/details/cg-329-2022",
+    "pdf": "https://archive.org/download/cg-329-2022/Cg_329_2022.pdf",
+    "sha256": "a28201f0861c3492683091b2aa57d9e6dcca007b3f29cb7ff2436ee00cffed26",
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/"
+  },
+  {
+    "id": "cm330",
+    "number": "330",
+    "scan": "https://archive.org/details/cg-330-2022-el",
+    "pdf": "https://archive.org/download/cg-330-2022-el/Cg_330_2022_el.pdf",
+    "sha256": "041431d1359af7acd88256901e1300b219d63c0d2f62f2477f8379cdfeaabc11",
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/"
+  },
+  {
+    "id": "cm331",
+    "number": "331",
+    "scan": "https://archive.org/details/cosmoglotta_331.20023",
+    "pdf": "https://archive.org/download/cosmoglotta_331.20023/cosmoglotta_331.20023.pdf",
+    "sha256": "2fe63f3beadbe56952fcfc73c0b853008aca0e9231312fe8818026fdfb18650e",
+    "ocrSource": "https://archive.org/download/cosmoglotta_331.20023/cosmoglotta_331.20023_djvu.xml"
+  },
+  {
+    "id": "cm332",
+    "number": "332",
+    "scan": "https://archive.org/details/cg-331-2-2023-pdf",
+    "pdf": "https://archive.org/download/cg-331-2-2023-pdf/Cg331-2-2023-pdf.pdf",
+    "sha256": "430587486a8e6e2a14b3183a3c1850e778f0e71cd65605e0f7886cb5469ef128",
+    "ocrSource": "https://archive.org/download/cg-331-2-2023-pdf/Cg331-2-2023-pdf_djvu.xml"
+  },
+  {
+    "id": "cm333",
+    "number": "333",
+    "scan": "https://archive.org/details/cosmoglotta-333-2024",
+    "pdf": "https://archive.org/download/cosmoglotta-333-2024/Cosmoglotta_333_2024.pdf",
+    "sha256": "b425aa2fc22a9b81361626b6ac9537c8b71ca237c2a61d6d998f87183b762bca",
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "ocrSource": "https://archive.org/download/cosmoglotta-333-2024/Cosmoglotta_333_2024_djvu.xml"
+  },
+  {
+    "id": "cm334",
+    "number": "334",
+    "scan": "https://archive.org/details/cosmoglotta-334-2024",
+    "pdf": "https://archive.org/download/cosmoglotta-334-2024/Cosmoglotta_334_2024.pdf",
+    "sha256": "4bde00684e281bf33ea147a29b3f88864951fe1939ac63acf4add3eea2a55681",
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/"
+  },
+  {
+    "id": "cm335",
+    "number": "335",
+    "scan": "https://archive.org/details/cosmoglotta-335-2025",
+    "pdf": "https://archive.org/download/cosmoglotta-335-2025/Cosmoglotta_335_2025.pdf",
+    "sha256": "a422cc9ac0415b503275bb184b9d1a45e4912b775060e0c70f52e9bd71e2f647",
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "ocrSource": "https://archive.org/download/cosmoglotta-335-2025/Cosmoglotta_335_2025_djvu.xml"
+  },
+  {
+    "id": "cm336",
+    "number": "336",
+    "scan": "https://archive.org/details/cg-336-2025-2",
+    "pdf": "https://archive.org/download/cg-336-2025-2/Cg336-2025-2.pdf",
+    "sha256": "7c5b7554f26a88c6bff33ac3d14ff459c5ae6e454a4018c741b3a4aa64e82c03",
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "ocrSource": "https://archive.org/download/cg-336-2025-2/Cg336-2025-2_djvu.xml"
+  },
+  {
+    "id": "cm337",
+    "number": "337",
+    "scan": "https://archive.org/details/cg-337-2026-1",
+    "pdf": "https://archive.org/download/cg-337-2026-1/Cg337-2026-1.pdf",
+    "sha256": "931858464d1287eb87dbcca795a1fe45fc9e15893206c0277f59faef57c954c6",
+    "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "ocrSource": "https://archive.org/download/cg-337-2026-1/Cg337-2026-1_djvu.xml"
+  },
+  {
+    "id": "cm338",
+    "number": "338",
+    "scan": "https://archive.org/details/cg-338-2026-2_202612",
+    "pdf": "https://archive.org/download/cg-338-2026-2_202612/Cg338-2026-2.pdf",
+    "sha256": "65f74616c3d3ba1eaf414d389a57393cd1512ba205a530cad8ea1bb13b6911c7",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "ocrSource": "https://archive.org/download/cg-338-2026-2_202612/Cg338-2026-2_djvu.xml"
+  }
+]

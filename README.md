@@ -4,6 +4,23 @@ Archives historiques de la revue en Occidental-Interlingue, de 1922 à 1950. Le 
 
 [Consulter l’édition en ligne](https://cosmoglottism.netlify.app/).
 
+## Cosmoglotta moderne et IE-Munde
+
+Les deux collections disposent d’une chronologie illustrée par année, d’une recherche dédiée et du lecteur commun. Le menu Revúes permet de passer d’une collection à l’autre. Les identifiants de série `M` et `I` désignent [Cosmoglotta moderne](https://cosmoglottism.netlify.app/cosmoglotta-modern/) et [IE-Munde](https://cosmoglottism.netlify.app/ie-munde/). Le tableau des publications historiques conserve son périmètre.
+
+La compilation habituelle utilise les données et les images versionnées. Pour refaire l’import hors de la compilation, les 23 PDF sont décrits dans [sources/periodica.json](sources/periodica.json). Les liens d’origine, les dates et les exceptions figurent dans [le relevé de collation](sources/annotations/periodica.md). Les commandes suivantes partent de la racine du dépôt. Elles demandent les dépendances Python de requirements.txt et, pour le seul n° 334, le moteur OCR de Windows. La récupération contrôle les empreintes des PDF et préserve le cache existant. Les positions des articles sont définies dans l’importeur et les transcriptions dans les PDF ou le cache OCR. Les corrections doivent être reportées à ces sources avant toute régénération.
+
+```powershell
+python scripts/cache_periodica.py
+python scripts/render_periodica.py sources/cache/periodica .
+.\scripts\ocr_helvetia.ps1 -id cm334 -Cache (Resolve-Path sources/cache/periodica).Path
+python scripts/import_periodica.py
+npm run build
+python scripts/validate_periodica.py
+```
+
+Le contrôle interactif `node scripts/test_periodica.mjs` attend un serveur local sur le port 8314 ou une adresse fournie par `COSMOGLOTTA_URL`.
+
 ## Helvetia et Svissia
 
 La [chronologie illustrée](https://cosmoglottism.netlify.app/helvetia/) regroupe 34 fascicules par année, avec son propre champ de recherche. Le filtre `serie=H` recouvre les deux titres. Le tableau annuel et le catalogue historique restent réservés aux séries A et B. Les fac-similés utilisent le même lecteur. Dans les passages sans transcription de référence, une entrée du sommaire correspond à une vue OCR provisoire.

@@ -197,3 +197,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - 34 fascicules et 883 vues dans une chronologie séparée, accessible depuis l’accueil, le menu et le lecteur. Les 255 entrées du tableau de Kosmoglott et Cosmoglotta restent inchangées.
 - 426 sections issues de PBworks, 466 sections OCR provisoires et 1 072 zones de lecture. Les 14 sources textuelles, les 32 manifestes IIIF et les repères de collation sont documentés dans SOURCES.md et sources/annotations/helvetia.md.
 - L’index de recherche inclut 279 fascicules avec texte. Les tests de la collection sont dans scripts/validate_helvetia.py et scripts/test_helvetia.mjs. La relecture des transcriptions et des tracés reste à poursuivre.
+
+## Cosmoglotta moderne et IE-Munde
+
+- 12 numéros de Cosmoglotta, du n° 327 au n° 338, et 11 numéros d’IE-Munde, du n° 1 au n° 11. Les deux chronologies reprennent la présentation d’Helvetia. Le tableau historique conserve ses 255 entrées.
+- 296 pages, 330 zones de lecture et 175 sections dont 122 extraites des PDF et 53 en OCR provisoire. Les 15 nouvelles entrées de l’index des auteurs correspondent à des signatures relevées dans les fascicules. Les notices biographiques et les attributions restent à compléter.
+- La recherche porte sur 302 fascicules répartis sur 40 années. Les contrôles sont dans scripts/validate_periodica.py et scripts/test_periodica.mjs.
