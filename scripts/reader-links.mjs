@@ -60,14 +60,14 @@ export function readerLinks(id, document, ocr, citations) {
     let index = 0;
     for (const block of blocks(root)) {
       const anchor = block.closest('.review-article, details')?.id.replace(/^ocr-/, '') || 'front';
-      const key = provisional ? anchor : locate(block, anchor);
+      const key = provisional || block.hasAttribute('data-view') ? anchor : locate(block, anchor);
       const entry = sections.get(key);
       if (!entry) throw Error('Missing reader article: ' + id + '/' + key);
       const { pages, target } = entry;
       const citation = provisional ? 'ocr-' + anchor : anchor;
       if (citations && !citations.has(citation)) citations.set(citation, target.split('/').at(-1));
-      const number = marks.get(block);
-      const view = provisional && ocr.articles.find(a => a.id === key)?.view;
+      const number = Number(block.dataset.view) || marks.get(block);
+      const view = provisional && (number || ocr.articles.find(a => a.id === key)?.view);
       const page = pages.find(p => provisional ? p.view === view :
         p.key === number || p.label === 'Págine ' + number ||
         p.label.endsWith('· Págine ' + number) || p.label === 'Image ' + number) || pages[0];

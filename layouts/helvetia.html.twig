@@ -1,0 +1,58 @@
+{% extends 'base.html.twig' %}
+{% block body_class %}swiss{% endblock %}
+{% block head %}<link rel="stylesheet" href="/css/helvetia.css">{% endblock %}
+{% block main %}
+{% set issues = site.data.helvetia %}
+<main class="frame" id="contenete">
+  <header class="swiss-head">
+    <div>
+      <p class="swiss-label">Svissia e Helvetia · 1928–1933</p>
+      <h1>Helvetia</h1>
+      <p>Organ del Sviss Association por Occidental. Li collection contene {{ issues|length }} númeres, del unesim exemplares de <em>Svissia</em> in ti archives til li fusion con <em>Cosmoglotta</em>.</p>
+      <form method="get" action="/sercha/" role="search">
+        <input type="hidden" name="serie" value="H">
+        <input type="search" name="q" aria-label="Serchar in Svissia e Helvetia" placeholder="Parol o frase…" required maxlength="250">
+        <button type="submit">Serchar</button>
+      </form>
+    </div>
+    <a class="swiss-lead" href="/lectura/h193311/" aria-label="Helvetia · Novembre–Decembre 1933">
+      <img src="{{ (issues|last).cover }}" width="525" height="429" alt="Helvetia · Novembre–Decembre 1933">
+    </a>
+  </header>
+  <nav class="swiss-years" aria-label="Ear al annu">
+    {% for year in 1928..1933 %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
+  </nav>
+  <div class="swiss-line">
+    {% for year in 1928..1933 %}
+    <section id="annu-{{ year }}" aria-labelledby="tit-{{ year }}">
+      <div class="swiss-date">
+        <h2 id="tit-{{ year }}">{{ year }}</h2>
+        {% if year == 1928 %}<p><em>Svissia</em> · Bulletin mensual. Li serie ci comensa con nr 6.</p>
+        {% elseif year == 1929 %}<p><a href="/lectura/h192902/#art-8">Li nov titul <em>Helvetia</em></a> apari in nr 9. Li númeres 8, 10 e 11 manca in ti collection.</p>
+        {% elseif year == 1930 %}<p>Un númere por chascun periode de du mensus.</p>
+        {% elseif year == 1933 %}<p><a href="/lectura/h193311/#art-ocr-3">Fusion con <em>Cosmoglotta</em></a> in li ultim númere.</p>
+        {% endif %}
+      </div>
+      <ol>
+        {% for issue in issues|filter(n => n.year == year) %}
+        <li>
+          <a href="{{ issue.url }}">
+            <img src="{{ issue.cover }}" alt="" loading="lazy">
+            <span class="swiss-number">{{ issue.publication }} · Nr {{ issue.number }}</span>
+            <strong>{{ issue.period|split(' ')|first }}</strong>
+            <span class="swiss-source">{{ issue.total }} images · {{ issue.status }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ol>
+    </section>
+    {% endfor %}
+  </div>
+  <aside class="swiss-foot">
+    <h2>Fontes</h2>
+    <p>Facsimiles del <a href="https://anno.onb.ac.at/cgi-content/anno-plus?aid=e1e&amp;">Österreichische Nationalbibliothek</a>.
+      Transcriptiones de <a href="https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage">PBworks</a> til julí–august 1930 (págine 76).
+      Li textus per OCR es provisori e posse contener erras. Ples consultar li images original.</p>
+  </aside>
+</main>
+{% endblock %}

@@ -191,3 +191,9 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - Les 215 vues des fascicules principaux ont été traitées par OCR. Les 287 rubriques provisoires sont indexées. Les 22 pages des six suppléments conservent leur texte de référence, vérifié hors espaces et repères de navigation.
 - Le catalogue conserve 255 entrées. Les 265 accès aux publications comprennent 146 fascicules A, 107 fascicules B et 12 suppléments distincts. Les deux lacunes de 1923 restent documentées.
 - Tests de navigation sur les 2 539 vues et les 3 566 zones de la série A, avec les suppléments. Les contrôles mobiles portent aussi sur une recherche par nouveau fascicule, le sommaire, les liens profonds et l’ouverture des transcriptions OCR.
+
+## Helvetia et Svissia — 1928 à 1933
+
+- 34 fascicules et 883 vues dans une chronologie séparée, accessible depuis l’accueil, le menu et le lecteur. Les 255 entrées du tableau de Kosmoglott et Cosmoglotta restent inchangées.
+- 426 sections issues de PBworks, 466 sections OCR provisoires et 1 072 zones de lecture. Les 14 sources textuelles, les 32 manifestes IIIF et les repères de collation sont documentés dans SOURCES.md et sources/annotations/helvetia.md.
+- L’index de recherche inclut 279 fascicules avec texte. Les tests de la collection sont dans scripts/validate_helvetia.py et scripts/test_helvetia.mjs. La relecture des transcriptions et des tracés reste à poursuivre.

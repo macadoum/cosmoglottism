@@ -1,0 +1,17 @@
+{% set issue = site.data.helvetia|filter(n => n.id == page.issue_id)|first %}
+{% set bulletin = site.data.bulletins[page.issue_id] %}
+<!doctype html>
+<html lang="ie">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ page.title }} · Facsimile</title>
+  <link rel="stylesheet" href="/lectura/reader.css">
+  <script type="module" src="/lectura/reader.js"></script>
+</head>
+<body data-edition="{{ page.issue_id }}">
+  {% include 'helvetia-controls.html.twig' %}
+  <template id="source">{% include 'bulletin-text.html.twig' with { viewer:true } %}</template>
+</body>
+</html>

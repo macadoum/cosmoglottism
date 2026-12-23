@@ -1,0 +1,118 @@
+{
+  "ric-berger": [
+    {
+      "year": 1928,
+      "code": "Svissia · Nr 6",
+      "kind": "bulletin",
+      "issue": "h192811",
+      "signed": "Ric Berger",
+      "anchor": "art-53",
+      "path": "/lectura/h192811/",
+      "title": "Nor movement"
+    },
+    {
+      "year": 1928,
+      "code": "Svissia · Nr 6",
+      "kind": "bulletin",
+      "issue": "h192811",
+      "signed": "Ric Berger",
+      "anchor": "art-164",
+      "path": "/lectura/h192811/",
+      "title": "Ido e Occidental."
+    },
+    {
+      "year": 1928,
+      "code": "Svissia · Nr 6",
+      "kind": "bulletin",
+      "issue": "h192811",
+      "signed": "Ric Berger",
+      "anchor": "art-237",
+      "path": "/lectura/h192811/",
+      "title": "Replica a seniores Buch e Kreis"
+    },
+    {
+      "year": 1928,
+      "code": "Svissia · Nr 7",
+      "kind": "bulletin",
+      "issue": "h192812",
+      "signed": "Ric Berger",
+      "anchor": "art-32",
+      "path": "/lectura/h192812/",
+      "title": "Nor movement"
+    },
+    {
+      "year": 1930,
+      "code": "Helvetia · Nr 24/25",
+      "kind": "bulletin",
+      "issue": "h193005",
+      "signed": "Ric Berger",
+      "anchor": "art-38",
+      "path": "/lectura/h193005/",
+      "title": "Trist mentalitá!"
+    }
+  ],
+  "henri-nidecker": [
+    {
+      "year": 1928,
+      "code": "Svissia · Nr 7",
+      "kind": "bulletin",
+      "issue": "h192812",
+      "signed": "Henri Nidecker",
+      "anchor": "art-113",
+      "path": "/lectura/h192812/",
+      "title": "SOCIAL-ECONOMIE"
+    },
+    {
+      "year": 1929,
+      "code": "Helvetia · Nr 12",
+      "kind": "bulletin",
+      "issue": "h192905",
+      "signed": "Henri Nidecker",
+      "anchor": "art-147",
+      "path": "/lectura/h192905/",
+      "title": "Pri finales: -or e -ero, -iero."
+    },
+    {
+      "year": 1929,
+      "code": "Helvetia · Nr 19",
+      "kind": "bulletin",
+      "issue": "h192912",
+      "signed": "Trad. Henri Nidecker",
+      "anchor": "art-68",
+      "path": "/lectura/h192912/",
+      "title": "Francis Bacon -- Pri usure."
+    },
+    {
+      "year": 1930,
+      "code": "Helvetia · Nr 20/21",
+      "kind": "bulletin",
+      "issue": "h193001",
+      "signed": "Trad. Henri Nidecker",
+      "anchor": "art-159",
+      "path": "/lectura/h193001/",
+      "title": "Quo Stresemann dit in Genève pri li pace e pri li abolition del economic frontieres."
+    },
+    {
+      "year": 1930,
+      "code": "Helvetia · Nr 20/21",
+      "kind": "bulletin",
+      "issue": "h193001",
+      "signed": "Henri Nidecker",
+      "anchor": "art-188",
+      "path": "/lectura/h193001/",
+      "title": "Remarcas de H. Nidecker pri li supra essay."
+    }
+  ],
+  "prof-augustin-levanzin": [
+    {
+      "year": 1929,
+      "code": "Helvetia · Nr 9",
+      "kind": "bulletin",
+      "issue": "h192902",
+      "signed": "Prof. Augustin Levanzin",
+      "anchor": "art-101",
+      "path": "/lectura/h192902/",
+      "title": "INTERLINGUISTIC REMINISCENTIES"
+    }
+  ]
+}

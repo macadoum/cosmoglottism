@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }}{% if page.title != 'Cosmoglotta' %} · Cosmoglotta{% endif %}</title>
-  <meta name="description" content="Archives digital del revúe Cosmoglotta in Occidental-Interlingue.">
+  <meta name="description" content="Archives digital de Cosmoglotta, Helvetia e Svissia in Occidental-Interlingue.">
   <link rel="stylesheet" href="/css/revue.css">
   {% block head %}{% endblock %}
 </head>
@@ -18,6 +18,7 @@
         <a href="/annus/"{% if page.layout == 'years' %} aria-current="page"{% endif %}>Annus</a>
         <a href="/cronologie/"{% if page.layout == 'timeline' %} aria-current="page"{% endif %}>Cronologie</a>
         <a href="/autores/"{% if page.layout == 'authors' %} aria-current="page"{% endif %}>Autores</a>
+        <a href="/helvetia/"{% if page.layout in ['helvetia','bulletin'] %} aria-current="page"{% endif %}>Helvetia</a>
         <a href="/sercha/"{% if page.layout == 'search' %} aria-current="page"{% endif %}>Sercha</a>
       </nav>
     </div>

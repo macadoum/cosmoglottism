@@ -1,0 +1,46 @@
+{% extends 'base.html.twig' %}
+{% set issue = site.data.helvetia|filter(n => n.id == page.issue_id)|first %}
+{% set bulletin = site.data.bulletins[page.issue_id] %}
+{% block head %}
+  <link rel="stylesheet" href="/css/reading.css">
+  <script type="module" src="/js/issue.js"></script>
+{% endblock %}
+{% block body_class %}issue-page bulletin{% endblock %}
+{% block main %}
+<main class="frame" id="contenete">
+  <header class="issue-masthead">
+    <h1>{{ issue.title }}</h1>
+    <div class="issue-deck">
+      <a href="/helvetia/#annu-{{ issue.year }}">Helvetia · {{ issue.year }}</a>
+      <p>{{ issue.period }}</p>
+    </div>
+  </header>
+  <nav class="reading-modes" data-reader="{{ issue.url }}"><a href="{{ issue.url }}">Facsimile</a></nav>
+  <div class="issue-body">
+    <aside class="issue-side">
+      <details class="contents" open>
+        <summary>Contenete</summary>
+        <nav aria-label="Contenete del númere">
+          <ol>{% for a in bulletin.articles %}
+            <li><a href="#{{ a.ocr ? 'ocr-' : '' }}{{ a.id }}">{{ a.title }}</a></li>
+          {% endfor %}</ol>
+        </nav>
+      </details>
+    </aside>
+    <div class="reading">
+      <p class="editorial-note">{% if issue.transcript %}PBworks · {% endif %}{{ issue.notice }}</p>
+      <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
+           data-series="H" data-year="{{ issue.year }}" data-pagefind-meta="title[data-title], periode[data-period]"
+           data-pagefind-filter="Serie[data-series], Annu[data-year]">
+        {% include 'bulletin-text.html.twig' with { viewer:false } %}
+      </div>
+      <details class="references">
+        <summary>Fontes del númere</summary>
+        <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
+        <a href="{{ issue.iiif }}">Manifest IIIF</a>
+        {% if issue.transcript %}<a href="{{ issue.transcript }}">Transcription · PBworks</a>{% endif %}
+      </details>
+    </div>
+  </div>
+</main>
+{% endblock %}

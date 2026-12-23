@@ -1,0 +1,34 @@
+{% for provisional in [false,true] %}
+  {% set parts = bulletin.articles|filter(a => a.ocr == provisional) %}
+  {% if parts|length %}
+  <div class="{{ provisional ? 'ocr-supplement' : 'transcription' }}" {% if viewer %}data-pagefind-ignore="all"{% else %}data-pagefind-body{% endif %}>
+    {% if provisional and not viewer and issue.transcript %}
+      <p class="editorial-note" data-edition>OCR provisori · Ples comparar li textu con li original.</p>
+    {% endif %}
+    {% for a in parts %}
+      {% if provisional and not viewer %}
+        <details id="ocr-{{ a.id }}" open>
+          <summary data-view="{{ a.view }}">{{ a.title }}</summary>
+      {% else %}
+        <section class="review-article" id="{{ a.id }}">
+          <h2 data-view="{{ a.view }}">{{ a.title }}</h2>
+          {% if provisional %}<p class="editorial-note" data-edition>OCR provisori</p>{% endif %}
+      {% endif %}
+      {% for b in a.blocks %}
+        <p data-view="{{ b.view }}"{% if b.dash|default(false) %} class="dash-line"{% endif %}>
+          {%- if b.signature|default(false) %}<em>{% endif -%}
+          {%- if b.runs is defined -%}
+            {%- for run in b.runs -%}
+              {%- if loop.index is even %}<strong>{{ run }}</strong>{% else %}{{ run }}{% endif -%}
+            {%- endfor -%}
+          {%- else -%}
+            {{ b.text }}
+          {%- endif -%}
+          {%- if b.signature|default(false) %}</em>{% endif -%}
+        </p>
+      {% endfor %}
+      {% if provisional and not viewer %}</details>{% else %}</section>{% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endfor %}

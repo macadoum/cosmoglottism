@@ -1,0 +1,48 @@
+.swiss { --red:#923e30; }
+.swiss-head {display:grid;grid-template-columns:1fr minmax(240px,32%);gap:8%;align-items:center;padding:clamp(2rem,5vw,4rem) 0}
+.swiss-label,.swiss-number {font:700 .77rem/1.45 var(--sans);letter-spacing:.085em;text-transform:uppercase;color:var(--red)}
+.swiss-head h1 {font-size:clamp(3.8rem,8vw,6.6rem);letter-spacing:-.055em;line-height:1;margin:.5rem 0 1rem}
+.swiss-head p:not(.swiss-label),.swiss-foot p {max-width:57ch;font-size:1.16rem;line-height:1.5}
+.swiss-lead {display:block;transform:rotate(2deg);box-shadow:0 12px 25px #30240e26}
+.swiss-lead img {width:100%}
+.swiss-head form {margin-top:1.45rem;display:flex;max-width:26rem}
+.swiss-head input,.swiss-head button {font:1rem var(--sans);padding:.7rem 1rem;border:1px solid var(--accent)}
+.swiss-head input {min-width:0;flex:1;background:var(--surface);border-radius:.35rem 0 0 .35rem}
+.swiss-head button {background:var(--accent);color:white;cursor:pointer;border-radius:0 .35rem .35rem 0}
+.swiss-years {position:sticky;top:0;z-index:2;display:flex;background:var(--paper);border-block:1px solid var(--rule)}
+.swiss-years a {flex:1;text-align:center;padding:1rem 0;font:650 clamp(.87rem,2.4vw,1.08rem) var(--sans);text-decoration:none}
+.swiss-years a:hover,.swiss-years a:focus-visible {background:var(--accent-surface)}
+.swiss:has(#annu-1928:target) [href="#annu-1928"],
+.swiss:has(#annu-1929:target) [href="#annu-1929"],
+.swiss:has(#annu-1930:target) [href="#annu-1930"],
+.swiss:has(#annu-1931:target) [href="#annu-1931"],
+.swiss:has(#annu-1932:target) [href="#annu-1932"],
+.swiss:has(#annu-1933:target) [href="#annu-1933"] {background:var(--accent);color:white}
+.swiss-line {margin-left:7px;border-left:1px solid var(--rule)}
+.swiss-line section {position:relative;scroll-margin-top:3rem;padding:2.6rem 0 2.6rem 2rem;display:grid;grid-template-columns:21% 1fr;gap:4%}
+.swiss-line section::before {content:"";position:absolute;top:3.55rem;left:-7px;width:13px;height:13px;border-radius:50%;background:var(--red);outline:6px solid var(--paper)}
+.swiss-date h2 {font-size:2.4rem;letter-spacing:-.04em;color:var(--red)}
+.swiss-date p {margin-top:.7rem;line-height:1.45;color:var(--muted)}
+.swiss-line ol {list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.3rem 1.5rem}
+.swiss-line li a {display:grid;gap:.22rem;text-decoration:none}
+.swiss-line li a:hover strong {text-decoration:underline}
+.swiss-line li img {width:100%;aspect-ratio:1.23;object-fit:contain;background:#e4e3db;margin-bottom:.6rem;box-shadow:0 2px 6px #30240e20}
+.swiss-number {letter-spacing:.045em;font-size:.73rem}
+.swiss-line strong {font-size:clamp(1rem,1.75vw,1.35rem);line-height:1.2;overflow-wrap:anywhere}
+.swiss-source {font:.8rem/1.5 var(--sans);color:var(--muted)}
+.swiss-foot {border-top:1px solid var(--rule);padding:2rem 0;display:grid;grid-template-columns:26% auto}
+.swiss-foot p {font-size:1rem;max-width:78ch}
+@media(max-width:940px) {
+  .swiss-line section,.swiss-foot {grid-template-columns:1fr;gap:1.3rem}
+  .swiss-line ol {gap:1.65rem 1rem}
+}
+@media(max-width:700px) {
+  .swiss-head {grid-template-columns:1fr}
+  .swiss-lead {display:none}
+  .swiss-head p:not(.swiss-label) {font-size:1.04rem}
+  .swiss-line section {padding:2rem 0 1.6rem 1rem}
+  .swiss-line section::before {top:2.95rem}
+  .swiss-line ol {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem .85rem}
+  .swiss-number,.swiss-source {font-size:.72rem}
+  .swiss-head button {padding-inline:.75rem}
+}

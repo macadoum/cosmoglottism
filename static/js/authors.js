@@ -24,7 +24,7 @@ function update() {
     let n = 0;
     for (const {li, text} of works) {
       li.hidden = (!matchName && !text.includes(q)) ||
-        (['A','B'].includes(scope) && li.dataset.series !== scope);
+        (['A','B','H'].includes(scope) && li.dataset.series !== scope);
       if (!li.hidden) n++;
     }
     person.hidden = !n || (scope === 'portrait' && !entry.portrait) || (scope === 'bio' && !entry.bio);

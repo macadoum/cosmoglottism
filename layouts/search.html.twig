@@ -13,8 +13,8 @@
       <button type="submit">Serchar</button>
     </div>
     <div class="search-filters">
-      <label>Serie
-        <select name="serie"><option value="">Omni</option><option>A</option><option>B</option></select>
+      <label>Publication
+        <select name="serie"><option value="">Omni</option><option>A</option><option>B</option><option value="H">Helvetia · Svissia</option></select>
       </label>
       <label>Annu
         <select name="annu">
@@ -32,7 +32,7 @@
       <button type="button" class="reset-filters" hidden>Anullar filtres</button>
     </div>
   </form>
-  <p id="search-intro">Sercha in li textus de {{ issues|length }} númeres, includente li transcriptiones provisori per OCR.</p>
+  <p id="search-intro">Sercha in li textus de {{ issues|length + site.data.helvetia|length }} númeres, includente li transcriptiones provisori per OCR.</p>
   <p id="search-status" role="status" tabindex="-1"></p>
   <nav class="search-pages" aria-label="Págines del resultates" hidden></nav>
   <ol id="search-results"></ol>

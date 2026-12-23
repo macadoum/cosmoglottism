@@ -448,7 +448,9 @@ async function start() {
     dialog('Archives');
     const select = document.createElement('select'), list = document.createElement('div');
     select.setAttribute('aria-label','Serie');
-    for (const s of ['A','B','Supplement']) select.add(new Option(s==='Supplement'?'Supplementes':'Serie '+s,s));
+    for (const [s,label] of [['A','Serie A'],['B','Serie B'],['Supplement','Supplementes'],['H','Helvetia · Svissia']]) {
+      if (catalog.some(item => item.series === s)) select.add(new Option(label,s));
+    }
     select.value = issue.series;
     select.onchange = () => {
       list.replaceChildren();

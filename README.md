@@ -4,6 +4,22 @@ Archives historiques de la revue en Occidental-Interlingue, de 1922 à 1950. Le 
 
 [Consulter l’édition en ligne](https://cosmoglottism.netlify.app/).
 
+## Helvetia et Svissia
+
+La [chronologie illustrée](https://cosmoglottism.netlify.app/helvetia/) regroupe 34 fascicules par année, avec son propre champ de recherche. Le filtre `serie=H` recouvre les deux titres. Le tableau annuel et le catalogue historique restent réservés aux séries A et B. Les fac-similés utilisent le même lecteur. Dans les passages sans transcription de référence, une entrée du sommaire correspond à une vue OCR provisoire.
+
+Les données et les images WebP sont versionnées. La compilation courante ne demande ni connexion à PBworks ni moteur OCR. Pour reconstituer les sources manquantes sous Windows avec Python, Pillow et lxml, puis régénérer les données à partir du cache local, utiliser les commandes ci-dessous. Sauvegarder les éventuelles corrections et vérifier tout changement des pages sources avant réimport, car les repères éditoriaux dépendent de leur ordre.
+
+```powershell
+python scripts/cache_helvetia.py
+Get-ChildItem sources/cache/helvetia/scans -Directory | ForEach-Object { .\scripts\ocr_helvetia.ps1 -id $_.Name }
+python scripts/import_helvetia.py
+npm run build
+python scripts/validate_helvetia.py
+```
+
+Avec le serveur local lancé, `node scripts/test_helvetia.mjs` contrôle également les filtres, les liens profonds et le passage entre les deux lectures.
+
 ## Consulter la version locale
 
 Le dossier `_site` contient le site statique construit. Depuis la racine du projet, servir ce dossier en HTTP pour utiliser aussi la recherche.

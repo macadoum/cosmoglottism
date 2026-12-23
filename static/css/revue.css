@@ -264,3 +264,14 @@ mark { background: #eed5a6; color: var(--ink); }
   color:var(--ink); font:1.1rem/1.65 var(--reader-serif); overflow-wrap:anywhere; border:1px solid var(--soft-rule); border-radius:.65rem}
 .ocr-supplement summary {font:700 1.24em/1.3 var(--reader-serif); padding:.5rem 0}
 .ocr-supplement p + p {margin-top:1em}
+
+@media (min-width:741px) and (max-width:890px) {
+  .site-header nav { gap:1rem }
+  .site-header nav a {letter-spacing:.02em}
+}
+@media (max-width:475px) {
+  .site-header .header-inner nav {
+    display:grid; grid-template-columns:repeat(3,1fr); gap:.25rem; text-align:center;
+  }
+  .site-header .header-inner nav a {padding:.37rem .15rem; font-size:.84rem}
+}

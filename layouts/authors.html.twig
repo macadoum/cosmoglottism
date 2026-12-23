@@ -20,6 +20,7 @@
     <option value="portrait">Con portrete</option>
     <option value="A">Serie A</option>
     <option value="B">Serie B</option>
+    <option value="H">Helvetia · Svissia</option>
   </select>
   <button type="button" class="clear-guide" hidden>Anullar filtres</button>
 </div>
@@ -36,11 +37,12 @@
     {% set letter = p.letter %}
     <h2 id="lit-{{ letter }}">{{ letter }}</h2>
   {% endif %}
+  {% set works = p.works|merge(site.data.helvetia_works[p.slug]|default([])) %}
   <details id="{{ p.slug }}" class="person" data-letter="{{ p.letter }}">
     <summary>
       <span class="by-name">{{ p.name }}</span>
       {% if p.bio is defined %}<span class="bio-mark">Biografie</span>{% endif %}
-      <span class="work-count">{{ p.works|length }}</span>
+      <span class="work-count">{{ works|length }}</span>
     </summary>
     {% if p.bio is defined %}
       <div class="biography">
@@ -53,10 +55,10 @@
       </div>
     {% endif %}
     <ol class="works">
-      {% for work in p.works %}
+      {% for work in works %}
         {% set reader = work.kind == 'reader' and site.data.readers is defined %}
         {% set target = reader ? '/lectura/' ~ work.issue ~ '/#' ~ work.anchor : (work.kind == 'reader' ? work.path : work.path ~ '#' ~ work.anchor) %}
-        <li data-series="{{ work.code|first }}"><a href="{{ target }}">
+        <li data-series="{{ work.kind == 'bulletin' ? 'H' : work.code|first }}"><a href="{{ target }}">
           <span class="reference">{{ work.year }} · {{ work.code }}</span>
           <span class="work-title">{{ work.title }}</span>
           <span class="signature">{{ work.signed }}{% if work.kind == 'ocr' %} · OCR{% elseif reader %} · Facsimile{% endif %}</span>

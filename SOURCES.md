@@ -132,3 +132,11 @@ L’ÖNB accepte la réutilisation des fichiers dans la définition disponible s
 ## Référence technique
 
 Le thème KBooks a été lu dans la copie locale au commit `edab71f`. Le rapprochement du sommaire et du texte, les liens natifs de lecture et les polices Source Serif Pro ont été repris. Le nouveau thème adapte le lecteur à un numéro complet à partir de Twig, de Markdown et de HTML. La licence SIL OFL des polices accompagne les fichiers distribués dans `static/fonts/OFL.txt`. [KBooks](https://github.com/macadoum/KBooks/tree/main/themes/book), [Cecil 9.39.0](https://github.com/Cecilapp/Cecil/releases/tag/9.39.0), [Pagefind](https://pagefind.app/docs/).
+
+## Helvetia et Svissia
+
+Les [fac-similés de l’ÖNB](https://anno.onb.ac.at/cgi-content/anno-plus?aid=e1e&) sont référencés avec leur manifeste IIIF, la notice de la bibliothèque et l’URL originale de chaque image. Les deux numéros de 1928 sont réunis dans [Svissia](https://data.onb.ac.at/rep/10265CB9). Le corpus de 1929 à 1933 comprend 32 fascicules de Helvetia. Le volume de mai 1929 inclut juin. Les numéros 8, 10 et 11 sont absents des sources consultées.
+
+Les [14 transcriptions PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage) s’arrêtent en cours de fascicule en juillet–août 1930. Elles sont complétées par une lecture provisoire, vue par vue, avec Windows OCR. Voir le [relevé de collation](sources/annotations/helvetia.md) et les métadonnées de [chaque numéro](data/helvetia.json). Les onze renvois dans l’index des auteurs comprennent deux traductions. L’attribution des articles reste partielle.
+
+Les mentions d’origine sont conservées. PBworks indique un usage non commercial et les manifestes de la bibliothèque renvoient à digital@onb.ac.at pour les informations sur les droits des images. L’édition ne confère pas de licence supplémentaire sur les sources.
