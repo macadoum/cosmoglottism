@@ -1,6 +1,7 @@
 {% extends 'base.html.twig' %}
 {% set book = site.data.jonathan %}
 {% set n = page.chapter|default(0) %}
+{% set drawings = site.data.jonathan_drawings[n]|default([]) %}
 {% block body_class %}book-page{% endblock %}
 {% block head %}
 <link rel="stylesheet" href="/css/jonathan.css">
@@ -82,8 +83,13 @@
       <h2>Images</h2>
       {% for pic in c.pictures %}
       <figure>
+{% if drawings %}
+        {% set drawing = drawings[loop.index0] %}<a href="{{ drawing.path }}"><img src="{{ drawing.path }}" loading="lazy" alt="{{ drawing.alt }}" width="{{ pic.w }}" height="{{ pic.h }}"></a>
+{% else %}
         <a href="{{ pic.source }}" aria-label="Wikimedia Commons · {{ pic.name }}"><img src="{{ pic.path }}" loading="lazy" alt="" width="{{ pic.w }}" height="{{ pic.h }}"></a>
+{% endif %}
         <figcaption>{{ pic.caption|raw }}</figcaption>
+{% if not drawings %}
         <details data-pagefind-ignore="all"><summary>Crédit</summary>
           <a href="{{ pic.source }}">{{ pic.name|replace({'_':' '}) }}</a>
           {% if pic.author %} · {{ pic.author }}{% endif %}
@@ -91,6 +97,7 @@
           · <a href="{{ pic.link }}">{{ pic.license }}</a>
           {% if pic.license == 'GFDL 1.2' %} · <a href="/jonathan/fdl-1.2.txt">Licentie</a>{% endif %}
         </details>
+{% endif %}
       </figure>
       {% endfor %}
     </aside>
@@ -105,7 +112,7 @@
   <footer class="book-sources">
     {% if n %}
     <p>Textu de Mithridates e del contributores de <a href="{{ c.revision }}">Wikibooks</a> · <a href="{{ c.source }}?action=history">Historie</a> · <a href="{{ c.recording }}">Voce de Mithridates</a> (Wikimedia Commons).</p>
-    <p>Nov presentation del textu, audio convertet a MP3 mono · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Li images conserva lor propri licenties.</p>
+    <p>Nov presentation del textu, audio convertet a MP3 mono · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.{% if not drawings %} Li images conserva lor propri licenties.{% endif %}</p>
     {% else %}
     <p>Textu e voce de Mithridates · <a href="https://en.wikibooks.org/wiki/Salute,_Jonathan!">Wikibooks</a> · <a href="https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface">Prefacie in anglesi</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
     {% endif %}

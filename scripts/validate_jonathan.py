@@ -12,6 +12,7 @@ def page(f):return html.fromstring(f.read_text(encoding='utf8'))
 def text(el):return ' '.join(el.text_content().split())
 def norm(el):return ''.join(el.text_content().split())
 chapters=data('data/jonathan.json')
+drawings=data('data/jonathan_drawings.json')
 manifest=data('sources/jonathan.json')
 search=data('_site/jonathan/search.json')
 home=page(site/'salute-jonathan/index.html')
@@ -37,9 +38,18 @@ for n,c in enumerate(chapters,1):
         assert norm(el)==''.join(expected.split()),(n,j)
     pics=doc.xpath('//figure')
     assert len(pics)==len(c['pictures'])
-    for el,p in zip(pics,c['pictures']):
+    local=drawings.get(str(n))
+    if local:
+        assert len(local)==len(pics)
+        assert not doc.xpath('//figure//details')
+    for el,p in zip(pics,local or c['pictures']):
         assert el.xpath('.//img/@src')==[p['path']]
-        assert p['source'] in el.xpath('.//a/@href') and p['license'] in text(el)
+        if local:
+            assert el.xpath('.//a/@href')==[p['path']]
+            assert p['alt'] and el.xpath('.//img/@alt')==[p['alt']]
+            assert 'CC0-1.0' in (site/p['path'].strip('/')).with_name('CC0.txt').read_text(encoding='utf8')
+        else:
+            assert p['source'] in el.xpath('.//a/@href') and p['license'] in text(el)
         img=site/p['path'].strip('/')
         assert sha256(img.read_bytes()).hexdigest()==p['sha256']
         with Image.open(img) as im: im.verify()
@@ -50,5 +60,5 @@ for n,c in enumerate(chapters,1):
         assert ''.join(map(norm,body))==''.join(c['sections'][0]['title'].split())+''.join(map(norm,sections)),n
         caps=orig.xpath('./figure/figcaption|./ul/li/div[@class="gallerytext"]')
         assert [norm(x) for x in caps]==[norm(x) for x in doc.xpath('//figcaption')],n
-assert len(audio)==100 and len(images)==424
+assert len(audio)==100 and len(images)==425
 print(len(audio),'audio files,',len(images),'distinct illustrations,',len(search),'indexed chapters')

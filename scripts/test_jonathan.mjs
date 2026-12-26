@@ -52,8 +52,14 @@ try {
   for(const w of [1240,768,390,320])await fit('first',w);
   await page.click('a[href="#images"]');
   await page.locator('figure img').first().evaluate(i=>i.decode());
-  await page.click('figure:first-of-type summary');
+  assert.equal(await page.locator('figure details').count(),0);
+  assert.equal(await page.locator('figure img[src^="/jonathan/dessins/001/"]').count(),7);
+  await page.locator('figure img').evaluateAll(imgs=>Promise.all(imgs.map(img=>{img.loading='eager';return img.decode();})));
   await fit('images',320);
+  await fit('images',1240);
+  await page.goto('/salute-jonathan/capitul-2/#images');
+  await page.click('figure:first-of-type summary');
+  await page.waitForSelector('figure:first-of-type details[open]');
   await page.goto('/sercha/');
   await page.fill('#q','Un mann sta in un cité');
   await page.click('.book-query a');
