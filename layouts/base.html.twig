@@ -1,10 +1,11 @@
+{% set layoutName = page.layout|default('list') -%}
 <!doctype html>
 <html lang="ie">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }}{% if page.title != 'Cosmoglotta' %} · Cosmoglotta{% endif %}</title>
-  {% if page.layout == 'jonathan' %}<meta name="description" content="Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman in Occidental.">{% else %}
+  {% if layoutName == 'jonathan' %}<meta name="description" content="Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman in Occidental.">{% else %}
   <meta name="description" content="Archives digital de Cosmoglotta, Helvetia, Svissia e IE-Munde in Occidental-Interlingue.">{% endif %}
   <script src="/js/theme.js"></script>
   <link rel="stylesheet" href="/css/revue.css">
@@ -18,10 +19,10 @@
     <div class="frame header-inner">
       <a class="site-wordmark" href="/" aria-label="Cosmoglotta, págine inicial">Cosmoglotta</a>
       <nav aria-label="Navigation principal">
-        <a href="/#numeros"{% if page.layout == 'archive' %} aria-current="page"{% endif %}>Archives</a>
-        <a href="/annus/"{% if page.layout == 'years' %} aria-current="page"{% endif %}>Annus</a>
-        <a href="/cronologie/"{% if page.layout == 'timeline' %} aria-current="page"{% endif %}>Cronologie</a>
-        <a href="/autores/"{% if page.layout == 'authors' %} aria-current="page"{% endif %}>Autores</a>
+        <a href="/#numeros"{% if layoutName == 'archive' %} aria-current="page"{% endif %}>Archives</a>
+        <a href="/annus/"{% if layoutName == 'years' %} aria-current="page"{% endif %}>Annus</a>
+        <a href="/cronologie/"{% if layoutName == 'timeline' %} aria-current="page"{% endif %}>Cronologie</a>
+        <a href="/autores/"{% if layoutName == 'authors' %} aria-current="page"{% endif %}>Autores</a>
         <details class="publications">
           <summary>Biblioteca</summary>
           <div>
@@ -35,7 +36,7 @@
             <a href="/salute-jonathan/">Salute, Jonathan! <small>Libre audio</small></a>
           </div>
         </details>
-        <a href="/sercha/"{% if page.layout == 'search' %} aria-current="page"{% endif %}>Sercha</a>
+        <a href="/sercha/"{% if layoutName == 'search' %} aria-current="page"{% endif %}>Sercha</a>
       </nav>
       <theme-picker></theme-picker>
     </div>
