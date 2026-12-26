@@ -89,14 +89,14 @@ try {
     const pages = page.locator('.archive-pages');
     const count = await items.count();
     assert(count >= catalogue.length);
-    assert.equal(await visible.count(), 10);
+    assert.equal(await visible.count(), 18);
     if (profile === 'ordinateur') await page.screenshot({path: `${screenshots}/accueil.png`});
     await pages.getByLabel('Págine secuent').click();
     assert.equal(new URL(page.url()).searchParams.get('page'), '2');
-    assert.equal(await visible.first().getAttribute('data-year'), '1923');
+    assert.equal(await visible.first().getAttribute('data-year'), '1925');
     await page.locator('[name=serie]').selectOption('B');
     assert(!new URL(page.url()).searchParams.has('page'));
-    assert.equal(await visible.count(), 10);
+    assert.equal(await visible.count(), 14);
     assert.equal(await visible.first().getAttribute('data-series'), 'B');
     await page.locator('[name=annu]').selectOption('1922');
     await page.getByText('Null númere por ti selection.').waitFor();
@@ -107,7 +107,7 @@ try {
     await page.locator('[name=ordine]').selectOption('number');
     assert.equal(await visible.first().getAttribute('data-number'), '1');
     await page.locator('[name=ordine]').selectOption('series');
-    await pages.getByLabel('Págine ' + Math.ceil(count / 10), {exact: true}).click();
+    await pages.getByLabel('Págine ' + Math.ceil(count / 12), {exact: true}).click();
     assert.equal(await visible.last().getAttribute('data-series'), 'B');
     await page.locator('.archive-search input').fill('lingue international');
     await page.locator('.archive-search button').click();

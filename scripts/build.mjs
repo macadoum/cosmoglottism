@@ -1,4 +1,4 @@
-import { copyFileSync } from 'node:fs';
+import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { publishBulletins } from './helvetia.mjs';
@@ -12,6 +12,20 @@ function run(tool, args) {
 
 const netlifyUrl = process.env.CONTEXT === 'production' ? process.env.URL : process.env.DEPLOY_PRIME_URL;
 const options = netlifyUrl ? [`--baseurl=${netlifyUrl}`] : [];
+// The catalogue illustrations are often mastheads. Use the actual opening
+// leaf selected by each reader, including annual volumes and supplements.
+const archiveViews = {};
+if (existsSync('data/readers.json')) {
+  for (const {id,series} of JSON.parse(readFileSync('data/readers.json','utf8'))) {
+    if (!['A','B'].includes(series)) continue;
+    const {pages} = JSON.parse(readFileSync('static/lectura/'+id+'/issue.json','utf8'));
+    const cover = pages[0].preview || pages[0].scan;
+    if (!existsSync('static'+cover)) throw Error('Missing cover for '+id);
+    archiveViews[id] = {cover, total:pages.length};
+  }
+}
+writeFileSync('data/archive_views.json', JSON.stringify(archiveViews));
+
 // Share the controls with the independent facsimile theme.
 copyFileSync('themes/cosmoglotta-facsimile/layouts/viewer.html.twig','layouts/helvetia-controls.html.twig');
 run(process.env.PHP_BIN || 'php', [phar, 'build', '--no-interaction', '--no-ansi', ...options]);

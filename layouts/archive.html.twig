@@ -8,6 +8,7 @@
 {% endfor %}
 {% block body_class %}archive-page{% endblock %}
 {% block head %}
+<link rel="stylesheet" href="/css/helvetia.css">
 <link rel="stylesheet" href="/css/archive.css">
 <script defer src="/js/archive.js"></script>{% endblock %}
 {% block main %}
@@ -32,11 +33,12 @@
       {% endfor %}
     </div>
   </section>
-  <section id="numeros" class="archive-shelf" aria-labelledby="catalogue-title">
+  <section id="numeros" class="archive-shelf swiss periodical continuation" aria-labelledby="catalogue-title">
     <div class="frame">
       <div class="catalogue-head">
         <div class="catalogue-title">
-          <h2 id="catalogue-title" tabindex="-1">1922–1950</h2>
+          <p class="swiss-label">Series A e B · 1922–1950</p>
+          <h2 id="catalogue-title" tabindex="-1">Kosmoglott e Cosmoglotta</h2>
           <a href="/annus/">Tabella per annu →</a>
           <a href="/cosmoglotta-1951/">1951–1972 →</a>
         </div>
@@ -46,7 +48,7 @@
           </select>
           <select name="annu" aria-label="Annu">
             <option value="">Omni annus</option>
-            {% for year in collection|map(n => n.year)|reduce((years, year) => year in years ? years : years|merge([year]), [])|sort %}<option>{{ year }}</option>{% endfor %}
+            {% for event in site.data.cronologie %}<option>{{ event.year }}</option>{% endfor %}
           </select>
           <select name="ordine" aria-label="Órdine">
             <option value="date">Cronologic</option><option value="series">Per serie</option><option value="number">Per númere</option>
@@ -54,31 +56,48 @@
         </form>
       </div>
       <p class="no-results" role="status" hidden>Null númere por ti selection.</p>
-      <ol class="issue-list">
-        {% for issue in collection %}
-          {% set readers = site.data.readers|default([])|filter(r => r.id == issue.id or r.parent|default('') == issue.id) %}
-          <li data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-number="{{ issue.number }}" data-date="{{ issue.date }}">
-            <a class="archive-item" href="{{ issue.id in available ? '/lectura/' ~ issue.id ~ '/' : issue.path }}" aria-label="{{ issue.title }} · {{ issue.period }}">
-              <span class="issue-code">{{ issue.series }} {{ issue.title|split(' ' ~ issue.series ~ ' ')|last }}</span>
-              <h3>{{ issue.title|split(' ')|first }}</h3>
-              <span class="issue-period">{{ issue.period }}</span>
-            </a>
-            {% if readers and issue.transcript is defined or readers and site.data.ocr[issue.id] is defined %}
-              <a class="reader-access" href="{{ issue.path }}?letura=continuat" aria-label="Letura continuat · {{ issue.title }}">Letura continuat</a>
-            {% endif %}
-            {% if not readers and issue.facsimile_path is defined %}
-              <a class="scan-link" href="{{ issue.facsimile_path }}">Facsimile</a>
-            {% elseif not readers and issue.transcript is not defined %}
-              <span class="issue-notice">Notice</span>
-            {% endif %}
-            {% for reader in readers %}
-              {% if reader.parent is defined %}
-                <div class="supplement-link"><a class="reader-access" href="{{ reader.url }}">{{ reader.title|default('Supplement al Cosmoglotta — Nr. ' ~ reader.number|default('')) }}</a></div>
-              {% endif %}
-            {% endfor %}
-          </li>
+      <nav class="swiss-years" aria-label="Ear al annu" hidden></nav>
+      <div class="swiss-line">
+        {% for event in site.data.cronologie %}
+          {% set year = event.year %}
+          {% set issues = collection|filter(n => n.year == year)|sort((a,b) => (a.date <=> b.date) ?: ((a.series <=> b.series) ?: (a.number <=> b.number))) %}
+          <section id="annu-{{ year }}" aria-labelledby="tit-{{ year }}" data-year="{{ year }}">
+            <div class="swiss-date">
+              <h2 id="tit-{{ year }}">{{ year }}</h2>
+              <p><a href="/cronologie/#t-{{ year }}">{{ event.title }} →</a></p>
+              {% if not issues %}<p>Null fascicul datat {{ year }}.</p>{% endif %}
+            </div>
+            <ol class="issue-list">
+              {% for issue in issues %}
+                {% set readers = site.data.readers|default([])|filter(r => r.id == issue.id or r.parent|default('') == issue.id) %}
+                {% set view = site.data.archive_views[issue.id]|default(null) %}
+                {% set cover = view.cover|default(issue.cover.web|default(null)) %}
+                <li data-series="{{ issue.series }}" data-year="{{ year }}" data-number="{{ issue.number }}" data-date="{{ issue.date }}">
+                  <a class="archive-item" href="{{ issue.id in available ? '/lectura/' ~ issue.id ~ '/' : issue.path }}" aria-label="{{ issue.title }} · {{ issue.period }}">
+                    {% if cover %}
+                      <img src="{{ cover }}" alt="" loading="lazy" decoding="async">
+                    {% else %}
+                      <span class="notice-cover">Notice<br>sin scan</span>
+                    {% endif %}
+                    <span class="swiss-number">{{ issue.title|split(' ')|first }} · {{ issue.series }} {{ issue.number_label|default(issue.number) }}</span>
+                    <strong>{{ issue.period|split(' ')|first }}<span class="sort-year"> {{ year }}</span></strong>
+                    <span class="swiss-source">{% if cover %}{{ view.total|default(issue.views|default(0)) }} images · {% if issue.extracts|default(false) %}Extractes{% elseif issue.transcript|default(false) %}Transcription{% elseif site.data.ocr[issue.id] is defined %}OCR provisori{% else %}Facsimile{% endif %}{% else %}Notice bibliografic{% endif %}</span>
+                  </a>
+                  {% if readers and (issue.transcript is defined or site.data.ocr[issue.id] is defined) %}
+                    <a class="reader-access" href="{{ issue.path }}?letura=continuat" aria-label="Letura continuat · {{ issue.title }}">Letura continuat</a>
+                  {% elseif not readers and issue.facsimile_path is defined %}
+                    <a class="scan-link" href="{{ issue.facsimile_path }}">Facsimile</a>
+                  {% endif %}
+                  {% for reader in readers|filter(r => r.parent is defined) %}
+                    <div class="supplement-link"><a class="reader-access" href="{{ reader.url }}">{{ reader.title|default('Supplement al Cosmoglotta — Nr. ' ~ reader.number|default('')) }}</a></div>
+                  {% endfor %}
+                </li>
+              {% endfor %}
+            </ol>
+          </section>
         {% endfor %}
-      </ol>
+        <ol class="issue-list sorted" hidden></ol>
+      </div>
       <nav class="archive-pages" aria-label="Págines del archives" hidden></nav>
       <p class="archive-sources"><a href="/serie-b-1949-1950/">Serie B · Fontes del nros 100–107 (1949–1950)</a></p>
     </div>

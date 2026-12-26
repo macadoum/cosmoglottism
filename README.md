@@ -1,6 +1,6 @@
 # Cosmoglotta — Archives numériques
 
-Archives historiques de la revue en Occidental-Interlingue, de 1922 à 1950. Le catalogue couvre les 148 fascicules de la série A, de *Kosmoglott* à *Cosmoglotta*, et les 99 premiers fascicules de la série B. Il signale les transcriptions partielles, les éditions en fac-similé seul et les deux notices d’A 13 et A 15 dont les sources restent à trouver. Les [notices des B 100 à B 107](https://cosmoglottism.netlify.app/serie-b-1949-1950/) recensent les huit fascicules de 1949–1950 dont les scans et transcriptions restent à trouver.
+Archives historiques de la revue en Occidental-Interlingue, de 1922 à 1950. Le catalogue couvre les 148 fascicules de la série A, de *Kosmoglott* à *Cosmoglotta*, et les 99 premiers fascicules de la série B. Il signale les transcriptions partielles, les éditions en fac-similé seul et les deux notices d’A 13 et A 15 dont les sources restent à trouver. Les [notices des B 100 à B 107](https://cosmoglottism.netlify.app/serie-b-1949-1950/) recensent les huit fascicules de 1949–1950 dont le lecteur intégré présente des extraits en fac-similé sans transcription.
 
 [Consulter l’édition en ligne](https://cosmoglottism.netlify.app/).
 
@@ -58,6 +58,8 @@ La page `/sercha/` recherche un mot ou une expression sans distinction de casse 
 Après Pagefind, `scripts/search-index.mjs` extrait le texte des éditions avec LinkeDOM et produit un fichier `_site/sercha/AAAA.json` par année. Le décompte et le surlignage partagent les règles de `static/js/matches.js`. Pour tester la pagination et les liens avec Playwright et Chromium, lancer `node scripts/test_search.mjs` pendant que le site est servi. La variable `COSMOGLOTTA_URL` permet de viser une autre adresse que `http://127.0.0.1:8314/`.
 
 ## Explorer les archives
+
+- [Fascicules de 1922 à 1950](/#numeros) — la vue chronologique pagine par groupes de trois années et conserve 1940 comme repère sans fascicule. Les tris par série et par numéro affichent douze fiches par page. Les filtres sont partageables, par exemple `/?serie=B&annu=1935#numeros`. Sans JavaScript, toutes les années se suivent. Dans la version intégrée, la compilation génère `data/archive_views.json` à partir de la première vue de chaque lecteur. Le catalogue seul utilise les illustrations disponibles. Le test `node scripts/test_archive.mjs` parcourt la chronologie et les liens de lecture.
 
 - [Tableau annuel](/annus/) — le mois de départ vient de la date du catalogue, le dernier mois de la période imprimée. Chaque fascicule double répond aux deux numéros. Les notices A 13 et A 15 sont marquées d’un astérisque. Les deux B de septembre 1941 restent distincts.
 - [Chronologie](/cronologie/) — chaque année de `data/cronologie.json` renvoie à une source de la revue. Les colonnes comptent les fiches par année de couverture, y compris les notices. A 128 est classé en 1939 bien que sa distribution ait été retardée jusque début 1940, comme le précise B 26.
