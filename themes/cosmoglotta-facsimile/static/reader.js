@@ -448,7 +448,7 @@ async function start() {
     dialog('Archives');
     const select = document.createElement('select'), list = document.createElement('div');
     select.setAttribute('aria-label','Serie');
-    for (const [s,label] of [['A','Serie A'],['B','Serie B'],['Supplement','Supplementes'],['H','Helvetia · Svissia'],['G','Cosmoglotta 1951–1972'],['M','Cosmoglotta modern'],['C','Cosmoglotta Comunité'],['I','IE-Munde']]) {
+    for (const [s,label] of [['A','Serie A'],['B','Serie B'],['Supplement','Supplementes'],['H','Helvetia · Svissia'],['G','Cosmoglotta 1951–1972'],['M','Cosmoglotta modern'],['C','Cosmoglotta Comunité'],['I','IE-Munde'],['L','Libres e documentes']]) {
       if (catalog.some(item => item.series === s)) select.add(new Option(label,s));
     }
     select.value = issue.series;

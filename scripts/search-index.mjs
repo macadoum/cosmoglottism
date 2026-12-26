@@ -66,3 +66,16 @@ const novel = chapters.map(({path}) => {
   return text;
 });
 writeFileSync('_site/jonathan/search.json',JSON.stringify(novel));
+
+// The library keeps PDF view numbers, including covers and unnumbered plates.
+// Build exact matches from the same blocks as the continuous reader.
+const books = JSON.parse(readFileSync('data/libres.json','utf8'));
+const library = {};
+for (const {id,path,total} of books) {
+  const {document} = parseHTML(readFileSync(join('_site', path, 'index.html'),'utf8'));
+  const routes = readerLinks(id,document);
+  if (routes.ocr.length !== total) throw Error('Incomplete library routes '+id);
+  writeFileSync(join('_site','lectura',id,'reading.json'),JSON.stringify(routes));
+  library[id] = [...document.querySelectorAll('.ocr-supplement details')].map(section => searchText(section));
+}
+writeFileSync('_site/libres/search.json', JSON.stringify(library));

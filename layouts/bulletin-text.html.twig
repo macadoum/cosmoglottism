@@ -12,7 +12,10 @@
       {% else %}
         <section class="review-article" id="{{ a.id }}">
           <h2 data-view="{{ a.view }}">{{ a.title }}</h2>
-          {% if provisional %}<p class="editorial-note" data-edition>OCR provisori</p>{% endif %}
+          {% if provisional %}<p class="editorial-note" data-edition>{% if a.method|default == 'PDF' %}Textu del PDF{% elseif a.method|default == 'Manual' %}Transcription partial{% elseif a.method|default == 'Facsimile' %}Sin transcription. Ples consultar li facsimile.{% else %}OCR provisori{% endif %}</p>{% endif %}
+      {% endif %}
+      {% if not viewer and a.method|default == 'Facsimile' %}
+        <p data-edition><a href="{{ issue.url }}#p-{{ a.view }}">Vider li facsimile →</a></p>
       {% endif %}
       {% for b in a.blocks %}
         <p data-view="{{ b.view }}"{% if b.dash|default(false) %} class="dash-line"{% endif %}>

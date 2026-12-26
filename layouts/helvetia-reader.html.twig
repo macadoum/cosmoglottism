@@ -1,6 +1,7 @@
 {% set historic = page.series_code == 'H' %}
-{% set issue = (historic ? site.data.helvetia : site.data.continuation|merge(site.data.periodica))|filter(n => n.id == page.issue_id)|first %}
-{% set bulletin = historic ? site.data.bulletins[page.issue_id] : (site.data.continuation_text[page.issue_id] ?? site.data.periodica_text[page.issue_id]) %}
+{% set libre = page.series_code == 'L' %}
+{% set issue = libre ? site.data.libres|filter(n => n.id == page.issue_id)|first : (historic ? site.data.helvetia : site.data.continuation|merge(site.data.periodica))|filter(n => n.id == page.issue_id)|first %}
+{% set bulletin = libre ? site.data.libres_text[page.issue_id] : (historic ? site.data.bulletins[page.issue_id] : (site.data.continuation_text[page.issue_id] ?? site.data.periodica_text[page.issue_id])) %}
 <!doctype html>
 <html lang="ie">
 <head>

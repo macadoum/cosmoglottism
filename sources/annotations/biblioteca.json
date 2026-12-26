@@ -1,0 +1,456 @@
+{
+  "themes": {
+    "A": "Curses e aprension",
+    "V": "Vocabularium e grammatica",
+    "R": "Romanes e racontes",
+    "P": "Poesie e teatre",
+    "L": "Lingues international",
+    "S": "Historie, societé e scienties",
+    "D": "Lettres e documentes"
+  },
+  "books": [
+    {
+      "file": "A.P.I.S.pdf",
+      "theme": "D",
+      "title": "Informator de A.P.I.S. · Nr 6",
+      "credit": "Association por International Servicie · Octobre 1952"
+    },
+    {
+      "file": "Al_memorie_del_grand_democrat_T._G._Masaryk.pdf",
+      "theme": "S",
+      "title": "Al memorie del grand democrat T. G. Masaryk",
+      "credit": "Memorial"
+    },
+    {
+      "file": "Autonomie_e_Regularita_in_li_Lingue_International.pdf",
+      "theme": "L",
+      "title": "Autonomie e regularitá in li lingue international",
+      "credit": "Alphonse Matejka · Occidental e anglés"
+    },
+    {
+      "file": "Camises_nuptial.pdf",
+      "theme": "P",
+      "title": "Camises nuptial",
+      "credit": "Karel Jaromír Erben · 1957"
+    },
+    {
+      "file": "Casino_Imperial.pdf",
+      "theme": "R",
+      "title": "007 – Casino Imperial",
+      "credit": "© 2025 Michael Wirth"
+    },
+    {
+      "file": "Catalonia_In_Lucta.pdf",
+      "theme": "D",
+      "title": "Catalonia in lucta",
+      "credit": "Nr 4 · Barcelona, 1938"
+    },
+    {
+      "file": "Cultura_classic.pdf",
+      "theme": "S",
+      "title": "Cultura classic",
+      "credit": "Vicente Costalago"
+    },
+    {
+      "file": "Curs_de_Occidental.pdf",
+      "theme": "A",
+      "title": "Curs de Occidental",
+      "credit": "Ric Berger · 1934",
+      "other": "cursberger"
+    },
+    {
+      "file": "Curt_grammatica_de_Interlingue.pdf",
+      "theme": "V",
+      "title": "Curt grammatica de Interlingue",
+      "credit": "Grammatica"
+    },
+    {
+      "file": "Dansk_Ordbog.pdf",
+      "theme": "V",
+      "title": "Occidental–Dansk Ordbog",
+      "credit": "Ilmari Federn e Niels Haislund · 1937"
+    },
+    {
+      "file": "Democratie e Humanitá.pdf",
+      "theme": "S",
+      "title": "Democratie e humanitá",
+      "credit": "T. G. Masaryk · 1931"
+    },
+    {
+      "file": "Episode_con_perspectives.pdf",
+      "theme": "R",
+      "title": "Episode con perspectives",
+      "credit": "Harald Herdal"
+    },
+    {
+      "file": "Europa e Asia.pdf",
+      "theme": "S",
+      "title": "Europa e Asia",
+      "credit": "Romain Rolland · 1930"
+    },
+    {
+      "file": "Ex Nordisk Hygienisk Tidskrift.pdf",
+      "theme": "S",
+      "title": "Ex Nordisk Hygienisk Tidskrift",
+      "credit": "B. Hammar · 1936"
+    },
+    {
+      "file": "Fraseologie.pdf",
+      "theme": "V",
+      "title": "Fraseologie de Occidental",
+      "credit": "Jan A. Kajš"
+    },
+    {
+      "file": "Geografie.pdf",
+      "theme": "S",
+      "title": "Geografie",
+      "credit": "Vicente Costalago"
+    },
+    {
+      "file": "Historie.pdf",
+      "theme": "S",
+      "title": "Historie",
+      "credit": "Vicente Costalago"
+    },
+    {
+      "file": "Historiettes_in_Occidental.pdf",
+      "theme": "A",
+      "title": "Historiettes in Occidental",
+      "credit": "Ric Berger · Con traduction francés"
+    },
+    {
+      "file": "Humor_international.pdf",
+      "theme": "R",
+      "title": "Humor international",
+      "credit": "Jaroslav Tichý",
+      "captions": {
+        "7": [
+          "LI FAMILIE IN LI FINE DEL SEMANE"
+        ]
+      }
+    },
+    {
+      "file": "Ido_od_Occidental.pdf",
+      "theme": "L",
+      "title": "Ido … od Occidental?",
+      "credit": "Collection de articules"
+    },
+    {
+      "file": "Interlingue die Weltsprache.pdf",
+      "theme": "A",
+      "title": "Interlingue (Occidental) die Weltsprache",
+      "credit": "In german"
+    },
+    {
+      "file": "Interlingue_Institute_Nederland.pdf",
+      "theme": "D",
+      "title": "Interlingue Institute Nederland",
+      "credit": "Groningen"
+    },
+    {
+      "file": "Interlingue_for_beginners.pdf",
+      "theme": "A",
+      "title": "Interlingue for Beginners",
+      "credit": "Wilfrid E. Reeve · 1966"
+    },
+    {
+      "file": "LI-SPLITTRE-E-LI-TRAVE.pdf",
+      "theme": "L",
+      "title": "Li splittre e li trave",
+      "credit": "Schematisme e naturalitá · Occidental e anglés"
+    },
+    {
+      "file": "LOccidental_-_Langue_dintercomprehension_immediate.pdf",
+      "theme": "A",
+      "title": "L’Occidental, langue d’intercompréhension immédiate",
+      "credit": "L.-M. de Guesnet · In francés"
+    },
+    {
+      "file": "Lettres in Occidental.pdf",
+      "theme": "D",
+      "title": "Lettres in Occidental",
+      "credit": "Correspondentie manuscrit e tipat · E. de Wahl e altres",
+      "note": "Mult lettres es scrit a manu. Li OCR ne posset leer les con suficént certitá. Ples consultar li facsimile.",
+      "captions": {
+        "1": [
+          "Tallinn 19 II 36",
+          "A Sr Fred Lagnel",
+          "Chapelle (Vaud)"
+        ]
+      }
+    },
+    {
+      "file": "Letura International.pdf",
+      "theme": "R",
+      "title": "Letura international",
+      "credit": "Traductiones ex divers lingues · 1924"
+    },
+    {
+      "file": "Lexico_del_finales_in_li_lingue_international.pdf",
+      "theme": "V",
+      "title": "Lexico del finales in li lingue international",
+      "credit": "Ric Berger · 1947"
+    },
+    {
+      "file": "Li defectes inacceptabil de Interlingua de Gode.pdf",
+      "theme": "L",
+      "title": "Li defectes inacceptabil de Interlingua de Gode",
+      "credit": "F. Haas · 1957"
+    },
+    {
+      "file": "Li_Litt_Prince.pdf",
+      "theme": "R",
+      "title": "Li Litt Prince",
+      "credit": "Antoine de Saint-Exupéry · Edition IE-Munde"
+    },
+    {
+      "file": "Li_alocution_al_chefes_de_Lebak.pdf",
+      "theme": "R",
+      "title": "Li alocution al chefes de Lebak",
+      "credit": "Multatuli"
+    },
+    {
+      "file": "Li_astres_del_verne 2.pdf",
+      "theme": "P",
+      "title": "Li astres del verne",
+      "credit": "Jaroslav Podobský · Duésim edition ameliorat",
+      "other": "li-astres-del-verne"
+    },
+    {
+      "file": "Li_astres_del_verne.pdf",
+      "theme": "P",
+      "title": "Li astres del verne",
+      "credit": "Jaroslav Podobský · Exemplare de 13 vues",
+      "other": "li-astres-del-verne-2"
+    },
+    {
+      "file": "Li_crimines_de_Cnocorran.pdf",
+      "theme": "R",
+      "title": "Li crímines de Cnocorran",
+      "credit": "Vicente Costalago"
+    },
+    {
+      "file": "Li_lingue_de_IALA.pdf",
+      "theme": "L",
+      "title": "Li lingue de IALA",
+      "credit": "The British Interlingue Association · 1954"
+    },
+    {
+      "file": "Li_lingue_international_justificat.pdf",
+      "theme": "L",
+      "title": "Li lingue international justificat",
+      "credit": "Ric Berger"
+    },
+    {
+      "file": "Li_matre_parla.pdf",
+      "theme": "R",
+      "title": "Li matre parla",
+      "credit": "Jiří Marek · 1954"
+    },
+    {
+      "file": "Li_question_del_thema_verbal_e_del_sones_molliat_in_li_lingue_international.pdf",
+      "theme": "L",
+      "title": "Li question del thema verbal e del sones molliat in li lingue international",
+      "credit": "Occidental-Academie · 1930"
+    },
+    {
+      "file": "Li_via_al_prosperita.pdf",
+      "theme": "S",
+      "title": "Li via al prosperitá",
+      "credit": "Editoria del Occidental-Buro · 1933"
+    },
+    {
+      "file": "Li_via_de_progress.pdf",
+      "theme": "S",
+      "title": "Li via de progress individual",
+      "credit": "E. Biddle · 1932"
+    },
+    {
+      "file": "Literatura_foiro_319.pdf",
+      "theme": "L",
+      "title": "La pilgrimanto de lingvoj",
+      "credit": "Fernando Pita · Literatura Foiro 319 · 2022"
+    },
+    {
+      "file": "Lärobok i Occidental.pdf",
+      "theme": "A",
+      "title": "Lärobok i Occidental",
+      "credit": "Bertil Blomé · In sved"
+    },
+    {
+      "file": "Manual.pdf",
+      "theme": "V",
+      "title": "Manual de conversation e corespondentie",
+      "credit": "L.-M. de Guesnet"
+    },
+    {
+      "file": "Manuel_Menendez.pdf",
+      "theme": "R",
+      "title": "Manuel Menendez",
+      "credit": "Edmondo De Amicis · 1931"
+    },
+    {
+      "file": "Mathematica.pdf",
+      "theme": "S",
+      "title": "Mathematica",
+      "credit": "Vicente Costalago"
+    },
+    {
+      "file": "Micri chrestomatie.pdf",
+      "theme": "R",
+      "title": "Micri chrestomathie",
+      "credit": "Editoria Occidental · Brno"
+    },
+    {
+      "file": "Nyckel_till_Occidental.pdf",
+      "theme": "A",
+      "title": "Nyckel till Occidental",
+      "credit": "Occidentalförbundet · Stockholm"
+    },
+    {
+      "file": "Occidental o esperanto.pdf",
+      "theme": "L",
+      "title": "Occidental aŭ Esperanto?",
+      "credit": "Collection de articules"
+    },
+    {
+      "file": "Occidental.pdf",
+      "theme": "L",
+      "title": "Occidental es li modern lingue international",
+      "credit": "Servicie al homanité"
+    },
+    {
+      "file": "OccidentalCourseIn10Lessons-EnglishTranslation.pdf",
+      "theme": "A",
+      "title": "Occidental Course in 10 Lessons",
+      "credit": "A. Z. Ramstedt · Traduction anglés"
+    },
+    {
+      "file": "Occidental_in_a_week.pdf",
+      "theme": "A",
+      "title": "Occidental in a Week",
+      "credit": "E. Biddle · 1933"
+    },
+    {
+      "file": "Origines_de_Occidental.pdf",
+      "theme": "L",
+      "title": "Origines de Occidental",
+      "credit": "A. Creux e R. Berger"
+    },
+    {
+      "file": "Pan-Europan_Manifest.pdf",
+      "theme": "S",
+      "title": "Pan-Europan Manifest",
+      "credit": "R. N. Coudenhove-Kalergi · 1926",
+      "captions": {
+        "19": [
+          "Paneuropa · Panamerica · Ostasia · States-Unit de Sovet-Russia · Pan-Britannic Imperia"
+        ]
+      }
+    },
+    {
+      "file": "Photogen_e_Nycteris_pocketbook.pdf",
+      "theme": "R",
+      "title": "Li romance de Photogen e Nycteris",
+      "credit": "George MacDonald · Traductet de David MacLeod"
+    },
+    {
+      "file": "Poemas.pdf",
+      "theme": "P",
+      "title": "Poemas",
+      "credit": "Traductet de F. R. Pope · 1964"
+    },
+    {
+      "file": "Pri_existentiales.pdf",
+      "theme": "L",
+      "title": "Pri existentiales",
+      "credit": "Occidental e anglés"
+    },
+    {
+      "file": "Proverbies.pdf",
+      "theme": "V",
+      "title": "Proverbies interlinguistic",
+      "credit": "Wilfrid E. Reeve"
+    },
+    {
+      "file": "Rythmica_in_Occidental.pdf",
+      "theme": "P",
+      "title": "Rythmica in Occidental",
+      "credit": "A. Creux"
+    },
+    {
+      "file": "Texte_dune_boite.pdf",
+      "theme": "R",
+      "title": "Falsitá de cata",
+      "credit": "Josef Troup · Tchec e Occidental"
+    },
+    {
+      "file": "U es mi hem.pdf",
+      "theme": "R",
+      "title": "Ú es mi hem?",
+      "credit": "Konstantin Balmont · 1930"
+    },
+    {
+      "file": "UNESCO_e_mundlingue.pdf",
+      "theme": "L",
+      "title": "UNESCO e mundlingue",
+      "credit": "Kurt Hamburger · 1955"
+    },
+    {
+      "file": "Un changeament fatal.pdf",
+      "theme": "P",
+      "title": "Un changeament fatal",
+      "credit": "Rudolf Bölting · Comedie in 5 actes"
+    },
+    {
+      "file": "Un_adio.pdf",
+      "theme": "R",
+      "title": "Un adío",
+      "credit": "Arvid Brenner"
+    },
+    {
+      "file": "Un_descense_in_li_Maelstrom.pdf",
+      "theme": "R",
+      "title": "Un descense in li Maelstrom",
+      "credit": "Edgar A. Poe · 1931",
+      "captions": {
+        "4": [
+          "PRINTERIA M. NEDVÍDEK, TÁBOR, ČSR"
+        ]
+      }
+    },
+    {
+      "file": "Un_desertor.pdf",
+      "theme": "R",
+      "title": "Un desertor",
+      "credit": "Bo Bergman · 1958"
+    },
+    {
+      "file": "UniversalDeclarationdelJuresHoman.pdf",
+      "theme": "S",
+      "title": "Universal declaration del jures homan",
+      "credit": "Jures homan"
+    },
+    {
+      "file": "Vers_un_lingual_instruction_plu_rational.pdf",
+      "theme": "L",
+      "title": "Vers un lingual instruction plu rational",
+      "credit": "H. Littlewood · 1937"
+    },
+    {
+      "file": "Zalosti.pdf",
+      "theme": "P",
+      "title": "Žalosti",
+      "credit": "Traduction del album · Textu bilingue",
+      "extra": "Zalosti.txt"
+    },
+    {
+      "file": "cursberger.pdf",
+      "theme": "A",
+      "title": "Curs de Occidental (Interlingue)",
+      "credit": "Ric Berger · Adaptet de S. Hartwig",
+      "other": "curs-de-occidental"
+    }
+  ],
+  "revision": "9618fd5033e01c199459f3a1740a98522e17b0cb"
+}

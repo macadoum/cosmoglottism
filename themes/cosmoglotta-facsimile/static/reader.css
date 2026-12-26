@@ -265,3 +265,10 @@ main {position:relative}
   #resume span {display:inline}
   #resume svg {width:18px}
 }
+
+body[data-edition^="lib-"] #issues {min-width:0;flex-shrink:1}
+body[data-edition^="lib-"] #issues :is(strong,span) {white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+body[data-edition^="lib-"] #issues span {flex-shrink:2}
+body[data-edition^="lib-"] #issues svg {flex:none}
+body[data-edition^="lib-"] .brand {flex:none}
+body[data-edition^="lib-"] #toc, body[data-edition^="lib-"] #info {flex:none}

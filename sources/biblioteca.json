@@ -1,0 +1,583 @@
+{
+  "revision": "9618fd5033e01c199459f3a1740a98522e17b0cb",
+  "files": {
+    "A.P.I.S.pdf": {
+      "reader": "/lectura/lib-a-p-i-s/",
+      "pages": 4,
+      "blob": "c30ee500408908076fd76a332f67ae6ec2759b65",
+      "sha256": "0af0480c35c062c4a408ccf52efdb4cba3a1bed93897cdfe58f892091cf554f0"
+    },
+    "Al_memorie_del_grand_democrat_T._G._Masaryk.pdf": {
+      "reader": "/lectura/lib-al-memorie-del-grand-democrat-t-g-masaryk/",
+      "pages": 14,
+      "blob": "89bd9adad7a3d1fb98e6939263a32f5c4d6d9068",
+      "sha256": "ebb839763e3507cd908ddabc7cc392d5f0230976576dec46fa1ee00116efa15f"
+    },
+    "Autonomie_e_Regularita_in_li_Lingue_International.pdf": {
+      "reader": "/lectura/lib-autonomie-e-regularita-in-li-lingue-international/",
+      "pages": 23,
+      "blob": "8bcbc9382891f79e31fac1fe916ea70343ae96a4",
+      "sha256": "d6962acc43442915d5a3ca48b53c9b19ba8a86c54c82a261a5cbeb762f159819"
+    },
+    "Camises_nuptial.pdf": {
+      "reader": "/lectura/lib-camises-nuptial/",
+      "pages": 12,
+      "blob": "99f7507fc4174003d1d03da3aad926bde7bc2d1c",
+      "sha256": "94163b22d5cdb4af7d84d303da73a154dc786b16c904275cabdcfc54cfb5bb1a"
+    },
+    "Casino_Imperial.pdf": {
+      "reader": "/lectura/lib-casino-imperial/",
+      "pages": 1,
+      "blob": "88e2e957007f55bf921bbbd63868b194f692d5cc",
+      "sha256": "369372b79b63cdd710573657e0bff66e13d46d06cdc4a16ce6481c6dcf282cbe"
+    },
+    "Catalonia_In_Lucta.pdf": {
+      "reader": "/lectura/lib-catalonia-in-lucta/",
+      "pages": 5,
+      "blob": "55bdf382e2b80d67129501ab8e5c3e83868c17b4",
+      "sha256": "4aa9c88c26dc9248449bb67875f0b3db0769ff56063585f03b795e7925389328"
+    },
+    "Cultura_classic.pdf": {
+      "reader": "/lectura/lib-cultura-classic/",
+      "pages": 26,
+      "blob": "1934cc1732f45fe1f4f6d8842724a21b8cf68495",
+      "sha256": "246130aa60c5121e2d3ed917487c9d05873b2eadecd5554b8654fc2d1251d352"
+    },
+    "Curs_de_Occidental.pdf": {
+      "reader": "/lectura/lib-curs-de-occidental/",
+      "pages": 17,
+      "blob": "4857ed9d9c0ea6fb9d33fd731422ce34db683fb4",
+      "sha256": "10165329cb5807e88f54d52a981359f118d14a492226b9cb9ab49bd941196570"
+    },
+    "Curt_grammatica_de_Interlingue.pdf": {
+      "reader": "/lectura/lib-curt-grammatica-de-interlingue/",
+      "pages": 2,
+      "blob": "e9306db5ea9af4443900ae37a5702436aa6d55bd",
+      "sha256": "68fc9bca97f62eb531849013764cbbf331c0cd709aba266fd4e082fc06d131eb"
+    },
+    "Dansk_Ordbog.pdf": {
+      "reader": "/lectura/lib-dansk-ordbog/",
+      "pages": 27,
+      "blob": "627e649a7e542d2a316943974ff587ff5b270aa2",
+      "sha256": "42a806b2c630bd7d2fbc89e3f0ba854c28db525457c55d4db048ec35f82ea4ca"
+    },
+    "Democratie e Humanitá.pdf": {
+      "reader": "/lectura/lib-democratie-e-humanita/",
+      "pages": 23,
+      "blob": "e1495003fa2e4826c1b830c9a225f0c263a51b43",
+      "sha256": "fb1afe635c7a05cd42f75a2e6ef578c41b019624c35f34d438eb53c76a12f02c"
+    },
+    "Episode_con_perspectives.pdf": {
+      "reader": "/lectura/lib-episode-con-perspectives/",
+      "pages": 8,
+      "blob": "ab7eeb6f9ebe259c5ef8f29be53286cca13b4491",
+      "sha256": "35680a7393ccecc0c6b107b6da14fc25bb8c7696df4e8f3a5c025385dde97c97"
+    },
+    "Europa e Asia.pdf": {
+      "reader": "/lectura/lib-europa-e-asia/",
+      "pages": 15,
+      "blob": "471153d5efd158b358a92ed825cc1218e29502d6",
+      "sha256": "9491dc8bb05fb5d0b4cb8c30259d8e66fc690516d2a9736e259c79569301f92f"
+    },
+    "Ex Nordisk Hygienisk Tidskrift.pdf": {
+      "reader": "/lectura/lib-ex-nordisk-hygienisk-tidskrift/",
+      "pages": 7,
+      "blob": "bb4a7f56fc08aa0b4f057c6fd06a94a65da0fc5f",
+      "sha256": "fa32b2e2289edb4d2f8a462a0401f685434ed6d2af2f5f5238f860c45591e462"
+    },
+    "Fraseologie.pdf": {
+      "reader": "/lectura/lib-fraseologie/",
+      "pages": 32,
+      "blob": "e8f4bcfc519e3c1e968ef684cb4154e492b58de2",
+      "sha256": "737fb76378a7472287b82fb1f5d888a19bba37100e8d1bf76e039d49de94e275"
+    },
+    "Geografie.pdf": {
+      "reader": "/lectura/lib-geografie/",
+      "pages": 34,
+      "blob": "d3b796eb713b3b398b3d6878f2c8327cab201567",
+      "sha256": "c83d3c33c4b72f759a567c2ab3c7b0ce0b004f7190f272835516403eb8a9e317"
+    },
+    "Historie.pdf": {
+      "reader": "/lectura/lib-historie/",
+      "pages": 15,
+      "blob": "571d6c21553467f507354b3f815e860d9eb98b69",
+      "sha256": "dcbb4e7f653e5cc84b678afcba26f1a012e477463620efbb66fffadec9830a46"
+    },
+    "Historiettes_in_Occidental.pdf": {
+      "reader": "/lectura/lib-historiettes-in-occidental/",
+      "pages": 45,
+      "blob": "6ed5e3cfd77aed39234dde75eea010318e9fd56d",
+      "sha256": "b6f10223d8c55b4b640c894178622dfff26a8ebcfcb79a1c64595e48415783d2"
+    },
+    "Humor_international.pdf": {
+      "reader": "/lectura/lib-humor-international/",
+      "pages": 18,
+      "blob": "7523b0c860df5f1430909e62c64b87eda4ce77e9",
+      "sha256": "faa26f7a2a54be4c8c6c3b81956d1a355e6e562aa06fbdd02e5ec22a088f4b3c"
+    },
+    "Ido_od_Occidental.pdf": {
+      "reader": "/lectura/lib-ido-od-occidental/",
+      "pages": 45,
+      "blob": "db24845b842cda7e87d2265261fc8e08345b9ca0",
+      "sha256": "eb1d89b91d50ffea705f70693dc652abab528deb0159a1f8dc03f87bddddee40"
+    },
+    "Interlingue die Weltsprache.pdf": {
+      "reader": "/lectura/lib-interlingue-die-weltsprache/",
+      "pages": 35,
+      "blob": "5d6a3b4349d04334df6e4066c0003e3bee795682",
+      "sha256": "564538b0c9f3bd10604b96acc9794d59cadcb9d584df63b242034fed7b048b43"
+    },
+    "Interlingue_Institute_Nederland.pdf": {
+      "reader": "/lectura/lib-interlingue-institute-nederland/",
+      "pages": 8,
+      "blob": "48f6fd5da80d44dabe3e1a950ff3539c09fb08b9",
+      "sha256": "8443d18d1d8c6f693f4eb9a63cc7afdb7ba11c21e028dc331f65464973e66d7e"
+    },
+    "Interlingue_for_beginners.pdf": {
+      "reader": "/lectura/lib-interlingue-for-beginners/",
+      "pages": 16,
+      "blob": "7db41d22a1aa8f7fd3a551b2cbd95d48ef9f8ce4",
+      "sha256": "81739e80bf9d3f4a96c663c4c2d1fc592f61a776107eec73d184506f7097046b"
+    },
+    "LI-SPLITTRE-E-LI-TRAVE.pdf": {
+      "reader": "/lectura/lib-li-splittre-e-li-trave/",
+      "pages": 9,
+      "blob": "0987699418cd9a9d528c3a096cb87c23f6d8f78b",
+      "sha256": "0ab4235b3d2e768183b0740a0d33f36f5f511f686ae649e68821fa4f59d95867"
+    },
+    "LOccidental_-_Langue_dintercomprehension_immediate.pdf": {
+      "reader": "/lectura/lib-loccidental-langue-dintercomprehension-immediate/",
+      "pages": 19,
+      "blob": "b00240e8023193ef84dacd7fe8d925df34a3db46",
+      "sha256": "54ccf34d9c179caeaed68d32d276227c26ad770e5ee2a282bc88d36288ac99be"
+    },
+    "Lettres in Occidental.pdf": {
+      "reader": "/lectura/lib-lettres-in-occidental/",
+      "pages": 100,
+      "blob": "5639005ec3ca52670d75ae930d5c42e7fd68a39b",
+      "sha256": "60cdbf25252d89b4df19bb246e041799d3249022b941fbaa0c4b19d3fe31c33f"
+    },
+    "Letura International.pdf": {
+      "reader": "/lectura/lib-letura-international/",
+      "pages": 9,
+      "blob": "e1fdbbef56df37b5eeb6d8a819cbe38ce864103b",
+      "sha256": "3d5dc7780a725001a64b74b5085b7156b0c6dbca03bab53138d9267a5106ce85"
+    },
+    "Lexico_del_finales_in_li_lingue_international.pdf": {
+      "reader": "/lectura/lib-lexico-del-finales-in-li-lingue-international/",
+      "pages": 34,
+      "blob": "44d2fdbbfd847bc82681bf6cda07fb25f24c6623",
+      "sha256": "0bb5d986b37d67223390084de131377de25065f4990cfdbd52e44db005022351"
+    },
+    "Li defectes inacceptabil de Interlingua de Gode.pdf": {
+      "reader": "/lectura/lib-li-defectes-inacceptabil-de-interlingua-de-gode/",
+      "pages": 8,
+      "blob": "1f9e01a45e9ecfe312b001ab85652d0b7b5b2b9d",
+      "sha256": "cdacc7822b4b3f2c8e99cb5c8f386d66b595fbf44ee19ad9b766389821fbbcc9"
+    },
+    "Li_Litt_Prince.pdf": {
+      "reader": "/lectura/lib-li-litt-prince/",
+      "pages": 76,
+      "blob": "b6c9a7703e43119e2ac2b0a3809b180c28a5aa88",
+      "sha256": "e9f5a6e899850b182bbc80a122d2c334ea31351673463db2dca8ccc5f9236ef8"
+    },
+    "Li_alocution_al_chefes_de_Lebak.pdf": {
+      "reader": "/lectura/lib-li-alocution-al-chefes-de-lebak/",
+      "pages": 4,
+      "blob": "41369a43a6e712b14c823dc348d093c77407f5e3",
+      "sha256": "cae7aecaffe08ac667a18167ebcdb91d7da1c1504f50bd9917c99938158ead89"
+    },
+    "Li_astres_del_verne 2.pdf": {
+      "reader": "/lectura/lib-li-astres-del-verne-2/",
+      "pages": 23,
+      "blob": "1ce3270f718a6aab869cf55e7bcc26624f79c2a9",
+      "sha256": "27a4308e48d1aa99beead82d41831b5be6a4281afab4e7e7a3e156030b1e867f"
+    },
+    "Li_astres_del_verne.pdf": {
+      "reader": "/lectura/lib-li-astres-del-verne/",
+      "pages": 13,
+      "blob": "39e110116724e663b36611272bd0395e1452fee6",
+      "sha256": "04c7daee357066b8da2cbff049ca4a3ec1b361b1fff90fe4e7597f26b2e57d07"
+    },
+    "Li_crimines_de_Cnocorran.pdf": {
+      "reader": "/lectura/lib-li-crimines-de-cnocorran/",
+      "pages": 12,
+      "blob": "7b9c42885d7ab959d253effa65e6e3074f5ff715",
+      "sha256": "a03b05a5a3699b49824978fc0b9a6e8787a3e62a73aa80a8df73bf4c27e7c74f"
+    },
+    "Li_lingue_de_IALA.pdf": {
+      "reader": "/lectura/lib-li-lingue-de-iala/",
+      "pages": 6,
+      "blob": "1a4ec6eb564aa806ef6a46a867e22cccc496f09b",
+      "sha256": "9b20c5e53405383945ad66a70748d15e01f09c651453bb2ac8f48f5be936298a"
+    },
+    "Li_lingue_international_justificat.pdf": {
+      "reader": "/lectura/lib-li-lingue-international-justificat/",
+      "pages": 20,
+      "blob": "a1005bf416144523ce0ee25ba6b42907ad190052",
+      "sha256": "f9294c8f0f2eaec98b46cf593604cf4433c71b2784a2c2795aab207e9e51d30e"
+    },
+    "Li_matre_parla.pdf": {
+      "reader": "/lectura/lib-li-matre-parla/",
+      "pages": 8,
+      "blob": "9dab4eb542e051ef4b3d60388cca887161e17820",
+      "sha256": "9a17a8b5c00470129fab953d15d2dc1c3481a3f29b59924e8d4e7cd9a1d853a8"
+    },
+    "Li_question_del_thema_verbal_e_del_sones_molliat_in_li_lingue_international.pdf": {
+      "reader": "/lectura/lib-li-question-del-thema-verbal-e-del-sones-molliat-in-li-lingue-international/",
+      "pages": 35,
+      "blob": "ed9487f3103e7ac6e034f856de8119996f2e483e",
+      "sha256": "58cd1dec3d8655fd976b194751426367c34f2abc472a24c7eb95a023073ea597"
+    },
+    "Li_via_al_prosperita.pdf": {
+      "reader": "/lectura/lib-li-via-al-prosperita/",
+      "pages": 15,
+      "blob": "5761d355b0036929fcaf1ab5ac506bef3e28853d",
+      "sha256": "f3efc6c5e63dda02c951a1a1e0fcc5802f7676d3b7aace1f852bf1036dc6e1ff"
+    },
+    "Li_via_de_progress.pdf": {
+      "reader": "/lectura/lib-li-via-de-progress/",
+      "pages": 9,
+      "blob": "ee657753819c1260f8f5d57602df37a966102fc0",
+      "sha256": "ca16edc4d419a8e456fc049746a5617a97f284460912d64dd813fc5291179736"
+    },
+    "Literatura_foiro_319.pdf": {
+      "reader": "/lectura/lib-literatura-foiro-319/",
+      "pages": 4,
+      "blob": "125a083145df48cd6206552421d4578c28249896",
+      "sha256": "5f593f7d5939f2efce620eae0149227b8edbd73ab5e4cf9139f8a1e5c9ca9481"
+    },
+    "Lärobok i Occidental.pdf": {
+      "reader": "/lectura/lib-larobok-i-occidental/",
+      "pages": 73,
+      "blob": "ccc88baf62aa17d14e2d388912eade9ae1323716",
+      "sha256": "fc5b65f11331d8375379ddac0bf4555a758680c34ff9ac1302bba4fd5cc15e7b"
+    },
+    "Manual.pdf": {
+      "reader": "/lectura/lib-manual/",
+      "pages": 24,
+      "blob": "132f21adcd2a511909ebe8830092129a2c16857e",
+      "sha256": "73a8d51b62daaf69f4cdefed458e452be505ef038f6cbd7d7fb9af3ae06538b3"
+    },
+    "Manuel_Menendez.pdf": {
+      "reader": "/lectura/lib-manuel-menendez/",
+      "pages": 21,
+      "blob": "77aca6706bbbe7f24264a1f83df68cebdafbd633",
+      "sha256": "33bca2a770fb7e1ec88be40d588f6a3cf998f39399c9003f467157ae45faf4b4"
+    },
+    "Mathematica.pdf": {
+      "reader": "/lectura/lib-mathematica/",
+      "pages": 24,
+      "blob": "34b00f94f6391397f6465d285df2b186368a0180",
+      "sha256": "9e627de5301c8ffc03d52afdf3aa84c536d3a4546072c12bd324e4c768299f18"
+    },
+    "Micri chrestomatie.pdf": {
+      "reader": "/lectura/lib-micri-chrestomatie/",
+      "pages": 76,
+      "blob": "d1f31df6e0b7f4a4342b6f14c3dc7c642b2f3891",
+      "sha256": "3afc487315cf34db0c515e41385fb6876f8a9a944abd7adfae52999bd5136de4"
+    },
+    "Nyckel_till_Occidental.pdf": {
+      "reader": "/lectura/lib-nyckel-till-occidental/",
+      "pages": 9,
+      "blob": "a351f1c6f38be6cf59416f3fa075f72ff5d22666",
+      "sha256": "58aac70b5b51472ca40ef032c4667e76b9d1b4098223468bf2460c7aac295ea6"
+    },
+    "Occidental o esperanto.pdf": {
+      "reader": "/lectura/lib-occidental-o-esperanto/",
+      "pages": 36,
+      "blob": "da43ffa6a48dd011163637319b6e9df66261aebe",
+      "sha256": "99227a780cca55ce12ddcdedf1f0a499ff092c3d9abc49b991dcd8b5af9ebe1b"
+    },
+    "Occidental.pdf": {
+      "reader": "/lectura/lib-occidental/",
+      "pages": 5,
+      "blob": "884bec3fb00755e0decbc8b3593343c3cae775ad",
+      "sha256": "efea0eb6f62661f6f7e9c2f8f47d8eed28c40b6787c34ece7defa6288cacaf75"
+    },
+    "OccidentalCourseIn10Lessons-EnglishTranslation.pdf": {
+      "reader": "/lectura/lib-occidentalcoursein10lessons-englishtranslation/",
+      "pages": 92,
+      "blob": "e22acd809b2fabe33193741ab4e8070994d1a5ea",
+      "sha256": "eae34deeb9b729f1a5e2e2fefabba52f60c22c779432f096b92f86f85b8cacc6"
+    },
+    "Occidental_in_a_week.pdf": {
+      "reader": "/lectura/lib-occidental-in-a-week/",
+      "pages": 14,
+      "blob": "bcea433ea4dae9a3f21544772027e3f4b695a830",
+      "sha256": "227e0ab6574b63917cb9bb865b92b0bba9c778c0104c631c6f17dfe420bfc5cd"
+    },
+    "Origines_de_Occidental.pdf": {
+      "reader": "/lectura/lib-origines-de-occidental/",
+      "pages": 34,
+      "blob": "b2ea0033e5b2bef7f736d2143d2309eba11b03b8",
+      "sha256": "5a77ca2d3688fbbd75099a3c93b9cfd290ca0dc7067cba1848a2392c1c14cfcd"
+    },
+    "Pan-Europan_Manifest.pdf": {
+      "reader": "/lectura/lib-pan-europan-manifest/",
+      "pages": 19,
+      "blob": "afcc80c35bc7d13d0ddac4d06541b8f2f1136bfc",
+      "sha256": "5a7fe78bb485a96966228d72148ccf54cb09e99cc93c2b9f3c1f78bc422de377"
+    },
+    "Photogen_e_Nycteris_pocketbook.pdf": {
+      "reader": "/lectura/lib-photogen-e-nycteris-pocketbook/",
+      "pages": 96,
+      "blob": "a7660d22aef5dc65c926da500743af66ce7fc6b6",
+      "sha256": "6f1def39714476396aea1a2ba27be2035ae81273763bbd96cf2c892621b5f9f9"
+    },
+    "Poemas.pdf": {
+      "reader": "/lectura/lib-poemas/",
+      "pages": 13,
+      "blob": "76b18529058fb0f5ce399cbe3ecd8e799767f578",
+      "sha256": "4913cfd78b5632dd7677e9d282f5342279f4df72cef84ba12954cf9da864956f"
+    },
+    "Pri_existentiales.pdf": {
+      "reader": "/lectura/lib-pri-existentiales/",
+      "pages": 9,
+      "blob": "2a5c8a5a8230b2127fb5a0b33bac891662ad9672",
+      "sha256": "1e11d6b05c45ceb907bfc4e1cda6316b9f3d2b25013d690193609514bfc71922"
+    },
+    "Proverbies.pdf": {
+      "reader": "/lectura/lib-proverbies/",
+      "pages": 8,
+      "blob": "8a9a309fca8540765f71833a4305b9660c831101",
+      "sha256": "a723ba3cc0f0729474295ca4afe9e5fd67d210cd2e4e9f98b76f48b6086bb7d6"
+    },
+    "Rythmica_in_Occidental.pdf": {
+      "reader": "/lectura/lib-rythmica-in-occidental/",
+      "pages": 19,
+      "blob": "ad740e9d6ea13e5e8fa7978e46811a64161ffeef",
+      "sha256": "dd027fbafc036740e083eef5077208fb7242865570579d0b3e49408fefefa703"
+    },
+    "Texte_dune_boite.pdf": {
+      "reader": "/lectura/lib-texte-dune-boite/",
+      "pages": 2,
+      "blob": "41d8acf0cfd341d55ac691f30b5067d62c56cbdd",
+      "sha256": "481b716c04f89074ba043ddbc9649d27a69d7a49efb8109a79e58c51099aec27"
+    },
+    "U es mi hem.pdf": {
+      "reader": "/lectura/lib-u-es-mi-hem/",
+      "pages": 29,
+      "blob": "96cd473b734c7205ce68f25339d2be1b8aa288b3",
+      "sha256": "3ad98023ebe6b925158e2659f19bdacd0df76b18ca680f63247dc14812350fb6"
+    },
+    "UNESCO_e_mundlingue.pdf": {
+      "reader": "/lectura/lib-unesco-e-mundlingue/",
+      "pages": 19,
+      "blob": "7f6c6fe6d2e2b8bf53c2ca1805c5de303c4e2664",
+      "sha256": "d224d5d35ae9ec65918ab211b00e414fc52dfd97643bffd058ac25d7947dfae0"
+    },
+    "Un changeament fatal.pdf": {
+      "reader": "/lectura/lib-un-changeament-fatal/",
+      "pages": 72,
+      "blob": "6072e16b1b4fcff70affd2db93d7865bce35a4b4",
+      "sha256": "1c10d1fb6bab54501b7e2d38b9abd3aaa9d4873f4345d32c6fc23f959aa7182a"
+    },
+    "Un_adio.pdf": {
+      "reader": "/lectura/lib-un-adio/",
+      "pages": 2,
+      "blob": "71d2a581c1cac2d899aee0e0df4259e2164f7d31",
+      "sha256": "686ead48adb915fe450c56f6e3d3d1e82630c51d9bdd6c06b61d1ff9e35e8e70"
+    },
+    "Un_descense_in_li_Maelstrom.pdf": {
+      "reader": "/lectura/lib-un-descense-in-li-maelstrom/",
+      "pages": 39,
+      "blob": "fc962f0b288d60346639af4e8b06305ff52f542d",
+      "sha256": "13fe41355c3c8d34b9cb56713ee582069c786c8783dc3f1cb3d3477190e1386e"
+    },
+    "Un_desertor.pdf": {
+      "reader": "/lectura/lib-un-desertor/",
+      "pages": 5,
+      "blob": "5de764f36d214c7a6d319da13610b195806c492c",
+      "sha256": "45b679f81acbd8ae0136e3f9633181c59fe61fe630d1a689add888658881603d"
+    },
+    "UniversalDeclarationdelJuresHoman.pdf": {
+      "reader": "/lectura/lib-universaldeclarationdeljureshoman/",
+      "pages": 6,
+      "blob": "3ec59455aedc8be502f1fdc7a55bf6d2512d1c4c",
+      "sha256": "f190cabae4a497e5ba8433277d6e34db361f72534bffa7d535e6c68436eef3fc"
+    },
+    "Vers_un_lingual_instruction_plu_rational.pdf": {
+      "reader": "/lectura/lib-vers-un-lingual-instruction-plu-rational/",
+      "pages": 12,
+      "blob": "ff5ee72b847cb5b36ad4f644dea57fd70f00b9ee",
+      "sha256": "54e5da07d03a9aee746b8f2492050a8217378c0d533866caa9eef2a0957ae5d4"
+    },
+    "Zalosti.txt": {
+      "reader": "/biblioteca/zalosti-textu/",
+      "blob": "2eccc5cdf4468fb057c3b7350972873823a92020"
+    },
+    "Zalosti.pdf": {
+      "reader": "/lectura/lib-zalosti/",
+      "pages": 14,
+      "blob": "485dfe355c925f981c4725494ce1b739a1fdf5c2",
+      "sha256": "ace7b08051b1f9c4f00a9349d073f968c2197fbc89b7f4385416287317b28c14"
+    },
+    "cursberger.pdf": {
+      "reader": "/lectura/lib-cursberger/",
+      "pages": 15,
+      "blob": "c9debee1653e4655ea4ecb03f260345d042b4879",
+      "sha256": "1fea08fa17363048abf329646d0a26ffd98fa4d7daa0474eaceafec05b312b70"
+    },
+    "Cosmoglotta_161.pdf": {
+      "reader": "/lectura/cg161/",
+      "blob": "908c619cf5e8e83d306f86779632f9de013a222f"
+    },
+    "Cosmoglotta_162.pdf": {
+      "reader": "/lectura/cg162/",
+      "blob": "195d214c69f0f6651540e49b45c6f3e009266353"
+    },
+    "Cosmoglotta_1955_I.pdf": {
+      "reader": "/lectura/cg184/",
+      "blob": "1a73736a6d7b862f65d2a1777487c57357ed0e48"
+    },
+    "Cosmoglotta_1955_II.pdf": {
+      "reader": "/lectura/cg185/",
+      "blob": "f101c5000c36ad4a4152bfd92a706120f2519f9d"
+    },
+    "Cosmoglotta_1955_III.pdf": {
+      "reader": "/lectura/cg186/",
+      "blob": "d8fe8eb28e5295c6fbe0be4df714e01957b96f69"
+    },
+    "Cosmoglotta_1955_IV.pdf": {
+      "reader": "/lectura/cg187/",
+      "blob": "ffce5d337f5e1c9d523fc109209060ccf009f94e"
+    },
+    "Cosmoglotta_1955_V.pdf": {
+      "reader": "/lectura/cg188/",
+      "blob": "dd16a21c39dd39168d2ebab299041520692f96b4"
+    },
+    "Cosmoglotta_1955_VI.pdf": {
+      "reader": "/lectura/cg189/",
+      "blob": "ea26c44478cf6f783b2c3a909f97b90190618b12"
+    },
+    "Cosmoglotta_197.pdf": {
+      "reader": "/lectura/cg197/",
+      "blob": "9fc73c236534ac3a1f2cba3394818cda250a66bc"
+    },
+    "Cosmoglotta_198.pdf": {
+      "reader": "/lectura/cg198/",
+      "blob": "3da789dd643961a7264c06d38121aac909ae1820"
+    },
+    "Cosmoglotta_199.pdf": {
+      "reader": "/lectura/cg199/",
+      "blob": "a489cb32fc02495383ceb4aa101c33fcd311b9a8"
+    },
+    "Cosmoglotta_200.pdf": {
+      "reader": "/lectura/cg200/",
+      "blob": "e0219876431f217513e522f7e1844248875d1e44"
+    },
+    "Cosmoglotta_201.pdf": {
+      "reader": "/lectura/cg201/",
+      "blob": "161e89076ca3a18464d628550d8ca55ba535f33d"
+    },
+    "Cosmoglotta_203.pdf": {
+      "reader": "/lectura/cg203/",
+      "blob": "da068032dbb245584b2bf620bca1973532f8cc0f"
+    },
+    "Cosmoglotta_204.pdf": {
+      "reader": "/lectura/cg204/",
+      "blob": "d14d61a82d2ccc84dd30179915289240d6a0d8c5"
+    },
+    "Cosmoglotta_205.pdf": {
+      "reader": "/lectura/cg205/",
+      "blob": "e8f288299a9b1c5c0f3cd0659e08811afa0911c7"
+    },
+    "Cosmoglotta_206.pdf": {
+      "reader": "/lectura/cg206/",
+      "blob": "ab28ba166d7d09d03bdecbb19b94f983b70c2f80"
+    },
+    "Cosmoglotta_V_1958.pdf": {
+      "reader": "/lectura/cg206/",
+      "blob": "c119aee2b53b748c2420ff36199f9c3507fc7d3b"
+    },
+    "Cosmoglotta_207.pdf": {
+      "reader": "/lectura/cg207/",
+      "blob": "23d4f2d5eee1bd2fe5f8923dde6b5f23e573975a"
+    },
+    "Cosmoglotta_208.pdf": {
+      "reader": "/lectura/cg208/",
+      "blob": "4625cce709c902dbe312661b435b1c8c0de4f91a"
+    },
+    "Cosmoglotta_I_1959.pdf": {
+      "reader": "/lectura/cg208/",
+      "blob": "27329554dbe5d7dd4ed86d33ff7e5fc68bf9629f"
+    },
+    "Cosmoglotta_209.pdf": {
+      "reader": "/lectura/cg209/",
+      "blob": "80caee4bbfebeaaf38dbe14788c464699386b0bb"
+    },
+    "Cosmoglotta_210.pdf": {
+      "reader": "/lectura/cg210/",
+      "blob": "11c0ee0ef5695297df07f955fd021e754bb2575c"
+    },
+    "Cosmoglotta_211.pdf": {
+      "reader": "/lectura/cg211/",
+      "blob": "73be2c8ea1cd4c1714e8ff3f5f5f4054b2918040"
+    },
+    "Cosmoglotta_212.pdf": {
+      "reader": "/lectura/cg212/",
+      "blob": "148492daf77991d893e05ce439b6792b123ed646"
+    },
+    "Cosmoglotta_213.pdf": {
+      "reader": "/lectura/cg213/",
+      "blob": "1eaabfe444245700a5dd58d80d137860453b4f50"
+    },
+    "Cosmoglotta_214.pdf": {
+      "reader": "/lectura/cg214/",
+      "blob": "d9f6020732746f8e3db485b511a89851059c03bc"
+    },
+    "Cosmoglotta_I_1960.pdf": {
+      "reader": "/lectura/cg214/",
+      "blob": "7bdb08bbc489f2e54731ffd79108f9dff4403966"
+    },
+    "Cosmoglotta_215.pdf": {
+      "reader": "/lectura/cg215/",
+      "blob": "dfa6b52fc4f551d9c3898a38b82cdd372878d04b"
+    },
+    "Cosmoglotta_266.pdf": {
+      "reader": "/lectura/cg266/",
+      "blob": "98e02a58d5050e2a47289ca1587a5112aa8c086a"
+    },
+    "Cg_326_2020.pdf": {
+      "reader": "/lectura/cm326/",
+      "blob": "95f916510f2b4764a3583eb046389bf819e63646"
+    },
+    "Cosmoglotta_Comunite_1.pdf": {
+      "reader": "/lectura/cc1/",
+      "blob": "598b6107802670b9d0bfe6cab2f0d779db979ea8"
+    },
+    "Cosmoglotta_Comunite_2.pdf": {
+      "reader": "/lectura/cc2/",
+      "blob": "71547152872ad1581eb6907d355ac632c64286d4"
+    },
+    "Cosmoglotta_Comunite_3.pdf": {
+      "reader": "/lectura/cc3/",
+      "blob": "3a96fbe76c39259dc8ab4df8c924ca26d722744d"
+    },
+    "Cg_328_2021_2.pdf": {
+      "reader": "/lectura/cm328/",
+      "blob": "1f222914bb6f305b7887753b7dd49075d203ef2a"
+    },
+    "Cg334-2024-2.pdf": {
+      "reader": "/lectura/cm334/",
+      "blob": "c072edacea6e48cc1bfbec1441f178dd0d5cfae0"
+    },
+    "Cg335-2025-1.pdf": {
+      "reader": "/lectura/cm335/",
+      "blob": "8eacc37f86afa29a0c21a9ba5845e1ec011e006e"
+    },
+    "Cg336-2025-2.pdf": {
+      "reader": "/lectura/cm336/",
+      "blob": "2855b2e4d7e7300ab3db21e4a9bb856b61be5b9b"
+    },
+    "Cg337-2026-1.pdf": {
+      "reader": "/lectura/cm337/",
+      "blob": "b5c40feb50b9235a81dfe6c19c539644c14c3d3e"
+    },
+    "Cg338-2026-2.pdf": {
+      "reader": "/lectura/cm338/",
+      "blob": "37a30366d08ff06279d06c3b4593cdd32eb50705"
+    }
+  }
+}

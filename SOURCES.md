@@ -156,3 +156,7 @@ Voir [le relevé des sources](sources/jonathan.json), [les empreintes des fichie
 ## Cosmoglotta après 1950 et Cosmoglotta Comunité
 
 Les 32 PDF proviennent du [dépôt occidental-lang](https://github.com/occidental-lang/occidental-lang.github.io/tree/9618fd5033e01c199459f3a1740a98522e17b0cb). Les [notes de collation](sources/annotations/continuation.md) documentent la sélection, la pagination, les crédits et les corrections de l’OCR. Les identifiants et les empreintes des originaux figurent dans [le manifeste](sources/continuation.json). Les fascicules renvoient à leur original et les crédits imprimés sont conservés.
+
+## Libres e documentes
+
+Le [manifeste](sources/biblioteca.json) relie chacun des 110 fichiers du [répertoire resources](https://github.com/occidental-lang/occidental-lang.github.io/tree/9618fd5033e01c199459f3a1740a98522e17b0cb/resources) à sa destination. Les 69 nouveaux fac-similés gardent les crédits et liens vers les PDF originaux. Les [notes](sources/annotations/biblioteca.md) précisent les limites de l’OCR et l’origine des notices.

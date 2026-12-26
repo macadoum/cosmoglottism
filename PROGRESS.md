@@ -211,3 +211,7 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 ## Cosmoglotta après 1950 et Cosmoglotta Comunité
 
 Ajout de 28 numéros de 1951 à 1972, du n° 326 de 2020 et de trois numéros de Comunité. La recherche des périodiques couvre désormais 334 fascicules sur 48 années. Les 490 vues supplémentaires ont une transcription provisoire avec repérage par page. L’index partiel des auteurs comprend 110 nouveaux renvois. Les 12 numéros modernes déjà publiés et les 255 entrées du tableau de 1922 à 1950 sont conservés.
+
+## Bibliothèque thématique
+
+Les 110 fichiers du répertoire resources sont répertoriés. Les 69 PDF supplémentaires donnent 1 623 vues, dont 191 redressées. Le texte parallèle de Žalosti complète le fac-similé. Les 40 fichiers de périodiques sont accessibles avec 37 renvois aux numéros déjà publiés. Les ouvrages restent en dehors du tableau historique et des décomptes de la presse. Voir [le bilan éditorial](sources/annotations/biblioteca.md).

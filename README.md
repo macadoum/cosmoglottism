@@ -146,3 +146,24 @@ python scripts/validate_periodica.py
 ```
 
 Le contrôle interactif `node scripts/test_continuation.mjs` utilise le serveur du projet ou l’adresse définie par COSMOGLOTTA_URL.
+
+## Libres e documentes
+
+La [bibliothèque](https://cosmoglottism.netlify.app/biblioteca/) regroupe 69 ouvrages, brochures, lettres et documents autour de sept thèmes. Les 37 numéros de revues sont reliés aux éditions existantes. La recherche d’un mot ou d’une phrase interroge le texte et les notices. La recherche dans les périodiques reste distincte.
+
+L’installation ordinaire utilise les données et les images versionnées. Pour refaire l’import depuis les originaux, travailler à la racine du dépôt sous Windows avec les dépendances Python du projet, tesserocr 2.13 et le modèle fra de tessdata_fast. Conserver les corrections dans [les annotations](sources/annotations/biblioteca.json) et [le relevé des orientations](sources/annotations/biblioteca_rotation.json).
+
+```powershell
+$cache = Join-Path (Get-Location) 'sources/cache/biblioteca'
+python scripts/cache_biblioteca.py $cache
+python scripts/render_biblioteca.py $cache .
+Get-ChildItem "$cache/scans" -Directory | ForEach-Object {
+  powershell.exe -NoProfile -File scripts/ocr_helvetia.ps1 -id $_.Name -Cache $cache
+}
+python scripts/ocr_biblioteca.py $cache $env:TESSDATA_PREFIX
+python scripts/import_biblioteca.py
+npm run build
+python scripts/validate_biblioteca.py
+```
+
+Le test interactif `node scripts/test_biblioteca.mjs` utilise le serveur du projet ou COSMOGLOTTA_URL.

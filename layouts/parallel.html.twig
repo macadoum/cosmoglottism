@@ -1,0 +1,18 @@
+{% extends 'base.html.twig' %}
+{% block head %}<link rel="stylesheet" href="/css/biblioteca.css">{% endblock %}
+{% block main %}
+<main class="frame parallel" id="contenete">
+  <p><a href="/biblioteca/#P">← Poesie e teatre</a></p>
+  <h1>Žalosti</h1>
+  <p><a href="/lectura/lib-zalosti/">Facsimile</a> · <a href="/libres/Zalosti.txt" download>Textu original (TXT)</a></p>
+  <table data-pagefind-body>
+    <thead><tr><th>Original</th><th>Occidental</th></tr></thead>
+    <tbody>
+    {% for row in site.data.parallel %}
+      {% if row[0] == '|' or row[0] == '' %}<tr aria-hidden="true"><td colspan="2"></td></tr>
+      {% else %}<tr><td>{{ row[0] }}</td><td>{{ row[1]|default }}</td></tr>{% endif %}
+    {% endfor %}
+    </tbody>
+  </table>
+</main>
+{% endblock %}

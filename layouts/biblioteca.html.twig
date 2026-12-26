@@ -1,0 +1,69 @@
+{% extends 'base.html.twig' %}
+{% block body_class %}library{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="/css/biblioteca.css">
+<script type="module" src="/js/biblioteca.js"></script>
+{% endblock %}
+{% block main %}
+{% set books = site.data.libres %}
+{% set guide = site.data.biblioteca %}
+<main class="frame" id="contenete">
+  <header class="shelf-head">
+    <div>
+      <p class="shelf-kicker">Biblioteca · Occidental e Interlingue</p>
+      <h1>Libres e documentes</h1>
+      <p>{{ books|length }} ovres in {{ guide.themes|length }} temas. Selecte un covriment por aperter li facsimile.</p>
+    </div>
+    <form role="search" action="/biblioteca/" hidden>
+      <label for="q">Serchar in li {{ books|length }} ovres</label>
+      <div><input id="q" type="search" name="q" placeholder="Titul, autor o frase…" maxlength="160"><button>Serchar</button></div>
+      <p role="status" id="lib-status"></p>
+      <a href="/biblioteca/" id="clear" hidden>Anullar li sercha</a>
+    </form>
+  </header>
+  <div class="stacks">
+    <nav aria-label="Temas">
+      <h2>Temas</h2>
+      {% for key,topic in guide.themes %}
+        <a href="#{{ key }}">{{ topic }} <small>{{ books|filter(b => b.theme == key)|length }}</small></a>
+      {% endfor %}
+      <a href="#revues">Revúes <small>{{ guide.revues|length }}</small></a>
+    </nav>
+    <div class="shelves">
+    {% for key,topic in guide.themes %}
+      <section id="{{ key }}" aria-labelledby="tit-{{ key }}">
+        <h2 id="tit-{{ key }}">{{ topic }}</h2>
+        <ul class="volumes">
+        {% for book in books|filter(b => b.theme == key)|sort((a,b) => a.title <=> b.title) %}
+          <li data-book="{{ book.id }}">
+            <a class="volume" href="{{ book.url }}">
+              <img src="{{ book.cover }}" width="90" height="128" alt="" loading="lazy">
+              <h3>{{ book.title }}</h3>
+            </a>
+            <p>{{ book.period }}</p>
+            <small>{{ book.total }} {{ book.total == 1 ? 'págine' : 'págines' }}</small>
+            <div class="access">
+              <a href="{{ book.path }}?letura=continuat">Letura</a>
+              <a href="{{ book.pdf }}">PDF ↗</a>
+              {% if book.parallel|default %}<a href="{{ book.parallel }}">Textu bilingue</a>{% endif %}
+            </div>
+          </li>
+        {% endfor %}
+        </ul>
+      </section>
+    {% endfor %}
+      <section id="revues">
+        <h2>Revúes</h2>
+        <p>Li 40 PDF del <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">collection de occidental-lang</a> coresponde a 37 númeres. Tri existe in du exemplares. <a id="periodical-query" href="/sercha/">Serchar in li revúes →</a></p>
+        <details><summary>Monstrar li 37 númeres</summary>
+          <ul>{% for issue in guide.revues %}
+            <li><a href="{{ issue.url }}">{{ issue.title }}</a>
+            {% for link in issue.links %}<a href="{{ link }}">PDF{% if issue.links|length > 1 %} {{ loop.index }}{% endif %} ↗</a>{% endfor %}</li>
+          {% endfor %}</ul>
+        </details>
+      </section>
+      <p class="shelf-note">Li textus es extraet del PDF o reconosset per OCR. In li manuscrites e tables li transcription posse esser íncomplet o contener erras. Ples consultar li facsimile.</p>
+    </div>
+  </div>
+</main>
+{% endblock %}

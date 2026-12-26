@@ -1,0 +1,275 @@
+{
+  "themes": {
+    "A": "Curses e aprension",
+    "V": "Vocabularium e grammatica",
+    "R": "Romanes e racontes",
+    "P": "Poesie e teatre",
+    "L": "Lingues international",
+    "S": "Historie, societé e scienties",
+    "D": "Lettres e documentes"
+  },
+  "revues": [
+    {
+      "title": "Cosmoglotta · Nr 161",
+      "url": "/lectura/cg161/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_161.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 162",
+      "url": "/lectura/cg162/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_162.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 184",
+      "url": "/lectura/cg184/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_I.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 185",
+      "url": "/lectura/cg185/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 186",
+      "url": "/lectura/cg186/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_III.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 187",
+      "url": "/lectura/cg187/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_IV.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 188",
+      "url": "/lectura/cg188/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_V.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 189",
+      "url": "/lectura/cg189/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_VI.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 197",
+      "url": "/lectura/cg197/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_197.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 198",
+      "url": "/lectura/cg198/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_198.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 199",
+      "url": "/lectura/cg199/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_199.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 200",
+      "url": "/lectura/cg200/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_200.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 201",
+      "url": "/lectura/cg201/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_201.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 203",
+      "url": "/lectura/cg203/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_203.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 204",
+      "url": "/lectura/cg204/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_204.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 205",
+      "url": "/lectura/cg205/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_205.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 206",
+      "url": "/lectura/cg206/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_206.pdf",
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_V_1958.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 207",
+      "url": "/lectura/cg207/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_207.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 208",
+      "url": "/lectura/cg208/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_208.pdf",
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_I_1959.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 209",
+      "url": "/lectura/cg209/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_209.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 210",
+      "url": "/lectura/cg210/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_210.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 211",
+      "url": "/lectura/cg211/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_211.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 212",
+      "url": "/lectura/cg212/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_212.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 213",
+      "url": "/lectura/cg213/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_213.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 214",
+      "url": "/lectura/cg214/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_214.pdf",
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_I_1960.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 215",
+      "url": "/lectura/cg215/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_215.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 266",
+      "url": "/lectura/cg266/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_266.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 326",
+      "url": "/lectura/cm326/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cg_326_2020.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta Comunité · Nr 1",
+      "url": "/lectura/cc1/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_Comunite_1.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta Comunité · Nr 2",
+      "url": "/lectura/cc2/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_Comunite_2.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta Comunité · Nr 3",
+      "url": "/lectura/cc3/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_Comunite_3.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 328",
+      "url": "/lectura/cm328/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cg_328_2021_2.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 334",
+      "url": "/lectura/cm334/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cg334-2024-2.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 335",
+      "url": "/lectura/cm335/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cg335-2025-1.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 336",
+      "url": "/lectura/cm336/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cg336-2025-2.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 337",
+      "url": "/lectura/cm337/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cg337-2026-1.pdf"
+      ]
+    },
+    {
+      "title": "Cosmoglotta · Nr 338",
+      "url": "/lectura/cm338/",
+      "links": [
+        "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cg338-2026-2.pdf"
+      ]
+    }
+  ]
+}

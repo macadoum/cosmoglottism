@@ -1,0 +1,7 @@
+---
+title: "Curs de Occidental (Interlingue)"
+layout: bulletin
+issue_id: lib-cursberger
+series_code: L
+period: "Ric Berger · Adaptet de S. Hartwig"
+---

@@ -1,7 +1,8 @@
 {% extends 'base.html.twig' %}
 {% set historic = page.series_code == 'H' %}
-{% set issue = (historic ? site.data.helvetia : site.data.continuation|merge(site.data.periodica))|filter(n => n.id == page.issue_id)|first %}
-{% set bulletin = historic ? site.data.bulletins[page.issue_id] : (site.data.continuation_text[page.issue_id] ?? site.data.periodica_text[page.issue_id]) %}
+{% set libre = page.series_code == 'L' %}
+{% set issue = libre ? site.data.libres|filter(n => n.id == page.issue_id)|first : (historic ? site.data.helvetia : site.data.continuation|merge(site.data.periodica))|filter(n => n.id == page.issue_id)|first %}
+{% set bulletin = libre ? site.data.libres_text[page.issue_id] : (historic ? site.data.bulletins[page.issue_id] : (site.data.continuation_text[page.issue_id] ?? site.data.periodica_text[page.issue_id])) %}
 {% block head %}
   <link rel="stylesheet" href="/css/reading.css">
   <script type="module" src="/js/issue.js"></script>
@@ -12,7 +13,14 @@
   <header class="issue-masthead">
     <h1>{{ issue.title }}</h1>
     <div class="issue-deck">
+      {% if libre %}
+      <a href="/biblioteca/#{{ issue.theme }}">{{ issue.topic }}</a>
+      <a href="{{ issue.pdf }}">PDF original</a>
+      {% if issue.parallel|default %}<a href="{{ issue.parallel }}">Textu bilingue</a>{% endif %}
+      {% if issue.other|default %}<a href="{{ issue.other }}">Altri edition</a>{% endif %}
+      {% else %}
       <a href="{{ issue.home|default('/helvetia/') }}#annu-{{ issue.year }}">{{ issue.collection|default('Helvetia') }} · {{ issue.year }}</a>
+      {% endif %}
       <p>{{ issue.period }}</p>
     </div>
   </header>
@@ -21,7 +29,7 @@
     <aside class="issue-side">
       <details class="contents" open>
         <summary>Contenete</summary>
-        <nav aria-label="Contenete del númere">
+        <nav aria-label="Contenete">
           <ol>{% for a in bulletin.articles %}
             <li><a href="#{{ a.ocr ? 'ocr-' : '' }}{{ a.id }}">{{ a.title }}</a></li>
           {% endfor %}</ol>
@@ -31,14 +39,14 @@
     <div class="reading">
       <p class="editorial-note">{% if issue.transcript %}PBworks · {% elseif not historic %}{{ issue.status }} · {% endif %}{{ issue.notice }}</p>
       <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
-           data-series="{{ issue.series }}" data-year="{{ issue.year }}" data-pagefind-meta="title[data-title], periode[data-period]"
+           data-series="{{ issue.series }}" data-year="{{ issue.year|default }}" data-pagefind-meta="title[data-title], periode[data-period]"
            data-pagefind-filter="Serie[data-series], Annu[data-year]">
         {% include 'bulletin-text.html.twig' with { viewer:false } %}
       </div>
       <details class="references">
-        <summary>Fontes del númere</summary>
+        <summary>{{ libre ? 'Fontes' : 'Fontes del númere' }}</summary>
         <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
-        {% if historic %}<a href="{{ issue.iiif }}">Manifest IIIF</a>{% else %}
+        {% if libre %}<a href="{{ issue.pdf }}">PDF original</a>{% elseif historic %}<a href="{{ issue.iiif }}">Manifest IIIF</a>{% else %}
           <a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'I' ? 'IE-Munde' : (issue.series == 'C' ? issue.publication : 'Interlingue-Union') }}</a>
           {% if issue.license|default %}<a href="{{ issue.license }}">{{ 'publicdomain/mark' in issue.license ? 'Public Domain Mark 1.0' : 'CC ' ~ (issue.license|split('/')|slice(-3,1)|first|upper) ~ ' 4.0' }}</a>{% endif %}
           {% if issue.ocrSource|default %}<a href="{{ issue.ocrSource }}">OCR · Internet Archive</a>{% endif %}

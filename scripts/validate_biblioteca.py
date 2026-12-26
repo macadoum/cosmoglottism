@@ -1,0 +1,53 @@
+"""Offline integrity checks for all library documents, OCR blocks and source links."""
+from pathlib import Path
+import json
+from PIL import Image
+from lxml import html
+from collections import Counter
+
+root=Path(__file__).resolve().parents[1]
+site=root/'_site'
+def data(path):return json.loads(path.read_bytes())
+def doc(path):return html.fromstring((path/'index.html').read_text(encoding='utf8'))
+library=doc(site/'biblioteca')
+books=data(root/'data/libres.json')
+content=data(root/'data/libres_text.json')
+index=data(site/'libres/search.json')
+manifest=data(root/'sources/biblioteca.json')['files']
+assert len(manifest)==110
+assert all((site/m['reader'].strip('/')/'index.html').is_file() for m in manifest.values())
+assert len(books)==len(content)==len(index)==69
+assert set(library.xpath('//li/@data-book'))==set(content)==set(index)
+assert len(library.xpath('//section[@id="revues"]//li'))==37
+assert len(library.xpath('//section[@id="revues"]//a[contains(@href,"raw.githubusercontent.com")]'))==40
+assert len(set(i['theme'] for i in books))==7
+assert len(doc(site/'biblioteca/zalosti-textu').xpath('//tbody/tr'))==len(data(root/'data/parallel.json'))
+assert (site/'libres/Zalosti.txt').read_bytes()==(root/'static/libres/Zalosti.txt').read_bytes()
+assert [item['id'] for item in data(site/'lectura/navigation.json') if item['series']=='L']==[item['id'] for item in books]
+methods=Counter()
+for book in books:
+    code=book['id']
+    base=site/book['url'].strip('/')
+    meta=data(base/'issue.json')
+    scan=doc(base)
+    reading=doc(site/book['path'].strip('/'))
+    routes=data(base/'reading.json')['ocr']
+    zones=data(base/'zones.json')['zones']
+    assert book['pdf'] in scan.xpath('//a/@href') and book['pdf'] in reading.xpath('//a/@href')
+    assert book['url'] in library.xpath('//a/@href')
+    assert len(meta['pages'])==len(zones)==len(routes)==len(index[code])==book['total']
+    with Image.open(site/book['cover'][1:]) as im:im.verify()
+    for i,(p,a,z,route) in enumerate(zip(meta['pages'],content[code]['articles'],zones,routes),1):
+        for kind in ['scan','preview']:
+            with Image.open(site/p[kind][1:]) as im:
+                if kind=='scan':assert im.size==(p['width'],p['height'])
+                assert im.format=='WEBP'
+                im.verify()
+        methods[p['method']]+=1
+        assert p['view']==a['view']==i and z['page']==p['id'] and z['article']==a['id']
+        assert route[1]==a['id']+'/'+p['id'] and p['source']==book['pdf']+f'#page={i}'
+        for node in [scan.get_element_by_id(a['id']),reading.get_element_by_id('ocr-'+a['id'])]:
+            assert [b.text_content() for b in node.xpath('./p[@data-view]')]==[b['text'] for b in a['blocks']],(code,i)
+assert sum(methods.values())==1623
+assert len(list((site/'libres').rglob('*.webp')))==3315
+print('Library verified:',len(manifest),'sources,',len(books),'books,',methods)

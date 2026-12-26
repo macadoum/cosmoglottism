@@ -20,7 +20,7 @@
 {% endmacro %}
 {% import _self as ui %}
 <header>
-  {% if page.series_code in ['M','I','G','C'] %}
+  {% if page.series_code in ['M','I','G','C','L'] %}
   <a class="brand" href="{{ issue.home }}" title="{{ issue.collection }}">{{ ui.icon('book') }}{{ issue.publication }}</a>
   {% elseif page.series_code == 'H' %}
   <a class="brand" href="/helvetia/" title="Helvetia">{{ ui.icon('book') }}Helvetia</a>
@@ -28,7 +28,7 @@
   <a class="brand" href="/" title="Cosmoglotta">{{ ui.icon('book') }}Cosmoglotta</a>
   {% endif %}
   <button id="issues" aria-haspopup="dialog" title="Archives">
-    <strong>{% if page.series_code not in ['H','I','M','G','C'] %}Serie {{ page.series_code }} · {% elseif page.series_code == 'H' and issue.publication == 'Svissia' %}Svissia · {% endif %}Nr {{ page.number }}</strong><span>{{ page.period }}</span>{{ ui.icon('down') }}
+    <strong>{% if page.series_code == 'L' %}{{ issue.title }}{% else %}{% if page.series_code not in ['H','I','M','G','C'] %}Serie {{ page.series_code }} · {% elseif page.series_code == 'H' and issue.publication == 'Svissia' %}Svissia · {% endif %}Nr {{ page.number }}{% endif %}</strong><span>{{ page.period }}</span>{{ ui.icon('down') }}
   </button>
   <button id="toc" aria-label="Sommarie" aria-haspopup="dialog">{{ ui.icon('list') }}<span>Sommarie</span></button>
   {{ ui.control('info','info','Fontes e comandes') }}
@@ -89,8 +89,10 @@
   <p id="notice"></p>
   <p><a id="original">Facsimile</a><br>
   <a id="text">Transcription · {{ page.series_code == 'H' ? 'PBworks' : 'Occidental-lang.com' }}</a></p>
-  {% if page.series_code in ['M','I','G','C'] %}
-  <p><a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'I' ? 'IE-Munde' : (issue.series == 'C' ? issue.publication : 'Interlingue-Union') }}</a>
+  {% if page.series_code in ['M','I','G','C','L'] %}
+  <p><a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'I' ? 'IE-Munde' : (issue.series == 'L' ? 'occidental-lang' : (issue.series == 'C' ? issue.publication : 'Interlingue-Union')) }}</a>
+    {% if issue.parallel|default %}<br><a href="{{ issue.parallel }}">Textu bilingue</a>{% endif %}
+    {% if issue.other|default %}<br><a href="{{ issue.other }}">Altri edition</a>{% endif %}
     {% if issue.license|default %}<br><a href="{{ issue.license }}">{{ 'publicdomain/mark' in issue.license ? 'Public Domain Mark 1.0' : 'CC ' ~ (issue.license|split('/')|slice(-3,1)|first|upper) ~ ' 4.0' }}</a>{% endif %}
   </p>
   {% else %}<p>Li jures de republication resta a verificar.</p>{% endif %}

@@ -31,6 +31,15 @@ def page_url(path):
 
 def reader_anchor(target, fragment):
     """The reader resolves publication/page fragments after loading its tabs."""
+    if target.parent.parent == SITE / "lectura" and re.fullmatch(r"p-[1-9][0-9]*", fragment):
+        # A page in the main edition has no tab prefix.
+        info = target.with_name("issue.json")
+        if not info.is_file():
+            return False
+        issue = json.loads(info.read_bytes())
+        return issue["id"] == target.parent.name and any(
+            p["id"] == fragment and n == int(fragment[2:])
+            for n, p in enumerate(issue["pages"], 1))
     match = re.fullmatch(r"([a-z0-9]+)/(p-[0-9]+)", fragment)
     if not match or target.parent.parent != SITE / "lectura":
         return False
