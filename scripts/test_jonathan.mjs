@@ -42,7 +42,8 @@ try {
   assert.equal(await page.getAttribute('html','data-theme'),theme);
   await fit('last',320);
   await page.click('.turn a:first-child');
-  assert(page.url().endsWith('capitul-99/'));
+  await page.waitForURL('**/salute-jonathan/capitul-99/');
+  await page.waitForSelector('#theme:not([hidden])');
   await page.goto('/salute-jonathan/');
   await page.waitForSelector('#resume:not([hidden])');
   assert.equal(await page.locator('#resume').evaluate(a=>a.pathname),'/salute-jonathan/capitul-99/');
