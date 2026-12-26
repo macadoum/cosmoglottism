@@ -57,9 +57,31 @@ try {
   await page.locator('figure img').evaluateAll(imgs=>Promise.all(imgs.map(img=>{img.loading='eager';return img.decode();})));
   await fit('images',320);
   await fit('images',1240);
-  await page.goto('/salute-jonathan/capitul-2/#images');
-  await page.click('figure:first-of-type summary');
-  await page.waitForSelector('figure:first-of-type details[open]');
+  for(const n of [2,50,100]){
+    await page.goto('/salute-jonathan/capitul-'+n+'/#images');
+    const pictures=page.locator('figure img');
+    const href=await page.locator('figure a').first().getAttribute('href');
+    if(!href.startsWith('/jonathan/dessins/')){
+      await page.click('figure:first-of-type summary');
+      await page.waitForSelector('figure:first-of-type details[open]');
+      continue;
+    }
+    assert.equal(await page.locator('figure details').count(),0);
+    assert.equal(await page.locator('.book-sources a[href="https://creativecommons.org/publicdomain/zero/1.0/"]').count(),1);
+    await pictures.evaluateAll(imgs=>Promise.all(imgs.map(img=>{img.loading='eager';return img.decode();})));
+    for(const width of [320,1240]){
+      await fit('drawings-'+n+'-',width);
+      assert(await pictures.evaluateAll(imgs=>imgs.every(img=>{
+        const box=img.getBoundingClientRect();
+        return img.naturalWidth>0 && box.width>0 && box.height>0 && box.right<=innerWidth+1 &&
+          img.closest('a').href===img.src && img.alt.trim() &&
+          (getComputedStyle(img).objectFit==='contain'||Math.abs(box.height-box.width*img.naturalHeight/img.naturalWidth)<2);
+      })),n+' at '+width);
+    }
+    await pictures.first().click();
+    await page.waitForURL(new URL(href,baseURL).href);
+    await page.locator('img').first().evaluate(img=>img.decode());
+  }
   await page.goto('/sercha/');
   await page.fill('#q','Un mann sta in un cité');
   await page.click('.book-query a');

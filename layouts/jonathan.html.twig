@@ -84,7 +84,7 @@
       {% for pic in c.pictures %}
       <figure>
 {% if drawings %}
-        {% set drawing = drawings[loop.index0] %}<a href="{{ drawing.path }}"><img src="{{ drawing.path }}" loading="lazy" alt="{{ drawing.alt }}" width="{{ pic.w }}" height="{{ pic.h }}"></a>
+        {% set drawing = drawings[loop.index0] %}<a href="{{ drawing.path }}"><img src="{{ drawing.path }}" loading="lazy" alt="{{ drawing.alt }}" width="{{ pic.w }}" height="{{ drawing.height|default(pic.h) }}"></a>
 {% else %}
         <a href="{{ pic.source }}" aria-label="Wikimedia Commons · {{ pic.name }}"><img src="{{ pic.path }}" loading="lazy" alt="" width="{{ pic.w }}" height="{{ pic.h }}"></a>
 {% endif %}
@@ -112,7 +112,7 @@
   <footer class="book-sources">
     {% if n %}
     <p>Textu de Mithridates e del contributores de <a href="{{ c.revision }}">Wikibooks</a> · <a href="{{ c.source }}?action=history">Historie</a> · <a href="{{ c.recording }}">Voce de Mithridates</a> (Wikimedia Commons).</p>
-    <p>Nov presentation del textu, audio convertet a MP3 mono · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.{% if not drawings %} Li images conserva lor propri licenties.{% endif %}</p>
+    <p>Nov presentation del textu, audio convertet a MP3 mono · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.{% if not drawings %} Li images conserva lor propri licenties.{% elseif n > 1 %} Li original dessines es dedicat al domini public per <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.{% endif %}</p>
     {% else %}
     <p>Textu e voce de Mithridates · <a href="https://en.wikibooks.org/wiki/Salute,_Jonathan!">Wikibooks</a> · <a href="https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface">Prefacie in anglesi</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
     {% endif %}
