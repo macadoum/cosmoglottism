@@ -59,6 +59,7 @@ for n,c in enumerate(chapters,1):
         body=orig.xpath('./p[position()>1]|./div/h2|./div/h3|./div/h4|./blockquote|./table[@class="wikitable"]|./ul[not(@class)]')
         assert ''.join(map(norm,body))==''.join(c['sections'][0]['title'].split())+''.join(map(norm,sections)),n
         caps=orig.xpath('./figure/figcaption|./ul/li/div[@class="gallerytext"]')
+        if n==1 and not norm(caps[-1]): caps.pop()
         assert [norm(x) for x in caps]==[norm(x) for x in doc.xpath('//figcaption')],n
-assert len(audio)==100 and len(images)==425
+assert len(audio)==100 and len(images)==424
 print(len(audio),'audio files,',len(images),'distinct illustrations,',len(search),'indexed chapters')

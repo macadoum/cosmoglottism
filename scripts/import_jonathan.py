@@ -97,6 +97,9 @@ for n in range(1,101):
                 continue
         if el.tag=='p' and not normal(el.text_content()):continue
         sections[-1]['body'].append(clean(el))
+    # The first chapter uses only the six captioned drawings.
+    if n==1 and gallery[-1]['name']=='Speech_bubble.svg' and not plain(gallery[-1]['caption']):
+        gallery.pop()
     for section in sections:section['body']='\n'.join(section['body'])
     story=sections[0]
     title=story['title'].split(' (')[0]

@@ -53,7 +53,7 @@ try {
   await page.click('a[href="#images"]');
   await page.locator('figure img').first().evaluate(i=>i.decode());
   assert.equal(await page.locator('figure details').count(),0);
-  assert.equal(await page.locator('figure img[src^="/jonathan/dessins/001/"]').count(),7);
+  assert.equal(await page.locator('figure img[src^="/jonathan/dessins/001/"]').count(),6);
   await page.locator('figure img').evaluateAll(imgs=>Promise.all(imgs.map(img=>{img.loading='eager';return img.decode();})));
   await fit('images',320);
   await fit('images',1240);
