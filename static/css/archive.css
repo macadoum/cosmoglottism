@@ -145,3 +145,13 @@
   .supplement-link { margin-inline-start: 0; }
   .archive-pages a { min-width: 1.93rem; }
 }
+
+.archive-description a {white-space:nowrap}
+.archive-description a[href="/salute-jonathan/"] {display:inline-flex;align-items:center;gap:.45rem}
+.archive-description a[href="/salute-jonathan/"]::before {
+  content:"";width:.82em;height:.8em;border:.09em solid currentColor;border-bottom:0;
+  border-radius:1em 1em .2em .2em;background:linear-gradient(currentColor 0 0) left bottom/.15em .35em no-repeat,linear-gradient(currentColor 0 0) right bottom/.15em .35em no-repeat
+}
+@media(min-width:741px) {
+  .archive-description {font-size:clamp(1rem,1.52vw,1.25rem)}
+}

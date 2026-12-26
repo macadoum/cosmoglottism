@@ -146,3 +146,9 @@ Les mentions d’origine sont conservées. PBworks indique un usage non commerci
 Les douze fascicules modernes de [Cosmoglotta](https://archive.org/search?query=creator%3A%22Interlingue-Union%22&sort=-date) sont classés d’après les dates et les numéros imprimés. Les deux dépôts du n° 338 sont comptés une seule fois. La liste des onze numéros d’[IE-Munde](https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html) a été rapprochée des fichiers du [fonds iemunde11](https://archive.org/details/iemunde11) qui fournit les PDF.
 
 Le [manifeste](sources/periodica.json) donne la provenance des documents et les mentions de licence disponibles. Le [relevé de collation](sources/annotations/periodica.md) décrit les particularités des PDF, les doublons, le traitement OCR et les limites des attributions. Les textes OCR doivent être vérifiés sur les fac-similés.
+
+## Salute, Jonathan!
+
+Les [100 chapitres de Wikibooks](https://en.wikibooks.org/wiki/Salute,_Jonathan!) et les enregistrements parlés de Mithridates sont présentés sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La [préface](https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface) identifie l’auteur et la date de première publication. Chaque chapitre renvoie à sa révision, à l’historique des contributions et à sa notice audio sur Wikimedia Commons. Les images conservent leurs licences individuelles.
+
+Voir [le relevé des sources](sources/jonathan.json), [les empreintes des fichiers audio publiés](sources/jonathan_audio.json) et [les notes de préparation](sources/annotations/jonathan.md).

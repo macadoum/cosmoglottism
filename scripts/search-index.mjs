@@ -55,3 +55,13 @@ if (readers) {
       (link, url) => destinations.has(url) ? 'href="' + destinations.get(url) + '"' : link));
   }
 }
+
+// The novel has no publication year filter or facsimile. Keep its chapters separate.
+const chapters = JSON.parse(readFileSync('data/jonathan.json','utf8'));
+const novel = chapters.map(({path}) => {
+  const {document} = parseHTML(readFileSync(join('_site', path, 'index.html'), 'utf8'));
+  const text = searchText(document.querySelector('.reading-grid article'));
+  if (!text) throw Error('Empty chapter ' + path);
+  return text;
+});
+writeFileSync('_site/jonathan/search.json',JSON.stringify(novel));

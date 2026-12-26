@@ -9,6 +9,7 @@ const type = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8',
   '.json': 'application/json', '.pf_index': 'application/octet-stream',
+  '.mp3': 'audio/mpeg', '.jpg':'image/jpeg', '.svg':'image/svg+xml', '.gif':'image/gif',
   '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2',
   '.pdf': 'application/pdf', '.wasm': 'application/wasm', '.xml': 'text/xml',
 };
@@ -34,6 +35,22 @@ createServer(async (request, response) => {
   const metadata = await stat(source).catch(() => null);
   if (!metadata?.isFile()) {
     response.writeHead(404).end('Págine ínconosset');
+    return;
+  }
+  if (file && extname(file) === '.mp3') {
+    const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range || '');
+    const start = range ? Number(range[1]) : 0;
+    const end = Math.min(metadata.size - 1, range?.[2] ? Number(range[2]) : metadata.size - 1);
+    if (start > end) {
+      response.writeHead(416, {'Content-Range':'bytes */'+metadata.size}).end();
+      return;
+    }
+    response.writeHead(range ? 206 : 200, {
+      'Content-Type': 'audio/mpeg', 'Accept-Ranges':'bytes','Content-Length':end-start+1,
+      ...(range ? {'Content-Range':'bytes '+start+'-'+end+'/'+metadata.size} : {})
+    });
+    if (request.method === 'HEAD') response.end();
+    else createReadStream(source,{start,end}).on('error', () => response.destroy()).pipe(response);
     return;
   }
   response.writeHead(file ? 200 : 404, {

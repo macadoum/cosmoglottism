@@ -117,3 +117,11 @@ Les scripts réutilisent les téléchargements vérifiés. Les annotations sont 
 Pour les tests navigateur, installer Playwright et Chromium ou fournir `PLAYWRIGHT_MODULE` et `CHROMIUM_BIN`. Une fois le serveur local lancé, `node scripts/test_browser.mjs` écrit les captures et le résultat des contrôles dans `verification/local/`.
 
 Lire [le suivi](PROGRESS.md) pour les limites de la restauration et [les sources](SOURCES.md) pour la provenance et les conditions de réutilisation.
+
+## Salute, Jonathan!
+
+Le [livre audio](https://cosmoglottism.netlify.app/salute-jonathan/) est accessible depuis l’accueil et le menu Biblioteca. Chaque chapitre possède sa propre URL. La recherche du livre est distincte de celle des périodiques et couvre le récit, le vocabulaire et les notes. Le navigateur conserve le dernier chapitre ouvert, la position audio par chapitre, la vitesse et le thème commun aux lecteurs. Le texte, les liens entre les chapitres et le lecteur audio natif fonctionnent aussi sans JavaScript.
+
+La compilation utilise les fichiers versionnés. Pour reconstruire l’édition à partir du cache local, utiliser `python scripts/import_jonathan.py`, puis `npm run build`. Les fichiers générés sont `pages/salute-jonathan/capitul-*.md`, `data/jonathan.json`, `sources/jonathan.json` et les images de `static/jonathan/img/`. Voir [les notes de préparation](sources/annotations/jonathan.md).
+
+Après compilation, `python scripts/validate_jonathan.py` contrôle les textes et médias. L’argument facultatif `sources/cache/jonathan` ajoute la comparaison des textes et légendes aux originaux. Pour le parcours interactif, lancer `node scripts/serve.mjs`, puis `node scripts/test_jonathan.mjs` avec Chromium et Playwright.

@@ -203,3 +203,7 @@ Le badge Netlify occupe 197 × 64 px en bas à droite. La barre réserve cet esp
 - 12 numéros de Cosmoglotta, du n° 327 au n° 338, et 11 numéros d’IE-Munde, du n° 1 au n° 11. Les deux chronologies reprennent la présentation d’Helvetia. Le tableau historique conserve ses 255 entrées.
 - 296 pages, 330 zones de lecture et 175 sections dont 122 extraites des PDF et 53 en OCR provisoire. Les 15 nouvelles entrées de l’index des auteurs correspondent à des signatures relevées dans les fascicules. Les notices biographiques et les attributions restent à compléter.
 - La recherche porte sur 302 fascicules répartis sur 40 années. Les contrôles sont dans scripts/validate_periodica.py et scripts/test_periodica.mjs.
+
+## Salute, Jonathan!
+
+100 chapitres et 100 narrations, 285 sections et 430 figures pour 424 images distinctes. La bibliothèque et l’accueil donnent accès au sommaire. L’index propre au livre conserve les 302 fascicules de la recherche des revues dans leur périmètre historique. La durée mesurée des MP3 est de 11 h 11 min 10 s. Le lecteur mémorise le chapitre, la position d’écoute et la vitesse sur l’appareil.

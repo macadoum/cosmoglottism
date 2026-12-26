@@ -1,0 +1,103 @@
+[data-theme=dark] {
+  color-scheme:dark; --paper:#18231f; --surface:#23312c; --ink:#f2edde; --muted:#c0cbc3;
+  --accent:#b4ddc9; --soft-rule:#394d43; --rule:#688578; --accent-surface:#243730;
+}
+.book-page {--rust:#974128}
+[data-theme=dark] .book-page {--rust:#f0ac86}
+.novel {max-width:1000px; overflow-wrap:anywhere}
+.novel :is(section, aside, li[id]) {scroll-margin-top:5.5rem}
+.book-tools,.turn,.book-actions,.index-head,.listen,.quick,#book-search,.duration,.speed {display:flex;align-items:center;gap:1rem}
+.book-tools,.turn,.index-head {justify-content:space-between}
+.book-tools,.turn,.book-actions,.quick,.book-label,.speed,.duration,.book-sources,#book-search,#book-status {font:600 .85rem/1.45 var(--sans)}
+.book-tools {padding:1.2rem 0;color:var(--muted)}
+.novel button,.novel select {border:1px solid var(--rule);padding:.5rem .75rem;cursor:pointer;background:var(--surface);color:var(--ink);border-radius:.4rem}
+.book-cover {display:grid;grid-template-columns:1fr 32%;align-items:center;gap:2%;padding:1rem 0 2.8rem;border-bottom:1px solid var(--rule)}
+.book-cover img {width:100%}
+.book-label {letter-spacing:.13em;color:var(--rust);text-transform:uppercase;font-size:.81rem}
+.book-cover h1,.chapter-heading h1 {font-size:clamp(2.4rem,6.6vw,4.7rem);letter-spacing:-.05em;margin:.55rem 0 .9rem}
+.book-cover h1+p {max-width:46ch;font-size:1.2rem;line-height:1.52}
+.book-actions {flex-wrap:wrap;margin-top:1.5rem}
+.book-actions .primary-link {margin:0;letter-spacing:.02em}
+.index-head {padding:2rem 0 1.4rem;flex-wrap:wrap}
+.index-head h2 {font-size:2rem;margin-bottom:.3rem}
+.index-head p,.book-sources {color:var(--muted)}
+#book-search {gap:0;max-width:100%}
+#book-search input {width:16rem;min-width:0;padding:.73rem;border:1px solid var(--accent);border-radius:.4rem 0 0 .4rem;color:var(--ink);background:var(--surface);font-weight:400;font-size:1rem}
+#book-search button {flex:none;white-space:nowrap;padding:.83rem;background:var(--accent);color:var(--surface);border:1px solid var(--accent);border-radius:0 .4rem .4rem 0}
+.ranges {display:grid;grid-template-columns:repeat(10,1fr);background:var(--paper);position:sticky;top:0;padding:.6rem 0;border-block:1px solid var(--rule)}
+.ranges a {text-align:center;padding:.5rem 0;text-decoration:none;font:650 .85rem var(--sans)}
+.ranges a:hover,.chapters a:hover {background:var(--accent-surface)}
+.chapters {padding:0;list-style:none}
+.chapters li {border-bottom:1px solid var(--soft-rule)}
+.chapters li:nth-child(10n) {border-color:var(--rule)}
+.chapters a {display:grid;grid-template-columns:3rem 1fr auto;align-items:center;gap:1.1rem;padding:1rem .7rem;text-decoration:none;color:var(--ink)}
+.chapters .num {text-align:right;color:var(--rust);font-size:1.5rem;font-variant-numeric:tabular-nums}
+.incipit {line-height:1.55;font-size:1.08rem}
+.duration {color:var(--accent);gap:.5rem;font-variant-numeric:tabular-nums}
+.duration svg {width:18px;stroke:currentColor;stroke-width:1.7;fill:none}
+.chapter-heading {padding:1.6rem 0 .6rem}
+.chapter-heading h1 {font-size:clamp(2rem,5vw,3.8rem)}
+.listen {position:sticky;top:0;z-index:3;padding:.6rem .9rem;background:var(--accent-surface);border-radius:.6rem}
+.listen audio {flex:1;min-width:0;height:44px}
+.speed {gap:.6rem}
+.quick {flex-wrap:wrap;padding:1.2rem 0;gap:.55rem 1.25rem;border-bottom:1px solid var(--rule);margin-bottom:2rem}
+.quick a:last-child {margin-left:auto}
+.reading-grid {display:grid;grid-template-columns:minmax(0,1fr) 24%;gap:7%}
+.reading-grid article {font-size:clamp(1.12rem,1.8vw,1.32rem);line-height:1.72}
+.reading-grid article:only-child {grid-column:1/-1;max-width:65ch}
+.reading-grid p+p,.reading-grid li+li {margin-top:.85em}
+.reading-grid li+li {margin-top:.35em}
+.reading-grid ul {padding-left:1.2em}
+.reading-grid blockquote {margin:1rem 0 1rem 1.2rem;border-left:2px solid var(--rule);padding-left:1rem}
+.reading-grid section+section {margin-top:2rem;border-top:1px solid var(--soft-rule);padding-top:2rem}
+.reading-grid h2 {margin-bottom:1rem;color:var(--accent)}
+.reading-grid h3,.reading-grid h4 {margin:1.25rem 0 .85rem}
+.reading-grid :first-child:is(h3,h4) {margin-top:0}
+.reading-grid table {font-size:.92em;border-collapse:collapse;display:block;overflow-x:auto}
+.reading-grid td,.reading-grid th {padding:.4em;border:1px solid var(--rule)}
+.reading-grid aside {font-size:1rem;line-height:1.45}
+.reading-grid figure {margin-bottom:1.75rem}
+.reading-grid img {max-height:18rem;width:100%;object-fit:contain;object-position:left center}
+.reading-grid figcaption {margin:.5rem 0}
+.reading-grid details {font:400 .8rem/1.5 var(--sans);color:var(--muted)}
+.reading-grid summary {cursor:pointer}
+.turn,.book-sources {margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--rule);flex-wrap:wrap}
+.book-sources {font-weight:400;line-height:1.8}
+.novel mark {background:#ffe5a0;color:#282417}
+@media(max-width:800px){
+ .book-cover {grid-template-columns:1fr 29%}
+ .ranges {grid-template-columns:repeat(5,1fr)}
+ .novel .chapters li[id] {scroll-margin-top:6rem}
+ .speed label {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .reading-grid {display:block}
+ .reading-grid aside {display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+ .reading-grid aside h2 {grid-column:1/-1}
+ .reading-grid img {max-height:12rem}
+}
+@media(max-width:620px){
+ .book-cover {display:block;position:relative;padding:1.8rem 0}
+ .book-cover img {position:absolute;right:0;top:.1rem;width:21%;max-height:4rem}
+ .book-cover h1 {font-size:9.6vw;margin-top:1.6rem}
+ .book-cover h1+p {font-size:1.06rem}
+ .book-tools {padding:.8rem 0}
+ .book-actions,.turn {gap:.8rem}
+ .chapters a {grid-template-columns:2rem 1fr;gap:.38rem 1rem;padding:.9rem 0}
+ .chapters .num {align-self:start;font-size:1.25rem}
+ .duration {grid-column:2;font-size:.78rem}
+ .incipit {font-size:1rem}
+ .ranges a {font-size:.75rem}
+ .listen {padding:.25rem;gap:.3rem;margin-inline:-.35rem}
+ .speed select {padding:.4rem .1rem;font-size:.82rem}
+ .quick {margin-bottom:1.4rem;gap:.7rem;font-size:.8rem}
+ .quick a:last-child {margin:0}
+ .turn {font-size:.78rem}
+ .reading-grid aside {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:390px) {
+ .listen {display:grid;grid-template-columns:1fr;gap:0;justify-items:end}
+ .listen audio {width:100%;height:40px}
+ .speed {padding:2px .4rem;gap:.5rem}
+ .speed label {position:static;width:auto;height:auto;clip-path:none;font-size:.74rem}
+ .speed select {padding:.16rem}
+ .novel :is(section, aside) {scroll-margin-top:6rem}
+}

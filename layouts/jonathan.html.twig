@@ -1,0 +1,114 @@
+{% extends 'base.html.twig' %}
+{% set book = site.data.jonathan %}
+{% set n = page.chapter|default(0) %}
+{% block body_class %}book-page{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="/css/jonathan.css">
+<script type="module" src="/js/jonathan.js"></script>
+{% endblock %}
+{% block main %}
+<main class="frame novel" id="contenete" data-chapter="{{ n }}">
+  <div class="book-tools">
+    {% if n %}<a href="/salute-jonathan/#grup-{{ ((n - 1) / 10)|round(0,'floor') * 10 + 1 }}">← Salute, Jonathan!</a>
+    {% else %}<span>Libres · Occidental</span>{% endif %}
+    <button id="theme" type="button" hidden>Mode obscur</button>
+  </div>
+{% if not n %}
+  <header class="book-cover">
+    <div>
+      <p class="book-label">Mithridates · 2019</p>
+      <h1>Salute, Jonathan!</h1>
+      <p>Un roman por aprender Occidental. Seque li viage de Jonathan Harker, de su unesim paroles til li fine del historie.</p>
+      <div class="book-actions">
+        <a class="primary-link" href="{{ book[0].path }}">Comensar li letura →</a>
+        <a id="resume" hidden href="{{ book[0].path }}"></a>
+      </div>
+    </div>
+    <img src="/jonathan/castelle.svg" width="360" height="280" alt="">
+  </header>
+  <div class="index-head">
+    <div><h2>Contenete</h2><p>100 capitules · 11 h 11 min de audio</p></div>
+    <form role="search" id="book-search" hidden>
+      <input type="search" aria-label="Serchar in li libre" name="q" placeholder="Parol o frase…" maxlength="160">
+      <button>Serchar</button>
+    </form>
+  </div>
+  <div id="book-status" role="status"></div>
+  <nav class="ranges" aria-label="Gruppes de capitules">
+    {% for g in 0..9 %}<a href="#grup-{{ g*10+1 }}">{{ g*10+1 }}–{{ g*10+10 }}</a>{% endfor %}
+  </nav>
+  <ol class="chapters">
+    {% for c in book %}
+    <li{% if loop.index0 % 10 == 0 %} id="grup-{{ c.n }}"{% endif %}>
+      <a href="{{ c.path }}"><span class="num">{{ c.n }}</span><span class="incipit">{{ c.excerpt }}</span>
+        <span class="duration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4a9 9 0 1 1 18 0v4M3 14h4v7H5a2 2 0 0 1-2-2zm18 0h-4v7h2a2 2 0 0 0 2-2z"/></svg>{{ c.duration }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ol>
+{% else %}
+  {% set c = book[n - 1] %}
+  <header class="chapter-heading">
+    <p class="book-label">Salute, Jonathan! · {{ n }} / 100</p>
+    <h1>{{ c.title }}</h1>
+  </header>
+  <div class="listen">
+    <audio controls preload="metadata" aria-label="Audir li capitul {{ n }}">
+      <source src="{{ c.audio }}" type="audio/mpeg">
+      <source src="{{ c.fallback }}" type="audio/mpeg">
+      <a href="{{ c.audio }}">MP3</a>
+    </audio>
+    <div class="speed" hidden><label for="speed">Rapiditá</label>
+      <select id="speed">{% for rate in [0.5,0.75,0.9,1,1.1,1.25,1.5,1.75,2] %}<option value="{{ rate }}"{% if rate == 1 %} selected{% endif %}>{{ rate }}×</option>{% endfor %}</select>
+    </div>
+  </div>
+  <nav class="quick" aria-label="In ti capitul">
+    <a href="#textu">Textu</a>
+    {% for s in c.sections|slice(1) %}<a href="#parte-{{ loop.index }}">{{ s.title }}</a>{% endfor %}
+    {% if c.pictures %}<a href="#images">Images</a>{% endif %}
+    <a href="{{ c.audio }}" download>MP3 ↓</a>
+  </nav>
+  <div class="reading-grid" data-pagefind-body>
+    <article>
+      {% for s in c.sections %}
+      <section id="{{ loop.first ? 'textu' : 'parte-' ~ loop.index0 }}">
+        {% if not loop.first %}<h2>{{ s.title }}</h2>{% endif %}
+        {{ s.body|raw }}
+      </section>
+      {% endfor %}
+    </article>
+    {% if c.pictures %}
+    <aside id="images">
+      <h2>Images</h2>
+      {% for pic in c.pictures %}
+      <figure>
+        <a href="{{ pic.source }}" aria-label="Wikimedia Commons · {{ pic.name }}"><img src="{{ pic.path }}" loading="lazy" alt="" width="{{ pic.w }}" height="{{ pic.h }}"></a>
+        <figcaption>{{ pic.caption|raw }}</figcaption>
+        <details data-pagefind-ignore="all"><summary>Crédit</summary>
+          <a href="{{ pic.source }}">{{ pic.name|replace({'_':' '}) }}</a>
+          {% if pic.author %} · {{ pic.author }}{% endif %}
+          {% if pic.attribution and pic.attribution != pic.author %} · {{ pic.attribution }}{% endif %}
+          · <a href="{{ pic.link }}">{{ pic.license }}</a>
+          {% if pic.license == 'GFDL 1.2' %} · <a href="/jonathan/fdl-1.2.txt">Licentie</a>{% endif %}
+        </details>
+      </figure>
+      {% endfor %}
+    </aside>
+    {% endif %}
+  </div>
+  <nav class="turn" aria-label="Capitules">
+    {% if n > 1 %}<a href="{{ book[n-2].path }}">← Capitul {{ n-1 }}</a>{% endif %}
+    <a href="/salute-jonathan/">Contenete</a>
+    {% if n < 100 %}<a href="{{ book[n].path }}">Capitul {{ n+1 }} →</a>{% endif %}
+  </nav>
+{% endif %}
+  <footer class="book-sources">
+    {% if n %}
+    <p>Textu de Mithridates e del contributores de <a href="{{ c.revision }}">Wikibooks</a> · <a href="{{ c.source }}?action=history">Historie</a> · <a href="{{ c.recording }}">Voce de Mithridates</a> (Wikimedia Commons).</p>
+    <p>Nov presentation del textu, audio convertet a MP3 mono · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Li images conserva lor propri licenties.</p>
+    {% else %}
+    <p>Textu e voce de Mithridates · <a href="https://en.wikibooks.org/wiki/Salute,_Jonathan!">Wikibooks</a> · <a href="https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface">Prefacie in anglesi</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+    {% endif %}
+  </footer>
+</main>
+{% endblock %}

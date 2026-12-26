@@ -1,0 +1,10 @@
+# Salute, Jonathan! · Notes de préparation
+
+Le sommaire de Wikibooks fournit les numéros et les adresses. L’import conserve le texte, les emphases, les citations, les listes, les tableaux et les légendes. Les commandes Wikimedia, les bandeaux et les liens répétés de navigation sont remplacés par la navigation du site. Les illustrations pédagogiques sont réunies en marge, puis sous le texte sur petit écran. La préface et le guide grammatical externe au récit restent disponibles à la source. Seuls les 100 chapitres sont importés.
+
+## Cache local
+
+- Le répertoire ignoré `sources/cache/jonathan` contient le sommaire, les fichiers 1.html à 100.html, les métadonnées Commons meta*.json, les correspondances files.json et les images du dossier img. Chaque image a pour clé l’empreinte SHA-256 du nom de fichier Commons en UTF-8. Les images correspondent aux vignettes de Wikibooks. Les légendes et les mentions de crédit sont affichées avec chaque figure.
+- Les notices de dix images sans champ Artist ont été consultées pour compléter les crédits à partir des descriptions et historiques de Commons. Le fichier fdl-1.2.txt reprend la [licence GNU FDL 1.2](https://github.com/spdx/license-list-data/blob/main/text/GFDL-1.2-only.txt) pour les trois figures concernées.
+- Les originaux audio diffusés par Wikimedia sont conservés dans le sous-dossier audio du cache. Les chapitres 14 et 15 proviennent de fichiers .oga. Les autres notices portent l’extension .ogg. Le site propose un MP3 mono à 64 kbit/s et 44,1 kHz généré avec FFmpeg et libmp3lame à partir du MP3 de Wikimedia. La seconde source du lecteur renvoie à ce dernier. Les mentions d’auteur et de licence figurent dans les fichiers et sur chaque page.
+- Les durées enregistrées dans jonathan_audio.json sont mesurées sur les MP3 avec Mutagen. Les durées arrondies de Wikibooks restent dans le manifeste des sources. Les fichiers sonores ne sont pas régénérés pendant la compilation. Le contrôle porte sur les durées, les empreintes, les identifiants de chapitres et le décodage. Il ne constitue pas une relecture orale mot à mot.
