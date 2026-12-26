@@ -1,0 +1,28 @@
+# Cosmoglotta de 1951 à 1972, n° 326 et Cosmoglotta Comunité
+
+## Dépouillement
+
+Le [dossier resources](https://github.com/occidental-lang/occidental-lang.github.io/tree/9618fd5033e01c199459f3a1740a98522e17b0cb/resources) contient 40 PDF candidats. Après rapprochement avec les manchettes et les dates, le relevé donne 31 fascicules à importer. Le [n° 196](https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/Cosmoglotta_1957_I.pdf), de janvier–février 1957, se trouve à la racine du dépôt. Le [manifeste](../continuation.json) contient les chemins, la révision Git, les empreintes des fichiers retenus et les neuf exclusions.
+
+- N° 328 et nos 334 à 338, déjà présents dans la collection moderne. Les nos 327 et 329 à 333 déjà présents sur le site restent également inchangés.
+- Les PDF V_1958, I_1959 et I_1960 désignent respectivement les nos 206, 208 et 214. Les éditions nommées par numéro ont été retenues. Chacune comporte 16 pages. Deux des trois autres exemplaires ont des pages manquantes.
+- Les PDF 1955_I à 1955_VI correspondent aux nos 184 à 189. La série de 1951 à 1972 est discontinue et le n° 202 manque dans ce fonds.
+- Le n° 326 couvre toute l’année 2020 et précède le n° 327. Cosmoglotta Comunité a sa propre numérotation de 1 à 3, d’octobre 2025 à décembre 2026.
+
+## Pagination
+
+La numérotation des vues reste continue. Les sommaires et les liens vers l’original respectent la pagination du scan et la position physique dans le PDF.
+
+| Numéro | Particularité |
+| --- | --- |
+| 161 | La pagination passe de 42 à 44. |
+| 162 | Entre 50 et 51, quatre pages du n° 4 d’Informator de l’A.P.I.S. sont numérotées de 1 à 4. |
+| 186 | La pagination passe de 46 à 48. |
+| 187 | Les pages 57, 59 et 63 sont absentes. |
+| 189 | La pagination passe de 94 à 96. |
+
+## Établissement du texte
+
+Les 490 vues sont passées dans Windows OCR. Une deuxième passe avec Tesseract 5.5.4 et le modèle fra de tessdata_fast a porté sur 411 pages. Les déformations de la reliure perturbent notamment les premières lignes. L’import choisit une version à l’aide de la quantité de texte reconnue, de la fragmentation des lignes et de la confiance de Tesseract. Les manchettes répétées ont été rétablies après comparaison des scans, ainsi que les sommaires des nos 196, 201 et 203. Les corrections de la calligraphie d’Adrian J. Pilgrim (n° 266, p. 7–10) et des définitions du mot croisé de Comunité n° 3 figurent dans [les corrections](continuation_corrections.json). Les formes de lettres restent à consulter sur le fac-similé.
+
+Le texte natif de 37 pages de Comunité complète ce travail. Chaque page reste rattachée à l’édition provisoire pour préserver l’ordre de lecture, même si sa méthode particulière figure dans le champ method. La navigation et les surbrillances portent sur les pages. Le [relevé des titres et signatures](continuation.txt) indique une sélection de rubriques par vue, et non une attribution de l’ensemble du contenu de la page. Les textes en colonnes, les tableaux, les accents et les césures demandent encore une relecture. Les crédits d’illustration de Comunité figurent dans les originaux, notamment en page 2 des nos 2 et 3. Aucune licence générale supplémentaire n’est attribuée aux documents.

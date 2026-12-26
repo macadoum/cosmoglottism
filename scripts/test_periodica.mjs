@@ -20,12 +20,12 @@ try {
   await fit('home');
   for(const [path,series,count,id,word,art,view] of [
     ['ie-munde','I',11,'ie1','Lyø','art-4',5],
-    ['cosmoglotta-modern','M',12,'cm338','departent','art-2',2]
+    ['cosmoglotta-modern','M',13,'cm338','departent','art-2',2]
   ]) {
     await page.goto('/');
     await page.click('.archive-description a[href="/'+path+'/"]');
     assert.equal(await page.locator('.swiss-line li').count(),count);
-    assert.equal(await page.locator('.swiss-line section').count(),6);
+    assert.equal(await page.locator('.swiss-line section').count(),series==='M'?7:6);
     for(const width of [1240,768,390,320]) {
       await page.setViewportSize({width,height:840});
       await fit(path+width);

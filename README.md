@@ -125,3 +125,24 @@ Le [livre audio](https://cosmoglottism.netlify.app/salute-jonathan/) est accessi
 La compilation utilise les fichiers versionnés. Pour reconstruire l’édition à partir du cache local, utiliser `python scripts/import_jonathan.py`, puis `npm run build`. Les fichiers générés sont `pages/salute-jonathan/capitul-*.md`, `data/jonathan.json`, `sources/jonathan.json` et les images de `static/jonathan/img/`. Voir [les notes de préparation](sources/annotations/jonathan.md).
 
 Après compilation, `python scripts/validate_jonathan.py` contrôle les textes et médias. L’argument facultatif `sources/cache/jonathan` ajoute la comparaison des textes et légendes aux originaux. Pour le parcours interactif, lancer `node scripts/serve.mjs`, puis `node scripts/test_jonathan.mjs` avec Chromium et Playwright.
+
+## Cosmoglotta après 1950
+
+Les [numéros de 1951 à 1972](https://cosmoglottism.netlify.app/cosmoglotta-1951/) ont une chronologie séparée. Le n° 326 rejoint la collection moderne et [Cosmoglotta Comunité](https://cosmoglottism.netlify.app/cosmoglotta-comunite/) conserve sa propre numérotation. Les fichiers versionnés suffisent pour la compilation. Voir [les notes de collation](sources/annotations/continuation.md) pour les lacunes et le traitement des exemplaires en double.
+
+Pour reproduire l’import, utiliser les dépendances de requirements.txt et, pour la seconde passe, tesserocr 2.13 et le modèle fra de tessdata_fast. La procédure sous Windows conserve le cache existant. Les modifications éditoriales passent par les fichiers de sources/annotations.
+
+```powershell
+$cache = Join-Path (Get-Location) 'sources/cache/continuation'
+python scripts/cache_continuation.py
+python scripts/render_continuation.py $cache .
+Get-ChildItem "$cache/scans" -Directory | ForEach-Object {
+  powershell.exe -NoProfile -File scripts/ocr_helvetia.ps1 -id $_.Name -Cache $cache
+}
+python scripts/ocr_continuation.py $cache $env:TESSDATA_PREFIX
+python scripts/import_continuation.py
+npm run build
+python scripts/validate_periodica.py
+```
+
+Le contrôle interactif `node scripts/test_continuation.mjs` utilise le serveur du projet ou l’adresse définie par COSMOGLOTTA_URL.

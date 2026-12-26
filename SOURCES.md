@@ -152,3 +152,7 @@ Le [manifeste](sources/periodica.json) donne la provenance des documents et les 
 Les [100 chapitres de Wikibooks](https://en.wikibooks.org/wiki/Salute,_Jonathan!) et les enregistrements parlés de Mithridates sont présentés sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La [préface](https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface) identifie l’auteur et la date de première publication. Chaque chapitre renvoie à sa révision, à l’historique des contributions et à sa notice audio sur Wikimedia Commons. Les images conservent leurs licences individuelles.
 
 Voir [le relevé des sources](sources/jonathan.json), [les empreintes des fichiers audio publiés](sources/jonathan_audio.json) et [les notes de préparation](sources/annotations/jonathan.md).
+
+## Cosmoglotta après 1950 et Cosmoglotta Comunité
+
+Les 32 PDF proviennent du [dépôt occidental-lang](https://github.com/occidental-lang/occidental-lang.github.io/tree/9618fd5033e01c199459f3a1740a98522e17b0cb). Les [notes de collation](sources/annotations/continuation.md) documentent la sélection, la pagination, les crédits et les corrections de l’OCR. Les identifiants et les empreintes des originaux figurent dans [le manifeste](sources/continuation.json). Les fascicules renvoient à leur original et les crédits imprimés sont conservés.

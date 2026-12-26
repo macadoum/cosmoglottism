@@ -1,6 +1,6 @@
 {% extends 'guide.html.twig' %}
 {% block guide %}
-{% set directory = site.data.autores|merge(site.data.periodica_authors)|sort((a,b) => a.letter <=> b.letter) %}
+{% set directory = site.data.autores|merge(site.data.periodica_authors)|merge(site.data.continuation_authors)|sort((a,b) => a.letter <=> b.letter) %}
 <header class="guide-head">
   <p class="kicker">Índex · 1922–2026</p>
   <h1>Autores e signatures</h1>
@@ -21,7 +21,7 @@
     <option value="A">Serie A</option>
     <option value="B">Serie B</option>
     <option value="H">Helvetia · Svissia</option>
-    <option value="M">Cosmoglotta modern</option>
+    <option value="G">Cosmoglotta 1951–1972</option><option value="C">Cosmoglotta Comunité</option><option value="M">Cosmoglotta modern</option>
     <option value="I">IE-Munde</option>
   </select>
   <button type="button" class="clear-guide" hidden>Anullar filtres</button>
@@ -39,7 +39,7 @@
     {% set letter = p.letter %}
     <h2 id="lit-{{ letter }}">{{ letter }}</h2>
   {% endif %}
-  {% set works = p.works|merge(site.data.helvetia_works[p.slug]|default([]))|merge(site.data.periodica_works[p.slug]|default([])) %}
+  {% set works = p.works|merge(site.data.helvetia_works[p.slug]|default([]))|merge(site.data.continuation_works[p.slug]|default([]))|merge(site.data.periodica_works[p.slug]|default([])) %}
   <details id="{{ p.slug }}" class="person" data-letter="{{ p.letter }}">
     <summary>
       <span class="by-name">{{ p.name }}</span>

@@ -1,4 +1,4 @@
-"""Verify every article and leaf of Cosmoglotta modern and IE-Munde, offline."""
+"""Verify every article and leaf of all the digital periodicals, offline."""
 from pathlib import Path
 import json
 from lxml import html
@@ -10,13 +10,22 @@ def data(f):return json.loads(f.read_bytes())
 def doc(path):return html.fromstring((path/'index.html').read_text(encoding='utf8'))
 def text(node):return ' '.join(node.text_content().split())
 
-issues=data(root/'data/periodica.json')
-content=data(root/'data/periodica_text.json')
+extra=data(root/'data/continuation.json')
+issues=extra+data(root/'data/periodica.json')
+assert len(extra)==32 and len({i['id'] for i in issues})==55
+sources=data(root/'sources/continuation.json')['issues']
+assert set(sources)=={i['id'] for i in extra}
+assert len({sources[i['id']]['sha256'] if i['id'] in sources else i['sha256'] for i in issues})==55
+assert not {i['number'] for i in extra} & set(map(str,range(327,339)))
+content={**data(root/'data/periodica_text.json'), **data(root/'data/continuation_text.json')}
 calendar=doc(site/'annus')
 assert len(calendar.xpath('//*[@class="calendar-issue"]'))==255
 assert not set(calendar.xpath('//*[@class="calendar-issue"]/@href')) & {n['url'] for n in issues}
 nav=data(site/'lectura/navigation.json')
-for series,slug,expected in [('M','cosmoglotta-modern',range(327,339)),('I','ie-munde',range(1,12))]:
+for series,slug,expected in [
+    ('G','cosmoglotta-1951',[161,162,*range(184,190),*range(196,202),*range(203,216),266]),
+    ('C','cosmoglotta-comunite',range(1,4)), ('M','cosmoglotta-modern',range(326,339)),
+    ('I','ie-munde',range(1,12))]:
     group=[n for n in issues if n['series']==series]
     assert [int(n['number']) for n in group]==list(expected)
     assert [n['url'] for n in group]==doc(site/slug).xpath('//*[@class="swiss-line"]//li/a/@href')
@@ -68,5 +77,14 @@ for item in issues:
             assert [text(p) for p in node.xpath('./p[@data-view]')]==[b['text'] for b in a['blocks']],(uid,ref)
         for block in [a,*a['blocks']]:
             assert ref+'/p-'+str(block['view']) in targets,(uid,ref)
-assert len(seen)==296
+assert len(seen)==296+490 and len([p for p in seen if p.startswith('/continuation/')])==490
+assert len(list((site/'continuation').glob('*/*.webp')))==980
+assert len(data(site/'lectura/cg162/issue.json')['pages'])==16
+assert content['cg187']['pages'][8]['label']=='Págine 58'
+assert content['cg162']['pages'][6]['label']=='Informator · Págine 1'
+by_id={x['id']:x for x in issues}
+for group in data(root/'data/continuation_works.json').values():
+    for work in group:
+        issue=by_id[work['issue']]
+        assert work['path']==issue['url'] and work['anchor'] in [a['id'] for a in content[issue['id']]['articles']]
 print(len(seen),'views,',articles-ocr,'PDF sections,',ocr,'OCR sections,',zones,'zones')

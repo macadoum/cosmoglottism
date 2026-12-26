@@ -53,3 +53,13 @@
   .periodical .swiss-line strong {overflow-wrap:normal;font-size:clamp(.88rem,3.8vw,1.06rem)}
   .periodical .swiss-number {letter-spacing:.02em}
 }
+
+.swiss-head p.related {font-size:1rem;margin-top:.85rem}
+.continuation .swiss-line ol {max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.5rem}
+@media(max-width:700px){
+ .continuation .swiss-line ol {grid-template-columns:repeat(2,minmax(0,1fr));gap:1.55rem .7rem}
+}
+@media(max-width:420px){
+ .periodical .swiss-years a {font-size:.76rem}
+ .periodical .swiss-line strong {overflow-wrap:anywhere}
+}

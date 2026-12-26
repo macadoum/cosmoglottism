@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "dr-g-morin",
+    "name": "Dr. G. Morin",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "paul-laeng",
+    "name": "Paul Laeng",
+    "letter": "L",
+    "works": []
+  },
+  {
+    "slug": "l-b",
+    "name": "L. B.",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "guillaume-apollinaire",
+    "name": "Guillaume Apollinaire",
+    "letter": "A",
+    "works": []
+  },
+  {
+    "slug": "rene-chabaud",
+    "name": "René Chabaud",
+    "letter": "C",
+    "works": []
+  },
+  {
+    "slug": "pierre-bondelu",
+    "name": "Pierre Bondelu",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "l-boutreux",
+    "name": "L. Boutreux",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "k-f",
+    "name": "K. F.",
+    "letter": "F",
+    "works": []
+  },
+  {
+    "slug": "t-ondracek",
+    "name": "T. Ondracek",
+    "letter": "O",
+    "works": []
+  },
+  {
+    "slug": "bernard-caruel",
+    "name": "Bernard Caruel",
+    "letter": "C",
+    "works": []
+  },
+  {
+    "slug": "dr-maurice-boucher",
+    "name": "Dr. Maurice Boucher",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "dr-med-herta-breitsohl",
+    "name": "Dr. med. Herta Breitsohl",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "henri-pierre",
+    "name": "Henri Pierre",
+    "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "s-s",
+    "name": "S. S.",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "eduard-bass",
+    "name": "Eduard Bass",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "ludwig-weber",
+    "name": "Ludwig Weber",
+    "letter": "W",
+    "works": []
+  },
+  {
+    "slug": "l-f",
+    "name": "L. F.",
+    "letter": "F",
+    "works": []
+  },
+  {
+    "slug": "jak",
+    "name": "Jak",
+    "letter": "J",
+    "works": []
+  },
+  {
+    "slug": "kurd-lasswitz",
+    "name": "Kurd Lasswitz",
+    "letter": "L",
+    "works": []
+  },
+  {
+    "slug": "anton-tchekhov",
+    "name": "Anton Tchekhov",
+    "letter": "T",
+    "works": []
+  },
+  {
+    "slug": "s-o-a",
+    "name": "S. O. A.",
+    "letter": "A",
+    "works": []
+  },
+  {
+    "slug": "k-h-p",
+    "name": "K. H. P.",
+    "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "r-s",
+    "name": "R. S.",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "jitka-zverionova",
+    "name": "Jitka Zverionová",
+    "letter": "Z",
+    "works": []
+  },
+  {
+    "slug": "p-nikolaus-scheeb",
+    "name": "P. Nikolaus Scheeb",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "ludwig-steinkohl",
+    "name": "Ludwig Steinkohl",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "gerspach",
+    "name": "Gerspach",
+    "letter": "G",
+    "works": []
+  },
+  {
+    "slug": "theodor-bocker",
+    "name": "Theodor Böcker",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "manich-jumsai",
+    "name": "Manich Jumsai",
+    "letter": "J",
+    "works": []
+  },
+  {
+    "slug": "k-stiekel",
+    "name": "K. Stiekel",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "w-pl",
+    "name": "W. Pl.",
+    "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "kurt-hamburger",
+    "name": "Kurt Hamburger",
+    "letter": "H",
+    "works": []
+  },
+  {
+    "slug": "dr-j-duft",
+    "name": "Dr. J. Duft",
+    "letter": "D",
+    "works": []
+  },
+  {
+    "slug": "f-sonnier",
+    "name": "F. Sonnier",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "dr-f-maissen",
+    "name": "Dr. F. Maissen",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "f-r-pope",
+    "name": "F. R. Pope",
+    "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "eddie-cantor",
+    "name": "Eddie Cantor",
+    "letter": "C",
+    "works": []
+  },
+  {
+    "slug": "prof-j-meynaud",
+    "name": "Prof. J. Meynaud",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "lismar",
+    "name": "Lismar",
+    "letter": "L",
+    "works": []
+  },
+  {
+    "slug": "p-laeng",
+    "name": "P. Laeng",
+    "letter": "L",
+    "works": []
+  },
+  {
+    "slug": "j-zverinova",
+    "name": "J. Zverinova",
+    "letter": "Z",
+    "works": []
+  },
+  {
+    "slug": "f-leybold",
+    "name": "F. Leybold",
+    "letter": "L",
+    "works": []
+  },
+  {
+    "slug": "w-wellekens",
+    "name": "W. Wellekens",
+    "letter": "W",
+    "works": []
+  },
+  {
+    "slug": "dr-selye",
+    "name": "Dr. Selye",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "prof-fr-jilek",
+    "name": "Prof. Fr. Jilek",
+    "letter": "J",
+    "works": []
+  },
+  {
+    "slug": "a-kofman",
+    "name": "A. Kofman",
+    "letter": "K",
+    "works": []
+  },
+  {
+    "slug": "p-finsler",
+    "name": "P. Finsler",
+    "letter": "F",
+    "works": []
+  },
+  {
+    "slug": "adrian-j-pilgrim",
+    "name": "Adrian J. Pilgrim",
+    "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "dr-c-e-sjostedt",
+    "name": "Dr. C. E. Sjöstedt",
+    "letter": "S",
+    "works": []
+  },
+  {
+    "slug": "david-macleod",
+    "name": "David MacLeod",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "dave-macleod",
+    "name": "Dave MacLeod",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "trosel",
+    "name": "trosel",
+    "letter": "T",
+    "works": []
+  },
+  {
+    "slug": "thyrolf",
+    "name": "Thyrolf",
+    "letter": "T",
+    "works": []
+  }
+]

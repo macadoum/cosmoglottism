@@ -1,0 +1,144 @@
+{
+  "revision": "9618fd5033e01c199459f3a1740a98522e17b0cb",
+  "issues": {
+    "cg161": {
+      "path": "resources/Cosmoglotta_161.pdf",
+      "sha256": "c94c3042410ba40859efe3283e1a5f843a0c1917bcf23d6a435691e707333ccc"
+    },
+    "cg162": {
+      "path": "resources/Cosmoglotta_162.pdf",
+      "sha256": "f5184e540d9a266369e90ae5d7bef70ca9d35de6ea7604c26817c3f6d6075c0e"
+    },
+    "cg184": {
+      "path": "resources/Cosmoglotta_1955_I.pdf",
+      "sha256": "fff89c270fc97608bd257c9154ccfece17e9e239a14f7a15abcec6170be1fb00"
+    },
+    "cg185": {
+      "path": "resources/Cosmoglotta_1955_II.pdf",
+      "sha256": "4e5e33d5b6bc7fc716adbc58f4eeab4a4663e3dd1570064b4ec27c0eb593fe3a"
+    },
+    "cg186": {
+      "path": "resources/Cosmoglotta_1955_III.pdf",
+      "sha256": "3f9412cb5c74d424cc44d8a4f63ed38b2265940662249eb45fa7ae35e4f4a461"
+    },
+    "cg187": {
+      "path": "resources/Cosmoglotta_1955_IV.pdf",
+      "sha256": "e8f32d3961e969129f2d7f718781a39ffb62ba760e72b16e215e81e531d92fe3"
+    },
+    "cg188": {
+      "path": "resources/Cosmoglotta_1955_V.pdf",
+      "sha256": "035e5481fc76bebcb73e36cf9d5024807fd5dcf4700b8453e16a9145da011249"
+    },
+    "cg189": {
+      "path": "resources/Cosmoglotta_1955_VI.pdf",
+      "sha256": "0ec72e031b174173a3458563948610ec63f4d5b55fd52981299cfee7c42afc2d"
+    },
+    "cg196": {
+      "path": "Cosmoglotta_1957_I.pdf",
+      "sha256": "9fbf281ef34b6111bb2400cbf8d3de647c5f0099fbd2ee352839ccee814713ad"
+    },
+    "cg197": {
+      "path": "resources/Cosmoglotta_197.pdf",
+      "sha256": "865186d227e8a08799f737925d3daea11ea7a0fd173c6b462c747b00ac7ac87a"
+    },
+    "cg198": {
+      "path": "resources/Cosmoglotta_198.pdf",
+      "sha256": "e9af9a4108943ae3016b29233aec18c1340afb9a455e6ea2bf92195ed5fc133b"
+    },
+    "cg199": {
+      "path": "resources/Cosmoglotta_199.pdf",
+      "sha256": "f203a971df41a96aecc2ac3f2e4adae3bdcd02ea1dace2ca4ca0b76a2fd2f56e"
+    },
+    "cg200": {
+      "path": "resources/Cosmoglotta_200.pdf",
+      "sha256": "1bd248a88f3d8dd235637342340460db810d4bfca35395b669d901d8a6e1d176"
+    },
+    "cg201": {
+      "path": "resources/Cosmoglotta_201.pdf",
+      "sha256": "a50def35d4d977e17de3ca4adbccd95efec2a05fc1e190e800d70214a479d4da"
+    },
+    "cg203": {
+      "path": "resources/Cosmoglotta_203.pdf",
+      "sha256": "1bf502534082a34dcac4ebc95f443146a2b1f5661823e9753578e952159cfde1"
+    },
+    "cg204": {
+      "path": "resources/Cosmoglotta_204.pdf",
+      "sha256": "7ea2c49a84641b6454ee82867f58a404726f51ff669ec9e7a951c97f16d676b2"
+    },
+    "cg205": {
+      "path": "resources/Cosmoglotta_205.pdf",
+      "sha256": "6670952321c1b83c46be130e9c8d00a7bbc60462a9d9532e0aa46f16f87a2184"
+    },
+    "cg206": {
+      "path": "resources/Cosmoglotta_206.pdf",
+      "sha256": "e22007ba15e7414a6c36fb4049d1ba4919af6322ac25c09a69cd18012e888a25"
+    },
+    "cg207": {
+      "path": "resources/Cosmoglotta_207.pdf",
+      "sha256": "0b9ad880297715c4b17a0f7ebbdab24e38956fbe6ec24a5ff396e1b7298bd260"
+    },
+    "cg208": {
+      "path": "resources/Cosmoglotta_208.pdf",
+      "sha256": "b8103aab550845b553a1ac721fc1cc586e9629c6a0d1157ed2a5c45c042ff73a"
+    },
+    "cg209": {
+      "path": "resources/Cosmoglotta_209.pdf",
+      "sha256": "b4af18168cf6c2f3bbc670d64adfae3e7b9982ab6a08807f67cd0c33ae2f25ea"
+    },
+    "cg210": {
+      "path": "resources/Cosmoglotta_210.pdf",
+      "sha256": "bb7e531fc289a2c1233d185dfd93cdb15a328d3c017784b7a21bd6c101702ae6"
+    },
+    "cg211": {
+      "path": "resources/Cosmoglotta_211.pdf",
+      "sha256": "8b7a5b2bf6cd3e8966244432fa90789e45fca8a40dd7d13f16af647afb99a229"
+    },
+    "cg212": {
+      "path": "resources/Cosmoglotta_212.pdf",
+      "sha256": "a64a0b34279e0be068655d0ed25d7109132cc22326fc82af0696555e050b5417"
+    },
+    "cg213": {
+      "path": "resources/Cosmoglotta_213.pdf",
+      "sha256": "3258d0e5761baa3dbe51570ebdf987f94b29a5e71671590cd1a92e29b0ef0355"
+    },
+    "cg214": {
+      "path": "resources/Cosmoglotta_214.pdf",
+      "sha256": "b39636aa8132e10585756cd376854e84301d17de56091ede9f561a0d27d56e69"
+    },
+    "cg215": {
+      "path": "resources/Cosmoglotta_215.pdf",
+      "sha256": "0ac2808cb2c3d5c02e15f6b3219095ca2ef3970f9eecc5c74c71ba733e89c812"
+    },
+    "cg266": {
+      "path": "resources/Cosmoglotta_266.pdf",
+      "sha256": "980ac3564aa0e7c8655d60031b228c7160a83bb9fbdcec4ea450263b3b16286a"
+    },
+    "cm326": {
+      "path": "resources/Cg_326_2020.pdf",
+      "sha256": "c2d377607b7b58b140f2b3bb97e4f70f47f131d60cb85262a802667318ea2224"
+    },
+    "cc1": {
+      "path": "resources/Cosmoglotta_Comunite_1.pdf",
+      "sha256": "66af56a05bb8b738a43208ad23a2551a798196cfe55792e09e1a94c88ff7d203"
+    },
+    "cc2": {
+      "path": "resources/Cosmoglotta_Comunite_2.pdf",
+      "sha256": "c80755f1ca9bfb3308ff72a046f0f8966fde0b4a87e51326887e9d4fc8f33707"
+    },
+    "cc3": {
+      "path": "resources/Cosmoglotta_Comunite_3.pdf",
+      "sha256": "b10d62d6bb1651cd03ba2702982218fcacf322d33f709a049e4ef51a0aa1224f"
+    }
+  },
+  "excluded": {
+    "resources/Cg334-2024-2.pdf": "c072edacea6e48cc1bfbec1441f178dd0d5cfae0",
+    "resources/Cg335-2025-1.pdf": "8eacc37f86afa29a0c21a9ba5845e1ec011e006e",
+    "resources/Cg336-2025-2.pdf": "2855b2e4d7e7300ab3db21e4a9bb856b61be5b9b",
+    "resources/Cg337-2026-1.pdf": "b5c40feb50b9235a81dfe6c19c539644c14c3d3e",
+    "resources/Cg338-2026-2.pdf": "37a30366d08ff06279d06c3b4593cdd32eb50705",
+    "resources/Cg_328_2021_2.pdf": "1f222914bb6f305b7887753b7dd49075d203ef2a",
+    "resources/Cosmoglotta_I_1959.pdf": "27329554dbe5d7dd4ed86d33ff7e5fc68bf9629f",
+    "resources/Cosmoglotta_I_1960.pdf": "7bdb08bbc489f2e54731ffd79108f9dff4403966",
+    "resources/Cosmoglotta_V_1958.pdf": "c119aee2b53b748c2420ff36199f9c3507fc7d3b"
+  }
+}

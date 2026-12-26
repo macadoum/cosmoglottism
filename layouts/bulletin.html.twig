@@ -1,7 +1,7 @@
 {% extends 'base.html.twig' %}
 {% set historic = page.series_code == 'H' %}
-{% set issue = (historic ? site.data.helvetia : site.data.periodica)|filter(n => n.id == page.issue_id)|first %}
-{% set bulletin = historic ? site.data.bulletins[page.issue_id] : site.data.periodica_text[page.issue_id] %}
+{% set issue = (historic ? site.data.helvetia : site.data.continuation|merge(site.data.periodica))|filter(n => n.id == page.issue_id)|first %}
+{% set bulletin = historic ? site.data.bulletins[page.issue_id] : (site.data.continuation_text[page.issue_id] ?? site.data.periodica_text[page.issue_id]) %}
 {% block head %}
   <link rel="stylesheet" href="/css/reading.css">
   <script type="module" src="/js/issue.js"></script>
@@ -39,7 +39,7 @@
         <summary>Fontes del númere</summary>
         <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
         {% if historic %}<a href="{{ issue.iiif }}">Manifest IIIF</a>{% else %}
-          <a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'M' ? 'Interlingue-Union' : 'IE-Munde' }}</a>
+          <a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'I' ? 'IE-Munde' : (issue.series == 'C' ? issue.publication : 'Interlingue-Union') }}</a>
           {% if issue.license|default %}<a href="{{ issue.license }}">{{ 'publicdomain/mark' in issue.license ? 'Public Domain Mark 1.0' : 'CC ' ~ (issue.license|split('/')|slice(-3,1)|first|upper) ~ ' 4.0' }}</a>{% endif %}
           {% if issue.ocrSource|default %}<a href="{{ issue.ocrSource }}">OCR · Internet Archive</a>{% endif %}
         {% endif %}

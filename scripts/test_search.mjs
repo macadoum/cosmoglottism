@@ -21,7 +21,7 @@ try {
     assert.equal(await results.locator('a.search-facsimile').count(), await results.locator('mark').count());
     console.log(label);
   };
-  const full = n => '11515 occurrenties in 300 númeres · Págine ' + n + ' de 30';
+  const full = n => '11738 occurrenties in 326 númeres · Págine ' + n + ' de 33';
   const checkLink = async link => {
     const href = await link.getAttribute('href');
     await link.click();
@@ -47,13 +47,13 @@ try {
   await check(full(1), 10);
   await checkScan(results.first().locator('.search-facsimile').first());
   await check(full(1), 10);
-  await nav.getByRole('link', {name:'Págine 30', exact:true}).click();
-  await check(full(30), 10);
+  await nav.getByRole('link', {name:'Págine 33', exact:true}).click();
+  await check(full(33), 6);
   await page.reload();
-  await check(full(30), 10);
+  await check(full(33), 6);
   assert(!await nav.getByLabel('Págine secuent').count());
   await checkLink(results.last().locator('a').first());
-  await check(full(30), 10);
+  await check(full(33), 6);
   await select('serie', 'B');
   await check('4404 occurrenties in 99 númeres · Págine 1 de 10', 10);
   assert(!new URL(page.url()).searchParams.has('page'));
@@ -91,7 +91,7 @@ try {
   assert.equal(await page.locator('.ocr-label').count(), 0);
   await page.setViewportSize({width:320,height:700});
   await page.goto('/sercha/?q=lingue+international&page=11');
-  await check('1550 occurrenties in 261 númeres · Págine 11 de 27', 10);
+  await check('1641 occurrenties in 286 númeres · Págine 11 de 29', 10);
   await page.fill('#q','xyztrouvaillexyz');
   await page.click('button[type=submit]');
   await check('Null resultate.', 0);
