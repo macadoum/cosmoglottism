@@ -218,12 +218,8 @@ mark { background: #eed5a6; color: var(--ink); }
 .scan-pages { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; margin-top: 1rem; }
 .scan-pages img { width: 100%; }
 .scan-pages figcaption { padding-block: .35rem; }
-[data-theme="dark"] {
-  color-scheme: dark; --paper: #15201f; --surface: #1d2b29; --ink: #f2efe4; --muted: #becac5;
-  --rule: #829790; --soft-rule: #3b4e49; --accent: #aadfc9; --accent-surface: #304941;
-}
-[data-theme="dark"] .lead-figure img, [data-theme="dark"] .transcription img {mix-blend-mode:normal}
-[data-theme="dark"] .reader-match {background:#f3c76e;color:#211805}
+[data-scheme=dark] .lead-figure img, [data-scheme=dark] .transcription img {mix-blend-mode:normal}
+[data-scheme=dark] .reader-match {background:#f3c76e;color:#211805}
 .reading-modes.reading-bar {padding:4px 8px; background:var(--surface); flex-wrap:nowrap}
 .issue-page:has(.reading-modes) .issue-side {inset-block-start:calc(var(--reading-toolbar, 4rem) + .75rem); max-height:calc(100dvh - var(--reading-toolbar, 4rem) - 1.5rem)}
 @media(max-width:900px){.issue-page:has(.reading-modes) .issue-side {max-height:none}}

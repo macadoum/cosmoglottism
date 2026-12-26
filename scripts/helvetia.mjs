@@ -10,6 +10,16 @@ export function publishBulletins() {
   for (const asset of ['reader.js','reader.css','viewport.js','sheet.js']) {
     copyFileSync('themes/cosmoglotta-facsimile/static/' + asset,base + asset);
   }
+  // A bundled facsimile catalogue can predate the current shelf template.
+  const shelf = base + 'index.html';
+  if (existsSync(shelf)) {
+    const html = readFileSync(shelf, 'utf8');
+    if (html.includes('class="shelf"') && !html.includes('<theme-picker')) {
+      writeFileSync(shelf, html
+        .replace('</head>', '<script src="/js/theme.js"></script></head>')
+        .replace('<section>', '<section><theme-picker></theme-picker>'));
+    }
+  }
   const nav = base + 'navigation.json';
   const navigation = existsSync(nav) ? read(nav).filter(item => !['H','M','I','G','C','L'].includes(item.series)) : [];
   for (const issue of catalogue) {

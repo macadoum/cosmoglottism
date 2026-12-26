@@ -1,7 +1,8 @@
-.guide-page {
+:root:not([data-theme]), :root[data-theme=light] {
   --ink: #192f29; --accent: #205849; --rust: #934d2b;
-  --paper: #f7f4ec; --surface: #fffefa; background: var(--surface);
+  --paper: #f7f4ec; --surface: #fffefa;
 }
+.guide-page { background: var(--surface); }
 .guide-page .site-header { background: var(--paper); }
 .guide-page .header-inner, .guide-page .footer-inner, .guide { max-width: 1040px; }
 .guide-head { margin: clamp(2rem,4vw,3rem) 0 1.65rem; }
@@ -83,10 +84,10 @@
 .calendar td { padding: .22rem .14rem; text-align: center; }
 .calendar tbody th a { display: block; font: bold 1.13rem var(--serif); color: var(--ink); text-decoration: none; padding: .65rem 0; }
 .calendar tbody { scroll-margin-block-start: 3.75rem; }
-.calendar tbody:target { background: #f7eedc; }
+.calendar tbody:target { background: var(--accent-surface); }
 .calendar .gap-year { text-align: left; padding-left: 1rem; }
-.calendar [data-series] { --series-ink: var(--accent); --tint: #e7f0e9; }
-.calendar [data-series="B"] { --series-ink: var(--rust); --tint: #f8ecdf; }
+.calendar [data-series] { --series-ink: var(--accent); --tint: var(--accent-surface); }
+.calendar [data-series="B"] { --series-ink: var(--rust); --tint: color-mix(in srgb,var(--rust) 11%,var(--surface)); }
 .calendar .series { color: var(--series-ink); }
 .calendar-issue {
   display: grid; align-content: center; gap: .15rem; background: var(--tint);
@@ -95,7 +96,7 @@
 }
 .calendar-issue + .calendar-issue { margin-top: .2rem; }
 .calendar-issue small { display: none; }
-.calendar-issue:hover, .calendar-issue:focus-visible { color: white; background: var(--series-ink); }
+.calendar-issue:hover, .calendar-issue:focus-visible { color:var(--surface); background: var(--series-ink); }
 @media (max-width: 860px) {
   .guide-tools input { flex-basis: 100%; max-width: none; }
   .calendar, .calendar tbody, .calendar caption { display: block; }

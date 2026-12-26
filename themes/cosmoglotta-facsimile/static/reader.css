@@ -1,4 +1,5 @@
 @import url('/css/reading.css');
+@import url('/css/theme.css');
 * {box-sizing:border-box}
 [hidden] {display:none!important}
 body {margin:0;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
@@ -226,17 +227,13 @@ article .scan-extract img {max-width:none;margin:0}
 #resume[aria-pressed=true] {color:var(--accent); background:transparent}
 #resume[aria-pressed=true] svg {fill:currentColor}
 #resume:hover {background:#80908122}
-[data-theme=dark] {
-  color-scheme:dark; --paper:#15201f; --ink:#f2efe4; --line:#3b4e49;
-  --muted:#becac5; --accent:#f1bf8d;
-}
-[data-theme=dark] #stage {background:#0b1413}
-[data-theme=dark] article, [data-theme=dark] article [lang=eo] {color:var(--ink)}
-[data-theme=dark] article .text-only {border-left-color:var(--accent)}
-[data-theme=dark] :is(button:hover:enabled, select:hover, #choices div>a:hover, #choices [aria-current]) {background:#304941}
-[data-theme=dark] button[aria-pressed=true]:not(#resume) {background:#acd8c6; color:#112f27}
-[data-theme=dark] :is(dialog, #tabs, option) {color:var(--ink); background:var(--paper)}
-[data-theme=dark] #message {color:var(--paper)}
+[data-scheme=dark] #stage {background:#0b1413}
+[data-scheme=dark] article, [data-scheme=dark] article [lang=eo] {color:var(--ink)}
+[data-scheme=dark] article .text-only {border-left-color:var(--accent)}
+[data-scheme=dark] :is(button:hover:enabled, select:hover, #choices div>a:hover, #choices [aria-current]) {background:var(--accent-surface)}
+[data-scheme=dark] button[aria-pressed=true]:not(#resume) {background:var(--accent); color:var(--paper)}
+[data-scheme=dark] :is(dialog, #tabs, option) {color:var(--ink); background:var(--paper)}
+[data-scheme=dark] #message {color:var(--paper)}
 main {position:relative}
 #sequence {position:absolute; inset:0; z-index:2; background:var(--paper); overflow:auto; padding:1rem}
 #sequence a, #sequence p {display:block; max-width:52rem; margin:0 auto 1rem}
@@ -247,7 +244,7 @@ main {position:relative}
   header button {min-width:34px}
 }
 @media (max-height:490px) and (orientation:landscape) {
-  header {padding-right:260px}
+  header {padding-right:287px}
   #issues span, #toc span, .brand .icon {display:none}
   .brand {font-size:19px}
   .reading-bar {position:absolute;right:0;top:0;padding:0 3px;border:0;height:39px;font-size:12px}

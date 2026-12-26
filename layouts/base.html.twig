@@ -6,9 +6,11 @@
   <title>{{ page.title }}{% if page.title != 'Cosmoglotta' %} · Cosmoglotta{% endif %}</title>
   {% if page.layout == 'jonathan' %}<meta name="description" content="Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman in Occidental.">{% else %}
   <meta name="description" content="Archives digital de Cosmoglotta, Helvetia, Svissia e IE-Munde in Occidental-Interlingue.">{% endif %}
+  <script src="/js/theme.js"></script>
   <link rel="stylesheet" href="/css/revue.css">
   <script defer src="/js/publications.js"></script>
   {% block head %}{% endblock %}
+  <link rel="stylesheet" href="/css/theme.css">
 </head>
 <body class="{% block body_class %}{% endblock %}">
   <a class="skip" href="#contenete">Ear al contenete</a>
@@ -35,6 +37,7 @@
         </details>
         <a href="/sercha/"{% if page.layout == 'search' %} aria-current="page"{% endif %}>Sercha</a>
       </nav>
+      <theme-picker></theme-picker>
     </div>
   </header>
   {% block main %}{% endblock %}

@@ -2,22 +2,66 @@ import {preference} from './reading.js';
 import {findMatches, markMatch, matchPattern} from './matches.js';
 
 const number = Number(document.querySelector('.novel').dataset.chapter);
-const theme = document.querySelector('#theme');
-function apply(dark) {
-  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  theme.textContent = dark ? 'Mode clar' : 'Mode obscur';
+function gallery(dialog) {
+  const triggers = [...document.querySelectorAll('#images .illustration')];
+  const picture = dialog.querySelector('.picture');
+  const caption = dialog.querySelector('.caption');
+  const previous = dialog.querySelector('.previous');
+  const next = dialog.querySelector('.next');
+  previous.hidden = next.hidden = triggers.length < 2;
+  let index = 0;
+  function show(position) {
+    index = (position + triggers.length) % triggers.length;
+    const trigger = triggers[index];
+    const image = trigger.querySelector('img').cloneNode();
+    image.loading = 'eager';
+    picture.replaceChildren(image);
+    const legend = trigger.nextElementSibling;
+    caption.replaceChildren(...legend.cloneNode(true).childNodes);
+    caption.scrollTop = 0;
+    dialog.querySelector('output').textContent = (index + 1) + ' / ' + triggers.length;
+  }
+  triggers.forEach((trigger, i) => {
+    trigger.onclick = () => {
+      show(i);
+      dialog.showModal();
+    };
+  });
+  dialog.querySelector('.dismiss').onclick = () => dialog.close();
+  function outside(target) {
+    return target === dialog || target === picture;
+  }
+  dialog.onclick = event => {
+    if (outside(event.target)) dialog.close();
+  };
+  previous.onclick = () => show(index - 1);
+  next.onclick = () => show(index + 1);
+  dialog.onkeydown = event => {
+    if (!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    show(index + (event.key === 'ArrowLeft' ? -1 : 1));
+  };
+  let start;
+  dialog.ontouchstart = event => { start = event.touches.length === 1 ? event.touches[0] : null; };
+  dialog.addEventListener('touchend', event => {
+    if (!start) return;
+    const end = event.changedTouches[0];
+    const dx = end.clientX - start.clientX;
+    const dy = end.clientY - start.clientY;
+    if (Math.abs(dx) > Math.max(45, Math.abs(dy))) {
+      event.preventDefault();
+      show(index + (dx < 0 ? 1 : -1));
+    } else if (outside(event.target) && Math.hypot(dx, dy) < 10) {
+      // A browser can suppress the click immediately following a swipe.
+      event.preventDefault();
+      dialog.close();
+    }
+    start = null;
+  }, {passive:false});
 }
-function sync() {
-  const saved = preference('tema');
-  apply(saved === 'dark' || saved === 'gabinete' || (!saved && matchMedia('(prefers-color-scheme: dark)').matches));
-}
-sync();
-theme.hidden = false;
-theme.onclick = () => {
-  apply(document.documentElement.dataset.theme !== 'dark');
-  preference('tema',document.documentElement.dataset.theme);
-};
-window.addEventListener('pageshow',sync);
+
+const viewer = document.getElementById('gallery');
+if (viewer) gallery(viewer);
 const params = new URLSearchParams(location.search);
 const query = params.get('q') || '';
 if (number) {

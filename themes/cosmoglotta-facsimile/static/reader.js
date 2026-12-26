@@ -1,3 +1,4 @@
+import '/js/theme.js';
 import { viewport } from './viewport.js';
 import { readingBar, preference } from '/js/reading.js';
 import { sheet } from './sheet.js';
@@ -32,6 +33,7 @@ async function start() {
   const bar = document.createElement('nav');
   $('header').after(bar);
   const { facsimile, continuous } = readingBar(bar, location.pathname, '#', 'Facsimile');
+  bar.append(document.createElement('theme-picker'));
   const resume = document.createElement('button');
   resume.id = 'resume';
   resume.type = 'button';

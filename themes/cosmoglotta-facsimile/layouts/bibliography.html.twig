@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/js/theme.js"></script>
   <title>{{ page.title }} · Cosmoglotta</title>
   <link rel="stylesheet" href="/lectura/reader.css">
 </head>
 <body class="shelf">
   <section>
+    <theme-picker></theme-picker>
     <a href="/lectura/#serie-b">← Serie B</a>
     <h1>{{ page.title }}</h1>
     {% for reader in site.data.readers %}

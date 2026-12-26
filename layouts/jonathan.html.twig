@@ -12,7 +12,12 @@
   <div class="book-tools">
     {% if n %}<a href="/salute-jonathan/#grup-{{ ((n - 1) / 10)|round(0,'floor') * 10 + 1 }}">← Salute, Jonathan!</a>
     {% else %}<span>Libres · Occidental</span>{% endif %}
-    <button id="theme" type="button" hidden>Mode obscur</button>
+    {% if n %}
+    <nav class="chapter-nav" aria-label="Capitules">
+      {% if n > 1 %}<a rel="prev" href="{{ book[n-2].path }}">← <span>Capitul </span>{{ n-1 }}</a>{% endif %}
+      {% if n < 100 %}<a rel="next" href="{{ book[n].path }}"><span>Capitul </span>{{ n+1 }} →</a>{% endif %}
+    </nav>
+    {% endif %}
   </div>
 {% if not n %}
   <header class="book-cover">
@@ -72,8 +77,8 @@
   <div class="reading-grid" data-pagefind-body>
     <article>
       {% for s in c.sections %}
-      <section id="{{ loop.first ? 'textu' : 'parte-' ~ loop.index0 }}">
-        {% if not loop.first %}<h2>{{ s.title }}</h2>{% endif %}
+      <section{% if not loop.first %} class="study{{ s.title == 'Vocabularium' ? ' vocabulary' : (s.title == 'Grammatica' ? ' grammar' : '') }}"{% endif %} id="{{ loop.first ? 'textu' : 'parte-' ~ loop.index0 }}">
+        {% if not loop.first %}<h2>{% if s.title == 'Di:' %}<img class="di-icon" src="/jonathan/dessins/comun/di.webp" alt="" width="44" height="33">{% endif %}{{ s.title }}</h2>{% endif %}
         {{ s.body|raw }}
       </section>
       {% endfor %}
@@ -82,9 +87,10 @@
     <aside id="images">
       <h2>Images</h2>
       {% for pic in c.pictures %}
+      {% if pic.name != 'Speech_bubble.svg' %}
       <figure>
 {% if drawings %}
-        {% set drawing = drawings[loop.index0] %}<a href="{{ drawing.path }}"><img src="{{ drawing.path }}" loading="lazy" alt="{{ drawing.alt }}" width="{{ pic.w }}" height="{{ drawing.height|default(pic.h) }}"></a>
+        {% set drawing = drawings[loop.index0] %}<button class="illustration" type="button" aria-haspopup="dialog"><img src="{{ drawing.path }}" loading="{{ loop.first ? 'eager' : 'lazy' }}" alt="{{ drawing.alt }}" width="{{ pic.w }}" height="{{ drawing.height|default(pic.h) }}"></button>
 {% else %}
         <a href="{{ pic.source }}" aria-label="Wikimedia Commons · {{ pic.name }}"><img src="{{ pic.path }}" loading="lazy" alt="" width="{{ pic.w }}" height="{{ pic.h }}"></a>
 {% endif %}
@@ -99,10 +105,23 @@
         </details>
 {% endif %}
       </figure>
+      {% endif %}
       {% endfor %}
     </aside>
     {% endif %}
   </div>
+  {% if drawings %}
+  <dialog id="gallery" aria-label="Images" data-pagefind-ignore="all">
+    <button type="button" class="dismiss" aria-label="Cluder" autofocus>×</button>
+    <div class="picture"></div>
+    <div class="gallery-tools">
+      <button type="button" class="previous" aria-label="Precedent image">←</button>
+      <output></output>
+      <button type="button" class="next" aria-label="Sequent image">→</button>
+    </div>
+    <div class="caption"></div>
+  </dialog>
+  {% endif %}
   <nav class="turn" aria-label="Capitules">
     {% if n > 1 %}<a href="{{ book[n-2].path }}">← Capitul {{ n-1 }}</a>{% endif %}
     <a href="/salute-jonathan/">Contenete</a>

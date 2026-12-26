@@ -1,4 +1,4 @@
-.swiss { --red:#923e30; }
+.swiss { --red:var(--rust); }
 .swiss-head {display:grid;grid-template-columns:1fr minmax(240px,32%);gap:8%;align-items:center;padding:clamp(2rem,5vw,4rem) 0}
 .swiss-label,.swiss-number {font:700 .77rem/1.45 var(--sans);letter-spacing:.085em;text-transform:uppercase;color:var(--red)}
 .swiss-head h1 {font-size:clamp(3.8rem,8vw,6.6rem);letter-spacing:-.055em;line-height:1;margin:.5rem 0 1rem}
@@ -8,11 +8,11 @@
 .swiss-head form {margin-top:1.45rem;display:flex;max-width:26rem}
 .swiss-head input,.swiss-head button {font:1rem var(--sans);padding:.7rem 1rem;border:1px solid var(--accent)}
 .swiss-head input {min-width:0;flex:1;background:var(--surface);border-radius:.35rem 0 0 .35rem}
-.swiss-head button {background:var(--accent);color:white;cursor:pointer;border-radius:0 .35rem .35rem 0}
+.swiss-head button {background:var(--accent);color:var(--surface);cursor:pointer;border-radius:0 .35rem .35rem 0}
 .swiss-years {position:sticky;top:0;z-index:2;display:flex;background:var(--paper);border-block:1px solid var(--rule)}
 .swiss-years a {flex:1;text-align:center;padding:1rem 0;font:650 clamp(.87rem,2.4vw,1.08rem) var(--sans);text-decoration:none}
 .swiss-years a:hover,.swiss-years a:focus-visible {background:var(--accent-surface)}
-.swiss-years [aria-current] {background:var(--accent);color:white}
+.swiss-years [aria-current] {background:var(--accent);color:var(--surface)}
 .swiss-line {margin-left:7px;border-left:1px solid var(--rule)}
 .swiss-line section {position:relative;scroll-margin-top:3rem;padding:2.6rem 0 2.6rem 2rem;display:grid;grid-template-columns:21% 1fr;gap:4%}
 .swiss-line section::before {content:"";position:absolute;top:3.55rem;left:-7px;width:13px;height:13px;border-radius:50%;background:var(--red);outline:6px solid var(--paper)}

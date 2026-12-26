@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="/js/theme.js"></script>
   <title>Cosmoglotta · Facsimiles</title>
   <link rel="stylesheet" href="/lectura/reader.css">
 </head>
 <body class="shelf" data-pagefind-ignore="all">
   <section>
+    <theme-picker></theme-picker>
     <h1>Cosmoglotta · Facsimiles</h1>
     {% for series in ['A', 'B'] %}
       <h2 id="serie-{{ series|lower }}">Serie {{ series }}</h2>
