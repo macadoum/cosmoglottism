@@ -10,6 +10,7 @@
 {% set texts = site.data.ie_munde_libres %}
 {% set books = site.data.libres|merge(editions|filter(e => e.standalone))|merge(texts) %}
 {% set guide = site.data.biblioteca %}
+{% set supplement = site.data.cg317 %}
 <main class="frame" id="contenete">
   <header class="shelf-head">
     <div>
@@ -32,7 +33,7 @@
       {% endfor %}
       <a href="/biblioteca/?q=Ne%20Alinome" class="digital-filter" hidden>Ne Alinome <small>{{ editions|length }}</small></a>
       <a href="/biblioteca/?q=Textus%20in%20Interlingue" class="digital-filter" hidden>IE-Munde · Textus <small>{{ texts|length }}</small></a>
-      <a href="#revues">Revúes <small>{{ guide.revues|length }}</small></a>
+      <a href="#revues">Revúes <small>{{ guide.revues|length + 1 }}</small></a>
     </nav>
     <div class="shelves">
     {% for key,topic in guide.themes %}
@@ -83,8 +84,9 @@
     {% endfor %}
       <section id="revues">
         <h2>Revúes</h2>
+        <p id="cg317"><a href="/cosmoglotta-modern/#annu-{{ supplement.year }}"><strong>{{ supplement.title }}</strong> · {{ supplement.period }}</a> · {{ supplement.total }} págines · <a href="{{ supplement.pdf }}">PDF ↗</a></p>
         <p>Li 40 PDF del <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">collection de occidental-lang</a> coresponde a 37 númeres. Tri existe in du exemplares. <a id="periodical-query" href="/sercha/">Serchar in li revúes →</a></p>
-        <details><summary>Monstrar li 37 númeres</summary>
+        <details><summary>Monstrar li 37 númeres de occidental-lang</summary>
           <ul>{% for issue in guide.revues %}
             <li><a href="{{ issue.url }}">{{ issue.title }}</a>
             {% for link in issue.links %}<a href="{{ link }}">PDF{% if issue.links|length > 1 %} {{ loop.index }}{% endif %} ↗</a>{% endfor %}</li>

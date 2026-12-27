@@ -41,6 +41,13 @@ for key,entry in digital.items():
     if not entry['standalone']:
         original=next(b for b in books if b['id']==key)
         assert entry['archive'] in doc(site/original['path'].strip('/')).xpath('//a/@href')
+supplement=data(root/'data/cg317.json')
+assert library.xpath('//a[@href="#revues"]/small/text()')==['38']
+assert library.xpath('//*[@id="cg317"]/a/@href')==['/cosmoglotta-modern/#annu-2014',supplement['pdf']]
+section=doc(site/'cosmoglotta-modern').get_element_by_id('annu-2014')
+assert section.xpath('.//a/@href')==[supplement['source'],supplement['pdf']]+[
+    supplement['pdf']+'#page='+str(item['page']) for item in supplement['contents']]
+assert all(1<=item['page']<=supplement['total'] for item in supplement['contents'])
 assert len(library.xpath('//section[@id="revues"]//li'))==37
 assert len(library.xpath('//section[@id="revues"]//a[contains(@href,"raw.githubusercontent.com")]'))==40
 assert len(set(i['theme'] for i in books))==7

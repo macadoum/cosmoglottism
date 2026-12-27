@@ -169,10 +169,14 @@ Les quatre titres déjà représentés gardent leur fac-similé et leur texte. K
 
 ### Textus in Interlingue · IE-Munde
 
-La [liste du 21 septembre 2023](https://web.archive.org/web/20230921092836/https://www.ie-munde.com/textus-in-interlingue.html) fournit trois [PDF de plusieurs pages](data/ie_munde_libres.json) absents de la bibliothèque. La pagination compte toutes les vues du fichier. Les notices reprennent les titres des PDF. Les pages HTML isolées et le numéro 317 de Cosmoglotta sont hors sélection. Li Litt Prince, Krasina, Cultura classic, Geografie et Historie ont déjà une notice.
+La [liste du 21 septembre 2023](https://web.archive.org/web/20230921092836/https://www.ie-munde.com/textus-in-interlingue.html) fournit trois [PDF de plusieurs pages](data/ie_munde_libres.json) absents de la bibliothèque. La pagination compte toutes les vues du fichier. Les notices reprennent les titres des PDF. Les pages HTML isolées sont exclues. Le numéro 317 de Cosmoglotta figure dans les revues. Li Litt Prince, Krasina, Cultura classic, Geografie et Historie ont déjà une notice.
 
 - Li spíritu de Edgar de Wahl, 5 pages. Le lien « spiritu » donne le récit seul. L’attribution à Dorlota Burdon suit la notice du recueil dans Cosmoglotta Comunité, numéro 2, vue 7.
 - Li Evangelie secun Marc, 40 pages. Première édition, traduction de Thomas Schmidt, IE Munde, Berlin, février 2021.
 - Le familia del antiquario, 87 pages. Troisième édition bilingue, 2019. Le fichier du traducteur Tazio Carlevaro est identique à la [copie IE-Munde de 2021](https://web.archive.org/web/20210423183138id_/https://www.ie-munde.com/get_file.php?id=34442949&vnr=499622) selon le SHA-256. La capture de 2023 du téléchargement contient un message d’erreur.
 
 La traduction de Goldoni réserve les droits à la maison d’édition et au traducteur. Les deux autres fichiers ne précisent aucune licence de redistribution. La bibliothèque renvoie aux PDF hébergés par le traducteur ou archivés par Internet Archive.
+
+### Cosmoglotta n° 317 · janvier–juin 2014
+
+Le [PDF de l’Interlingue-Union](https://web.archive.org/web/20230921082813id_/https://www.ie-munde.com/get_file.php?id=27899270&vnr=562803) signalé par IE-Munde contient huit pages numérotées de 1 à 8. La [notice et le sommaire](data/cg317.json) conservent la provenance et l’empreinte SHA-256. Les liens pointent sur les pages du PDF archivé, sans redistribution ou indexation du texte en l’absence de licence explicite. Ce supplément reste distinct des 37 numéros d’occidental-lang.

@@ -7,12 +7,13 @@
 {% set series = page.series_code|default('H') %}
 {% set issues = series == 'H' ? site.data.helvetia : site.data.continuation|merge(site.data.periodica)|filter(n => n.series == series) %}
 {% set years = issues|map(n => n.year)|reduce((years,y) => y in years ? years : years|merge([y]),[]) %}
+{% set supplement = site.data.cg317 %}
 {% set last = issues|last %}
 {% set name = series == 'H' ? 'Svissia e Helvetia' : page.title %}
 <main class="frame" id="contenete">
   <header class="swiss-head">
     <div>
-      <p class="swiss-label">{{ name }} · {{ years|first }}–{{ years|last }}</p>
+      <p class="swiss-label">{{ name }} · {{ series == 'M' ? supplement.year : years|first }}–{{ years|last }}</p>
       <h1>{{ series == 'H' ? 'Helvetia' : name }}</h1>
       {% if series == 'G' %}
       <p>Pos li <a href="/#numeros">serie de 1922–1950</a>, li revúe continua aparir. Ci vu trova {{ issues|length }} númeres conservat de 1951 a 1972. Altri annus e númeres manca in ti collection.</p>
@@ -21,7 +22,7 @@
       <p>Un revúe del comunité de Interlingue (Occidental), con su propri numerotation. Li unesim númere aparit in octobre 2025.</p>
       <p class="related">Anc in li biblioteca · <a href="/cosmoglotta-modern/">Cosmoglotta modern</a></p>
       {% elseif series == 'M' %}
-      <p>Organ oficial del Interlingue-Union. Li {{ issues|length }} númeres del collection, de nr 326 a nr 338, continua li historie de <a href="/cosmoglotta-1951/">Cosmoglotta</a>.</p>
+      <p>Organ oficial del Interlingue-Union. Pos <a href="/cosmoglotta-1951/">Cosmoglotta de 1951–1972</a>, ci vu trova li <a href="#annu-{{ supplement.year }}">nr 317 in PDF</a> e li {{ issues|length }} númeres de nr 326 a nr 338 con textu serchabil.</p>
       <p class="related">Anc in li biblioteca · <a href="/cosmoglotta-comunite/">Cosmoglotta Comunité</a></p>
       {% elseif series == 'I' %}
       <p>Revúe in Interlingue-Occidental publicat in li internet. Li {{ issues|length }} númeres reuni novas, litteratura, lectiones de conversation e articules pri li munde.</p>
@@ -39,10 +40,26 @@
     </a>
   </header>
   <nav class="swiss-years" aria-label="Ear al annu">
-    {% for year in years %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
+    {% if series == 'M' %}<a href="#annu-{{ supplement.year }}">{{ supplement.year }}</a>{% endif %}{% for year in years %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
   </nav>
   <div class="swiss-line">
-    {% for year in years %}
+    {% if series == 'M' %}
+    <section id="annu-{{ supplement.year }}" aria-labelledby="tit-{{ supplement.year }}">
+      <div class="swiss-date">
+        <h2 id="tit-{{ supplement.year }}">{{ supplement.year }}</h2>
+        <p>{{ supplement.period }} · {{ supplement.total }} págines</p>
+        <p>Fonte · <a href="{{ supplement.source }}">IE-Munde ↗</a></p>
+      </div>
+      <div>
+        <a href="{{ supplement.pdf }}"><strong>{{ supplement.title }} · PDF ↗</strong></a>
+        <div>
+          {% for item in supplement.contents %}
+          <p><a href="{{ supplement.pdf }}#page={{ item.page }}">{{ item.page }} · {{ item.title }}</a></p>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    {% endif %}{% for year in years %}
     <section id="annu-{{ year }}" aria-labelledby="tit-{{ year }}">
       <div class="swiss-date">
         <h2 id="tit-{{ year }}">{{ year }}</h2>
