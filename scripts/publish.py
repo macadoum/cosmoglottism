@@ -35,7 +35,7 @@ def revision():
 
 
 def static_path(path):
-    if re.fullmatch(r'static/(?:js/[\w-]+\.js|css/[\w-]+\.css|pagines/[\w-]+\.json|libres/Zalosti\.txt)', path):
+    if re.fullmatch(r'static/(?:js/[\w-]+\.js|css/[\w-]+\.css|pagines/[\w-]+\.json|libres/[Zz]alosti\.txt)', path):
         return path[6:]
     if path.startswith(THEME) and path[len(THEME):] in ('reader.js','reader.css','viewport.js','sheet.js'):
         return '/lectura/' + path[len(THEME):]
@@ -53,7 +53,8 @@ def scope(old, ref):
         if path.startswith(('static/',THEME)):
             url = static_path(path)
             require(url, 'Ressource hors périmètre, reconstruction explicite requise ' + path)
-            direct[url] = path
+            require(url.lower() not in direct, 'Collision de casse ' + url)
+            direct[url.lower()] = path
             if (path.startswith('static/js/') and path != 'static/js/matches.js') or path.startswith(THEME):
                 continue
         if path.startswith(('pages/','layouts/','themes/','data/','static/')) or path in (
@@ -96,7 +97,13 @@ def normalized(path, data):
 
 
 def outputs(site):
-    return {'/' + p.relative_to(site).as_posix():p for p in site.rglob('*') if p.is_file()}
+    paths = {}
+    for file in site.rglob('*'):
+        if file.is_file():
+            key = '/' + file.relative_to(site).as_posix().lower()
+            require(key not in paths, 'Collision de casse ' + key)
+            paths[key] = file
+    return paths
 
 
 def model(site, inputs):
@@ -160,7 +167,7 @@ def check_links(site, bodies, removed, target):
             continue
         data = bodies[path] if path in bodies else paths[path].read_bytes()
         for dead in dropped:
-            require(dead.encode() not in data, 'Référence résiduelle ' + dead + ' dans ' + path)
+            require(dead.encode() not in data.lower(), 'Référence résiduelle ' + dead + ' dans ' + path)
         if path not in bodies:
             continue
         text = data.decode('utf8')
@@ -177,7 +184,7 @@ def check_links(site, bodies, removed, target):
             url = urlsplit(urljoin(ORIGIN+path, link))
             if url.netloc != 'cosmoglottism.netlify.app':
                 continue
-            key = unquote(url.path)
+            key = unquote(url.path).lower()
             require(key in target or key.rstrip('/')+'/index.html' in target,
                     'Lien vers ' + link + ' absent dans ' + path)
 

@@ -73,11 +73,11 @@ def variants(files, html):
             catalog[src] = {'256-512-768': ', '.join(
                 path.replace('/256x/', f'/{w}x/') + f' {w}w' for w in (256, 512, 768))}
     for src, sizes in catalog.items():
-        require(src in files, src)
+        require(src.lower() in files, src)
         for pairs in sizes.values():
             for pair in pairs.split(','):
                 url, width = pair.split()
-                require(url in files and re.fullmatch(r'\d+w', width), 'Variante absente ' + pair)
+                require(url.lower() in files and re.fullmatch(r'\d+w', width), 'Variante absente ' + pair)
     return catalog
 
 
@@ -111,8 +111,12 @@ def extract(stage, ref, files, catalog, test):
             for key in ('preview', 'scan'):
                 url = page.get(key)
                 if url and url.startswith('/'):
-                    require(url in files, 'Média lecteur absent ' + url)
-    save(stage / 'media.json', sorted(files))
+                    require(url.lower() in files, 'Média lecteur absent ' + url)
+    # L'API normalise la casse des chemins. Garder les URL d'origine dans
+    # les données et le HTML, y compris les identifiants Helvetia en capitales.
+    names = git('ls-tree','-r','--name-only','-z',ref,'static').decode().split('\0')[:-1]
+    aliases = {p[6:] for p in names if p[6:].lower() in files}
+    save(stage / 'media.json', sorted(set(files) | aliases))
     save(stage / 'data/frozen_variants.json', catalog)
     if test:
         source = stage / 'data/jonathan.json'

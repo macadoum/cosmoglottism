@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 import netlify_digest as api
-from publish import BASE, JS, git, plan, sha, static_changes
+from publish import BASE, JS, check_links, git, outputs, plan, sha, static_changes
 
 
 class DigestTest(unittest.TestCase):
@@ -44,6 +44,14 @@ class DigestTest(unittest.TestCase):
         with patch.object(api,'call',return_value=([row],{'X-Total-Count':'2'})):
             with self.assertRaisesRegex(ValueError,'Total'):
                 api.inventory('/deploys/demo/files')
+
+    def test_case(self):
+        with tempfile.TemporaryDirectory() as d:
+            site = Path(d)
+            (site / 'Zalosti.txt').write_bytes(b'text')
+            self.assertEqual(list(outputs(site)), ['/zalosti.txt'])
+        check_links(None, {'/index.html': b'<img src="/helvetia/10265CB9/003-s.webp">'},
+                    set(), {'/helvetia/10265cb9/003-s.webp': 'ok'})
 
     def test_config(self):
         config = {api.CONFIG: api.SEED[api.CONFIG]}
