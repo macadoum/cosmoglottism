@@ -172,6 +172,28 @@ def register(signed,item,title,anchor):
         people[slug]=dict(slug=slug,name=name,letter=fold(family)[0].upper(),works=[])
     works[slug].append(dict(year=item['year'],code=item['title'],series=item['series'],kind='bulletin',issue=item['id'],
                             signed=signed,anchor=anchor,path=item['url'],title=title))
+def make_blocks(rows,view,title):
+    # A title in the page index can occur after the end of another article.
+    # Keep headings explicitly marked in the transcription in their printed position.
+    blocks=[]
+    for row in rows:
+        if isinstance(row,str):
+            if row and (not title or fold(row)!=fold(title)):
+                blocks.append(dict(view=view,text=row))
+            continue
+        text=row['text']
+        block=dict(view=view,text=text)
+        if row['kind']=='heading':
+            block['runs']=['',text,'']
+        elif row['kind']=='signature':
+            block['signature']=True
+        elif row['kind']=='footnote':
+            block['footnote']=True
+        else:
+            raise ValueError(row)
+        blocks.append(block)
+    return blocks
+
 def generate():
     data={}
     catalog=[]
@@ -200,6 +222,9 @@ def generate():
             status='PDF + OCR provisori' if series=='C' else 'OCR provisori',hasOCR=True,notice=notice,
             scan_provider='occidental-lang',scan='https://github.com/'+repo+'/blob/'+origin,
             pdf='https://raw.githubusercontent.com/'+repo+'/'+origin,transcript=None)
+        if all(f'{uid}-{j:03}' in edits for j in range(1,total+1)):
+            item.update(revised=True,status='OCR reviset',
+                        notice='Li transcription ha esset comparat con li facsimile. Li notas seque li fine del articules e indica li págine original.')
         pages=[];articles=[];zones=[]
         for j,folio in enumerate(labels,1):
             label=('Informator · ' if n==162 and 7<=j<=10 else '')+f'Págine {folio}'
@@ -228,7 +253,7 @@ def generate():
             if title:
                 for signed in authors:register(signed,item,title,aid)
                 label+=' · '+title
-            blocks=[dict(view=j,text=t) for t in paragraphs_on_page if t and (not title or fold(t)!=fold(title))]
+            blocks=make_blocks(paragraphs_on_page,j,title)
             if not blocks:raise ValueError(key)
             articles.append(dict(id=aid,view=j,title=label,authors=authors,ocr=True,blocks=blocks))
             zones.append(dict(article=aid,page=f'p-{j}',status='draft',points=[[25,20],[975,20],[975,980],[25,980]]))

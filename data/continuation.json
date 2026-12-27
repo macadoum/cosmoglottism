@@ -83,13 +83,14 @@
     "url": "/lectura/cg185/",
     "total": 16,
     "cover": "/continuation/cg185/001-s.webp",
-    "status": "OCR provisori",
+    "status": "OCR reviset",
     "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "notice": "Li transcription ha esset comparat con li facsimile. Li notas seque li fine del articules e indica li págine original.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true
   },
   {
     "id": "cg186",

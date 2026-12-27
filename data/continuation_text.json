@@ -10277,7 +10277,7 @@
         "preview": "/continuation/cg185/001-s.webp",
         "label": "Págine 17",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=1",
-        "method": "Tesseract"
+        "method": "Manual"
       },
       {
         "id": "p-2",
@@ -10289,7 +10289,7 @@
         "preview": "/continuation/cg185/002-s.webp",
         "label": "Págine 18",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=2",
-        "method": "Tesseract"
+        "method": "Manual"
       },
       {
         "id": "p-3",
@@ -10301,7 +10301,7 @@
         "preview": "/continuation/cg185/003-s.webp",
         "label": "Págine 19",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=3",
-        "method": "Tesseract"
+        "method": "Manual"
       },
       {
         "id": "p-4",
@@ -10313,7 +10313,7 @@
         "preview": "/continuation/cg185/004-s.webp",
         "label": "Págine 20",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=4",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-5",
@@ -10325,7 +10325,7 @@
         "preview": "/continuation/cg185/005-s.webp",
         "label": "Págine 21",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=5",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-6",
@@ -10337,7 +10337,7 @@
         "preview": "/continuation/cg185/006-s.webp",
         "label": "Págine 22",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=6",
-        "method": "Tesseract"
+        "method": "Manual"
       },
       {
         "id": "p-7",
@@ -10349,7 +10349,7 @@
         "preview": "/continuation/cg185/007-s.webp",
         "label": "Págine 23",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=7",
-        "method": "Tesseract"
+        "method": "Manual"
       },
       {
         "id": "p-8",
@@ -10361,7 +10361,7 @@
         "preview": "/continuation/cg185/008-s.webp",
         "label": "Págine 24",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=8",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-9",
@@ -10373,7 +10373,7 @@
         "preview": "/continuation/cg185/009-s.webp",
         "label": "Págine 25",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=9",
-        "method": "Tesseract"
+        "method": "Manual"
       },
       {
         "id": "p-10",
@@ -10385,7 +10385,7 @@
         "preview": "/continuation/cg185/010-s.webp",
         "label": "Págine 26",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=10",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-11",
@@ -10397,7 +10397,7 @@
         "preview": "/continuation/cg185/011-s.webp",
         "label": "Págine 27",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=11",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-12",
@@ -10409,7 +10409,7 @@
         "preview": "/continuation/cg185/012-s.webp",
         "label": "Págine 28",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=12",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-13",
@@ -10421,7 +10421,7 @@
         "preview": "/continuation/cg185/013-s.webp",
         "label": "Págine 29",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=13",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-14",
@@ -10433,7 +10433,7 @@
         "preview": "/continuation/cg185/014-s.webp",
         "label": "Págine 30",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=14",
-        "method": "Windows OCR"
+        "method": "Manual"
       },
       {
         "id": "p-15",
@@ -10445,7 +10445,7 @@
         "preview": "/continuation/cg185/015-s.webp",
         "label": "Págine 31",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=15",
-        "method": "Tesseract"
+        "method": "Manual"
       },
       {
         "id": "p-16",
@@ -10457,7 +10457,7 @@
         "preview": "/continuation/cg185/016-s.webp",
         "label": "Págine 32",
         "source": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf#page=16",
-        "method": "Windows OCR"
+        "method": "Manual"
       }
     ],
     "articles": [
@@ -10490,39 +10490,42 @@
           },
           {
             "view": 1,
-            "text": "CONTEN ÊTE: — Dr. Todeschini, Prof, Calderoli, Prof, Dr. H.P. Rusch: Contra Ii tonsillectomie, — René Chabaud (trad.) : Nederlandeses ha inventet li motor a calidaer, — Pierre Bondelu: «Interlingue Memorandum». — L, Boutreux: Li reform ortografic in Francia, — K,F.: China abandona li pictografie. — “Invertet munde> decovrit. — Jarosiav Podobsky: Ex li imperia del fungos (1) — Cronica. — Charade. — À. Koning (trad.): Li talpe de Boakel."
+            "text": "CONTENETE: — Dr. Todeschini, Prof. Calderoli, Prof. Dr. H. P. Rusch: Contra li tonsillectomie. — René Chabaud (trad.): Nederlandeses ha inventet li motor a calid-aer. — Pierre Bondelu: «Interlingue Memorandum». — L. Boutreux: Li reform ortografic in Francia. — K. F.: China abandona li pictografie. — «Invertet munde» decovrit. — Jaroslav Podobsky: Ex li imperia del fungos (I) — Cronica. — Charade. — A. Koning (trad.): Li talpe de Boakel."
           },
           {
             "view": 1,
-            "text": "Li ablation del tonsilles causa anomalies psichofisic."
+            "text": "CONTRA LI TONSILLECTOMIE",
+            "runs": [
+              "",
+              "CONTRA LI TONSILLECTOMIE",
+              ""
+            ]
           },
           {
             "view": 1,
-            "text": "Seriosi avertiment de Dr. Todeschini e prof. Calderoli."
+            "text": "Li ablation del tonsilles causa anomalies psichofisic.",
+            "runs": [
+              "",
+              "Li ablation del tonsilles causa anomalies psichofisic.",
+              ""
+            ]
           },
           {
             "view": 1,
-            "text": "Li tecnologie electronic precis e clar del sistema nervosi revelat de Todeschini e quel ha esset confirmat per mult experienties, monstra que omni organ del cérpor homan ne have solmen functiones specific bon determinat, ma anc functiones general. It es associat per li via sanguin, limfatic e nervosi al altri organes, sive directmen, sive per li medie del teleregulatores cerebral queles coordina inter il li activitäs particulari ex queles resulta li funetionament del tot complexe quel regula li vive vegetativ e li perfect interlude del instrumentation sensorial, motoric e energetic del änim."
+            "text": "Seriosi avertiment de Dr. Todeschini e prof. Calderoli.",
+            "signature": true
           },
           {
             "view": 1,
-            "text": "Talmen es demonstrat scientiemen li unilä functional ja presentit de Hippocrates. Ma li multiplieitä del specialisationes in li divers organes instigal modern medicos negliger sovente LE unita. [li mem totalmen desegarda it e practica Bi amputation preventiv de cert nr Fa + li Consequenties tre inoportun queles il posse haver sur li functiones de"
+            "text": "Li tecnologie electronic precis e clar del sistema nervosi revelat de Todeschini e quel ha esset confirmat per mult experienties, monstra que omni organ del córpor homan ne have solmen functiones specific bon determinat, ma anc functiones general. It es associat per li via sanguin, limfatic e nervosi al altri organes, sive directmen, sive per li medie del teleregulatores cerebral queles coordina inter ili li activitás particulari ex queles resulta li functionament del tot complexe quel regula li vive vegetativ e li perfect interlude del instrumentation sensorial, motoric e energetic del ánim."
           },
           {
             "view": 1,
-            "text": "9rBances. les ha esset forprendet a decenes de milli-"
+            "text": "Talmen es demonstrat scienticmen li unitá functional ja presentit de Hippocrates. Ma li multiplicitá del specialisationes in li divers organes instigat modern medicos negliger sovente ti unitá. Ili mem totalmen desegarda it e practica li amputation preventiv de cert organes sin evaluar li consequenties tre ínoportun queles ili posse haver sur li functiones del altri organes."
           },
           {
             "view": 1,
-            "text": "; ."
-          },
-          {
-            "view": 1,
-            "text": "To es li cas i li tonsilles que Un"
-          },
-          {
-            "view": 1,
-            "text": "casu pri li I iea, On amputa les preventivmen, in °nes de persones, precipue in Amer"
+            "text": "To es li casu pri li tonsilles queles ha esset forprendet a decenes de milliones de persones, precipue in America. On amputa les preventivmen, in"
           }
         ]
       },
@@ -10535,35 +10538,27 @@
         "blocks": [
           {
             "view": 2,
-            "text": "li conviction que lor presentie es solmen un fonte de perturbationes, On totalmen desegarda li facte que ili representa un anelle del caten endocrin e que, ergo, on ne posse eliminar les sin perturbar li caten endocrinic self e sin provocar li desérdines functional queles obligatorimen resulta ex ti intervention,"
+            "text": "li conviction que lor presentie es solmen un fonte de perturbationes. On totalmen desegarda li facte que ili representa un anelle del caten endocrin e que, ergo, on ne posse eliminar les sin perturbar li caten endocrinic self e sin provocar li desórdines functional queles obligatorimen resulta ex ti intervention."
           },
           {
             "view": 2,
-            "text": "Li popularitä quel juit durant mult annus che li medicos li ablation del tonsilles explica se per du factes: 1) li aspecte de tis queles submisset se al intervention chirurgie e quel manifesta se in li ingrassament rapid e Ii mime florescent del operates, contribue a dupar li medico self pri li efecte salutari de su intervention e 2) li facte que cert anomalies psicho-fisic manifesta se solmen mult plu tard. Li person operat ne have li idé atribuer ti consequenties al extirpation de su tonsilles e si il divina ti consequenties, it repugna le, pro divers rasones, confesser les a su medico. Ti-ci dunc ne have li possibilitä constatar li efectes ulteriori del operation, except si il interessa se personalmen al fate de su malade durant long témpor o mem durant su tot vive. Ma on comprende que ti conditiones es desfacilmen realisabil. Adplu it es necessi haver témpor, medies e patientie por perducter inquestes de ti specie: quelcvez li malade ha translogiat in un altri loc u on"
+            "text": "Li popularitá quel juit durant mult annus che li medicos li ablation del tonsilles explica se per du factes: 1) li aspecte de tis queles submisset se al intervention chirurgic e quel manifesta se in li ingrassament rapid e li mime florescent del operates, contribue a dupar li medico self pri li efecte salutari de su intervention e 2) li facte que cert anomalies psicho-fisic manifesta se solmen mult plu tard. Li person operat ne have li idé atribuer ti consequenties al extirpation de su tonsilles e si il divina ti consequenties, it repugna le, pro divers rasones, confesser les a su medico. Ti-ci dunc ne have li possibilitá constatar li efectes ulteriori del operation, except si il interessa se personalmen al fate de su malade durant long témpor o mem durant su tot vive. Ma on comprende que ti conditiones es desfacilmen realisabil. Adplu it es necessi haver témpor, medies e patientie por perducter inquestes de ti specie: quelcvez li malade ha translogiat in un altri loc u on deve serchar le; on sta exposit a posir questiones indiscret, audir confessiones delicat e perducter un tot corespondentie oral e epistulari concernent li exámines."
           },
           {
             "view": 2,
-            "text": "deve serchar le; on sta exposit a posir questiones indiscret, audir confessiones delicat e perducter un tot corespondentie oral e epistulari concernent li exämines."
+            "text": "Felicimen du valorosi medicos de Bergamo (Italia), li fratres Innocenzo e Guido Calderoni prendet in consideration li idé del unitá functional del córpor homan. Alarmat per li dúbites evocat ja desde 1882 e plu tard per Holmes, Peller, Yestrova pri li oportunitá del ablation del tonsilles, ili judicat honest e indispensabil por li bene del sanitá homan, far un inqueste detalliat pri ti question."
           },
           {
             "view": 2,
-            "text": "Felicimen du valorosi medicos de Bergamo (Italia), li fratres Innocenzo e Guido Calderoni prendet in consideration li idé del unitä functional del cérpor homan. Alarmat per li dûbites evocat ja desde 1882 e plu tard per Holmes, Peller, Yestrova pri li oportunitä del ablation del tonsilles, ili judicat honest e indispensabil por li bene del sanitä homan, far un inqueste detalliat pri ti question,"
+            "text": "Durant 20 annus de sistematic exámines sur plu quam 20’000 patientes sin tonsilles, li du bon medicos bergamasc posset constatar que li ablation total e prematur de ti glandules diminue, e quelcvez gravmen, li functiones psichosomatic volitiv, dinamic e sexual."
           },
           {
             "view": 2,
-            "text": "Durant 20 annus de sistematic exâmines sur plu quam 20°000 patientes cin tonsilles, li du bon medicos bergamasc posset constatar que li ablation total e prematur de ti glandules diminue, e quelevez gravmen, li functiones psichosomatie volitiv, dinamic e sexual."
+            "text": "Li fatiga, mem pos li reposa, es li simptoma max general quel manifesta se che li operates. Ili plu ne resiste al frigore, al calore, al vigilie, al carema, al sete. Lor vise e lor auditivitá es diminuet. Manca a ili li energie psichic e fisic quel noi omnes besona por posser afrontar virilmen li dur lucta por li vive. E, consequentie ancor plu grav: ili sta exposit al dangere perdir li possibilitá procrear. Omni ti desórdines functional causa enorm damages personal, familial e social."
           },
           {
             "view": 2,
-            "text": "Li fativa, mem pos li reposa, es li simptoma max general quel manifesta se che Ji operates, Hi plu ne resiste al frigore, al calore, al vigilie, al carema, al sete, Lor vise e Jor auditivitä es diminuet. Manea a ili li energie psichic e fisie quel noi omnes besona por posser afrontar virilmen li dur lucta por li vive, £, consequentie ancor plu grav: ili sta exposit al dangere perdir li possibilitä procrear, Omni ti desordines functional causa enorm damages personal, familial e social,"
-          },
-          {
-            "view": 2,
-            "text": "Tal es li constatationes scientie queles resultat del 20°000 casus examinat del prof. Calderoli. E pro que li studie del easus es por li medicos to quo"
-          },
-          {
-            "view": 2,
-            "text": "_ ]8 —"
+            "text": "Tal es li constatationes scientic queles resultat del 20’000 casus examinat del prof. Calderoli. E pro que li studie del casus es por li medicos to quo"
           }
         ]
       },
@@ -10576,31 +10571,32 @@
         "blocks": [
           {
             "view": 3,
-            "text": "es li practic experiment por li fisico, li tese del anti-tonsillectomie, subtenet e difuset in numerosi scrites per li pioneros italian, ha finit per imposir se gradualmen per li fortie del factes. In comensa negliget o combattet, su scientic valore, exposit in divers congresses international de medicos (particularimen tis de Torino in 1947 e 1951 e tis de Parma e London in 1950) ha nu esset definitivmen consacrat. Dr. Pierre Matihey"
+            "text": "es li practic experiment por li fisico, li tese del anti-tonsillectomie, subtenet e difuset in numerosi scrites per li pioneros italian, ha finit per imposir se gradualmen per li fortie del factes. In comensa negliget o combattet, su scientic valore, exposit in divers congresses international de medicos (particularimen tis de Torino in 1947 e 1951 e tis de Parma e London in 1950) ha nu esset definitivmen consacrat."
           },
           {
             "view": 3,
-            "text": "Noi joya publicar li precedent avertiment, quel esset comunicat nos per nor eminent colaborator Prof, Marco Todeschini. Tamen, per li simplic refusa de un operation, on ne ancor ha curat malad tonsilles. Pro ti rason it va certmen interessar nor letores aprender alquo pri li maxim recent metodes de curation, e noi dunc judica recomendabil presentar ci ancor un brevi excerpte ex li nov libre de Prof. Dr. Rusch «Naturscientie de Deman»> (Naturwissenschaft von Morgen, Verlag Emil Hartmann, Küsnacht-Zürich) :"
+            "text": "Dr. Pierre Matthey",
+            "signature": true
           },
           {
             "view": 3,
-            "text": "Yo assecura vos que ti coses esset precisimen tam fnaudit e nov por me quan ili es hodie por li majorité de vu, quande, in su témpor, yo esset por li prim vez, confrontat con ili. In medie de mi clinic e scientic labor in li universitä, yo conossentat un plu yun colego, quel, subridente e aparentmen mocante me pro mi mut astonament, monstrat me un special compartiment in su scaf de medicamentes. It contenet un masse de botelles con un liquide levimen inpur. À mi question pri lor contenete il respondet me: «Vivent bacteries!» — «E quo vu fa con ili?» — «Yo da les por glottir a mi patientes!» |"
+            "text": "Noi joya publicar li precedent avertiment, quel esset comunicat nos per nor eminent colaborator Prof. Marco Todeschini. Tamen, per li simplic refusa de un operation, on ne ancor ha curat malad tonsilles. Pro ti rason it va certmen interessar nor letores aprender alquo pri li maxim recent metodes de curation, e noi dunc judica recomendabil presentar ci ancor un brevi excerpte ex li nov libre de Prof. Dr. Rusch «Naturscientie de Deman» (Naturwissenschaft von Morgen, Verlag Emil Hartmann, Küsnacht-Zürich):"
           },
           {
             "view": 3,
-            "text": "Nu, to in facte esset alquo fnaudit. In null manuale de medicina trovat se indicationes pri to, nequi de mi academic instructores hat aludet it per un sol parol, necü in li doctrines del fisiologie e patologie trovat se indicationes por un explication de to quo demonstrat me in li sequent semanes e mensus ti inconosset practic medico. Li cose interessat me strax — yo demandat a mi colego posser colaborar a it."
+            "text": "Yo assecura vos que ti coses esset precisimen tam ínaudit e nov por me quam ili es hodie por li majorité de vu, quande, in su témpor, yo esset por li prim vez, confrontat con ili. In medie de mi clinic e scientic labor in li universitá, yo conossentat un plu yun colego, quel, subridente e aparentmen mocante me pro mi mut astonament, monstrat me un special compartiment in su scaf de medicamentes. It contenet un masse de botelles con un liquide levimen ínpur. A mi question pri lor contenete il respondet me: «Vivent bacteries!» — «E quo vu fa con ili?» — «Yo da les por glottir a mi patientes!»"
           },
           {
             "view": 3,
-            "text": "Ja li prim vésper de nor conossentie yo aprendet que ja desde annus mi colego utilisat vivent bacteries por curar malades. I] recivet les de un bacteriologo, quel cultivat les e usat les egalmen por li terapie. Existet du species de bacteries, tales del intestine e tales del tonsilles. Li unes esset colibactéries, li altres streptococcos. Tard in li nocte, quande noi eat dormir, noi ja hat elaborat un plan por perlaborar junt ti procede secun scientie principies apt a satisfar li exigenties de un aconosset scientic forum, quam Préparation de su general aconossentie e propagation."
+            "text": "Nu, to in facte esset alquo ínaudit. In null manuale de medicina trovat se indicationes pri to, nequí de mi academic instructores hat aludet it per un sol parol, necú in li doctrines del fisiologie e patologie trovat se indicationes por un explication de to quo demonstrat me in li sequent semanes e mensus ti ínconosset practic medico. Li cose interessat me strax — yo demandat a mi colego posser colaborar a it."
           },
           {
             "view": 3,
-            "text": "Ma yo deve confesser que in prim yo ne credet un sol parol de to quo dit me mi colego, Yo hat conosset ja mult altri medicos queles practicat un tot special metode quam lor propri hobby, metodes queles, ye plu profund examination, revelat se quam conosset, exagerat o sin valor. Quam chirurg"
+            "text": "Ja li prim vésper de nor conossentie yo aprendet que ja desde annus mi colego utilisat vivent bacteries por curar malades. Il recivet les de un bacteriologo, quel cultivat les e usat les egalmen por li terapie. Existet du species de bacteries, tales del intestine e tales del tonsilles. Li unes esset colibacteries, li altres streptococcos. Tard in li nocte, quande noi eat dormir, noi ja hat elaborat un plan por perlaborar junt ti procede secun scientic principies apt a satisfar li exigenties de un aconosset scientic forum, quam preparation de su general aconossentie e propagation."
           },
           {
             "view": 3,
-            "text": "— ]9 —"
+            "text": "Ma yo deve confesser que in prim yo ne credet un sol parol de to quo dit me mi colego. Yo hat conosset ja mult altri medicos queles practicat un tot special metode quam lor propri hobby, metodes queles, ye plu profund examination, revelat se quam conosset, exagerat o sin valor. Quam chirurg"
           }
         ]
       },
@@ -10613,87 +10609,28 @@
         "blocks": [
           {
             "view": 4,
-            "text": "e aeuchero hat aprendel considerar li bacleries quam un dangere toi special. Qual,nen ad,ni.sser que un terapeu/ica consistent, in Jar glotti,r grand quantitÜs de rirent bacterics, t' s/rep/ococcos, cono.ssel quam maxim dangerosi. uni."
+            "text": "e acuchero yo hat aprendet considerar li bacteries quam un dangere tot special. Qualmen admisser que un terapeutica consistent in far glottir grand quantitás de vivent bacteries, e mem streptococcos, conosset quam maxim dangerosi, vell revelar se quam ínofensiv e mem util."
           },
           {
             "view": 4,
-            "text": "Jundal sur li principe li homes"
+            "text": "Li tot arte medicinal esset til nu fundat sur li principe protecter li homes contra infectiones e nu venit ti novatores e cultivat bacteries por administrar les in plenmen vivent statu a malades, queles, ili adplu assertet, vell esser curat per ti metode. E, cose ancor plu grav: sur li malad sinus del acuchatas ili posit musseline, saturat de bacteries, un horribil idé por un experit acuchero, e ili ancor pretendet que existet null medicament plu bon."
           },
           {
             "view": 4,
-            "text": "tot arte nusdieinal esset til nu"
+            "text": "Nu, yo esset preparat a surprises! Ili realmen venit, ma altrimen, quam yo hat pensat. Li proxim die noi esset vocat che un altmen febrosi infant. Li diagnose: supurosi angina! Li prehistorie: Durant li ultim annus egalmen febrosi guttural inflammationes omni 4—6 semanes; pos li ultim vez un inflammation del renes — un frequent, presc customal situation, tractat anc secun customal metodes. Li medico, quel hat tractat it antey, hat consiliat urgentmen — con plen jure — li amputation del tonsilles, por evitar ulteriori mal consequenties. Li operation esset impedit solmen per li renovat angina. Mi colego — it es mi longannual colaborator e amico Dr. Hans Kolb — prendet un de su horribil botellettes e ordonat al infante gargarisar se con li liquide omni du hores e glottir li reste. Quam long hat durat li angina ordinarimen? Sempre 8—10 dies. Li infante havet sempre alt febre durant pluri dies e ne hat manjat bon durant long témpor. It anc sempre hat esset absent del scol durant du semanes. — Ti vez it vell ear plu bon, mi colego opinet. Ni li matre, ni yo credet it."
           },
           {
             "view": 4,
-            "text": "contra in/t•etione.s nu renit ti nova/ores e cultiva/, bac/,eries por administrar"
+            "text": "Li proxim die li matre apertet nos li porta con un felicimen radiant subrise. Li infant esset presc sin febre, hat sudat fortmen durant li nocte, aspectet alert e ja hat self demandat a manjar. Un die plu tard it presc neplu posset esser tenet in lette e opinet que deman it vell posser ear denov al scol. Un maladie subsequent ne evenit, li tonsilles resanat e li infante nequande ha esset victime de un nov angina."
           },
           {
             "view": 4,
-            "text": "in a rnalades, queles, ili adpla assertez,"
+            "text": "Lu sam yo poy experit con mi maxim yun filio, quel til tande suffret del sam desórdines. Su tonsilles esset extremmen inflat — un indication proprimen classic por un operation del tonsilles — ma il possede les ancor hodie e anc va conservar les. Talmen noi colectet un experientie pos li altri, fixat li limites e comunicat nor observationes. Desde tande null dúbit plu existe; lu ínaudit ha devenit un facte: Li bacteries cura malad homes plu bon, plu naturalmen e plu durabilmen quam omni metodes, queles es directet contra li bacteries. Bacteries cura maladies, queles es causat per altri bacteries."
           },
           {
             "view": 4,
-            "text": "curat per ti metode. E, cose ancor plu grav: sur li malad sinus del acuchatas"
-          },
-          {
-            "view": 4,
-            "text": "bacteries, un horribil idé por un experit"
-          },
-          {
-            "view": 4,
-            "text": "nillsseline, saturat de"
-          },
-          {
-            "view": 4,
-            "text": "aeuehero. e ili aneor pretendet que existet null medicarnent plu bon. Xu. yo esset preparat a surprises! Ili realmen venit, ma altrimen, quam N o hat pensat. Li proxitn die noi esset vocat che un altmen febrosi infant. Li diagnose: supurosi angina! Li prehistorie: Durant li ultim annus egalmen febrosi guttural inflammationes omni 4—6 semanes; pos li ultim vez un inflmnrnation del renes — un frequent, presc customal situation, tractat ane secun custornal metodes. Li medico, quel hat tractat it antey, hat consiliat urgentmen — con plen jure — li amputation del tonsilles, por evitar ulteriori mal consequenties. Li operation esset impedit solmen per li renovat"
-          },
-          {
-            "view": 4,
-            "text": "— it es mi longannual colaborator e amico Dr. Hans angina. Mi colego"
-          },
-          {
-            "view": 4,
-            "text": "Kolb — prendet un de su horribil botellettes e ordonat al infante gargarisar se con li liquide omni du hores e glottir li reste. Quam long hat durat li angina ordinarimen ? Sempre 8—10 dies. Li infante havet sempre alt febre durant pluri dies e ne hat manjat bon durant long témpor. It anc sempre hat esset absent del scol durant du semanes. — Ti vez it vell ear plu bon, mi colego opinet. Ni li matre, ni yo credet it."
-          },
-          {
-            "view": 4,
-            "text": "Li proxim die li matre apertet nos li porta con un felicimen radiant suljrise. Li infant esset presc sin Jebre, hat sudat fortrnen durant li nocte, aspectet alert e ja hat sel/ demandat a manjar. Un die plu tard it presc neplu posset esser tenet in lette e opinet que deman it vell posser ear denov al scol. Ln maladie subsequent ne evenit, li tonsilles resanat e li infante nequande ha esset victime de un nov angina."
-          },
-          {
-            "view": 4,
-            "text": "Lu sam yo poy experit con rni rnaxirn yun filio, quel til tande suffret del sanj (l'•sôrdjnes. Su tonsilles esset extretlllnetl inflat"
-          },
-          {
-            "view": 4,
-            "text": "un indication pro•"
-          },
-          {
-            "view": 4,
-            "text": "prirrjen classic por un operation (lel tonsilles"
-          },
-          {
-            "view": 4,
-            "text": "tua il possede les ancor"
-          },
-          {
-            "view": 4,
-            "text": "hodie e anc va corjsejvar les. 'l'altnetl noi colectet un experietltie pos li altri, fixat li limites e conjllljicat nor observationes. l)esde"
-          },
-          {
-            "view": 4,
-            "text": "tan de"
-          },
-          {
-            "view": 4,
-            "text": "null dibit plu"
-          },
-          {
-            "view": 4,
-            "text": "existe; lu inaudit ha devenit un farte : Li baeleries cura tnalad homes plu bon, plu naturalmen e pla durabiltnen quant ont ni ntetodes, queles es directet co n t ra li bacteries. Bacteries cura nulladies, queles es causat per altri bacteries."
-          },
-          {
-            "view": 4,
-            "text": "l)ocent l)r. nted. Ilans Peter Rusch."
+            "text": "Docent Dr. med. habil. Hans Peter Rusch.",
+            "signature": true
           }
         ]
       },
@@ -10708,23 +10645,19 @@
         "blocks": [
           {
             "view": 5,
-            "text": "NEDERLANDESF,S IIA LI MOTOR A CALID-AER"
+            "text": "Dimensiones: sapate-bux; potentie: considerabil; consumation: minimal."
           },
           {
             "view": 5,
-            "text": "sapate-bux; potrn/ie: considerabil; consumation : minimal. Ditnensiones:"
+            "text": "Un nov motor quel aparit durant li desastre in Nederland u it ha rendit grand servicies, ocupa li presse nederlandesi."
           },
           {
             "view": 5,
-            "text": "n nov quel aparit durant li (lesastre. in Nederland u it ha rendit grand servieies, oeupa li presse nederlandesi."
+            "text": "Un ingeniero de un grand firma nederlandesi, mundalmen conosset, confirma li exactitá del factes:"
           },
           {
             "view": 5,
-            "text": "ineeniero de un grand firtna nederlandesi, mundalrnen conosset, confirtna li exaetitâ del fartes :"
-          },
-          {
-            "view": 5,
-            "text": "To es exact, il deelarat al jurnalistcs. Desde deci annus, noi studia un nov tnotor. Nor studies es terminat e noi posse, dir que noi ha atinget nor scope. Li experienties fat durant li inundationes de februar ha aportat li pruva que nor rnotor es presc pret. It es possibil que li fabrication in serie va conlensar in un proxim futur. It es exact anc que it ne es necessi posseder special conossenties por utilisar it. It es un «motor a calid•aer»."
+            "text": "— To es exact, il declarat al jurnalistes. Desde deci annus, noi studia un nov motor. Nor studies es terminat e noi posse dir que noi ha atinget nor scope. Li experienties fat durant li inundationes de februar ha aportat li pruva que nor motor es presc pret. It es possibil que li fabrication in serie va comensar in un proxim futur. It es exact anc que it ne es necessi posseder special conossenties por utilisar it. It es un «motor a calid-aer»."
           },
           {
             "view": 5,
@@ -10732,35 +10665,33 @@
           },
           {
             "view": 5,
-            "text": "Consumation reductet"
+            "text": "Consumation reductet",
+            "runs": [
+              "",
+              "Consumation reductet",
+              ""
+            ]
           },
           {
             "view": 5,
-            "text": "On save tamen que omni ti aparates ha tre bon functionat. Un de ili laborat durant 200 hores consecutiv sin li minim perturbation, consumante solmen 80 litres de gasolin durant ti témpor, to es circa 0,4 litre per hor. Li principal qualitâ del nov motor es, in facte, un consumation reductet al extrem minimum. Omni altri experimental motores laborat circa centquinant hores chascun e necun havet damages. In numerosi localitâs, li electric currente posset esser retablisset pos quelc minutes sin li auxilie del centrales electric sovente submerget. Hospitales, lazaretes, locos u on dat li unesim curas al victimes del catastrofe esset brilliantmen luminat sin que alqui questionat de u venit li fortie. Interventiones chirurgic de extrem urgerjtje devenit talmen possibil. Sur li costas inundat, chalupes fat sin cessa li percurs inter locos sinistrat e li firm terre, retroductent a chascun viacye plen cargas de féminas, infantes e mannes. Ti rapid chalupes infatigabil"
+            "text": "On save tamen que omni ti aparates ha tre bon functionat. Un de ili laborat durant 200 hores consecutiv sin li minim perturbation, consumante solmen 80 litres de gasolin durant ti témpor, to es circa 0,4 litre per hor. Li principal qualitá del nov motor es, in facte, un consumation reductet al extrem minimum. Omni altri experimental motores laborat circa centquinant hores chascun e necun havet damages. In numerosi localitás, li electric currente posset esser retablisset pos quelc minutes sin li auxilie del centrales electric sovente submerget. Hospitales, lazaretes, locos u on dat li unesim curas al victimes del catastrofe esset brilliantmen luminat sin que alquí questionat de u venit li fortie. Interventiones chirurgic de extrem urgentie devenit talmen possibil. Sur li costas inundat, chalupes fat sin cessa li percurs inter locos sinistrat e li firm terre, retroductent a chascun viage plen cargas de féminas, infantes e mannes. Ti rapid chalupes ínfatigabil esset providet de un motor tam litt que on vell har posset posir it in un sapate-bux. Alquicunc esset capabil manovrar it."
           },
           {
             "view": 5,
-            "text": "esset providet de un motor tarn litt que on vell har posset posir it in un sapate-ljux. Alquicunc esset capabil manovrar il."
+            "text": "Un motor a calid-aer",
+            "runs": [
+              "",
+              "Un motor a calid-aer",
+              ""
+            ]
           },
           {
             "view": 5,
-            "text": "Un jnotor a cali(l-aer"
+            "text": "Un altri ingeniero del constructe-firma adjuntet:"
           },
           {
             "view": 5,
-            "text": "Un altri ingenier•o (lel constructe.firtna adjuntel :"
-          },
-          {
-            "view": 5,
-            "text": "nor invention es vertnetl un tnolor a calid-aer. Li"
-          },
-          {
-            "view": 5,
-            "text": "Yo confirrna que"
-          },
-          {
-            "view": 5,
-            "text": "tecnicos queles esset inforrnat pri nor projeeles, opinet til nu, que it esset"
+            "text": "— Yo confirma que nor invention es vermen un motor a calid-aer. Li tecnicos queles esset informat pri nor projectes, opinet til nu, que it esset"
           }
         ]
       },
@@ -10773,47 +10704,58 @@
         "blocks": [
           {
             "view": 6,
-            "text": "un mirage. Li motores queles noï ha utilisat in li territorias sinistrat e queles omni es experimental motores, have un dimension de 20 x 35 cm. It es dune un del max micri molores del munde. Ti motor labora sur li base del dilatation del recalentat acer e del compression del volümine del refri. gidat aer. To es nn motor a combustion a quar témpores: condensation del frigid acer por quel li energie es liverat a un cert gradu, recalentation del condensat aer. expansion del recalentat aer u Ti energie es liberat, e refri. eidation del aer pos li durada de labor."
+            "text": "un mirage. Li motores queles noi ha utilisat in li territorias sinistrat e queles omni es experimental motores, have un dimension de 20 x 35 cm. It es dunc un del max micri motores del munde. Ti motor labora sur li base del dilatation del recalentat aer e del compression del volúmine del refrigidat aer. To es un motor a combustion a quar témpores: condensation del frigid aer por quel li energie es liverat a un cert gradu, recalentation del condensat aer, expansion del recalentat aer u li energie es liberat, e refrigidation del aer pos li durada de labor."
           },
           {
             "view": 6,
-            "text": "Omni combustibiles"
+            "text": "Omni combustibiles",
+            "runs": [
+              "",
+              "Omni combustibiles",
+              ""
+            ]
           },
           {
             "view": 6,
-            "text": "= Li principal parte del invention es li maniere secun quel li aer es acumulat e ane ti quel, in ti parte del machine, possibilisa li recuperation del termic perdes. Li motor posse utilisar omni conosset carburantes, sin distintion: gasolin, petroleo, lumin-gas, gases de carbon, e sempre con sam bon resullates."
+            "text": "— Li principal parte del invention es li maniere secun quel li aer es acumulat e anc ti quel, in ti parte del machine, possibilisa li recuperation del termic perdes. Li motor posse utilisar omni conosset carburantes, sin distintion: gasolin, petroleo, lumin-gas, gases de carbon, e sempre con sam bon resultates."
           },
           {
             "view": 6,
-            "text": "On save anc que altri motores de diferent dimensiones es actualmen in construction. Li motor a calid-aer posse esser utilisat por multiplic scopes. On posse installar it in hem por fabricar electricitä, it posse esser aplicat a omni vehicules, automobiles, motor-cicles, batelles, etc. Plazzat sur un automobile, ti motor vell provocar un litt revolution. Su pesa, tre levi, su litt dimensiones, permisse un plu grand extension del carrosserie. In li usines, in fine, it va esser capabil furnir li fortie."
+            "text": "On save anc que altri motores de diferent dimensiones es actualmen in construction. Li motor a calid-aer posse esser utilisat por multiplic scopes. On posse installar it in hem por fabricar electricitá, it posse esser aplicat a omni vehicules, automobiles, motor-cicles, batelles, etc. Plazzat sur un automobile, ti motor vell provocar un litt revolution. Su pesa, tre levi, su litt dimensiones, permisse un plu grand extension del carrosseríe. In li usines, in fine, it va esser capabil furnir li fortie."
           },
           {
             "view": 6,
-            "text": "(Ex La Dépêche de Constantine, trad. René Chabaud)"
+            "text": "(Ex La Dépêche de Constantine, trad. René Chabaud)",
+            "signature": true
           },
           {
             "view": 6,
-            "text": "Tecnic detallies pri li motor a calid-aer"
+            "text": "Tecnic detallies pri li motor a calid-aer",
+            "runs": [
+              "",
+              "Tecnic detallies pri li motor a calid-aer",
+              ""
+            ]
           },
           {
             "view": 6,
-            "text": "Li motor es fabricat per Philips S. A, Li grand mundal firma, quo es un garantie de seriositä,"
+            "text": "Li motor es fabricat per Philips S. A., li grand mundal firma, quo es un garantie de seriositá."
           },
           {
             "view": 6,
-            "text": "Su principie: Si on calenta un cert volümine de aer e poy afrigida it brusquimen, on realisa un termic ciele productori de energie. Li potentie obténel es Ji producte del Tabor furnit per li nûmere de giras. In li motor Philips, Hi volämine calid es acrescet til 6500 e afrigidet til 800 durant liinetante de 1/150 de seconde,"
+            "text": "Su principie: Si on calenta un cert volúmine de aer e poy afrigida it brusquimen, on realisa un termic cicle productori de energie. Li potentie obtenet es li producte del labor furnit per li númere de giras. In li motor Philips, li volúmine calid es acrescet til 650° e afrigidet til 80° durant li instante de 1/150 de seconde."
           },
           {
             "view": 6,
-            "text": "Ji Bit témpor de exchange permisse un rotation de 3000 giras per minute. Sa fanctionament: Li motor Philips es Composit essentialmen de:"
+            "text": "Ti litt témpor de exchange permisse un rotation de 3000 giras per minute."
           },
           {
             "view": 6,
-            "text": "a) Un rescaldator, constitue per un canal conductori possedent, mersi a un combination de cilindres con dettes, un tre grand superficie intern e exlern,"
+            "text": "Su functionament: Li motor Philips es composit essentialmen de:"
           },
           {
             "view": 6,
-            "text": "— D —"
+            "text": "a) Un rescaldator, constituet per un canal conductori possedent, mersí a un combination de cilindres con alettes, un tre grand superficie intern e extern."
           }
         ]
       },
@@ -10828,55 +10770,60 @@
         "blocks": [
           {
             "view": 7,
-            "text": "ie undidé et nd à D Le en, 4 As"
+            "text": "b) Un regenerator, quel recupera, a chascun cicle, li calories evacuat (tri vezes superior a tis furnit per li rescaldator) e descarga ti calore acumulat. It es pro ti rol de ti condensator que li volúmine de aer posse esser acrescet in 1/150 de seconde de 80° til 650° e invers."
           },
           {
             "view": 7,
-            "text": "b) Un regeneralor, quel recupera, a chascun cicle, li calories evacuat (tri vezes superior a tis furnit per li rescaldator) e descarga ti calore acumulat. Ites pro ti rol de ti condensator que li volûmine de aer posse esser acrescet in 1/150 de seconde de 809 til 6509 € invers."
+            "text": "c) Un combination de cilindres, de quel chascun piston transmisse, in un cicle cludet de 2 cicles, li beneficie del labor productet per expansion de aer. In un motor de 4 cilindres de 20 cv. li valor maximal del efortie transmisset per un del bielles es solmen de 250 kg vice 1200 kg por un comprabil motor per explosion."
           },
           {
             "view": 7,
-            "text": "c) Un combination de cilindres, de quel chascun piston transmisse, in un cicle cludet de 2 cicles, li beneficie del labor productet per expansion de acer, In un motor de 4 cilindres de 20 cv. li valor maximal del efortie transmisset per un del bielles es solmen de 250 kg vice 1200 kg por un comprabil motor per explosion."
+            "text": "Su avantages: Su facilitá de construction e su robustesse, pro que it have ni distribution, ni valves, ni incension."
           },
           {
             "view": 7,
-            "text": "Su avantages: Su facilitä de construction e su robustesse, pro que it have ni distribution, ni valves, ni incension."
+            "text": "Su rendiment es mult plu alt quam ti de un motor con gasolin, tam secun li vis-punctu tecnic quam mecanic."
           },
           {
             "view": 7,
-            "text": "Su rendiment es mult plu alt quam ti de un motor con gasolin, tam secun li vis-punctu tecnie quam mecanic."
+            "text": "Su litt dimensiones, pro que mult plu micri quam un motor per gasolin de egal potentie: Un motor de 15 til 17 cv posse esser contenet in un bux cubic de 30 cm. de látere."
           },
           {
             "view": 7,
-            "text": "Su litt dimensiones, pro que mult plu micri quam un motor per gasolin de egal potentie: Un motor de 15 til 17 cv posse esser contenet in un bux cubic de 30 em. de lâtere,."
+            "text": "Li usation de qualcunc fonte de calor: li gas e li electricitá, li atomic energie e omni carburantes til nu ínusat."
           },
           {
             "view": 7,
-            "text": "Li usation de qualcunc fonte de calor: li gas e li electricitä, li atomic energie e omni carburantes til nu inusat."
+            "text": "«INTERLINGUE MEMORANDUM»",
+            "runs": [
+              "",
+              "«INTERLINGUE MEMORANDUM»",
+              ""
+            ]
           },
           {
             "view": 7,
-            "text": "Inter li divers medies queles noi posse usar por auxiliar li propagation de nor movement, it es un, quel nequi deve negliger: abonnar li litt revuettes queles nor extran coidealistes efortia far aparir."
+            "text": "Inter li divers medies queles noi posse usar por auxiliar li propagation de nor movement, it es un, quel nequí deve negliger: abonnar li litt revuettes queles nor extran coidealistes efortia far aparir."
           },
           {
             "view": 7,
-            "text": "Inter tis-ci, yo recomenda particularimen Sr. W. E. Reeve, mersi a quel, chascun trimestre apari «Interlingue Memorandum»."
+            "text": "Inter tis-ci, yo recomenda particularimen Sr. W. E. Reeve, mersí a quel, chascun trimestre apari «Interlingue Memorandum»."
           },
           {
             "view": 7,
-            "text": "Desfelicimen, pro manca de moné, ti revuette es solmen composit de quar pâgines, e ne posse aparir plu quam quar vezes per annu. Yo di «pro manca de moné». Yo vell har devet dir egalmen: «pro manca de letores». Li majorité del revüettes printat es dunc principalmen usat por li gratuit propaganda."
+            "text": "Desfelicimen, pro manca de moné, ti revuette es solmen composit de quar págines, e ne posse aparir plu quam quar vezes per annu. Yo di «pro manca de moné». Yo vell har devet dir egalmen: «pro manca de letores». Li majorité del revúettes printat es dunc principalmen usat por li gratuit propaganda."
           },
           {
             "view": 7,
-            "text": "Estimat coidealistes del tot munde! Yo invia vos un urgent apell: abonna «Hnterlingue Memorandum». In it, vu va leer bon selectet e interessant articules. Mersi a vos, Sr. Reeve va haver li possibilitä augmentar li contenete de «1, M», o far aparir it plu sovente."
+            "text": "Estimat coidealistes del tot munde! Yo invia vos un urgent apell: abonna «Interlingue Memorandum». In it, vu va leer bon selectet e interessant articules. Mersí a vos, Sr. Reeve va haver li possibilitá augmentar li contenete de «I. M.», o far aparir it plu sovente."
           },
           {
             "view": 7,
-            "text": "Abonnante «1. M», vu va auxiliar li difusion de Interlingue in un land u li developpament de nor movement es max necessi."
+            "text": "Abonnante «I. M.», vu va auxiliar li difusion de Interlingue in un land u li developpament de nor movement es max necessi."
           },
           {
             "view": 7,
-            "text": "In facte, si noi ne vole que anglesi deveni unquande li lingue universalmen adoptet, (si, desfelicimen, to eveni, erede me, coidealistes, it ne vell esser un bene por li angleses, nam sin dübit, lor lingue va esser con-"
+            "text": "In facte, si noi ne vole que anglesi deveni unquande li lingue universalmen adoptet, (si, desfelicimen, to eveni, crede me, coidealistes, it ne vell esser un bene por li angleses, nam sin dúbit, lor lingue va esser continualmen"
           }
         ]
       },
@@ -10891,39 +10838,33 @@
         "blocks": [
           {
             "view": 8,
-            "text": "tinualnwn defortnat e tnisusat) noi (leve ('fort iar nos propagar Interlingue just anc inter li por que ili self que lor"
+            "text": "deformat e misusat) noi deve efortiar nos propagar Interlingue, just anc inter li angleses, por que ili self mey vider clarmen que lor lingue vell esser tro desfacil e ínapt por un tal usation."
           },
           {
             "view": 8,
-            "text": "vell esser tro desfaeil e inapt por un tal usation."
+            "text": "Abonnante «I. M.» vu va procurar a Sr. Reeve li moné necessi por accelerar su propaganda."
           },
           {
             "view": 8,
-            "text": "Abonnante QI. Al.' vu va proeurar a Sr. Reeve li tuone necessi por"
+            "text": "Vi li adresse de Sr. W. E. Reeve: 61 Northcroft Road, West Ewell, Surrey, Anglia. Vu posse reciver anteriori numerós inviante un respons-cupon por chascun exemplare."
           },
           {
             "view": 8,
-            "text": "lerar su propaganda."
+            "text": "Pierre Bondelu.",
+            "signature": true
           },
           {
             "view": 8,
-            "text": "Vi li adresse de Sr. . F.. Reeve: 61 Northeroft Road, Il\"t'.st Euu•ll, Surrey, Anglia. Vu posse reriver anteriort till tueros inviante un respons-c.tlpon por"
+            "text": "LI REFORM ORTOGRAFIC IN FRANCIA",
+            "runs": [
+              "",
+              "LI REFORM ORTOGRAFIC IN FRANCIA",
+              ""
+            ]
           },
           {
             "view": 8,
-            "text": "Pierre IBondelu."
-          },
-          {
-            "view": 8,
-            "text": "chaseun exetnplatv."
-          },
-          {
-            "view": 8,
-            "text": "LI REFORM ORTOGRAFIC IN FR',NC.IA"
-          },
-          {
-            "view": 8,
-            "text": "e inexact pri li «solution» (dit negativ) de ti problema quel es national por li Franceses, Ina interessa mult linguistes, poliglottes, erudites, persones cultivat in mult landes e notabilrnen li adherentes del lingues international, che queles li question ortografic anc ne es sernpre soluet."
+            "text": "On ha leet in mult jurnales, anc in Cosmoglotta, informationes íncomplet e mem ínexact pri li «solution» (dit negativ) de ti problema quel es national por li Franceses, ma interessa mult linguistes, poliglottes, erudites, persones cultivat in mult landes e notabilmen li adherentes del lingues international, che queles li question ortografic anc ne es sempre soluet."
           },
           {
             "view": 8,
@@ -10935,27 +10876,15 @@
           },
           {
             "view": 8,
-            "text": "Ma quam previdet sr. Aguiré in su articul «Esque li Franceses va simplijicar lor ortografie? in Cosntoglotta A 172 de septembre-octobre 1952, ti comité trovat quelc propositiones de su comission un poc tro audaciosi. Pro que it ne strax adoptet li projecte, li adversarios del reform triumfat bruo• simen e sin li minirn spiritu, quam on va vider infra. It sembla que li Consilie concordat con li eminent linguist Albert Dauzat, quel reprendet li question in li jurnal o/icial «L'Education nationale» strax ante li fin del vacanties scolari, bon pruva que li prol)lerna ne es mort e interrat. Sr. A. Dauzat redactet un projecte conciliatori, desde long meditat, de quel il escarta in prirn (lu propositiones:"
+            "text": "Ma quam previdet sr. Aguiré in su articul «Esque li Franceses va simplificar lor ortografie?» in Cosmoglotta A 172 de septembre-octobre 1952, ti comité trovat quelc propositiones de su comission un poc tro audaciosi. Pro que it ne strax adoptet li projecte, li adversarios del reform triumfat bruosimen e sin li minim spíritu, quam on va vider infra. It sembla que li Consilie concordat con li eminent linguist Albert Dauzat, quel reprendet li question in li jurnal oficial «L’Education nationale» strax ante li fin del vacanties scolari, bon pruva que li problema ne es mort e interrat. Sr. A. Dauzat redactet un projecte conciliatori, desde long meditat, de quel il escarta in prim du propositiones:"
           },
           {
             "view": 8,
-            "text": "Ij \"l'i del viceation del rnoll g per j, quel vell har dat: jénie vice génie, gajure vice gageure, jira/e vice girafe, rnanjer viee ntanger"
+            "text": "1) Ti del viceation del moll g per j, quel vell har dat: jénie vice génie, gajure vice gageure, jirafe vice girafe, manjer vice manger ..."
           },
           {
             "view": 8,
-            "text": "2) Ti del alinearnent, sur li participie in -ant, del adjectives e verbal substantives in -ent e -en ce,"
-          },
-          {
-            "view": 8,
-            "text": "quel vell har dal : néglijant (adjective o participie present) e néglijance vice négligent (adj.),"
-          },
-          {
-            "view": 8,
-            "text": "négligeant (part. pr.) e"
-          },
-          {
-            "view": 8,
-            "text": "négligence ; présidant (subst. o part.pr.) vice président (subst.) e présidant (part. pr.) ; présidance vice présidence ; diférant vice différent ..."
+            "text": "2) Ti del alineament, sur li participie in -ant, del adjectives e verbal substantives in -ent e -ence, quel vell har dat: néglijant (adjective o participie present) e néglijance vice négligent (adj.), négligeant (part. pr.) e négligence; présidant (subst. o part. pr.) vice président (subst.) e présidant (part. pr.); présidance vice présidence; diférant vice différent ..."
           }
         ]
       },
@@ -10968,39 +10897,35 @@
         "blocks": [
           {
             "view": 9,
-            "text": "Nota que sr. Aguiré, in Li artieul eitut supra, previdet opositiones pri ti du artieules."
+            "text": "Nota que sr. Aguiré, in li articul citat supra, previdet opositiones pri ti du articules."
           },
           {
             "view": 9,
-            "text": "Un tricsim question un sr. Dauzat ne seque li comission, CS ti del supression del littere in li paroles grec con: D th (On vell hur serit: tédtre vice théatre), 2\\ ph (Où vell har serit fotografe vice photographe, falange vice phalange 3%) ch por li son Æ (On vellhar serit coléra vice choléra, cronique vice chronique (1). Ci, sr. Dauzat, constalante que li lingues latinie simplifical ti seritiones, durante que li lingues anglesi e german conserva les, prefere que li francesi resta in harmonie con anglesi e german! Sr. Dauzat perseque su studie e su propositiones SeCun du important principies, sapabil tranquilisar li amoroses del etimologie: D Regularisation del anomalies. — 11) Regularisationes etimologie."
+            "text": "Un triesim question u sr. Dauzat ne seque li comission, es ti del supression del littere h in li paroles grec con: 1) th (On vell har scrit: téâtre vice théâtre ...). 2) ph (On vell har scrit fotografe vice photographe, falange vice phalange ...). 3) ch por li son k (On vell har scrit coléra vice choléra, cronique vice chronique) (1). Ci, sr. Dauzat, constatante que li lingues latinic simplificat ti scritiones, durante que li lingues anglesi e german conserva les, prefere que li francesi resta in harmonie con anglesi e german!"
           },
           {
             "view": 9,
-            "text": "Itne es li moment exposir li teses de sr. Dauzat, queles ne contradi tis del Comission ma have plu grand chances trovar simpatic reception € Esser adoptet (forsan, in prim, del Comission self!),"
+            "text": "Sr. Dauzat perseque su studie e su propositiones secun du important principies, capabil tranquilisar li amoroses del etimologie: I) Regularisation del anomalies. — II) Regularisationes etimologic."
           },
           {
             "view": 9,
-            "text": "+"
+            "text": "It ne es li moment exposir li teses de sr. Dauzat, queles ne contradi tis del Comission ma have plu grand chances trovar simpatic reception e esser adoptet (forsan, in prim, del Comission self!)."
           },
           {
             "view": 9,
-            "text": "On save que li «Academie française» protestat pro que on ne consultat it. Li ministre del Education national aquietat su membres e habilmen monstrat que it esset un bon metode consultar in prim li Consilie superior del education national e dar le li témpor «continuar li studie del reform» ante demandar li avise del Academie — que eminent academianos esset partisan de un profund reform «del criminal ortografie, un del fabricationes max baroc del munde... colection imperiosi e imperativ de un quantitä de erras etimologic artificialmen fixat per decisiones inexplicabil . ..» (Paul Valéry); e il anunciat que li Consilie, reservante su judicament pri li conclusiones del raport provisori quel esset presentat a it, contentat se per invitar su comission a presentar, pos li intervall de un annu, un raport definitiv."
+            "text": "*"
           },
           {
             "view": 9,
-            "text": "Dune ni li Consilie superior; ni li ministre refusat li principie del reform, ne plu quam li modificationes (proposit) in lor totalité. Ili demandat al comission, sin changear li composition de ti-ci, studiar denov su projecte, far it plu acceptabil por ili e por omnes, € presentar it, ameliorat, in li corespondent session de 1953. *"
+            "text": "On save que li «Academie française» protestat pro que on ne consultat it. Li ministre del Education national aquietat su membres e habilmen monstrat que it esset un bon metode consultar in prim li Consilie superior del education national e dar le li témpor «continuar li studie del reform» ante demandar li avise del Academie — que eminent academianos esset partisan de un profund reform «del criminal ortografie, un del fabricationes max baroc del munde ... colection imperiosi e imperativ de un quantitá de erras etimologic artificialmen fixat per decisiones inexplicabil ...» (Paul Valéry); e il anunciat que li Consilie, reservante su judicament pri li conclusiones del raport provisori quel esset presentat a it, contentat se per invitar su comission a presentar, pos li intervall de un annu, un raport definitiv."
           },
           {
             "view": 9,
-            "text": "It es dune probabil que li C. S. va acceptar un projecte analog a ti de sr. Dauzat e que li ministre, quel ne es ligat per li avise del C.S. (ni del Academie) va promoer ...un reform."
+            "text": "Dunc ni li Consilie superior; ni li ministre refusat li principie del reform, ne plu quam li modificationes (proposit) in lor totalité. Ili demandat al comission, sin changear li composition de ti-ci, studiar denov su projecte, far it plu acceptabil por ili e por omnes, e presentar it, ameliorat, in li corespondent session de 1953."
           },
           {
             "view": 9,
-            "text": "(1) On deve ne obliviar que ti reform esset comensat del «Académie française» self, in li passate, e que ja desde long on scri in F — trône, rapsode, fantôme, fantaisie, colère, scrofule sin h pos £, r, €, ni ph por f."
-          },
-          {
-            "view": 9,
-            "text": "_ 95 —"
+            "text": "It es dunc probabil que li C. S. va acceptar un projecte analog a ti de sr. Dauzat e que li ministre, quel ne es ligat per li avise del C. S. (ni del Academie) va promoer ... un reform."
           }
         ]
       },
@@ -11015,151 +10940,64 @@
         "blocks": [
           {
             "view": 10,
-            "text": "ln ti (lorrjinia qtJt1În"
+            "text": "On posse opiner que ti reform ne va esser grav, e multes va qualificar it quam ínsuficent, ma chascun generation fa su reform. In ti dominia quam in altres li scientistes es plu reformistic quam li publica semi-cultivat de quel li instincte es naturalmen conservatori."
           },
           {
             "view": 10,
-            "text": "in all It'* li l'Ill"
+            "text": "Interim li decision futur, tam li jurnales o revúes de docentie (professores e instructores) quam «Li E. N.» ne cessa inserter articules discussent omni aspectes del question."
           },
           {
             "view": 10,
-            "text": "Interint li"
+            "text": "L. Boutreux.",
+            "signature": true
           },
           {
             "view": 10,
-            "text": "otnni"
+            "text": "Nota (1) · Págine 25. On deve ne obliviar que ti reform esset comensat del «Académie française» self, in li passate, e que ja desde long on scri in F = trône, rapsode, fantôme, fantaisie, colère, scrofule ... sin h pos t, r, c, ni ph por f.",
+            "footnote": true
           },
           {
             "view": 10,
-            "text": "HI 101)."
+            "text": "CHINA ABANDONA LI PICTOGRAFIE",
+            "runs": [
+              "",
+              "CHINA ABANDONA LI PICTOGRAFIE",
+              ""
+            ]
           },
           {
             "view": 10,
-            "text": "abolir in dll clappes (le (Illill r (leei ItiltlllH li cliincgi scrilura c vicear it per un alfaluslie Histetntl."
+            "text": "Secun un plan aprobat recentmen del guvernament de Peking on intente abolir in du etappes de quin e deci annus li chinesi scritura e vicear it per un alfabetic sistema. Junt con to, on vole crear un modern lingue litterari. Actualmen on fa investigationes ca li alfabet deve esser constructet per latin litteres o per cirillic litteres quam usat del russes."
           },
           {
             "view": 10,
-            "text": "inveHI li"
+            "text": "It acte se che ti mesuras ne solmen pri un modernisation del chinesi scritura e lingue litterari, ma anc pri un grand plan politic visant li total imbrassation propagandistic de Asia oriental per Peking. Nam per li modernisation del lingue litterari chinesi, it va por exemple esser possibil obtener un aproximation inter li lingues chinesi e indochinesi, ti ultim hant ja ante quelc annus introductet li latin litteres."
           },
           {
             "view": 10,
-            "text": "•\\etualtnen on fa"
+            "text": "In ultra on vole obtener per ti maniere que li extran litteratura quel va devenir de grandissim importantie por China in li próxim annus e decennies, posse esser adaptat plu facilmen ne solmen in li precision del traduction ma anc in li leibilitá por omni normal intelectuale chinesi e por li circul de cultura de Asia oriental."
           },
           {
             "view": 10,
-            "text": "(levc esser constructet per"
+            "text": "K. F.",
+            "signature": true
           },
           {
             "view": 10,
-            "text": "latin lilleres o per eirillie"
+            "text": "«INVERTET MUNDE» DECOVRIT",
+            "runs": [
+              "",
+              "«INVERTET MUNDE» DECOVRIT",
+              ""
+            ]
           },
           {
             "view": 10,
-            "text": "lil 11H(tt (lel russes. It aete se elle"
+            "text": "Dr. Marcel Schein, li director del Fisical Institut del universitá de Chicago revelat, qualmen il recentmen ha successat decovrir li unesim indicies del existentie de un «invertet» munde, consistent ex atomes constructet inversmen. Li «invertet» munde quel secun li opinion del scientistes probabilmen es trovabil in li «oposit fine del cosmo», ne consiste ex negativ electrones e positiv protones, ma probabilmen ex positiv electrones e negativ «antiprotones». Dr. Schein ha recentmen constatat un tal «antiproton». Ti decovrition provocat un sensation che li american scientistes."
           },
           {
             "view": 10,
-            "text": "11 ne. soltnetl pri un (lel chinesi"
-          },
-          {
-            "view": 10,
-            "text": "lingue"
-          },
-          {
-            "view": 10,
-            "text": "(tliC pri un grand plan politic visant li total"
-          },
-          {
-            "view": 10,
-            "text": "scritura e"
-          },
-          {
-            "view": 10,
-            "text": "ion"
-          },
-          {
-            "view": 10,
-            "text": "de .AHia oriental per Peking. Nam per li"
-          },
-          {
-            "view": 10,
-            "text": "ion (let lingue"
-          },
-          {
-            "view": 10,
-            "text": "'lillerari cliinesi, it va por cxernple esser possibil"
-          },
-          {
-            "view": 10,
-            "text": "ol)tener tln"
-          },
-          {
-            "view": 10,
-            "text": "inter li"
-          },
-          {
-            "view": 10,
-            "text": "lingues cliine,si c indochinesi, ti ultim"
-          },
-          {
-            "view": 10,
-            "text": "aproxirn,'llion"
-          },
-          {
-            "view": 10,
-            "text": "hant ja anle quele anti IIS inl ro(luclet 'li latin littercs. ln tilt ra on vole ol)lener per (i rnaniere que li extran litteratura quel va (lexenir de grandissil)i itnportantie por China in li prôxim annus e (lecen• nies. posse esser adaptal plii rae,iltnen ne solrne,n in li precision del traducin li"
-          },
-          {
-            "view": 10,
-            "text": "leil)ililfi por ornni normal intelectuale chinesi e por li t ion aile"
-          },
-          {
-            "view": 10,
-            "text": "ci reul (le cull ura de Asia oriental."
-          },
-          {
-            "view": 10,
-            "text": "(<INVICRTL'T MUNI)E» DECOVRIT"
-          },
-          {
-            "view": 10,
-            "text": "li director (lel Fisical Institut del universitâ de Chi• l)r. Ma rcel Sellein,"
-          },
-          {
-            "view": 10,
-            "text": "ca ('o resvlat,"
-          },
-          {
-            "view": 10,
-            "text": "un rnunde, consistent ex atomes constructet (lel existentie de"
-          },
-          {
-            "view": 10,
-            "text": "inversnjen. Li «inver(et» rn unde quel secun li opinion del scientistes pro• Ijal)ilrnen es troval)il in li «oposil fine (lel cosrno», ne consiste ex negativ electrones e positiv protones, Ina probabilinen ex positiv electrones e negativ «anliprotones». l)r. Schein Ila reeetllrnen constatat un tal «antiproton». Ti (lecovrition provocat un sensal 1011 ('he li anu•riean scientistes."
-          },
-          {
-            "view": 10,
-            "text": "laborat pri un projecte de"
-          },
-          {
-            "view": 10,
-            "text": "l)r. Scllein,"
-          },
-          {
-            "view": 10,
-            "text": "corn issel del arnerican nutrine, exploration visant li costnic radiation. Un pacca de fotografic filmes esset"
-          },
-          {
-            "view": 10,
-            "text": "circa 33 kilometres. Quande on"
-          },
-          {
-            "view": 10,
-            "text": "inviat un ballon in un allore de"
-          },
-          {
-            "view": 10,
-            "text": "(levelopat li filrnes on constatat que un til nu inconosset côrpor hat atinget"
+            "text": "Dr. Schein, comisset del american marine, laborat pri un projecte de exploration visant li cosmic radiation. Un pacca de fotografic filmes esset inviat med un ballon in un altore de circa 33 kilometres. Quande on developat li filmes on constatat que un til nu ínconosset córpor hat atinget"
           }
         ]
       },
@@ -11174,67 +11012,46 @@
         "blocks": [
           {
             "view": 11,
-            "text": "li filtnpaeca per un energie nr judicat til nu quam possibil, simil a un projeelil volant Ira un conil blet (le"
+            "text": "li filmpacca per un energie ne judicat til nu quam possibil, simil a un projectil volant tra un complet pacca de lud-cartes. Ti córpor esset un «antiproton» de quel li energie es evaluat de Dr. Schein a quelc milliardes de volt. Ma il adjuntet que to es un tre caut evaluation. «Yo es cert», il dit, «que li energie es mult plu grand. It posse esser quin-millionplic plu grand quam ti de un uran-atom.»"
           },
           {
             "view": 11,
-            "text": "Itl(l-cnrtcs. 'l'i c.ôrpor esset un «antiprolon» quel li eq evnltutt"
+            "text": "K. F.",
+            "signature": true
           },
           {
             "view": 11,
-            "text": "l)r. Schein a qticlc milliardes de"
+            "text": "Jaroslav Podobsky",
+            "signature": true
           },
           {
             "view": 11,
-            "text": "Olt. Ma il ndiuntel"
+            "text": "EX LI IMPERIA DEL FUNGOS",
+            "runs": [
+              "",
+              "EX LI IMPERIA DEL FUNGOS",
+              ""
+            ]
           },
           {
             "view": 11,
-            "text": "Io un Ire entit evaluation. « Yo es cert», il dit,"
+            "text": "Noi vell posser comensar nor narration per li assertion, que omni homes conosse li fungos e save, que on discerne li fungos manjabil e venenosi. Ma it ne vell esser just. In Egiptia e in li arabic landes, in li sam geografic latitude, li fungos ne cresce mem ne in li rayon del oases. Li popul ne conosse ta li fungos. Solmen li homes doct conosse adminim li general arabic nómine por fungos: «fatas»."
           },
           {
             "view": 11,
-            "text": "qua ti) ti de"
+            "text": "Che mani popules li fungos es li objecte de «tabú». Li habitantes de cert regiones in Caucasia ne manja alquel fungos; ili considera les quam «poganiye», i.e. ímpur, e li fungos evoca che ili li sentiment de nausea. Anc mani non-slavic popules del anteyan Russ Imperia ne conosset li fungos e ne colectet les: Tatares, Bashkires, Yacutes, Nences, Saames, Ostyacos e altri habitantes del tundra e del imens forestes siberian, u li manjabil fungos cresce in enorm quantité, ma ne es manjat."
           },
           {
             "view": 11,
-            "text": "un tliüln•nttnn.»"
+            "text": "In li ancian India, li homes queles manjat li fungos «exsaltant del terre o crescent sur li árbores» esset considerat quam mortatores de brahmanes. Li ortodox Judéos manja solmen li cantareles (Cantharellus cibarius Fries), queles ne es vermosi; li altri fungos ili considera quam prohibit, «tref», pro que ili posse esser vermosi."
           },
           {
             "view": 11,
-            "text": ".laroslttt'"
+            "text": "Li ancian Romanes bon conosset li fungos. Seneca nómina les «voluptarium venenum» — li venen quel da li voluptá. Plinius considerat li fungos quam «anceps cibus» — nutriment dubitabil."
           },
           {
             "view": 11,
-            "text": "IMPERIA DEL FUNGOS"
-          },
-          {
-            "view": 11,
-            "text": "Noi N ell posser cotnensar nor narration per li assertion, que omni homes eonosse li fungos e save, que on discerne li fungos manjabil e venenosi. iMa it ne vell esser justi ln Egiplia e in li arabic landes, in li sam geografic latitude, li fungos ne cresce rnem ne in li rayon (lel oases. Li popul ne conosse ta li fungos. Solnu•n li bornes doct conosse a(lminim li general arabic nÔmine por fungos: «fatas»."
-          },
-          {
-            "view": 11,
-            "text": "Che Inani popules li fungos es li objecte de «tabÛ». Li habitantes de cert reoiones in Caucasia ne manja alquel fungos; ili considera les quam «poganiye», i.e. finpur, e li fungos evoca che ili li sentiment de nausea. Anc Inani non-slavic popules del anteyan Russ Imperia ne conosset li fungos e ne eoleetet les : Tatares, Bashkires, Y acutes, Nences, Saames, Ostyacos e altri habitantes del tundra e del imens forestes siberian, u li manjabil fungos cresce in enorm quantité, ma ne es manjat."
-          },
-          {
-            "view": 11,
-            "text": "In li ancian India, li homes queles manjat li fungos «exsaltant del terre o crescent sur li ârbores» esset considerat quam mortatores de brahmanes. Li ortodox Judéos manja solmen li cantareles (Cantharellus cibarius Fries), queles ne es vermosi; li altri fungos ili considera quam prohibit, «tref», pro que ili posse esser vermosi."
-          },
-          {
-            "view": 11,
-            "text": "Li ancian Romanes bon conosset li fungos. Seneca n6mina les «voluptarium venenum» — li venen quel da li voluptâ. Plinius considerat li fungos quam «anceps cibus» — nutriment dubitabil."
-          },
-          {
-            "view": 11,
-            "text": "Un del maxim apreciat fungos in li ancian Roma esset li Amanita caesarea Scopoli. Su prim descrition noi debi a Plinius sen. Il nômina it «lloletus Romanorum», anc «volva» o «cibus deorurn». Plinius e li Romanes bon discernet li Amanita caesarea del amanitas venenosi, quo es atestat per Ji remarca de Plinius, «que on ha usat li amanitas venenosi por scopes mortatori». Juvenalis raconta, que li irnperatressa Agrippina ha intoxicat su rnarilo Claudius per adjunter li venen a su repaste de atuanitas caesarea,"
-          },
-          {
-            "view": 11,
-            "text": "q Ile su Jnorle va esser tot naturaltnen atribuet al intoxication esperante"
-          },
-          {
-            "view": 11,
-            "text": "per arnanitas venenosi. Imperator Claudius havet por atnanitas caesarea un predileclion passionat."
+            "text": "Un del maxim apreciat fungos in li ancian Roma esset li Amanita caesarea Scopoli. Su prim descrition noi debi a Plinius sen. Il nómina it «Boletus Romanorum», anc «volva» o «cibus deorum». Plinius e li Romanes bon discernet li Amanita caesarea del amanitas venenosi, quo es atestat per li remarca de Plinius, «que on ha usat li amanitas venenosi por scopes mortatori». Juvenalis raconta, que li imperatressa Agrippina ha intoxicat su marito Claudius per adjunter li venen a su repaste de amanitas caesarea, esperante, que su morte va esser tot naturalmen atribuet al intoxication per amanitas venenosi. Imperator Claudius havet por amanitas caesarea un predilection passionat."
           }
         ]
       },
@@ -11247,127 +11064,45 @@
         "blocks": [
           {
             "view": 12,
-            "text": "Li poet Illar/ialis in os re « l' pivwatntnnta» (totn XIII, 'IP,) li atnanitas caesnrea per li : « Arpenttltn"
+            "text": "Li poet Martialis in su ovre «Epigrammata» (tom XIII, nró. 48) celebrat li amanitas caesarea per li verses (1): «Argentum atque aurum facile est, laenamque togamque mittere; boletos mittere difficile est.» In traduction: «It es facil renunciar a argent, aure, mantell e toga; ma renunciar al boletes es desfacil»."
           },
           {
             "view": 12,
-            "text": "till r lltn faciles"
+            "text": "Amanita caesarea es un fungo tre rar in Tchecoslovacia. It cresce sur quelc biotopes in central Bohemia, sud-Moravia e Slovacia, e anc in li vicin Magyaria, specialmen in li países sud. Che noi it atinge li maxim nordic limites de su difusion. In landes plu nordic on trova it necú sur li terrglobe."
           },
           {
             "view": 12,
-            "text": "l'oletoq difficile egt.» ln tradilt•tion:"
+            "text": "Amanita caesarea atinge til 14 cm de altore, su chapel es viv orangeatri-rubi, li lamelles viv yelb, li ped e li anell es anc yelb. In li stadie de nascentie it similea a un blanc ovette."
           },
           {
             "view": 12,
-            "text": "laetuunque"
+            "text": "Lu exactmen contrari de ti excellent fungo es li mortalmen venenosi Amanita viridis Persoon, quel durant li ultim 40 annus ha intoxicat in nor land circa 400 persones. Li intoxication manifesta se solmen pos 8 til 12 hores; pos tri dies li hom intoxicat mori in plen conscientie. Ti amanita have un chapel olivatri-verd, li anell es blanc o clar-verd, li ped es che li base un poc plu gross e it es posit in un líber vulve quel sur li surfacie es blanc e intern verdatri. It cresce de may til novembre, specialmen in estive, in li quercin forestes."
           },
           {
             "view": 12,
-            "text": "togn titiltetm •"
+            "text": "Egalmen venenosi es li Amanita verna Bull. Ti nómine esset dat a it del mycolog francesi Bulliard, quel ha descrit it quam prim, nam it apari in Francia ja in april, in verne. Anc Amanita virosa Fries es venenosi. Ti fungos venenosi contene li venen phallin, quel til nu ne ancor es completmen explorat."
           },
           {
             "view": 12,
-            "text": "« It es faeil renuneiar n"
+            "text": "Noi save anc, que per li mycetisme (intoxication per fungos) morit li sam die li marita, filia e du filios del grec poet Euripides (IV. secul ante Cr.), papa Clementius VII., li roman imperator Jovianus, li imperator Carlo VI. e li vidua del russ tsar Aleksyey Mikhaylovitch (li patre de Petro li Grand)."
           },
           {
             "view": 12,
-            "text": "tnnntell e togn ; rnn retititu•inr al"
+            "text": "Mani negric tribes vivent sur li rivere Congo usa li venenosi fungos por preparar li toxico por lor fleches."
           },
           {
             "view": 12,
-            "text": "es desfaeil»."
+            "text": "(Fontes: divers articules in li tchec Acta societatis mycologicae cechoslovenicae — Mycologic revúe, fundat e redactet de Dr. Frantisek Smotlacha e su Atlas del fungos.)",
+            "signature": true
           },
           {
             "view": 12,
-            "text": "'\\rnatuta es un fun po tre rar in"
+            "text": "Nota (1) · Págine 28. Citat secun li edition de Martialis in Amsterodam, 1644, con comentaries de Farnabius.",
+            "footnote": true
           },
           {
             "view": 12,
-            "text": "quele biotopes in cent I lohetnin, guql•Mornvia e Slovat•ia, e anc in li Maevavia. speeialnu•n in li pnises sud. (Ille noi"
-          },
-          {
-            "view": 12,
-            "text": "it atltl\"' li rnaxirn nordie"
-          },
-          {
-            "view": 12,
-            "text": "litnites de su difusion. ln landes plu nordic on trova it sur li ter r globe. '\\lnanita caesavea atinpe til II ctn de altore, su chapel es viv orangeat ri. vulòi. li lanu•lles Niv yell), li ped e li anel) es anc yell). ln li stadie de tie it siniilea a un blanc ovettc."
-          },
-          {
-            "view": 12,
-            "text": "Lu ex aettnen contrari de ti excellent fungo es li mortalrnen veneno.i Amanita x iridis Persoon, quel durant li ultim annus ha intoxicat in nor land circa persones. Li intoxication manifesta se solrnen pos 8 til 12 hores; pos tri dies li hom intoxicat mori in plen conscientie. Ti amanita have un chapel olivatri-verd, li anell es blanc o clar-verd, li ped es che li base un poc plu gross e it es posit in un liber vulve quel sur li surfacie es blanc e intern verdatri. It cresce de may til novembre, specialmen in estive, in li quercin forestes."
-          },
-          {
-            "view": 12,
-            "text": "Egalmen venenosi es li Amanita verna Bull. Ti nÔmine esset dat a it del mycolog francesi Bulliard, quel ha descrit it quam prim, nam it apari in Francia ja in april, in verne. Anc Amanita virosa Fries es venenosi. Ti fungos venenosi contene li venen phallin, quel til nu ne ancor es completmen explorat."
-          },
-          {
-            "view": 12,
-            "text": "Noi save anc, que per li mycetisme (intoxication per fungos) morit li sam die li marita, filia e du filios del grec poet Euripides (IV. secul ante Cr.) , papa Clementiu.s VII., li roman imperator Jovianus, li imperator Carlo I. e li vidua del russ tsar Aleksyey Mikhayloviteh (li patre de Petro li Grand)."
-          },
-          {
-            "view": 12,
-            "text": "Marli negric triljes vivent sur li rivere Congo usa li senenosi fungos por preparar li toxico por lor fleehes."
-          },
-          {
-            "view": 12,
-            "text": "f Fontes: di', vrs articules in li tehec Acta societatis nomologie ue eechoslotenicae —"
-          },
-          {
-            "view": 12,
-            "text": "he, e redaetet de l)r. Frantisek e su dei jungos.)"
-          },
-          {
-            "view": 12,
-            "text": "li edition de in 1, eomentaries de"
-          },
-          {
-            "view": 12,
-            "text": "(ait at secun"
-          },
-          {
-            "view": 12,
-            "text": "Farnabiu.s."
-          },
-          {
-            "view": 12,
-            "text": "fr. franc."
-          },
-          {
-            "view": 12,
-            "text": "Precie det abonnament a Cosmoglotta: Sv iss Fr. 5.—"
-          },
-          {
-            "view": 12,
-            "text": "7.50 = Lit. 800.—"
-          },
-          {
-            "view": 12,
-            "text": "(West) 6.—"
-          },
-          {
-            "view": 12,
-            "text": "1,25 (1011."
-          },
-          {
-            "view": 12,
-            "text": "= 13 responsl)an Kr. 8.25 Norv. 8.25"
-          },
-          {
-            "view": 12,
-            "text": "Ned. fl. 4.50 -—-"
-          },
-          {
-            "view": 12,
-            "text": "Sved. Kr."
-          },
-          {
-            "view": 12,
-            "text": "Fr. belg. 45.—"
-          },
-          {
-            "view": 12,
-            "text": "cupones international."
+            "text": "Precie del abonnament a Cosmoglotta: Sviss Fr. 5.— = 8/4 d. = fr. franc. 500.— = Ned. fl. 4.50 = 1,25 doll. = DM (West) 6.— = DM (Ost) 7.50 = Lit. 800.— = Fr. belg. 45.— = Sved. Kr. 6.— = Dan Kr. 8.25 = Norv. 8.25 = 13 respons-cupones international."
           }
         ]
       },
@@ -11380,131 +11115,53 @@
         "blocks": [
           {
             "view": 13,
-            "text": "C 11 0 NI (.A"
+            "text": "CRONICA",
+            "runs": [
+              "",
+              "CRONICA",
+              ""
+            ]
           },
           {
             "view": 13,
-            "text": "iliii\" A"
+            "text": "Brasilia. — Li nró 33, januar 1955, del Bulletin del Brasilian Association del Presse contene un detalliat articul pri Interlingue con un long prov-textu. Li aparition de nor propaganda in un tam important organ professional es specialmen valorosi."
           },
           {
             "view": 13,
-            "text": "Brasilia."
+            "text": "— Prof. Rudolf Bölting (Av. Pres. Vargas 595, Rio de Janeiro) ha publicat un brochura in Interlingue titulat Li tot Interlingue in du unic leciones por Sud-America, Portugal e Hispania, 32 págines mimeografat. It contene:"
           },
           {
             "view": 13,
-            "text": "un (let nll inl"
+            "text": "Esque vu comprende me? Li pronunciation. Li accentuation. Li ortografie. Li declination: a) Li articul, b) Li adjective, c) Li substantive, d) Li adverbie. Li conjugation: a) Li pronómines, b) Li verbe. Lecturas. Li numerales. Li corelativ adverbies. Li parolformation: 1) Li composition, 2) Li derivation. Liste de paroles. In li parte inferior de chascun págine trova se un litt vocabularium del current formes in IL-lingue national."
           },
           {
             "view": 13,
-            "text": "Il rl if'lll"
+            "text": "Ti brochura es bon conceptet e es certmen suficent por instructet persones. Li arangeament de ti clave es modellic anc por altri lingues national."
           },
           {
             "view": 13,
-            "text": "del Presse contene"
+            "text": "F. L.",
+            "signature": true
           },
           {
             "view": 13,
-            "text": "sional es speeialtnen"
+            "text": "Francia. — Li semanale Force ouvrière, del Confederation General del labor (Confederation International del sindicatus líber) publicat un long articul de sr. de Guesnet, secretario del Federation del viageatores representantes, por Interlingue, in quel il emfasa que IL es fat por persones queles have international relationes e ne por semi-analfabetes. Il ha recivet pluri demandes de tecnicos inter queles un activ esperantisto quel certmen va devenir un seriosi pionero."
           },
           {
             "view": 13,
-            "text": "Prof. Rudolf Iliilling (Av. Pres. di'"
+            "text": "— Sr. Serge M. Lepage, 14 rue François-Adam, Saint-Maur-des-Fossés (Seine) informa su corespondentes que il deve abandonar omni activitás til li 1-im januar 1956."
           },
           {
             "view": 13,
-            "text": "titillnt Li. 101 in"
+            "text": "Germania. — Nor amico Dr. Schmolinsky fat du discurses pri li problema del L.I. Li prim vez it esset li 23 februar in un privat circul in Freiburg i/Breisgau. Poy li 2 e 3 april, il partiprendet al «Die del órdine mundal» in Frankfurt a/Main, organisat per diferent gruppes de Cives del munde, u il fat li oficial discurs pri li question linguistic. Noi felicita Dr. Schmolinsky pro ti important contribution a nor renascent activitá propagandistic in Germania."
           },
           {
             "view": 13,
-            "text": "publicat un broebura in Interlingue"
+            "text": "Iran. — Un important mundal association es tre interessat pri Interlingue e ja ha relatet con pluri de nor amicos."
           },
           {
             "view": 13,
-            "text": "leciones por Sud-,'lrnerica, Portugal, r l/ ispania, 32"
-          },
-          {
-            "view": 13,
-            "text": "It contene:"
-          },
-          {
-            "view": 13,
-            "text": "Esque vu cornprende me '? Li pronunciatiotl, Li"
-          },
-          {
-            "view": 13,
-            "text": "c.) Li"
-          },
-          {
-            "view": 13,
-            "text": "grafie. Li declinalion: a) Li articul,"
-          },
-          {
-            "view": 13,
-            "text": "l)) Li adjective,"
-          },
-          {
-            "view": 13,
-            "text": "d b Li adverbie. Li conjugalion: a) Li protiôrnillt•s, b) Li verbe."
-          },
-          {
-            "view": 13,
-            "text": "l) Li c.ornpo•qitjorj,"
-          },
-          {
-            "view": 13,
-            "text": "Li nunwrales. Li corelativ adverbies. Li parolforrnntion :"
-          },
-          {
-            "view": 13,
-            "text": "chasctltj g i ne"
-          },
-          {
-            "view": 13,
-            "text": "inferior de"
-          },
-          {
-            "view": 13,
-            "text": "2) Li derivation. Liste de paroles. In li parte"
-          },
-          {
-            "view": 13,
-            "text": "troxa se un litt vocabularium del current formes in I national. Ti brochura es bon conceptet e es certmen stificent por instructt•t per• sones. Li arangeament de ti clave es modellic anc por altri lingues national."
-          },
-          {
-            "view": 13,
-            "text": "Li semanale Force ouvrière, (lel Confederation General (lel Francia."
-          },
-          {
-            "view": 13,
-            "text": "labor (Confederation International del sindicatus liber) publicat un long articul de sr. de Guesnet, secretario del Federation del viageatores reprt•sen. tantes, por Interlingue, in quel il emfasa que IL es fat por persones quelt•s have international relationes e ne por semi-analfabetes. Il ha recivet pluri demandes de tecnicos inter queles un activ esperantisto quel certrnen va devenir un seriosi pionero."
-          },
-          {
-            "view": 13,
-            "text": "Sr. Serge M. Lepage, 14 rue François-Adam, Saint-Maur-des-Fossés (Seine) informa su corespondentes que il (leve abandonar ornni activitâs til li 1-im januar 1956."
-          },
-          {
-            "view": 13,
-            "text": "Nor amico Dr. Schmolinsky fat du discurses pri li problema Germania. —"
-          },
-          {
-            "view": 13,
-            "text": "del L.l. Li prim vez it esset li 23 februar in un privat circul in Freiburg i Breisgau. Poy li 2 e 3 april, il partiprendet al «l)ie (lel ôrdine mundal» in Frankfurt a/Main, organisat per (liferent gruppes (le Cives del munde, u il fat li oficial discurs pri li question linguistic. Noi felicita Dr. Schmolinsky pro ti irnportant conlril)tllion a nor renaseent activit{l propagandistic in Cerrnan la."
-          },
-          {
-            "view": 13,
-            "text": "I n important rnundal association es Ire interessat pri Interlingue Iran. —"
-          },
-          {
-            "view": 13,
-            "text": "e ja ha relatet con pluri de nor anlicos."
-          },
-          {
-            "view": 13,
-            "text": "Li ()0111010 raporla su tititner() de novembre- Japan."
-          },
-          {
-            "view": 13,
-            "text": "(lecembre 195/1 pri li 2-irn Asialie congress por tnundal federation, evenit"
+            "text": "Japan. — Li Esperanto-revúe Oomoto raporta in su numeró de novembre-decembre 1954 pri li 2-im Asiatic congress por mundal federation, evenit"
           }
         ]
       },
@@ -11517,123 +11174,65 @@
         "blocks": [
           {
             "view": 14,
-            "text": "'l'ok io c, d, altri cités dc Japan. Li esperantistes"
+            "text": "del 1—14 novembre 1954 in Tokio e 4 altri cités de Japan. Li esperantistes provat far adopter de ti congress un resolution in favor de lor lingue, ma ili incontrat li oposition de quelc delegates, queles opinet que anglesi es suficent por li intercomprension, e de Prof. Masao Oonishi del Tokio Hoosei Universitá, quel expresset se desfavorabilmen pri Esperanto in comparation con Interlingue, Novial e Interlingua. Li congress poy resoluet strecar li tema ex li resolutiones «por sparniar témpor»."
           },
           {
             "view": 14,
-            "text": "I osa, in"
+            "text": "Nederland. — Desde li 1-im april 1955, li adresse del Interlingue-Institute-Nederland es: Van Heemstralaan 32, Baarn. Ti adresse resta valid til octobre 1955."
           },
           {
             "view": 14,
-            "text": "I novrtnbre"
+            "text": "— Interlingue-Informationes, nró 8 contene articules in nederlandesi e IL. Abonnament annual (4 nrós) por extrania: 3 responscupones international."
           },
           {
             "view": 14,
-            "text": "dei I"
+            "text": "— In li revúe Volksonderwijs (edition de 140 000 ex.) noi insertet un curt articul pri Interlingue. Sr. Wilgenhof havet un polemica con un esperantist in li organ del Algemene Nederlandse Metaal Bedrijfsbond."
           },
           {
             "view": 14,
-            "text": "ti congress resollil ion il) favor de lor lingue, ma provnt far ll(loplrr (le"
+            "text": "— In un medicinic revúe nederlandesi, noi leet un articul in favor de Interlingua concernant li International congress de cardiologie (1954)."
           },
           {
             "view": 14,
-            "text": "delegntes, (Illeles opinet que anglesi es"
+            "text": "— Li bibliotecas del universitás de Leiden e Groningen, li biblioteca del universitá municipal de Amsterdam e li reyal biblioteca de Den Haag recivet un serie de libres in e pri Interlingue."
           },
           {
             "view": 14,
-            "text": "01)0Hil ion (le quelc"
+            "text": "— In divers numerós de Heroldo de Esperanto esperantistes scrit pri Interlingua e Interlingue. Lor incompetentie es tam evident, que noi renuncia a un response in nor bulletin."
           },
           {
             "view": 14,
-            "text": "ineonl ral li"
+            "text": "— Recentmen nor Institute posset editer du important ovrettes por li studie e aplication de Interlingue in Nederland:"
           },
           {
             "view": 14,
-            "text": "Hilfiernl por li inlrreotnpjvngion, e prof. Magat) ()onishi (lel Tokio Hoosei"
+            "text": "1) Woordenlijst Nederlands-Interlingue (Vocabularium Ned.-IL) compilat de K. Wilgenhof, 104 pág., precie f. 1.90. Li autor da li traduction de plu quam 3500 maxim frequent paroles nederlandesi."
           },
           {
             "view": 14,
-            "text": "(Ilie) (legfavoral)iltnen pri Esperanto in compara. I Illivrvsili,"
+            "text": "2) Interlingue voor Nederlanders, scrit de P. Cleij, 40 págines, precie f. 1.—. Ti-ci unesim manuale, quel aparit in Nederland, tracta li grammatica e parol-formation de Interlingue in 12 leciones."
           },
           {
             "view": 14,
-            "text": "tion con Interlingue, Nov inl e Interlingua. Li congress poy resoluet strecar li trtna li resolillionrs « por Hl)artliar térnpor»."
+            "text": "P. Cleij",
+            "signature": true
           },
           {
             "view": 14,
-            "text": "I li l•itn april 1955, li adresse del Interlingue-lnstitute. Neqlerlnntl."
+            "text": "Svissia. — St.Gallen: Li 2/3 may noi havet li plesura del visita de Dr. F. Schmolinsky, ex Germania, con su marita. Du semanes antey nor excellent propagandist, sr. Lienhard de Zürich, passat che nos pos un viage a München. Ex li raportes de nor visitatores noi aprendet con joya que hay un renascentie interlinguistic in Germania. Noi posse expectar tre bon resultates in ti land por li proxim témpor."
           },
           {
             "view": 14,
-            "text": "A ederland es: Van llretnstralaan 32, Baarn. Ti adresse resta valid til"
+            "text": "— Nov editiones:",
+            "runs": [
+              "",
+              "— Nov editiones:",
+              ""
+            ]
           },
           {
             "view": 14,
-            "text": "1055."
-          },
-          {
-            "view": 14,
-            "text": "ln terlingu e-ln/ornta/,iones,"
-          },
-          {
-            "view": 14,
-            "text": "nr() 8 contene articules in nederlandesi"
-          },
-          {
-            "view": 14,
-            "text": "e IL. Abonnatnent antillal (4 nrÔs) por extrania: 3 responscupones international."
-          },
-          {
-            "view": 14,
-            "text": "ln li revie Volhsonderwijs (edilion de 140 0()() ex.) noi insertet un curt articul pri Interlingue. Sr. Wilgenhof havet un polemica con un esperantist in li organ del Algemene Nederlandse Metaal Bedrijfsbond."
-          },
-          {
-            "view": 14,
-            "text": "ln un rnedicinic revÛe nederlandesi, noi leet un articul in favor de Interlingua concernant li International congress de cardiologie (1954)."
-          },
-          {
-            "view": 14,
-            "text": "Li bibliotecas del unversitâs de Leiden e Groningen, li biblioteca del universitfi rnunicipal de Amsterdam e li reyal biblioteca de Den Haag rerivet un serie de libres in e pri Interlingue."
-          },
-          {
-            "view": 14,
-            "text": "In divers numerôs de Ileroldo de Esperanto esperantistes scrit pri Interlingua e Interlingue. Lor incompetentie es tam evident, que noi ren uncia a un response in nor bulletin."
-          },
-          {
-            "view": 14,
-            "text": "Recentmen nor Institute posset editer du important ovrettes por li studie e aplication de Interlingue in Nederland :"
-          },
-          {
-            "view": 14,
-            "text": "1) Woordenlijst Nederlands-lnterlingue (Vocabularium Ned.-IL) com- Pilat de K. Wilgenhof, 104 pâg., precie f. 1.90. Li autor da li traduction de plu quam 35()() maxim frequent paroles nederlandesi."
-          },
-          {
-            "view": 14,
-            "text": "2) Interlingue voor Nederlanders, scrit de P. Cleij, 40 pâgines, precie"
-          },
-          {
-            "view": 14,
-            "text": "'J'i-ci unesim manuale, quel aparit in Nederland, tracta li gram• mat;ca e parol-forrnation de Interlingue in 12 leciones."
-          },
-          {
-            "view": 14,
-            "text": "P. Cleij"
-          },
-          {
-            "view": 14,
-            "text": "SI.Callen: Li 2/3 may noi havet li plesura del visita de Dr. VISSja."
-          },
-          {
-            "view": 14,
-            "text": "F. Schrnolinsky, ex Cerrnania, con su marita. Du setnanes antey nor excellent propagandist, sr. Lienhard de Zürich, passat che nos pos un viage a München. Ex Ji raportes de nor visitalores noi aprendet con joya que hay un renascentie interlinguistic in Gertnania. Noi posse expectar tre bon resultates in ti land por li proxirn térnpor."
-          },
-          {
-            "view": 14,
-            "text": "Nov editiones :"
-          },
-          {
-            "view": 14,
-            "text": "Li stock de nor disco de grammofon esset exhaustet e noi devet fabri-"
+            "text": "Li stock de nor disco de grammofon esset exhaustet e noi devet fabricar"
           }
         ]
       },
@@ -11646,39 +11245,35 @@
         "blocks": [
           {
             "view": 15,
-            "text": "car un nov serie. Regretabilmen it eusta un poc plu car quam li prim edition. Su nov precie de vendition es av, Fr. 6. Noi recomenda it calidmen a nor amicos por aprender 6 controlar li coreet pronunciation e accentuation de IL."
+            "text": "un nov serie. Regretabilmen it custa un poc plu car quam li prim edition. Su nov precie de vendition es sv. Fr. 6.—. Noi recomenda it calidmen a nor amicos por aprender e controlar li corect pronunciation e accentuation de IL."
           },
           {
             "view": 15,
-            "text": "= Ye li expedition de ti numeré de Cosmoglotta ane li nov edition del german Vollständiger Lehrgang de A. Matejka va har aparit. It es printat in 10 000 exemplares e vendit al precie de sv. Fr. 3—. Noi peti nor amicos auxiliar nos in li vendition de ti probat e modellic manuale, Por un quantitä de 3 exemplares e plu mult noi acorda special rabattes. Li interlingue-textus, contenet in ti manuale, va esser reunit in un special brochura por ofertar letura anc al non-germanes. Li precie de ti edition va esser comunicat plu tard."
+            "text": "— Ye li expedition de ti numeró de Cosmoglotta anc li nov edition del german Vollständiger Lehrgang de A. Matejka va har aparit. It es printat in 10 000 exemplares e vendit al precie de sv. Fr. 3.—. Noi peti nor amicos auxiliar nos in li vendition de ti probat e modellic manuale. Por un quantitá de 3 exemplares e plu mult noi acorda special rabattes. Li interlingue-textus, contenet in ti manuale, va esser reunit in un special brochura por ofertar letura anc al non-germanes. Li precie de ti edition va esser comunicat plu tard."
           },
           {
             "view": 15,
-            "text": "— Ti dies ane apari li nov brochura de 16 pagines UNESCO e Mundlingue» (sv. Fr. L:—). Chascun interlinguist deve posseder it."
+            "text": "— Ti dies anc apari li nov brochura de 16 págines «UNESCO e Mundlingue» (sv. Fr. 1.—). Chascun interlinguist deve posseder it."
           },
           {
             "view": 15,
-            "text": "— Hinterthur: Li 8 marie sr. Hamburger de St.Gallen parlat in un assemblé de Europa-Union pri li lingue international e specialmen pri IL. Li discurs esset sequet de un vivaci discussion in quel precipue Dr. Haas demonstrat con eloquentie li superioïitä de IL in comparation con Esperanto. In su nr6 57 del 10.3.55, Der Landbote, li maxim important jurnal de Vinterthur, raportat detalliatmen e favorabilmen pri ti eveniment. Noi have li impression que li scope de ti manifestation ha esset completmen atinget."
+            "text": "— Winterthur: Li 8 marte sr. Hamburger de St.Gallen parlat in un assemblé de Europa-Union pri li lingue international e specialmen pri IL. Li discurs esset sequet de un vivaci discussion in quel precipue Dr. Haas demonstrat con eloquentie li superioritá de IL in comparation con Esperanto. In su nró 57 del 10.3.55, Der Landbote, li maxim important jurnal de Winterthur, raportat detalliatmen e favorabilmen pri ti eveniment. Noi have li impression que li scope de ti manifestation ha esset completmen atinget."
           },
           {
             "view": 15,
-            "text": "— J]n li «Schweizerische Ârztezeitung» (Bulletin del sviss medicos) aparit in francesi li articul de Dr. med. Hugo Fischer ja insertet in german in li sam jurnal (du pâgines grand format). Ti excellent articul ha esset editet in separat folie. Nor amicos de lingue francesi posse comendar exemplares directmen al Interlingue-Centrale, St.Gallen 7, Svissia."
+            "text": "— In li «Schweizerische Ärztezeitung» (Bulletin del sviss medicos) aparit in francesi li articul de Dr. med. Hugo Fischer ja insertet in german in li sam jurnal (du págines grand format). Ti excellent articul ha esset editet in separat folie. Nor amicos de lingue francesi posse comendar exemplares directmen al Interlingue-Centrale, St.Gallen 7, Svissia."
           },
           {
             "view": 15,
-            "text": "Tchecoslovacia. — Jan À. Kajs, morit li 9 marte 1955, esset incendrat lunedi 14 marte in li crematorium del cité Brno. Al ceremonies esset present nor amnicos T, Ondräcek e ing. Fr. Polansky. Li comunication pri li morte de JA. Kajs esset publicat in li semanal gazette del Eclesia tchecoslovac Cesky zäpas (Tchec combatte). L.M. de Guesnet, H. Frodelund, W. Reeve e P, Cleij ba inviat lettres de condolentie al tchec amicos de IL."
+            "text": "Tchecoslovacia. — Jan A. Kajs, morit li 9 marte 1955, esset incendrat lunedí 14 marte in li crematorium del cité Brno. Al ceremonies esset present nor amicos T. Ondrácek e ing. Fr. Polansky. Li comunication pri li morte de J. A. Kajs esset publicat in li semanal gazette del Eclesia tchecoslovac Cesky zápas (Tchec combatte). L.M. de Guesnet, H. Frodelund, W. Reeve e P. Cleij ha inviat lettres de condolentie al tchec amicos de IL."
           },
           {
             "view": 15,
-            "text": "CGireulant Jetires nré 1—7 esset inviat à pluri amicos e talmen es mantene | contacte inter ili,"
+            "text": "— Circulant lettres nró 1—7 esset inviat a pluri amicos e talmen es mantenet li contacte inter ili."
           },
           {
             "view": 15,
-            "text": "- fn li colection de traductiones de micri racontas <Letura in Inter- Hngue» (éopiat per serimachine) ha aparit G may 1955 tri traductiones: 1) Jaroslav Hasek: Biancie del guerral expedition del Hauptmann Alserbach. 2) Jiri Mahen: Helenka, 3) Karel Capek: Paste. Li traductiones es lovre de Jar. Podobsky."
-          },
-          {
-            "view": 15,
-            "text": "lue"
+            "text": "— In li colection de traductiones de micri racontas «Letura in Interlingue» (copiat per scri-machine) ha aparit til may 1955 tri traductiones: 1) Jaroslav Hasek: Bilancie del guerral expedition del Hauptmann Alserbach. 2) Jiri Mahen: Helenka. 3) Karel Capek: Paste. Li traductiones es li ovre de Jar. Podobsky."
           }
         ]
       },
@@ -11691,91 +11286,92 @@
         "blocks": [
           {
             "view": 16,
-            "text": "U.S.A. —- La Revuo Universala, publicat in Ido, editet de Floyd Hardin P.O. Box 393, Denver I (Colorado) publicat in su ntlmerô 5 e 6 (octobre"
+            "text": "U.S.A. — La Revuo Universala, publicat in Ido, editet de Floyd Hardin, P.O. Box 393, Denver 1 (Colorado) publicat in su numeró 5 e 6 (octobre 1954 — marto 1955) in Interlingue un long articul de sr. L.M. de Guesnet, president del Interlingue-Union, titulat «Li diferenties inter Interlingue e Interlingua». Adplu it anc publicat un important extracte in anglesi de nor doc. 165 «The psychological and sociological character of languages» de A. Z. Ramstedt. Excellent exemple de colaboration interlinguistic."
           },
           {
             "view": 16,
-            "text": "— tnarto 1955) in Interlingue un long artictll de sr. L.M. de 195 t"
+            "text": "K. Feder",
+            "signature": true
           },
           {
             "view": 16,
-            "text": "president del Interlingue-t n ion, titulat «Li di ferenties inter Interlingue e"
+            "text": "CHARADE",
+            "runs": [
+              "",
+              "CHARADE",
+              ""
+            ]
           },
           {
             "view": 16,
-            "text": "tin irnportatlt extracte in anglesi de"
+            "text": "On mey formar 18 paroles ex li sequent síllabes:"
           },
           {
             "view": 16,
-            "text": "Interlingua». A(lplu il ane"
+            "text": "al - an - be - ber - cog - cul - di - e - go - gra - graf - guis - ig - log - mam - mut - na - na - nac - ne - neo - ni - nul - nus - o - por - quar - qui - ran - ri - sa - se - si - tan - te - ter - ter - u - un - ur - vo."
           },
           {
             "view": 16,
-            "text": "doc. 165 « The psychological and sociological character of languages» de A. Z. Ratnstedt. Excellent exetnple de colaboration interlinguistic."
+            "text": "Li initial e li ultim lítteres del 18 paroles, ambi leet de supra a infra, furni un proverbie. Li paroles serchand have li sequent significationes:"
           },
           {
             "view": 16,
-            "text": "K. Feder"
+            "text": "1. Chimic element. 2. Parte de un rote. 3. Litt grane. 4. Gastería. 5. Diábol. 6. Scientist del doctrinas deal. 7. Prefix expressent egalitá. 8. Un centene de annus. 9. Logiment militari; mesura por liquides. 10. Vase por votationes, por cindres. 11. Reptil serpentatri. 12. Elefant diluvian. 13. Feminin spirite elementari del aqua. 14. Novator de ortografie. 15. Specie de bir. 16. Foyvoratori. 17. Function matematic. 18. Alcoholic trincage."
           },
           {
             "view": 16,
-            "text": "CIIARADE"
+            "text": "Li talpe de Boakel",
+            "runs": [
+              "",
+              "Li talpe de Boakel",
+              ""
+            ]
           },
           {
             "view": 16,
-            "text": "On tney forrnar 18 paroles ex li sequent sillabes:"
+            "text": "(Un narration de Nord-Brabant)",
+            "signature": true
           },
           {
             "view": 16,
-            "text": "al • an - be ber - cog • cul - di • e - go - gra • graf • guis - ig - log - mam - mut na - na - nac - ne - neo - ni - nul - nus - o - por • quar - qui - ran - ri - sa . se si - tan - te • ter - ter - u- un • ur - vo."
+            "text": "Ante mult annus esset in li village Boakel solmen un bon loc e to esset li jardin del paroco. In ti jardin on unquande captet un talpe, ma in li tot village ne esset un mann qui alquande hat videt un tam jolli creatura e mult homes venit e esset astonat vidente it."
           },
           {
             "view": 16,
-            "text": "Li initial e li ultim litteres del 18 paroles, ambi leet de supra a furni un proverbie. Li paroles serchand have li sequent significationes: l. Chimic element. 2. Parte de un rote. 3. Litt grane. 4. Gasteria. 5. Diâbol. 6. Scientist del doctrinas deal. 7. P refix expressent egalitâ. 8. Un centene de annus. 9. Logiment militari ; mesura por liquides. 10. Vase por votationes, por cindres. 11. Reptil serpentatri. 12. Elefant diluvian. 13. Femi. nin spirite elementari del aqua. 14. Novator de ortografie. 15. Specie de bir. 16. Foyvoratori. 17. Function matematic. 18. Alcoholic trincage."
+            "text": "Li borgomastre reunit li homes tam rapidmen quam il posset por questionar ca ili conosset ti animal, ma nequí apertet su bocca, nam ili ne savet it."
           },
           {
             "view": 16,
-            "text": "Li talpe de Boakel"
+            "text": "Finalmen li max old assistent dit: Yo vell far venir Jan van den Heelakker; ti mann ha esset soldat, e in li cité forsan il ha mult videt."
           },
           {
             "view": 16,
-            "text": "(Un narration de Nord-Brabant)"
+            "text": "Talmen on fat. Jan venit, ma il ne savet qualmen tirar se del afere. In prim il opinet que it esset un ásina, plu tard il parlat de un avestruce, ma in fine il devet dir que il ne savet it."
           },
           {
             "view": 16,
-            "text": "Ante mult annus esset in li village Boakel solmen un bon Ioc e to esset li jardin del paroco. ln ti jardin on unquande captet un talpe, ma in li tot village ne esset un mann qui alquande hat videt un tam jolli creatura e mult homes venit e esset astonat vidente it."
+            "text": "Nu, dit li borgomastre, quocunc it es o ne es, un animal dangerosi it es certmen. Ma noi va judicar it."
           },
           {
             "view": 16,
-            "text": "Li borgomastre reunit li homes tam rapidmen quam il posset por questionar ca ili conosset ti animal, ma nequi apertet su bocca, nam ili ne savet it."
+            "text": "On deliberat mult pri li max grand punition quel on volet dar al animal."
           },
           {
             "view": 16,
-            "text": "Finalmen li max Old assistent dit : Yo vell far venir Jan van den Heelakker; ti mann ha esset soldat, e in li cité forsan il ha mult videt."
+            "text": "In fine un villageano proposit: Noi mey interrar it vivent in li jardin del paroco sur li sam plazza u it esset captet. E talmen on fat."
           },
           {
             "view": 16,
-            "text": "'I almen on fat. Jan venit, ma il ne savet qualmen tirar se del afere. In prim il opinet que it esset un [sina, plu tard il parlat de un avestruee, ma in fine il devet dir que ij ne savet it."
+            "text": "Trad. A. Koning.",
+            "signature": true
           },
           {
             "view": 16,
-            "text": "Nu, dit li borgomastre, quocunc it es o ne es, un animal dangerosi it es certmen• Ma noi va judicar it."
+            "text": "Editoria: Interlingue-Centrale, St. Gallen 7, Svissia."
           },
           {
             "view": 16,
-            "text": "deliberat mult pri li max grand punition quel on volet dar al animal. ln fine un villageano proposit: Noi mey interrar it vivent in li jardin del paroc0 sur li sarn plazza u it esset captet, F. tnlrnen on fat."
-          },
-          {
-            "view": 16,
-            "text": "Trad. A. Koning."
-          },
-          {
-            "view": 16,
-            "text": "Editoria: St. Gallen 7, Svissia."
-          },
-          {
-            "view": 16,
-            "text": "Printeria: Konzler, Printeria S.A.. St Gullen, Svissia."
+            "text": "Printeria: Künzler, Printeria S.A., St. Gallen, Svissia."
           }
         ]
       }
