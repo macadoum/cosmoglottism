@@ -1,4 +1,5 @@
 """Assemblage texte isolé. Ne jamais servir ce répertoire directement."""
+from functools import cache
 import hashlib
 import json
 import os
@@ -32,6 +33,7 @@ def git(*args):
     return subprocess.check_output(['git', *args], cwd=ROOT)
 
 
+@cache
 def bootstrap():
     return git('log','--diff-filter=A','--format=%H','--','scripts/assemble.py').decode().splitlines()[-1]
 

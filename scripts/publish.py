@@ -201,10 +201,13 @@ def assemble(old, ref, files, test, allowed):
         inputs, pf, exact = build(stage,ref,files,catalog,previous,test)
         site = stage / '_site'
         bodies, removed = delta(site,previous,files,pf,exact)
+        if test:
+            require(all(p.startswith('/pagefind/') for p in removed),
+                    'Suppression hors Pagefind pendant le test')
         target = plan(files,bodies,removed,allowed)
         check_links(site,bodies,removed,target)
         if test:
-            require(MARK.encode() in bodies[CHAPTER] and MARK.encode() in bodies['/jonathan/search.json']
+            require(MARK.encode() in bodies[CHAPTER] and MARK.lower().encode() in bodies['/jonathan/search.json']
                     and pf and any(MARK.encode() in gzip.decompress(data)
                                    for p,data in bodies.items() if p.endswith('.pf_fragment')),
                     'Correction de texte non indexée')
@@ -229,7 +232,7 @@ def verify(dep, files, bodies, draft):
         if path == CHAPTER:
             require(b'/jonathan/dessins/' in data, 'Illustrations manquantes')
         if draft and path in (CHAPTER,'/jonathan/search.json'):
-            require(MARK.encode() in data, 'Témoin absent du brouillon')
+            require(MARK.lower().encode() in data.lower(), 'Témoin absent du brouillon')
         if path.startswith('/lectura/') and path.endswith('/index.html'):
             require(b'viewer' in data or b'id="source"' in data, path)
     with concurrent.futures.ThreadPoolExecutor(5) as pool:
@@ -258,7 +261,10 @@ def publish(args):
         verify(dep, files, job['paths'], False)
         require(api.active()['id'] == dep['id'], 'La production a changé')
         pending.unlink()
-    api.record(dep['id'],old,files)
+    if not (CACHE / (dep['id'] + '.json')).exists():
+        if api.active()['id'] != dep['id']:
+            return False
+        api.record(dep['id'],old,files)
     direct, full = scope(old,head)
     if args.test:
         require(not full and not direct, 'Essai isolé impossible avec des changements publics en attente')
@@ -282,7 +288,9 @@ def publish(args):
     if target == files or not (args.prod or args.test):
         print('Aucun déploiement, 0 fichier envoyé, 0 octet de contenu envoyé')
         return True
-    require(args.test or not any(MARK.encode() in content for content in bodies.values()), 'Témoin interdit')
+    require(args.test or not any(MARK.lower().encode() in content.lower() or
+                                 b'Essai public de publication incrementale' in content
+                                 for content in bodies.values()), 'Témoin interdit')
     require(revision() == head, 'Git a changé')
     api.protect(files,target,removed)
     if api.active()['id'] != dep['id']:
