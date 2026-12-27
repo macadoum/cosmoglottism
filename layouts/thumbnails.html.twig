@@ -1,4 +1,8 @@
 {% macro sources(path, widths, sizes, checksum = '') -%}
+  {%- if site.data.frozen_variants is defined -%}
+    {%- set variants = site.data.frozen_variants[path][widths|join('-')]|default('MISSING-VARIANT') -%}
+    srcset="{{ variants }}" sizes="{{ sizes }}"
+  {%- else -%}
   {# A remote build may reuse the verified variants of this exact drawing. #}
   {%- set cached = site.data.thumbnails[path]|default({}) -%}
   {%- if not checksum or cached.sha256|default != checksum or widths|filter(w => cached[w] is not defined)|length -%}
@@ -16,4 +20,5 @@
     {%- endif -%}
   {%- endfor -%}
   srcset="{{ variants|join(', ') }}" sizes="{{ sizes }}"
+  {%- endif -%}
 {%- endmacro %}

@@ -16,13 +16,17 @@ const netlifyUrl = process.env.CONTEXT === 'production' ? process.env.URL : proc
 const options = netlifyUrl ? [`--baseurl=${netlifyUrl}`] : [];
 // The catalogue illustrations are often mastheads. Use the actual opening
 // leaf selected by each reader, including annual volumes and supplements.
+// The isolated publisher stages only text. Validate media against Netlify's
+// inventory instead of creating dummy files or touching the scans.
+const incremental = process.env.COSMO_INCREMENTAL === '1';
+const media = incremental ? new Set(JSON.parse(readFileSync('media.json'))) : null;
 const archiveViews = {};
 if (existsSync('data/readers.json')) {
   for (const {id,series} of JSON.parse(readFileSync('data/readers.json','utf8'))) {
     if (!['A','B'].includes(series)) continue;
     const {pages} = JSON.parse(readFileSync('static/lectura/'+id+'/issue.json','utf8'));
     const cover = pages[0].preview || pages[0].scan;
-    if (!existsSync('static'+cover)) throw Error('Missing cover for '+id);
+    if (media ? !media.has(cover) : !existsSync('static'+cover)) throw Error('Missing cover for '+id);
     archiveViews[id] = {cover, total:pages.length};
   }
 }
@@ -33,8 +37,10 @@ copyFileSync('themes/cosmoglotta-facsimile/layouts/viewer.html.twig','layouts/he
 withPublicationPages(config => run(process.env.PHP_BIN || 'php',
   [phar, 'build', config, '--no-interaction', '--no-ansi', ...options]));
 reviewReaders('_site/lectura');
-publishBulletins();
+publishBulletins(media);
 copyFileSync('_site/404/index.html', '_site/404.html');
-const pagefind = fileURLToPath(new URL('../node_modules/pagefind/lib/runner/bin.cjs', import.meta.url));
-run(process.execPath, [pagefind, '--site', '_site']);
-run(process.execPath, ['scripts/search-index.mjs']);
+if (!incremental) {
+  const pagefind = fileURLToPath(new URL('../node_modules/pagefind/lib/runner/bin.cjs', import.meta.url));
+  run(process.execPath, [pagefind, '--site', '_site']);
+  run(process.execPath, ['scripts/search-index.mjs']);
+}

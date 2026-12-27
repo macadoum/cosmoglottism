@@ -51,6 +51,9 @@ console.log(`Exact search: ${count} issues across ${years.size} years`);
 // The same article may have a different identifier in the source and in the viewer.
 // Only rewrite exact, verified citations. Search excerpts still address the full text.
 if (readers) {
+  if (process.env.COSMO_INCREMENTAL === '1') {
+    writeFileSync('destinations.json', JSON.stringify(Object.fromEntries(destinations)));
+  }
   for (const guide of ['autores','cronologie']) {
     const file = join('_site', guide, 'index.html');
     const html = readFileSync(file, 'utf8');

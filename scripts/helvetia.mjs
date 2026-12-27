@@ -3,7 +3,7 @@ import { readFileSync, writeFileSync, existsSync, copyFileSync } from 'node:fs';
 const read = file => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file, data) => writeFileSync(file, JSON.stringify(data));
 
-export function publishBulletins() {
+export function publishBulletins(media) {
   const catalogue = [...read('data/helvetia.json'), ...read('data/continuation.json'), ...read('data/periodica.json'), ...read('data/libres.json')];
   const content = {...read('data/bulletins.json'), ...read('data/continuation_text.json'), ...read('data/periodica_text.json'), ...read('data/libres_text.json')};
   const base = '_site/lectura/';
@@ -18,7 +18,7 @@ export function publishBulletins() {
     const dir = base + id + '/';
     for (const page of pages) {
       for (const asset of [page.scan, page.preview]) {
-        if (!existsSync('_site' + asset)) throw Error('Missing scan ' + asset);
+        if (media ? !media.has(asset) : !existsSync('_site' + asset)) throw Error('Missing scan ' + asset);
       }
     }
     // The continuous edition appends OCR supplements for indexing. In the

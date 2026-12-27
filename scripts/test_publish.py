@@ -1,0 +1,81 @@
+"""Tests hors ligne, sans compte Netlify et sans lecture de scans."""
+import json
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch
+
+import netlify_digest as api
+from publish import BASE, JS, git, plan, sha, static_changes
+
+
+class DigestTest(unittest.TestCase):
+    def test_static(self):
+        files = {'/js/theme.js': sha(git('show',BASE+':'+JS))}
+        direct = {'/js/theme.js': JS}
+        bodies, removed = static_changes(BASE,BASE,direct,files,True)
+        self.assertEqual(list(bodies), ['/js/theme.js'])
+        self.assertFalse(removed)
+        self.assertEqual(static_changes(BASE,BASE,direct,files), ({},set()))
+
+    def test_refusals(self):
+        scan = '/lectura/scans/sample/01.webp'
+        files = {scan: sha(b'a'), '/index.html': sha(b'b')}
+        with self.assertRaisesRegex(ValueError,'Média'):
+            api.protect(files,{'/index.html':files['/index.html']},{scan})
+        with self.assertRaisesRegex(ValueError,'Média'):
+            plan(files,{scan:b'c'},set())
+        with self.assertRaisesRegex(ValueError,'Suppression'):
+            api.protect(files,{},set())
+        with self.assertRaisesRegex(ValueError,'retrait'):
+            plan(files,{}, {'/index.html'})
+        with self.assertRaisesRegex(ValueError,'incomplet'):
+            api.validate(files)
+        for path in ('/.env','/../auth','/admin/.secret','/a%2fb','/tmp\\cache'):
+            with self.assertRaises(ValueError):
+                api.safe(path)
+
+    def test_pagination(self):
+        row = dict(path='/a',sha=sha(b'a'))
+        next_page = ([row],{'Link':'<page=2>; rel="next"'})
+        with patch.object(api,'call',side_effect=[next_page,([row],{})]):
+            with self.assertRaisesRegex(ValueError,'Doublon'):
+                api.inventory('/deploys/demo/files')
+        with patch.object(api,'call',return_value=([row],{'X-Total-Count':'2'})):
+            with self.assertRaisesRegex(ValueError,'Total'):
+                api.inventory('/deploys/demo/files')
+
+    def test_resume(self):
+        data = b'public'
+        key = sha(data)
+        bodies = {'/a.js':data,'/b.js':data}
+        files = {path:key for path in bodies}
+        files['/lectura/scans/example.webp'] = sha(b'media')
+        calls = []
+        states = iter(['preparing','uploading','ready','ready'])
+
+        def fake(path,method='GET',body=None):
+            calls.append(method)
+            if method == 'POST':
+                manifest = json.loads(body)
+                self.assertEqual(manifest,{'files':files,'draft':True,'async':True})
+                return {'id':'test'}
+            if method == 'PUT':
+                self.assertEqual(body,data)
+                self.assertEqual(path,'/deploys/test/files/a.js' if path.endswith('a.js')
+                                 else '/deploys/test/files/b.js')
+                return {}
+            return dict(id='test',site_id=api.SITE,state=next(states),required=[key,key])
+
+        with tempfile.TemporaryDirectory() as d, patch.object(api,'CACHE',Path(d)), \
+                patch.object(api,'call',side_effect=fake), patch.object(api.time,'sleep'), \
+                patch.object(api,'active',return_value={'id':'base'}):
+            for _ in range(2):
+                _, job, _ = api.transfer('base',BASE,files,bodies,True)
+                self.assertEqual(job['sent'],{key:len(data)})
+        self.assertEqual(calls.count('POST'),1)
+        self.assertEqual(calls.count('PUT'),1)
+
+
+if __name__ == '__main__':
+    unittest.main()
