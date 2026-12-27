@@ -1,0 +1,35 @@
+{
+  "lib-li-spiritu-de-edgar-de-wahl": {
+    "id": "lib-li-spiritu-de-edgar-de-wahl",
+    "title": "Li spíritu de Edgar de Wahl",
+    "period": "Dorlota Burdon · 2021",
+    "theme": "R",
+    "standalone": true,
+    "total": 5,
+    "source": "https://web.archive.org/web/20230921092836/https://www.ie-munde.com/textus-in-interlingue.html",
+    "pdf": "https://web.archive.org/web/20230810232456id_/https://www.ie-munde.com/get_file.php?id=34492333&vnr=194743",
+    "sha256": "31e5fb51e3d9d53628d518ea06b3137a7f4515d26efeaed473a7adf2cd6cd195"
+  },
+  "lib-li-evangelie-secun-marc": {
+    "id": "lib-li-evangelie-secun-marc",
+    "title": "Li Evangelie secun Marc",
+    "period": "Traductet de Thomas Schmidt · Berlin · 2021",
+    "theme": "D",
+    "standalone": true,
+    "total": 40,
+    "source": "https://web.archive.org/web/20230921092836/https://www.ie-munde.com/textus-in-interlingue.html",
+    "pdf": "https://web.archive.org/web/20230811001146id_/https://www.ie-munde.com/get_file.php?id=34439927&vnr=853617",
+    "sha256": "5e8b8e09800e8939781d77520cc5ae9c9abfe25e0c29d6bd0f3e36847dad4eec"
+  },
+  "lib-le-familia-del-antiquario": {
+    "id": "lib-le-familia-del-antiquario",
+    "title": "Le familia del antiquario",
+    "period": "Carlo Goldoni · Traductet de Tazio Carlevaro · Interlingua e Interlingue · 2019",
+    "theme": "P",
+    "standalone": true,
+    "total": 87,
+    "source": "https://web.archive.org/web/20230921092836/https://www.ie-munde.com/textus-in-interlingue.html",
+    "pdf": "https://www.taziocarlevaro.ch/dds_culturali_letterari/A3%20Goldoni%20Trad%20Carlevaro%20-%20Le%20familia%20antiquario%202019.pdf",
+    "sha256": "fb7d074dfec75ccf2f3b092b1cab44a8cadcfc2adc308bcb3616d2b47eb5408c"
+  }
+}

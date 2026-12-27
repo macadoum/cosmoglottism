@@ -166,3 +166,13 @@ Le [manifeste](sources/biblioteca.json) relie chacun des 110 fichiers du [réper
 Les [six livres de Marcos Cruz](http://ne.alinome.net/ie.descarga.html) sont référencés dans [le catalogue des téléchargements](data/ne_alinome.json). Une seule archive ZIP par titre, celle de la dernière édition proposée, réunit les formats EPUB, PDF et AZW3. Les empreintes SHA-256 portent sur les ZIP originaux. Les liens mènent à l’éditeur, aucune licence de redistribution générale n’étant indiquée dans les archives.
 
 Les quatre titres déjà représentés gardent leur fac-similé et leur texte. Krasina et Grammatica de Interlingue in Interlingue ont des notices numériques sans OCR local. Pour cette grammaire de Fritz Haas, la page indique 0.1.0+20240610 mais le lien, le répertoire du ZIP et la date de l’EPUB concordent sur 0.1.0+20210424. Le nom de fichier correspondant à 2024 renvoie à une page d’erreur.
+
+### Textus in Interlingue · IE-Munde
+
+La [liste du 21 septembre 2023](https://web.archive.org/web/20230921092836/https://www.ie-munde.com/textus-in-interlingue.html) fournit trois [PDF de plusieurs pages](data/ie_munde_libres.json) absents de la bibliothèque. La pagination compte toutes les vues du fichier. Les notices reprennent les titres des PDF. Les pages HTML isolées et le numéro 317 de Cosmoglotta sont hors sélection. Li Litt Prince, Krasina, Cultura classic, Geografie et Historie ont déjà une notice.
+
+- Li spíritu de Edgar de Wahl, 5 pages. Le lien « spiritu » donne le récit seul. L’attribution à Dorlota Burdon suit la notice du recueil dans Cosmoglotta Comunité, numéro 2, vue 7.
+- Li Evangelie secun Marc, 40 pages. Première édition, traduction de Thomas Schmidt, IE Munde, Berlin, février 2021.
+- Le familia del antiquario, 87 pages. Troisième édition bilingue, 2019. Le fichier du traducteur Tazio Carlevaro est identique à la [copie IE-Munde de 2021](https://web.archive.org/web/20210423183138id_/https://www.ie-munde.com/get_file.php?id=34442949&vnr=499622) selon le SHA-256. La capture de 2023 du téléchargement contient un message d’erreur.
+
+La traduction de Goldoni réserve les droits à la maison d’édition et au traducteur. Les deux autres fichiers ne précisent aucune licence de redistribution. La bibliothèque renvoie aux PDF hébergés par le traducteur ou archivés par Internet Archive.

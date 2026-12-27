@@ -20,8 +20,19 @@ assert len(books)==len(content)==len(index)==69
 assert set(library.xpath('//li/@data-book'))==set(content)==set(index)
 digital=data(root/'data/ne_alinome.json')
 assert len(digital)==6
-assert set(library.xpath('//li/@data-digital'))=={key for key,book in digital.items() if book['standalone']}
-assert len(library.xpath('//li[@data-ebook-meta]'))==6
+texts=data(root/'data/ie_munde_libres.json')
+assert not set(texts).intersection(set(content)|set(digital))
+assert len({entry['sha256'] for entry in texts.values()})==len(texts)
+standalone={key for key,book in digital.items() if book['standalone']} | set(texts)
+assert set(library.xpath('//li/@data-digital'))==standalone
+assert len(library.xpath('//li[@data-ebook-meta]'))==len(digital)+len(texts)
+for key,entry in texts.items():
+    assert key==entry['id'] and entry['total']>1
+    card,=library.xpath('//li[@data-digital=$key]',key=key)
+    assert 'Textus in Interlingue' in card.get('data-ebook-meta')
+    assert card.xpath('.//h3/text()')==[entry['title']]
+    assert card.xpath('./small/text()')==[str(entry['total'])+' págines']
+    assert card.xpath('.//a/@href')==[entry['pdf'],entry['pdf'],entry['source']]
 for key,entry in digital.items():
     cards=library.xpath('//li[@data-digital=$key or @data-book=$key]',key=key)
     assert len(cards)==1 and entry['title'] in cards[0].get('data-ebook-meta')

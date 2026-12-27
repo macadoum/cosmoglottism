@@ -27,7 +27,7 @@
 .digital-edition {margin-top:.7rem;display:grid;gap:.22rem;font:600 .85rem/1.4 var(--sans)}
 .digital-edition strong {font-weight:600}
 .digital-edition small {display:block}
-.stacks nav #digital-filter[hidden] {display:none}
+.stacks nav a[hidden] {display:none}
 .volume {text-decoration:none;color:var(--ink)}
 .volume h3 {font-size:1.25rem;line-height:1.16;letter-spacing:-.02em}
 .volume:hover {color:var(--accent)}

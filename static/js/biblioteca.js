@@ -7,7 +7,7 @@ const cards = [...document.querySelectorAll('[data-book], [data-digital]')];
 const topics = [...document.querySelectorAll('.shelves section:not(#revues)')];
 let index;
 form.hidden = false;
-document.getElementById('digital-filter').hidden = false;
+for (const filter of document.querySelectorAll('.digital-filter')) filter.hidden = false;
 form.elements.q.value = new URLSearchParams(location.search).get('q')?.slice(0,160) || '';
 
 async function search() {

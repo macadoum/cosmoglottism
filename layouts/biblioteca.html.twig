@@ -7,7 +7,8 @@
 {% block main %}
 {% import 'thumbnails.html.twig' as thumbs %}
 {% set editions = site.data.ne_alinome %}
-{% set books = site.data.libres|merge(editions|filter(e => e.standalone)) %}
+{% set texts = site.data.ie_munde_libres %}
+{% set books = site.data.libres|merge(editions|filter(e => e.standalone))|merge(texts) %}
 {% set guide = site.data.biblioteca %}
 <main class="frame" id="contenete">
   <header class="shelf-head">
@@ -29,7 +30,8 @@
       {% for key,topic in guide.themes %}
         <a href="#{{ key }}">{{ topic }} <small>{{ books|filter(b => b.theme == key)|length }}</small></a>
       {% endfor %}
-      <a href="/biblioteca/?q=Ne%20Alinome" id="digital-filter" hidden>Ne Alinome <small>{{ editions|length }}</small></a>
+      <a href="/biblioteca/?q=Ne%20Alinome" class="digital-filter" hidden>Ne Alinome <small>{{ editions|length }}</small></a>
+      <a href="/biblioteca/?q=Textus%20in%20Interlingue" class="digital-filter" hidden>IE-Munde · Textus <small>{{ texts|length }}</small></a>
       <a href="#revues">Revúes <small>{{ guide.revues|length }}</small></a>
     </nav>
     <div class="shelves">
@@ -39,9 +41,10 @@
         <ul class="volumes">
         {% for book in books|filter(b => b.theme == key)|sort((a,b) => a.title <=> b.title) %}
           {% set digital = editions[book.id]|default(null) %}
-          <li {% if book.standalone|default %}data-digital{% else %}data-book{% endif %}="{{ book.id }}"{% if digital %} data-ebook-meta="{{ digital.title }} · {{ digital.period }} · Ne Alinome · Marcos Cruz"{% endif %}>
+          {% set text = texts[book.id]|default(null) %}
+          <li {% if book.standalone|default %}data-digital{% else %}data-book{% endif %}="{{ book.id }}"{% if digital %} data-ebook-meta="{{ digital.title }} · {{ digital.period }} · Ne Alinome · Marcos Cruz"{% elseif text %} data-ebook-meta="IE-Munde · Textus in Interlingue"{% endif %}>
             {% if book.standalone|default %}
-            <a class="volume" href="{{ digital.source }}">
+            <a class="volume" href="{{ text ? text.pdf : digital.source }}">
               <span class="digital-cover" aria-hidden="true">{{ book.title|slice(0,1) }}</span>
               <h3>{{ book.title }}</h3>
             </a>
@@ -59,7 +62,13 @@
               {% if book.parallel|default %}<a href="{{ book.parallel }}">Textu bilingue</a>{% endif %}
             </div>
             {% endif %}
-            {% if digital %}
+            {% if text %}
+            <small>{{ text.total }} págines</small>
+            <div class="access">
+              <a href="{{ text.pdf }}" aria-label="PDF · {{ text.title }}">PDF ↗</a>
+              <a href="{{ text.source }}">IE-Munde ↗</a>
+            </div>
+            {% elseif digital %}
             <div class="digital-edition">
               {% if digital.title != book.title %}<strong>{{ digital.title }}</strong>{% endif %}
               <a href="{{ digital.archive }}" aria-label="Descargar {{ digital.title }} (ZIP)">Descargar ZIP ↗</a>
