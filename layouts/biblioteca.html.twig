@@ -1,10 +1,11 @@
 {% extends 'base.html.twig' %}
+{% set sectionStyles = ['css/biblioteca.css'] %}
 {% block body_class %}library{% endblock %}
 {% block head %}
-<link rel="stylesheet" href="/css/biblioteca.css">
 <script type="module" src="/js/biblioteca.js"></script>
 {% endblock %}
 {% block main %}
+{% import 'thumbnails.html.twig' as thumbs %}
 {% set books = site.data.libres %}
 {% set guide = site.data.biblioteca %}
 <main class="frame" id="contenete">
@@ -37,7 +38,7 @@
         {% for book in books|filter(b => b.theme == key)|sort((a,b) => a.title <=> b.title) %}
           <li data-book="{{ book.id }}">
             <a class="volume" href="{{ book.url }}">
-              <img src="{{ book.cover }}" width="90" height="128" alt="" loading="lazy">
+              <img src="{{ book.cover }}" {{ thumbs.sources(book.cover, [96,192], '90px') }} width="90" height="128" alt="" loading="lazy">
               <h3>{{ book.title }}</h3>
             </a>
             <p>{{ book.period }}</p>

@@ -7,7 +7,6 @@
   <article class="list-item">
     <h2><a href="{{ url(entry) }}">{{ entry.title }}</a></h2>
     {% if entry.date is defined and entry.date %}<time datetime="{{ entry.date|date('c') }}">{{ entry.date|format_date('long') }}</time>{% endif %}
-    {% if entry.description|default %}<p>{{ entry.description }}</p>{% endif %}
   </article>
   {% endfor %}
 </main>

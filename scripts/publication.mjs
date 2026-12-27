@@ -1,0 +1,77 @@
+import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
+import { dirname, join, relative, sep } from 'node:path';
+
+const data = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
+
+function metadata() {
+  const pages = new Map();
+  function add(path, description, image) {
+    if (!path) return;
+    const filename = path === '/' ? 'index.md' : path.slice(1,-1) + '.md';
+    pages.set(filename, {description, image});
+  }
+  add('/', 'Archives digital de Kosmoglott e Cosmoglotta in Occidental-Interlingue. Explora li númeres per annu, autor o tema.', '/illustrationes/a56/covriment.webp');
+  add('/annus/', 'Kosmoglott e Cosmoglotta de 1922 a 1950. Trova un númere per annu, mensu e serie.');
+  add('/autores/', 'Índex de autores e signatures in li revúes in Occidental-Interlingue, con ligamines al articules.');
+  add('/cronologie/', 'Cronologie del historie de Occidental-Interlingue con documentes e articules del archives.');
+  add('/sercha/', 'Serchar paroles e frases in li revúes, libres e documentes in Occidental-Interlingue.');
+  add('/biblioteca/', 'Libres e documentes in Occidental-Interlingue, grupat per tema, con facsimiles e textus.');
+  add('/biblioteca/zalosti-textu/', 'Žalosti · Li textu original e li traduction in Occidental, un apu li altri.');
+  add('/serie-b-1949-1950/', 'Li ott ultim númeres de Cosmoglotta, serie B, de 1949 a 1950. Facsimiles del ÖNB.');
+  add('/helvetia/', 'Helvetia e Svissia, organ del Sviss Association por Occidental. Númeres de 1928 a 1933.');
+  add('/ie-munde/', 'IE-Munde · Novas, litteratura e lectiones de conversation in Interlingue, de 2010 a 2015.');
+  add('/cosmoglotta-1951/', 'Cosmoglotta de 1951 a 1972. Númeres conservat pos li serie de 1922 a 1950.');
+  add('/cosmoglotta-modern/', 'Cosmoglotta modern · Organ oficial del Interlingue-Union, de 2020 a 2026.');
+  add('/cosmoglotta-comunite/', 'Cosmoglotta Comunité · Revúe del comunité de Interlingue, desde octobre 2025.');
+  for (const issue of data('catalogue')) {
+    const label = issue.title + ' · ' + issue.period;
+    const cover = issue.cover?.web;
+    add(issue.path, label + (issue.facsimile_path ? ' · Edition digital in Occidental.' : ' · Notice bibliografic.'), cover);
+    add(issue.facsimile_path, 'Facsimile · ' + label + ' · ' + issue.scan_provider, cover);
+  }
+  for (const collection of ['helvetia','continuation','periodica','libres']) {
+    for (const item of data(collection)) {
+      add(item.path, [item.title,item.period,item.topic,item.total + ' págines'].filter(Boolean).join(' · '), item.cover);
+    }
+  }
+  const drawings = data('jonathan_drawings');
+  add('/salute-jonathan/', 'Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman por aprender Occidental.', drawings[1][0].path);
+  for (const c of data('jonathan')) {
+    add(c.path, 'Salute, Jonathan! · ' + c.title + ' · ' + c.excerpt, drawings[c.n][0].path);
+  }
+  return pages;
+}
+
+// Supply Cecil with enriched front matter without rewriting the imported editions.
+export function withPublicationPages(build) {
+  const entries = metadata();
+  mkdirSync('.cache', {recursive:true});
+  const dir = mkdtempSync('.cache/publication-');
+  try {
+    for (const file of readdirSync('pages', {recursive:true, withFileTypes:true})) {
+      if (!file.isFile()) continue;
+      const source = join(file.parentPath, file.name);
+      const name = relative('pages', source).split(sep).join('/');
+      const target = join(dir, 'pages', name);
+      const stat = statSync(source);
+      const original = readFileSync(source, 'utf8');
+      const info = entries.get(name);
+      const hidden = name === '404.md' || name.startsWith('lectura/');
+      const lines = [];
+      if (hidden) lines.push('metatags:', '  robots: "noindex,follow"');
+      if (info) {
+        lines.push('description: ' + JSON.stringify(info.description));
+        if (info.image) lines.push('share_image: ' + JSON.stringify(info.image));
+      }
+      mkdirSync(dirname(target), {recursive:true});
+      const enriched = lines.length ? original.replace(/^---\r?\n/, () => '---\n' + lines.join('\n') + '\n') : original;
+      writeFileSync(target, enriched);
+      utimesSync(target, stat.atime, stat.mtime);
+    }
+    const config = dir + '/pages.yml';
+    writeFileSync(config, 'pages:\n  dir: ' + dir + '/pages\n');
+    build('--config=' + config);
+  } finally {
+    rmSync(dir, {recursive:true, force:true});
+  }
+}

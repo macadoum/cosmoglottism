@@ -100,6 +100,8 @@ try {
     await modal.waitFor();
     const displayed=modal.locator('img');
     await displayed.evaluate(img=>img.decode());
+    assert(await pictures.first().evaluate(img=>img.currentSrc!==img.src));
+    assert(await displayed.evaluate(img=>img.currentSrc===img.src));
     assert.equal(await displayed.getAttribute('src'),await pictures.first().getAttribute('src'));
     if(n===2){
       await fit('gallery',1240);

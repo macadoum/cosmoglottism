@@ -20,6 +20,11 @@ output:
   dir: _site
 data:
   ext: [json]
+assets:
+  dir: static
+metatags:
+  title:
+    divider: ' · '
 layouts:
   autoescape: html
   images:

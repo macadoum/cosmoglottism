@@ -1,0 +1,19 @@
+{% extends '_default/list.atom.twig' %}
+{% block feed -%}
+  {# Pair the scan shelf with the corresponding indexable editions. #}
+  {%- if url(page) == '/lectura/' -%}
+    {%- set items = site.pages.showable|filter(p => p.layout|default == 'bulletin')|sort_by_date -%}
+  {%- endif -%}
+  {% set items = items|filter(p => 'noindex' not in (p.metatags.robots ?? '') and (p.description|default or p.content|trim)) %}
+  {{- parent() -}}
+{% endblock %}
+{% block entry %}
+    <id>{{ url(item, {canonical:true}) }}</id>
+    <title>{{ item.title|e }}</title>
+    <updated>{{ item.updated|default(item.date)|date('c') }}</updated>
+    <link href="{{ url(item, {canonical:true}) }}" rel="alternate" type="text/html" />
+    <summary>{{ item.description|default(item.content|striptags|trim|slice(0,180))|e }}</summary>
+    {% if item.content|trim %}
+    <content type="html">{{ item.content|absolute_urls|e }}</content>
+    {% endif %}
+{% endblock %}

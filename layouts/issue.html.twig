@@ -1,4 +1,5 @@
 {% extends 'base.html.twig' %}
+{% set sectionStyles = ['css/reading.css'] %}
 {% set collection = site.data.catalogue %}
 {% set issue = collection|filter(n => n.id == page.issue_id)|first %}
 {% block body_class %}issue-page {{ issue.style }}{% endblock %}
@@ -6,7 +7,6 @@
 {% set reader = site.data.readers|default([])|filter(r => r.id == issue.id)|first %}
 {% block head %}
 {% if issue.transcript is defined or site.data.ocr[issue.id] is defined %}
-  <link rel="stylesheet" href="/css/reading.css">
   <script type="module" src="/js/issue.js"></script>
 {% endif %}
 {% endblock %}

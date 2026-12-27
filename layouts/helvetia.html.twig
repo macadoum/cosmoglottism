@@ -1,7 +1,9 @@
 {% extends 'base.html.twig' %}
+{% set sectionStyles = ['css/helvetia.css'] %}
 {% block body_class %}swiss{% if page.series_code|default('H') != 'H' %} periodical{% endif %}{% if page.series_code|default == 'G' %} continuation{% endif %}{% endblock %}
-{% block head %}<link rel="stylesheet" href="/css/helvetia.css"><script defer src="/js/periodica.js"></script>{% endblock %}
+{% block head %}<script defer src="/js/periodica.js"></script>{% endblock %}
 {% block main %}
+{% import 'thumbnails.html.twig' as thumbs %}
 {% set series = page.series_code|default('H') %}
 {% set issues = series == 'H' ? site.data.helvetia : site.data.continuation|merge(site.data.periodica)|filter(n => n.series == series) %}
 {% set years = issues|map(n => n.year)|reduce((years,y) => y in years ? years : years|merge([y]),[]) %}
@@ -33,7 +35,7 @@
       </form>
     </div>
     <a class="swiss-lead" href="{{ last.url }}" aria-label="{{ last.title }} · {{ last.period }}">
-      <img src="{{ last.cover }}" alt="{{ last.title }} · {{ last.period }}">
+      <img src="{{ last.cover }}" {{ thumbs.sources(last.cover, [360,720], '(max-width: 940px) 240px, 360px') }} alt="{{ last.title }} · {{ last.period }}">
     </a>
   </header>
   <nav class="swiss-years" aria-label="Ear al annu">
@@ -77,7 +79,7 @@
         {% for issue in issues|filter(n => n.year == year) %}
         <li>
           <a href="{{ issue.url }}">
-            <img src="{{ issue.cover }}" alt="" loading="lazy">
+            <img src="{{ issue.cover }}" {{ thumbs.sources(issue.cover, [288,576], '(max-width: 700px) 46vw, 270px') }} alt="" loading="lazy">
             <span class="swiss-number">{{ issue.publication }} · Nr {{ issue.number }}</span>
             <strong>{{ issue.period|split(' ')|first }}</strong>
             <span class="swiss-source">{{ issue.total }} images · {{ issue.status }}</span>

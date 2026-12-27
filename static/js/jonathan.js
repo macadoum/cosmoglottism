@@ -14,6 +14,8 @@ function gallery(dialog) {
     index = (position + triggers.length) % triggers.length;
     const trigger = triggers[index];
     const image = trigger.querySelector('img').cloneNode();
+    image.removeAttribute('srcset');
+    image.removeAttribute('sizes');
     image.loading = 'eager';
     picture.replaceChildren(image);
     const legend = trigger.nextElementSibling;

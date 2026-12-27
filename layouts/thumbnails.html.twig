@@ -1,0 +1,19 @@
+{% macro sources(path, widths, sizes, checksum = '') -%}
+  {# A remote build may reuse the verified variants of this exact drawing. #}
+  {%- set cached = site.data.thumbnails[path]|default({}) -%}
+  {%- if not checksum or cached.sha256|default != checksum or widths|filter(w => cached[w] is not defined)|length -%}
+    {%- set cached = {} -%}
+  {%- endif -%}
+  {%- if not cached %}{% set source = asset(path|trim('/')) %}{% endif -%}
+  {%- set variants = [] -%}
+  {%- for w in widths -%}
+    {%- if cached[w] is defined -%}
+      {%- set variants = variants|merge([cached[w] ~ ' ' ~ w ~ 'w']) -%}
+    {%- elseif w < source.width -%}
+      {%- set variants = variants|merge([url(source|resize(w)) ~ ' ' ~ w ~ 'w']) -%}
+    {%- elseif loop.first or widths[loop.index0 - 1] < source.width -%}
+      {%- set variants = variants|merge([path ~ ' ' ~ source.width ~ 'w']) -%}
+    {%- endif -%}
+  {%- endfor -%}
+  srcset="{{ variants|join(', ') }}" sizes="{{ sizes }}"
+{%- endmacro %}

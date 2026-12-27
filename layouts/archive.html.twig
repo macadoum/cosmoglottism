@@ -1,4 +1,5 @@
 {% extends 'base.html.twig' %}
+{% set sectionStyles = ['css/helvetia.css', 'css/archive.css'] %}
 {% set collection = site.data.catalogue %}
 {% set available = site.data.readers|default([])|map(r => r.id) %}
 {% for reader in site.data.readers|default([]) %}
@@ -8,10 +9,9 @@
 {% endfor %}
 {% block body_class %}archive-page{% endblock %}
 {% block head %}
-<link rel="stylesheet" href="/css/helvetia.css">
-<link rel="stylesheet" href="/css/archive.css">
 <script defer src="/js/archive.js"></script>{% endblock %}
 {% block main %}
+{% import 'thumbnails.html.twig' as thumbs %}
 <main id="contenete">
   <section class="archive-intro frame">
     <div class="intro-copy">
@@ -28,7 +28,7 @@
       {% for id in ['a56', 'a109', 'a112'] %}
         {% set issue = collection|filter(n => n.id == id)|first %}
         <a href="{{ issue.id in available ? '/lectura/' ~ issue.id ~ '/' : issue.path }}" aria-label="Leer {{ issue.title }} · {{ issue.period }}">
-          <img src="{{ issue.cover.web }}" alt="" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}">
+          <img src="{{ issue.cover.web }}" {{ thumbs.sources(issue.cover.web, [112,192,384], '(max-width: 760px) 89px, 177px') }} alt="" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}">
         </a>
       {% endfor %}
     </div>

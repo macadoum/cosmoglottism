@@ -2,12 +2,13 @@ import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { publishBulletins } from './helvetia.mjs';
+import { withPublicationPages } from './publication.mjs';
 import { phar } from './cecil.mjs';
 
 function run(tool, args) {
   const result = spawnSync(tool, args, { stdio: 'inherit' });
   if (result.error) throw result.error;
-  if (result.status !== 0) process.exit(result.status ?? 1);
+  if (result.status !== 0) throw new Error(tool + ' exited with status ' + result.status);
 }
 
 const netlifyUrl = process.env.CONTEXT === 'production' ? process.env.URL : process.env.DEPLOY_PRIME_URL;
@@ -28,7 +29,8 @@ writeFileSync('data/archive_views.json', JSON.stringify(archiveViews));
 
 // Share the controls with the independent facsimile theme.
 copyFileSync('themes/cosmoglotta-facsimile/layouts/viewer.html.twig','layouts/helvetia-controls.html.twig');
-run(process.env.PHP_BIN || 'php', [phar, 'build', '--no-interaction', '--no-ansi', ...options]);
+withPublicationPages(config => run(process.env.PHP_BIN || 'php',
+  [phar, 'build', config, '--no-interaction', '--no-ansi', ...options]));
 publishBulletins();
 copyFileSync('_site/404/index.html', '_site/404.html');
 const pagefind = fileURLToPath(new URL('../node_modules/pagefind/lib/runner/bin.cjs', import.meta.url));

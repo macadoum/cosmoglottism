@@ -4,14 +4,37 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title }}{% if page.title != 'Cosmoglotta' %} · Cosmoglotta{% endif %}</title>
-  {% if layoutName == 'jonathan' %}<meta name="description" content="Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman in Occidental.">{% else %}
-  <meta name="description" content="Archives digital de Cosmoglotta, Helvetia, Svissia e IE-Munde in Occidental-Interlingue.">{% endif %}
+  {% embed 'partials/metatags.html.twig' %}
+    {% block title %}{{ page.title }}{% if page.title != 'Cosmoglotta' %} · Cosmoglotta{% endif %}{% endblock %}
+    {% block description -%}
+      {%- if page.description|default -%}{{ page.description }}
+      {%- elseif page.pages is defined -%}{{ page.title }} · {{ page.pages|length }} documentes del archives de Cosmoglotta.
+      {%- else -%}{{ site.description }}
+      {%- endif -%}
+    {%- endblock %}
+    {# The parent reads its rendered description back into these attributes.
+       Pass the original text so quotes and ampersands are escaped only once. #}
+    {% block metatags_og %}
+      {% set opengraph = opengraph|merge({title: page.title, description: page.description|default(opengraph.description)}) %}
+      {{- parent() -}}
+    {% endblock %}
+    {% block metatags_twitter %}
+      {% set opengraph = opengraph|merge({title: page.title, description: page.description|default(opengraph.description)}) %}
+      {{- parent() -}}
+    {% endblock %}
+  {% endembed %}
+  {% if page.share_image|default %}
+  <meta property="og:image" content="{{ url(page.share_image, {canonical:true}) }}">
+  <meta name="twitter:image" content="{{ url(page.share_image, {canonical:true}) }}">
+  {% endif %}
+  {% if layoutName != 'missing' and page.type != 'homepage' %}
+  <link rel="alternate" type="application/atom+xml" title="Cosmoglotta" href="/atom.xml">
+  {% endif %}
   <script src="/js/theme.js"></script>
-  <link rel="stylesheet" href="/css/revue.css">
+  {% set styles = ['css/revue.css']|merge(sectionStyles|default([]))|merge(['css/theme.css']) %}
+  <link rel="stylesheet" href="{{ url(asset(styles)) }}">
   <script defer src="/js/publications.js"></script>
   {% block head %}{% endblock %}
-  <link rel="stylesheet" href="/css/theme.css">
 </head>
 <body class="{% block body_class %}{% endblock %}">
   <a class="skip" href="#contenete">Ear al contenete</a>

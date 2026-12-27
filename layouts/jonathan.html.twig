@@ -1,13 +1,14 @@
 {% extends 'base.html.twig' %}
+{% set sectionStyles = ['css/jonathan.css'] %}
 {% set book = site.data.jonathan %}
 {% set n = page.chapter|default(0) %}
 {% set drawings = site.data.jonathan_drawings[n]|default([]) %}
 {% block body_class %}book-page{% endblock %}
 {% block head %}
-<link rel="stylesheet" href="/css/jonathan.css">
 <script type="module" src="/js/jonathan.js"></script>
 {% endblock %}
 {% block main %}
+{% import 'thumbnails.html.twig' as thumbs %}
 <main class="frame novel" id="contenete" data-chapter="{{ n }}">
   <div class="book-tools">
     {% if n %}<a href="/salute-jonathan/#grup-{{ ((n - 1) / 10)|round(0,'floor') * 10 + 1 }}">← Salute, Jonathan!</a>
@@ -90,7 +91,7 @@
       {% if pic.name != 'Speech_bubble.svg' %}
       <figure>
 {% if drawings %}
-        {% set drawing = drawings[loop.index0] %}<button class="illustration" type="button" aria-haspopup="dialog"><img src="{{ drawing.path }}" loading="{{ loop.first ? 'eager' : 'lazy' }}" alt="{{ drawing.alt }}" width="{{ pic.w }}" height="{{ drawing.height|default(pic.h) }}"></button>
+        {% set drawing = drawings[loop.index0] %}<button class="illustration" type="button" aria-haspopup="dialog"><img src="{{ drawing.path }}" {{ thumbs.sources(drawing.path, [256,512,768], '(max-width: 800px) 47vw, (max-width: 1072px) 23vw, 240px', drawing.sha256) }} loading="{{ loop.first ? 'eager' : 'lazy' }}" alt="{{ drawing.alt }}" width="{{ pic.w }}" height="{{ drawing.height|default(pic.h) }}"></button>
 {% else %}
         <a href="{{ pic.source }}" aria-label="Wikimedia Commons · {{ pic.name }}"><img src="{{ pic.path }}" loading="lazy" alt="" width="{{ pic.w }}" height="{{ pic.h }}"></a>
 {% endif %}
