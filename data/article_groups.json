@@ -1,0 +1,418 @@
+{
+  "a136": {
+    "groups": [
+      {
+        "parts": [
+          "front",
+          "art-6"
+        ],
+        "title": "Cosmoglotta — Nr. 136"
+      },
+      {
+        "parts": [
+          "art-autonomie",
+          "art-89",
+          "art-107",
+          "art-130",
+          "art-156",
+          "art-188",
+          "art-206",
+          "art-218",
+          "art-246",
+          "art-254",
+          "art-273",
+          "art-281"
+        ],
+        "title": "Autonomie e Regularitá in li lingue international"
+      }
+    ],
+    "omit": [
+      "art-6",
+      "art-7",
+      "art-13",
+      "art-107",
+      "art-130",
+      "art-156",
+      "art-188",
+      "art-206",
+      "art-218",
+      "art-246",
+      "art-254",
+      "art-273",
+      "art-281"
+    ],
+    "titles": {
+      "art-89": "Autonomie e Regularitá in li lingue international"
+    }
+  },
+  "a138": {
+    "groups": [
+      {
+        "parts": [
+          "art-276",
+          "art-280"
+        ],
+        "title": "ASTONANT RESULTATES DE UN METAMORFOSE!"
+      }
+    ],
+    "omit": [
+      "art-280"
+    ],
+    "titles": {
+      "art-276": "ASTONANT RESULTATES DE UN METAMORFOSE!"
+    }
+  },
+  "a140": {
+    "groups": [
+      {
+        "parts": [
+          "front",
+          "art-6"
+        ],
+        "title": "Cosmoglotta — Nr. 140"
+      },
+      {
+        "parts": [
+          "art-51",
+          "art-62",
+          "art-99",
+          "art-103",
+          "art-113",
+          "art-137",
+          "art-156",
+          "art-166",
+          "art-182",
+          "art-210",
+          "art-220",
+          "art-233",
+          "art-241",
+          "art-266",
+          "art-276",
+          "art-291",
+          "art-295"
+        ],
+        "title": "VICTORIE del NATURALITÁ"
+      }
+    ],
+    "omit": [
+      "art-6",
+      "art-10",
+      "art-16",
+      "art-62",
+      "art-99",
+      "art-103",
+      "art-113",
+      "art-137",
+      "art-156",
+      "art-166",
+      "art-182",
+      "art-210",
+      "art-220",
+      "art-233",
+      "art-241",
+      "art-266",
+      "art-276",
+      "art-291",
+      "art-295"
+    ],
+    "titles": {
+      "art-51": "VICTORIE del NATURALITÁ"
+    }
+  },
+  "a141": {
+    "groups": [
+      {
+        "parts": [
+          "front",
+          "art-6"
+        ],
+        "title": "Cosmoglotta — Nr. 141"
+      }
+    ],
+    "omit": [
+      "art-6"
+    ],
+    "titles": {}
+  },
+  "a143": {
+    "groups": [
+      {
+        "parts": [
+          "front",
+          "art-6"
+        ],
+        "title": "Cosmoglotta — Nr. 143"
+      }
+    ],
+    "omit": [
+      "art-6"
+    ],
+    "titles": {
+      "art-163": "Pensas"
+    }
+  },
+  "a144": {
+    "groups": [
+      {
+        "parts": [
+          "front",
+          "art-9"
+        ],
+        "title": "Cosmoglotta — Nr. 144"
+      },
+      {
+        "parts": [
+          "art-451",
+          "art-455",
+          "art-469",
+          "art-479",
+          "art-486",
+          "art-493"
+        ],
+        "title": "ACTUALITÁS SCIENTIC"
+      }
+    ],
+    "omit": [
+      "art-9",
+      "art-11",
+      "art-455",
+      "art-469",
+      "art-479",
+      "art-486",
+      "art-493"
+    ],
+    "titles": {
+      "art-451": "ACTUALITÁS SCIENTIC"
+    }
+  },
+  "a145": {
+    "groups": [
+      {
+        "parts": [
+          "art-132",
+          "art-134",
+          "art-144",
+          "art-150",
+          "art-165",
+          "art-173",
+          "art-191",
+          "art-197"
+        ],
+        "title": "UNIVERSEL, UN NOV LINGUE FILOSOFIC"
+      }
+    ],
+    "omit": [
+      "art-134",
+      "art-144",
+      "art-150",
+      "art-165",
+      "art-173",
+      "art-191",
+      "art-197"
+    ],
+    "titles": {
+      "art-132": "UNIVERSEL, UN NOV LINGUE FILOSOFIC"
+    }
+  },
+  "a148": {
+    "groups": [
+      {
+        "parts": [
+          "art-282",
+          "art-286"
+        ],
+        "title": "NOR CONCURSES"
+      }
+    ],
+    "omit": [
+      "art-286"
+    ],
+    "titles": {
+      "art-282": "NOR CONCURSES"
+    }
+  },
+  "a152": {
+    "groups": [
+      {
+        "parts": [
+          "art-29",
+          "art-33",
+          "art-41",
+          "art-58",
+          "art-64"
+        ],
+        "title": "POLITICA E LINGUE INTERNATIONAL"
+      }
+    ],
+    "omit": [
+      "art-33",
+      "art-41",
+      "art-58",
+      "art-64"
+    ],
+    "titles": {
+      "art-29": "POLITICA E LINGUE INTERNATIONAL"
+    }
+  },
+  "a153": {
+    "groups": [
+      {
+        "parts": [
+          "art-occitan",
+          "art-152",
+          "art-189"
+        ],
+        "title": "Li lingue Occitan"
+      }
+    ],
+    "omit": [
+      "art-189",
+      "art-210"
+    ],
+    "titles": {
+      "art-152": "Li lingue Occitan"
+    }
+  },
+  "a154": {
+    "groups": [
+      {
+        "parts": [
+          "art-79",
+          "art-85"
+        ],
+        "title": "LI MAL PRINCIPE"
+      }
+    ],
+    "omit": [
+      "art-85"
+    ],
+    "titles": {
+      "art-79": "LI MAL PRINCIPE"
+    }
+  },
+  "a155": {
+    "groups": [
+      {
+        "parts": [
+          "front",
+          "art-7"
+        ],
+        "title": "Cosmoglotta — Nr. 155"
+      },
+      {
+        "parts": [
+          "art-11",
+          "art-17",
+          "art-41",
+          "art-55",
+          "art-67",
+          "art-73",
+          "art-92",
+          "art-107",
+          "art-123",
+          "art-136",
+          "art-140",
+          "art-146",
+          "art-154",
+          "art-158",
+          "art-169",
+          "art-173",
+          "art-179",
+          "art-193",
+          "art-197",
+          "art-212",
+          "art-218",
+          "art-231",
+          "art-264",
+          "art-296",
+          "art-311"
+        ],
+        "title": "Li expression del Sentimentes · Prim lingue international"
+      }
+    ],
+    "omit": [
+      "art-7",
+      "art-17",
+      "art-41",
+      "art-55",
+      "art-67",
+      "art-73",
+      "art-92",
+      "art-107",
+      "art-123",
+      "art-136",
+      "art-140",
+      "art-146",
+      "art-154",
+      "art-158",
+      "art-169",
+      "art-173",
+      "art-179",
+      "art-193",
+      "art-197",
+      "art-212",
+      "art-218",
+      "art-231",
+      "art-233",
+      "art-264",
+      "art-296",
+      "art-311"
+    ],
+    "titles": {
+      "art-11": "Li expression del Sentimentes · Prim lingue international"
+    }
+  },
+  "a156": {
+    "groups": [
+      {
+        "parts": [
+          "art-307",
+          "art-311"
+        ],
+        "title": "VERS LI COMPRENSION INTERNATIONAL"
+      }
+    ],
+    "omit": [
+      "art-311"
+    ],
+    "titles": {
+      "art-307": "VERS LI COMPRENSION INTERNATIONAL"
+    }
+  },
+  "a157": {
+    "groups": [
+      {
+        "parts": [
+          "art-11",
+          "art-15",
+          "art-31"
+        ],
+        "title": "LI REDACTION DE COSMOGLOTTA"
+      }
+    ],
+    "omit": [
+      "art-15",
+      "art-31"
+    ],
+    "titles": {
+      "art-11": "LI REDACTION DE COSMOGLOTTA"
+    }
+  },
+  "b65": {
+    "groups": [
+      {
+        "parts": [
+          "art-21",
+          "art-23"
+        ],
+        "title": "Friedrich Nietsche e li lingue international"
+      }
+    ],
+    "omit": [
+      "art-23"
+    ],
+    "titles": {
+      "art-21": "Friedrich Nietsche e li lingue international"
+    }
+  }
+}

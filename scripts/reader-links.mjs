@@ -11,8 +11,12 @@ export function readerLinks(id, document, ocr, citations) {
   const tabs = JSON.parse(read(id + '/tabs.json'));
   const sections = new Map();
   for (const tab of tabs) {
-    const { articles, pages } = JSON.parse(read(tab + '/issue.json'));
+    const { articles, pages, aliases = {} } = JSON.parse(read(tab + '/issue.json'));
     const { zones } = JSON.parse(read(tab + '/zones.json'));
+    for (const alias of Object.keys(aliases)) {
+      const covered = new Set(zones.filter(z => z.anchor === alias).map(z => z.page));
+      sections.set(alias, { target: alias, pages: pages.filter(p => covered.has(p.id)) });
+    }
     for (const article of articles) {
       const covered = new Set(zones.filter(z => z.article === article.id).map(z => z.page));
       const prefix = tab === id ? '' : tab + '/';
@@ -68,7 +72,7 @@ export function readerLinks(id, document, ocr, citations) {
       if (citations && !citations.has(citation)) citations.set(citation, target.split('/').at(-1));
       const number = Number(block.dataset.view) || marks.get(block);
       const view = provisional && (number || ocr.articles.find(a => a.id === key)?.view);
-      const page = pages.find(p => provisional ? p.view === view :
+      const page = pages.find(p => provisional ? (entry.target.startsWith('s') && entry.target.includes('/') ? p.id === 'p-'+view : p.view === view) :
         p.key === number || p.label === 'Págine ' + number ||
         p.label.endsWith('· Págine ' + number) || p.label === 'Image ' + number) || pages[0];
       const fragment = page ? target + '/' + page.id : target;

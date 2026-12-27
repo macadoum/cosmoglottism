@@ -1,0 +1,14 @@
+<div class="reading ocr-supplement" data-pagefind-body data-title="{{ issue.title }}" data-period="{{ issue.period }}"
+     data-series="{{ issue.series }}" data-year="{{ issue.year }}"
+     data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">
+  <h2 data-pagefind-ignore="all">{{ supplement.title }} · OCR</h2>
+  <p class="editorial-note" data-pagefind-ignore="all">Transcription provisori. Ples verificar li textu per li facsimile.</p>
+  {% for a in supplement.articles %}
+  <details class="references" open id="ocr-{{ a.id }}">
+    <summary>{{ a.title|e }}</summary>
+    {% for part in a.parts %}
+      {% for p in part.paragraphs %}<p data-view="{{ part.view }}">{{ p|e|nl2br }}</p>{% endfor %}
+    {% endfor %}
+  </details>
+  {% endfor %}
+</div>

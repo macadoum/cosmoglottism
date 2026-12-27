@@ -1,6 +1,7 @@
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
+import { reviewReaders } from './review-readers.mjs';
 import { publishBulletins } from './helvetia.mjs';
 import { withPublicationPages } from './publication.mjs';
 import { phar } from './cecil.mjs';
@@ -31,6 +32,7 @@ writeFileSync('data/archive_views.json', JSON.stringify(archiveViews));
 copyFileSync('themes/cosmoglotta-facsimile/layouts/viewer.html.twig','layouts/helvetia-controls.html.twig');
 withPublicationPages(config => run(process.env.PHP_BIN || 'php',
   [phar, 'build', config, '--no-interaction', '--no-ansi', ...options]));
+reviewReaders('_site/lectura');
 publishBulletins();
 copyFileSync('_site/404/index.html', '_site/404.html');
 const pagefind = fileURLToPath(new URL('../node_modules/pagefind/lib/runner/bin.cjs', import.meta.url));

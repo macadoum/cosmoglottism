@@ -1,0 +1,29 @@
+{% extends 'base.html.twig' %}
+{% set sectionStyles = ['css/reading.css'] %}
+{% set issue = site.data.facsimile_ocr[page.issue_id] %}
+{% block head %}<script type="module" src="/js/issue.js"></script>{% endblock %}
+{% block body_class %}issue-page bulletin{% endblock %}
+{% block main %}
+<main class="frame" id="contenete">
+  <header class="issue-masthead">
+    <h1>{{ issue.title }}</h1>
+    <div class="issue-deck"><p>{{ issue.period }}</p>
+      <a href="{{ issue.scan }}">ANNO / Österreichische Nationalbibliothek</a>
+      <a href="{{ issue.iiif }}">Manifest IIIF</a>
+    </div>
+  </header>
+  {% set reader = site.data.readers is defined ? '/lectura/' ~ issue.id ~ '/' : '' %}
+  <nav class="reading-modes" data-reader="{{ reader }}"><a href="{{ reader|default(issue.scan) }}">Facsimile</a></nav>
+  <div class="issue-body">
+    <aside class="issue-side">
+      <details class="contents" open>
+        <summary>Contenete</summary>
+        <nav aria-label="Contenete"><ol>
+          {% for a in issue.articles %}<li><a href="#ocr-{{ a.id }}">{{ a.title|e }}</a></li>{% endfor %}
+        </ol></nav>
+      </details>
+    </aside>
+    {% include 'ocr-text.html.twig' with {supplement: issue} %}
+  </div>
+</main>
+{% endblock %}

@@ -78,15 +78,16 @@ async function start() {
     } catch { /* Ignore incomplete bookmarks. */ }
   }
 
-  // The last B issues and several supplements have images but no transcription.
+  // A standalone reader can show a continuous sequence of scans.
   const sequence = document.createElement('div');
   sequence.id = 'sequence';
   sequence.hidden = true;
   sequence.tabIndex = 0;
   $('main').append(sequence);
+  let selectedPart;
   let fallback = false;
   function updateViews() {
-    fallback = !main.reading || issue.extracts || !issue.articles.length;
+    fallback = !main.reading || !issue.articles.length;
     const url = new URL(main.reading || location.pathname, location.origin);
     url.searchParams.set('letura','continuat');
     if (active || focusedPage || issue !== main || mode !== 'single') url.searchParams.set('de',hash().slice(1));
@@ -139,7 +140,7 @@ async function start() {
   const align = n => mode==='double' && n>0 ? n-(n+1)%2 : n;
   const indices = n => mode==='double' && n>0 && n<pages.length-1 ? [n,n+1] : [n];
   function hash() {
-    return '#'+[issue===main ? '' : issue.id,active,pages[focusedPage].id,
+    return '#'+[issue===main ? '' : issue.id,active && (selectedPart || active),pages[focusedPage].id,
       mode==='single' ? '' : mode].filter(Boolean).join('/');
   }
   function remember(replace=false) {
@@ -149,7 +150,7 @@ async function start() {
   }
   function selectZone(zone) {
     const id=zone.closest('.leaf').dataset.page;
-    go(pages.findIndex(p=>p.id===id),zone.dataset.article,false);
+    go(pages.findIndex(p=>p.id===id),zone.dataset.anchor || zone.dataset.article,false);
   }
   const viewer=viewport($('#stage'),book,selectZone,n=>{
     if (mode!=='strip' || n===focusedPage) return;
@@ -176,8 +177,8 @@ async function start() {
     $('#overview').hidden=mode!=='strip';
     $('#fit').title=mode==='strip' ? 'Adaptar al altore' : 'Adaptar al fenestre';
     $('#fit').setAttribute('aria-label',$('#fit').title);
-    $('#copy').hidden=!!issue.extracts;
-    panel.setAttribute('aria-label',issue.extracts ? 'Extractes del facsimile' : 'Transcription');
+    $('#copy').hidden=false;
+    panel.setAttribute('aria-label','Transcription');
     $('#toc').disabled=!articles.length;
     $('#zones').disabled=!issue.zones.length;
     $('#toc').title=articles.length ? 'Sommarie' : issue.notice;
@@ -222,31 +223,28 @@ async function start() {
     $('#byline').textContent = entry.authors.join(' · ');
     const fragment = source.querySelector('#' + entry.section).cloneNode(true);
     fragment.querySelectorAll('.page-marker').forEach(node => node.remove());
-    // With no reference transcription, show the printed text of every matching zone.
-    if (issue.extracts) {
-      const note=document.createElement('p');
-      note.textContent=issue.notice;
-      fragment.append(note);
-      for (const zone of issue.zones.filter(z=>z.article===id)) {
-        const p=pages.find(p=>p.id===zone.page);
-        const xs=zone.points.map(pt=>pt[0]), ys=zone.points.map(pt=>pt[1]);
-        const x=Math.min(...xs), y=Math.min(...ys), r=Math.max(...xs), b=Math.max(...ys);
-        const link=document.createElement('a'), crop=document.createElement('span'), img=new Image();
-        link.href=p.source;
-        link.target='_blank';
-        link.rel='noopener';
-        link.textContent=p.label+' ↗';
-        crop.className='scan-extract';
-        crop.style.aspectRatio=(r-x)*p.width+' / '+(b-y)*p.height;
-        img.style.width=100000/(r-x)+'%';
-        img.style.transform='translate('+(-x/10)+'%, '+(-y/10)+'%)';
-        if (zone.points.length>4)
-          img.style.clipPath='polygon('+zone.points.map(([u,v])=>u/10+'% '+v/10+'%').join(',')+')';
-        img.src=p.scan;
-        img.alt=entry.title+' · '+p.label;
-        crop.append(img);
-        link.append(crop);
-        fragment.append(link);
+    if (entry.parts) {
+      // Preserve source IDs for bookmarks, quotations and subheading links.
+      const subheading = node => {
+        const original = node.querySelector('h2');
+        if (original) {
+          const h = document.createElement('h3');
+          h.id = original.id;
+          h.append(...original.childNodes);
+          original.replaceWith(h);
+        }
+      };
+      if (fragment.querySelector('h2')?.textContent.trim() !== entry.title && id !== 'front') {
+        subheading(fragment);
+        const title = document.createElement('h2');
+        title.textContent = entry.title;
+        fragment.prepend(title);
+      }
+      for (const key of entry.parts.slice(1)) {
+        const part = source.querySelector('#'+key).cloneNode(true);
+        part.querySelectorAll('.page-marker').forEach(node => node.remove());
+        subheading(part);
+        fragment.append(part);
       }
     }
     if (first(id) < 0) {
@@ -264,7 +262,18 @@ async function start() {
   function go(n,id,jump=true,historyMode='push',position) {
     if (n<0 || n>=pages.length) return;
     focusedPage=n;
-    if (id!==active) read(id);
+    const group = issue.aliases?.[id] || id;
+    const changed = active !== group;
+    const part = id && id !== group ? id : undefined;
+    if (changed) read(group);
+    if (group && (changed || part !== selectedPart || !jump)) {
+      const reading = $('#reading');
+      const target = part ? $('article #'+part) : $('article [data-leaf="'+pages[n].id+'"]');
+      const scroll = target && (part || target.previousElementSibling?.hasAttribute('data-leaf'));
+      reading.scrollTop = scroll ? reading.scrollTop + target.getBoundingClientRect().top -
+        reading.getBoundingClientRect().top - 12 : 0;
+    }
+    selectedPart = part;
     if (page<0 || (mode!=='strip' && page!==align(n))) show(n,position);
     else if (mode==='strip') {
       page=n;
@@ -277,7 +286,7 @@ async function start() {
   function activate(doc,target,back=false) {
     if (!sequence.hidden) showSequence(false);
     if (issue && doc!==issue)
-      saved.set(issue.id,{n:focusedPage,id:active,mode,position:viewer.snapshot(),scroll:$('#reading').scrollTop});
+      saved.set(issue.id,{n:focusedPage,id:selectedPart || active,mode,position:viewer.snapshot(),scroll:$('#reading').scrollTop});
     const old=saved.get(doc.id);
     const state=target ?? old ?? {n:0,mode};
     const restore=old && state.n===old.n && state.id===old.id && state.mode===old.mode;
@@ -306,8 +315,9 @@ async function start() {
     let n=token ? Number(token.slice(2))-1 : -1;
     // The old A38 links counted supplementary views from 17 onwards.
     if(doc===main && uid==='a38' && n>=16 && n<24) {doc=docs[1]; n-=16;}
-    const id=doc.articles.find(a=>parts.includes(a.id))?.id;
-    const zone=doc.zones.find(z=>z.article===id);
+    const id=parts.find(key=>Object.hasOwn(doc.aliases || {},key)) ??
+      doc.articles.find(a=>parts.includes(a.id))?.id;
+    const zone=doc.zones.find(z=>(z.anchor || z.article)===id);
     if(n<0 || n>=doc.pages.length) n=Math.max(0,doc.pages.findIndex(p=>p.id===zone?.page));
     const layouts=['single','double','strip'];
     const layout=layouts.find(name=>parts.includes(name)) ??
@@ -423,8 +433,6 @@ async function start() {
   on('info', () => {
     dialog('Fontes e comandes');
     choices.append($('#help').content.cloneNode(true));
-    if (issue.extracts) choices.querySelector('p').textContent =
-      'Selecte un articul sur li págine o in li sommarie por vider li extractes del facsimile. Li zones es provisori.';
     const local=document.createElement('p');
     local.textContent='Li marca de libres memora li position de chascun númere in ti aparate. Desactivar it efacia li positiones. Li mode clar o obscur, li disposition del págines e li zones es memorat sin conto.';
     $('#notice').before(local);

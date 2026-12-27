@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 
 const data = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
@@ -67,6 +67,18 @@ export function withPublicationPages(build) {
       const enriched = lines.length ? original.replace(/^---\r?\n/, () => '---\n' + lines.join('\n') + '\n') : original;
       writeFileSync(target, enriched);
       utimesSync(target, stat.atime, stat.mtime);
+    }
+    // The final eight series B issues have a facsimile but no PBworks edition.
+    for (const info of Object.values(data('facsimile_ocr'))) {
+      if (!info.path) continue;
+      const file = join(dir,'pages',info.path.slice(1,-1)+'.md');
+      if (existsSync(file)) throw Error('New historical transcription: '+info.id);
+      mkdirSync(dirname(file), {recursive:true});
+      const title = info.title + ' · ' + info.period;
+      const description = title + ' · Transcription provisori per OCR. ' + info.articles[1].title;
+      writeFileSync(file, ['---','layout: provisional','issue_id: '+info.id,
+        'title: '+JSON.stringify(title),'description: '+JSON.stringify(description),
+        'date: '+info.date,'share_image: /facsimiles/'+info.id+'/p001.webp','---',''].join('\n'));
     }
     const config = dir + '/pages.yml';
     writeFileSync(config, 'pages:\n  dir: ' + dir + '/pages\n');

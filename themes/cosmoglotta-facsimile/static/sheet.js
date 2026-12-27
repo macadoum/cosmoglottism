@@ -17,6 +17,7 @@ export function sheet(page, annotations, title, fail) {
   for (const z of annotations.filter(z => z.page === page.id)) {
     const polygon = svg('polygon');
     polygon.dataset.article = z.article;
+    if (z.anchor) polygon.dataset.anchor = z.anchor;
     polygon.setAttribute('points', z.points.map(pair => pair.join(',')).join(' '));
     polygon.setAttribute('role', 'button');
     polygon.setAttribute('aria-label', title(z.article));

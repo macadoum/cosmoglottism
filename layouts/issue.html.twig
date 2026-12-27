@@ -30,7 +30,12 @@
       <details class="contents" open>
         <summary>Contenete</summary>
         <nav aria-label="Contenete del númere">
-          <ol>{% for entry in page.toc_entries %}<li><a href="#{{ entry.id }}">{{ entry.title }}</a></li>{% endfor %}</ol>
+          {% set review = site.data.article_groups[issue.id]|default({}) %}
+          <ol>{% for entry in page.toc_entries %}
+            {% if entry.id not in review.omit|default([]) %}
+              <li><a href="#{{ entry.id }}">{{ review.titles[entry.id]|default(entry.title) }}</a></li>
+            {% endif %}
+          {% endfor %}</ol>
         </nav>
       </details>
       {% if page.printed_pages %}
@@ -93,6 +98,9 @@
         </details>
       {% endfor %}
     </div>
+  {% endif %}
+  {% if site.data.facsimile_ocr[issue.id] is defined %}
+    {% include 'ocr-text.html.twig' with {supplement: site.data.facsimile_ocr[issue.id]} %}
   {% endif %}
   <nav class="issue-navigation" aria-label="Navigation inter númeres">
     {% for entry in collection %}

@@ -81,6 +81,7 @@ def main():
     pages = {path: html.fromstring(path.read_bytes(), parser=html.HTMLParser(encoding="utf-8"))
              for path in SITE.rglob("*.html")}
     catalogue = json.loads((ROOT / "CATALOGUE.json").read_bytes())
+    reviewed = json.loads((ROOT / "data/article_groups.json").read_bytes())
     counts = []
     printed_pages = 0
     for issue in catalogue:
@@ -91,8 +92,10 @@ def main():
         assert len(candidates) == bool(issue.get("transcript")), path
         toc = tree.xpath("//aside[contains(@class,'issue-side')]//a[starts-with(@href, '#art-')]/@href")
         article_ids = candidates[0].xpath(".//section[@class='review-article']/@id") if candidates else []
-        assert toc == [f"#{article}" for article in article_ids], path
-        assert len(toc) == issue["sections"], path
+        omitted = set(reviewed.get(issue["id"], {}).get("omit", []))
+        assert omitted <= set(article_ids), path
+        assert toc == [f"#{article}" for article in article_ids if article not in omitted], path
+        assert len(article_ids) == issue["sections"], path
         figures = tree.xpath("//figure[contains(@class,'historical-figure') or contains(@class,'lead-figure')]")
         assert len(figures) == issue["illustrations"], path
         if candidates:
