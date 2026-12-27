@@ -46,6 +46,8 @@ for item in issues:
         '#'+('ocr-' if a['ocr'] else '')+a['id'] for a in content[uid]['articles']]
     if item['series']=='G':
         assert not item['hasOCR']
+        for article in content[uid]['articles']:
+            assert len(primary.xpath('//*[@id=$id]',id=article['id']))==1,(uid,article['id'])
         for view in range(1,item['total']+1):
             primary.get_element_by_id('ocr-art-'+str(view))
             reader.get_element_by_id('art-'+str(view))

@@ -5897,7 +5897,7 @@
         "folio": "16"
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -6431,7 +6431,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -12696,7 +12696,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -13409,7 +13409,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -14755,7 +14755,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 15,
         "title": "Editoria e printeria",
         "authors": [],
@@ -15401,7 +15401,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-15",
         "status": "reviewed",
         "points": [
@@ -18340,7 +18340,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -18893,7 +18893,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -20064,7 +20064,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -20552,7 +20552,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -21423,7 +21423,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -22048,7 +22048,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -22825,7 +22825,7 @@
         "folio": "80"
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -23272,7 +23272,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -24414,7 +24414,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -24950,7 +24950,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -25907,7 +25907,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -26441,7 +26441,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -27314,7 +27314,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -27824,7 +27824,7 @@
         "anchor": "art-16"
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -28756,7 +28756,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -29222,7 +29222,7 @@
         "anchor": "art-16"
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -30241,7 +30241,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -30887,7 +30887,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -31976,7 +31976,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -32536,7 +32536,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -33859,7 +33859,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -34392,7 +34392,7 @@
         "anchor": "art-16"
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -35345,7 +35345,7 @@
         "folio": "31"
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -35855,7 +35855,7 @@
         "anchor": "art-16"
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -36729,7 +36729,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -37308,7 +37308,7 @@
         "anchor": "art-16"
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -38309,7 +38309,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -38934,7 +38934,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -39882,7 +39882,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -40418,7 +40418,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -41588,7 +41588,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -42121,7 +42121,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -43019,7 +43019,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -43618,7 +43618,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
@@ -44583,7 +44583,7 @@
         ]
       },
       {
-        "id": "edition",
+        "id": "art-edition",
         "view": 16,
         "title": "Editoria e printeria",
         "authors": [],
@@ -45162,7 +45162,7 @@
         ]
       },
       {
-        "article": "edition",
+        "article": "art-edition",
         "page": "p-16",
         "status": "reviewed",
         "points": [
