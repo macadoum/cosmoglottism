@@ -183,7 +183,17 @@ def make_blocks(rows,view,title):
             continue
         text=row['text']
         block=dict(view=view,text=text)
-        if row['kind']=='heading':
+        for key in ('columns','nextColumn','endColumns'):
+            if key in row:block[key]=row[key]
+        if row['kind']=='text':
+            pass
+        elif row['kind']=='table':
+            assert text==' '.join(s for line in row['cells'] for s in line if s)
+            assert len(set(map(len,row['cells'])))==1
+            block['cells']=row['cells']
+        elif row['kind'] in ('verse','translation'):
+            block[row['kind']]=True
+        elif row['kind']=='heading':
             block['runs']=['',text,'']
         elif row['kind']=='signature':
             block['signature']=True
@@ -207,21 +217,25 @@ def assemble_articles(item,pages,outline):
     for spec in outline['articles']:
         aid,title=spec['id'],spec['title']
         blocks=[]
-        for view,start,end,top,bottom in spec['parts']:
+        notes=[]
+        for view,start,end,top,bottom,*bounds in spec['parts']:
+            # Width is optional for articles sharing a page side by side.
+            left_x,right_x=bounds or (25,975)
+            assert 0<=left_x<right_x<=1000
             assert 0<start<=end<=len(source[view]) and 0<=top<bottom<=1000
             used.extend((view,i) for i in range(start,end+1))
             rows=source[view][start-1:end]
             part=make_blocks(rows,view,'')
             # Promote printed headings to the article heading, including the
             # two cases where a byline precedes the title.
-            if not blocks:
+            if not blocks and 'pages' not in outline:
                 part=[b for b in part if fold(b['text'])!=fold(title)]
                 if part[0]['text'].startswith(title+': '):
                     part[0]['text']=part[0]['text'][len(title)+2:]
             zone=dict(article=aid,page=f'p-{view}',status='reviewed',
-                      points=[[25,top],[975,top],[975,bottom],[25,bottom]])
+                      points=[[left_x,top],[right_x,top],[right_x,bottom],[left_x,bottom]])
             legacy=f'art-{view}'
-            if outline['aliases'].get(legacy)==aid:
+            if start==1 and outline['aliases'].get(legacy)==aid:
                 zone['anchor']=legacy
                 part[0]['anchor']=legacy
             zones.append(zone)
@@ -232,15 +246,20 @@ def assemble_articles(item,pages,outline):
                     joins.remove(view)
                     left=blocks.pop()
                     right=part.pop(0)
-                    assert left['view']==view-1 and not left.get('segments')
+                    segments=left.get('segments',[left])
+                    assert segments[-1]['view']==view-1
                     blocks.append(dict(view=left['view'],text=left['text']+' '+right['text'],
-                                       segments=[left,right]))
+                                       segments=[*segments,right]))
             for b in part:
                 if b.get('footnote'):
-                    b['view']=outline['notes'][str(view)]
+                    b['view']=outline['notes'].get(str(view),view)
+                    if 'pages' in outline:
+                        notes.append(b)
+                        continue
                 if b['text'].startswith('— '):
                     b['dash']=True
-            blocks.extend(part)
+                blocks.append(b)
+        blocks.extend(notes)
         first,row=spec['parts'][0][:2]
         article=dict(id=aid,view=first,title=title,authors=spec['authors'],ocr=False,blocks=blocks)
         if row==1:
@@ -248,11 +267,18 @@ def assemble_articles(item,pages,outline):
         for signed in article['authors']:
             register(signed,item,title,aid)
         articles.append(article)
-    assert pending==used and not joins,uid
+    # Inserted supplements and continuations printed at the back may
+    # interrupt an article. Check coverage independently of reading order.
+    assert pending==sorted(used) and not joins,uid
+    for article in articles:
+        assert all(a['view']<=b['view'] for a,b in zip(article['blocks'],article['blocks'][1:])
+                   if not b.get('footnote')),article['id']
     assert len(articles)==len({a['id'] for a in articles})
     assert {z['anchor']:z['article'] for z in zones if 'anchor' in z}==outline['aliases']
     item.update(aliases=outline['aliases'],hasOCR=False,status='Transcription reviset',
                 notice='Li textu es ordinat secun li articules. Li numerós del págines refere al facsimile original.')
+    if 'pages' in outline:
+        item.update(status='OCR reviset',notice=outline['notice'])
     return articles,zones
 
 def generate():
@@ -285,6 +311,10 @@ def generate():
             status='PDF + OCR provisori' if series=='C' else 'OCR provisori',hasOCR=True,notice=notice,
             scan_provider='occidental-lang',scan='https://github.com/'+repo+'/blob/'+origin,
             pdf='https://raw.githubusercontent.com/'+repo+'/'+origin,transcript=None)
+        if outline and 'pages' in outline:
+            assert set(map(int,outline['pages']))==set(range(1,total+1))
+            for view,rows in outline['pages'].items():
+                edits[f'{uid}-{int(view):03}']=rows
         if all(f'{uid}-{j:03}' in edits for j in range(1,total+1)):
             item.update(revised=True,status='OCR reviset',
                         notice='Li transcription ha esset comparat con li facsimile. Li notas seque li fine del articules e indica li págine original.')
@@ -304,7 +334,7 @@ def generate():
                     engine='PDF'
                     paragraphs_on_page=actual
             if key in edits:
-                engine='Manual'
+                engine='OCR reviset' if outline and 'pages' in outline and not (n==266 and 7<=j<=10) else 'Manual'
                 paragraphs_on_page=edits[key]
             if key=='cm326-001':
                 paragraphs_on_page=[t.replace('ORGAN ONCIAL','ORGAN OFICIAL').replace('nrÔ 326','nró 326') for t in paragraphs_on_page]

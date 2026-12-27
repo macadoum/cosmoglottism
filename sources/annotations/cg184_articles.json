@@ -1,0 +1,487 @@
+{
+  "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
+  "continued": [
+    2,
+    3,
+    4,
+    7,
+    10,
+    11,
+    13,
+    14
+  ],
+  "aliases": {
+    "art-2": "art-1",
+    "art-3": "art-1",
+    "art-7": "art-6",
+    "art-9": "art-8",
+    "art-10": "art-8",
+    "art-11": "art-8",
+    "art-13": "art-12",
+    "art-14": "art-12",
+    "art-15": "art-12"
+  },
+  "notes": {},
+  "articles": [
+    {
+      "id": "front",
+      "title": "Cosmoglotta · Nr 184 · Januar–Februar 1955",
+      "authors": [],
+      "parts": [
+        [
+          1,
+          1,
+          6,
+          13,
+          395
+        ]
+      ]
+    },
+    {
+      "id": "art-1",
+      "title": "Li decision de UNESCO",
+      "authors": [
+        "K. Hamburger"
+      ],
+      "parts": [
+        [
+          1,
+          7,
+          9,
+          430,
+          986
+        ],
+        [
+          2,
+          1,
+          14,
+          13,
+          986
+        ],
+        [
+          3,
+          1,
+          6,
+          13,
+          986
+        ],
+        [
+          4,
+          1,
+          2,
+          13,
+          375
+        ]
+      ]
+    },
+    {
+      "id": "art-4",
+      "title": "Opinion de prof. A. Sauvageot",
+      "authors": [],
+      "parts": [
+        [
+          4,
+          3,
+          7,
+          390,
+          813
+        ]
+      ]
+    },
+    {
+      "id": "art-4c",
+      "title": "A nor letores",
+      "authors": [],
+      "parts": [
+        [
+          4,
+          8,
+          8,
+          828,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-5",
+      "title": "Li 190 000 paroles del lingue anglesi",
+      "authors": [
+        "L. B."
+      ],
+      "parts": [
+        [
+          5,
+          1,
+          11,
+          62,
+          986
+        ],
+        [
+          6,
+          1,
+          2,
+          13,
+          176
+        ]
+      ]
+    },
+    {
+      "id": "art-6",
+      "title": "Un terribil aventura",
+      "authors": [
+        "Guillaume Apollinaire"
+      ],
+      "parts": [
+        [
+          6,
+          3,
+          10,
+          191,
+          986
+        ],
+        [
+          7,
+          1,
+          10,
+          13,
+          986
+        ],
+        [
+          8,
+          1,
+          6,
+          13,
+          399
+        ]
+      ]
+    },
+    {
+      "id": "art-8",
+      "title": "Un servitor misconosset · vor horloge",
+      "authors": [
+        "A. Matejka"
+      ],
+      "parts": [
+        [
+          8,
+          7,
+          8,
+          414,
+          986
+        ],
+        [
+          9,
+          1,
+          13,
+          13,
+          986
+        ],
+        [
+          10,
+          1,
+          7,
+          13,
+          986
+        ],
+        [
+          11,
+          1,
+          18,
+          13,
+          986
+        ],
+        [
+          12,
+          1,
+          4,
+          13,
+          339
+        ]
+      ]
+    },
+    {
+      "id": "art-12",
+      "title": "Cronica",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          5,
+          10,
+          354,
+          986
+        ],
+        [
+          13,
+          1,
+          11,
+          13,
+          986
+        ],
+        [
+          14,
+          1,
+          14,
+          13,
+          986
+        ],
+        [
+          15,
+          1,
+          11,
+          13,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-16",
+      "title": "Articules por Cosmoglotta",
+      "authors": [
+        "F. L."
+      ],
+      "parts": [
+        [
+          16,
+          1,
+          11,
+          66,
+          881
+        ]
+      ]
+    },
+    {
+      "id": "edition",
+      "title": "Editoria e printeria",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          12,
+          13,
+          881,
+          986
+        ]
+      ]
+    }
+  ],
+  "pages": {
+    "1": [
+      "COSMOGLOTTA · ORGAN OFICIAL DEL INTERLINGUE-UNION",
+      "Redaction: Interlingue-Institute, CHESEAUX s/Lausanne, Svissia",
+      "Administration: Interlingue-Centrale ST. GALLEN 7, Svissia",
+      "Abonnament annual : 1 ex. : sviss Fr. 5.—, 3 ex. : Fr. 9.—, 5 ex. : Fr. 13.—",
+      "34-im annu · Januar–Februar 1955 · Nró 184",
+      "CONTENETE: — K. Hamburger: Li decision de UNESCO. — Opinion de prof. A. Sauvageot. — L. B.: Li 190 000 paroles del lingue anglesi. — Guillaume Apollinaire: Un terribil aventura. — A. Matejka: Un servitor misconosset : vor horloge. — Cronica. — F. L.: Articules por Cosmoglotta.",
+      {
+        "text": "K. Hamburger",
+        "kind": "signature"
+      },
+      "Noi ja ha raportat pri li facte que li General Director de UNESCO ne ha previdet particulari activitás concernent Esperanto in li projecte del proxim programma, proque li membre-states hat rejectet li original petition del UEA, quel desirat que «li Unit Nationes mey auxiliar in omni manieres por difuser li usation de ti lingue». Li nov resolution, presentat al 8-im General Reunion de UNESCO in Montevideo dunc ne plu posset ligar li UNESCO self in li afere, ma vice to nu demandat que «li General Reunion recomenda al membre-states incoragear li difusion de Esperanto secun li metodes, queles ili va judicar convenent». Li tache, quel li UNESCO hat refusat executer self, esset dunc transferet simplicmen al singul membre-states. Li decision pri ti resolution evenit li 4 decembre 1954 in li comission del programma. In li votation esset 3 votes in favor del resolution (Mexico, Uruguay, China), 23 esset contra e 19 esset abstentiones (li oficial protocolles ne ancor essent disponibil, noi seque ci li indicationes liverat del Esperantistes self in lor oficial organ, malgré que altri seriosi informationes parla de null vote, o de solmen un, in favor del resolution). Per ti votation Esperanto dunc recoltat un duesim clar e ínmiscomprensibil fiasco ehe UNESCO.",
+      "Ma su representante ne lassat descoragear se. Il exhaustet omni possibilitás e finalmen successat far votar un triesim resolution, li 10 decembre 1954 in li ultim session plenari del conferentie de Montevideo. Por augmentar li chance esser acceptat, li redactores hat supresset in ti resolution omni recomendation"
+    ],
+    "2": [
+      "de Esperanto o ingageament del UNESCO por it. Li referentie del resolution es 8C/DR/116 e su textu li sequent:",
+      "Li General Reunion, pos discussion del raporte del General Director pri li international petition in favor de Esperanto,",
+      "1) nota li resultates obtenet med Esperanto in li international exchanges intelectual e por li aproximation del popules;",
+      "2) constata que ti resultates coresponde al scopes e ideales del UNESCO;",
+      "3) autorisa li General Director sequer li evolution del usation de",
+      "Esperanto in li scientie, education e cultura, e, por ti scope, colaborar con li Universala Esperanto Asocio in li dominias interessant ambi organisationes;",
+      "4) nota que pluri membre-states ha declarat esser pret introducter o developar li instruction de Esperanto in lor scoles primari, secundari o superiori, e invita ti membre-states informar li General Director pri li resultates obtenet in ti dominia.",
+      "Vi li resultate del votation: 30 votes por, 5 contra, 17 abstentiones. Li restant 20 delegationes ne ha votat. In summa, li acceptation de ti futil resolution con solmen 30 votes ex 72 delegationes national ne es un victorie tre convictiv ... Esque it ne es presc un farce har mobilisat «16 milliones de subscritores» por un tal magri final efecte?",
+      "Ma tamen it suficet por far marchar li esperantistic propaganda-machine.",
+      "Li Agence France Presse difuset un nova, secun quel «li UNESCO elevat",
+      "Esperanto al rang de un mundlingue» (!), e benque savent que ti comunication ne coresponde al ver factes, li Esperantistes colporta it ye chascun ocasion. Pro li tenaci difusion de ti fals information, li Sviss Agentie Telegrafic mem videt se fortiat publicar un oficial dementi, quel aparit li 15 marte 1955 e constata que li formulation del nova superpassa de lontan li ver decisiones del General Reunion de UNESCO, e que li resolution, secun quel li UNESCO vell har recomendat a su membre-states li difusion de",
+      "Esperanto, ha esset refusat unanimmen. Por combatter li pretension pri li elevation de Esperanto al rang de un mundlingue, noi peti nor adherentes referer se a ti oficial dementi.",
+      "Si, in ti coherentie, li Esperantistes emfasa que li UNESCO ha acordat al",
+      "Universala Esperanto Asocio li statu de un consultativ organisation, to es ver. Ma ili enormmen exagera li importantie de ti nomination, quel, céterimen, li proxim General Reunion certmen va conceder anc al Interlingue-Union. Practicmen, ti statu da tre poc avantages: Un consultativ organisation posse delegar observatores con consultativ voce al General Reuniones del UNESCO (ma quelcunc organisation interessat in li coses tractat posse"
+    ],
+    "3": [
+      "far to, quo es confirmat per li Esperantistes self, nam ili havet un oficial observator che UNESCO ja in du General Reuniones, ante esser nominat organisation consultativ) ; un consultativ organisation posse far scrit propositiones al UNESCO (ma quelcunc altri person o institution posse far lu sam) ; it recive anc omni documentes e raportes del UNESCO (ma chascun interessate anc recive les ye demanda, nam, si ne, anc noi ne vell haver a nor disposition li tot UNESCO-documentation concernent li lingue international) ete. It es dunc un pur bluff emfasar li nomination quam consultativ organisation con tal detallies. Li nomination es presc exclusivmen un factor de prestigie, ma de tre litt practic valor.",
+      "Un altri frequent propaganda-tric es li reproduction del textu del resolution con fantasticmen exagerant comentaries. Tis asserte p. ex. que it acte se pri un «decision de totmen special significantie», «un etappe decisiv sur li via al general introduction de un lingue international», o mem pri un historian decidon ne nur por nia Movado, sed ankaû por la kulturo de la mondo». Si on save que omni activitá de UNESCO in favor de Esperanto e mem li minim recomendation al membre-states ha esset rejectet con aplastant majorité e que li resolution finalmen adoptet es un pur geste de embarasse, quel obliga nequí a necos, li mentionat assertiones sembla un poc comic.",
+      "Remarcabil es anc un levi diferentie inter li oficial textu del resolution, concernent li punctu 3, e li version difuset del Esperantistes. Durant que, secun li oficial textu, li General Reunion «autorisa li General Director sequer li evolution ...» (in li hispan version sta «consilia al General Director»), li Esperantistes di «comisse li General Director» (instrukcias). To es un nuancie de interpretation con grav consequenties, quel es in fort contradition al clar tendentie del UNESCO, evitar omni ingageament por",
+      "Esperanto.",
+      "Ex li punctu 1 «Li General Reunion nota li resultates obtenet med Esperanto ...» li esperantistic propaganda conclude que Esperanto es nu oficialmen aconosset quam li sol lingue international quel ha productet practic resultates, un nov rason por titular omni altri auxiliari lingues quam «mortnaskitaj projektoj». Ma ex li responses del membre-states al inquesta de UNESCO it resulta clarmen que li practic servicies e li aplication de Esperanto es minim in li tot munde (vide anc nor precedent studie pri li practic servicics de Esperanto). Altri controllabil factes ne posse esser presentat e si nu, secun li textu del resolution, li General Reunion nota ti povri resultates, li efecte cs just li contrarie de ti, pretendet del Esperanto-propaganda.",
+      "Inevitabil es anc que li esperantistic comentaries al resolution reprende denov li argument del «16 milliones de signatores» de lor petition. Noi ja"
+    ],
+    "4": [
+      "ha desvelat ti bluff e posse adjunter ancor solmen que ya just ti original petition ha esset rejectet del membre-states con grand majorité. Li textu del resolution finalmen adoptet difere completmen e in sens desfavorabil de ti del original petition e, sin considerar li nonsens del mentionat ciffres, it es deshonest evocar che li publica li impression que un cose ha victoriat, quel in su original form in veritá ha fat completmen fiasco.",
+      "On ha dit nos que noi ama polemisar e que noi invidia li successes del Esperantistes. No, noi vell preferer mult un labor plu constructiv e noi es voluntarimen pret aconosser ver successes. Si li esperantistic propaganda vell operar con ver factes e honest argumentes, noi ne vell criticar it. To quo fortia nos ataccar su metodes es, que in su traditional e actual form ti propaganda es un constant fonte de desilusion por li publica, e que it pro to noce al idé del mundlingue self e, in nor special casu, al reputation de UNESCO. Por evitar ti fatal consequenties noi va continuar difuser li veritá e in ti tache noi es cert haver li apoy de omni sincer idealistes.",
+      "prof. de lingues finno-ugric in Ecole Nationale des langues orientales, presidente del reunion del Comité del Expertes linguistic de UNESCO 1947:",
+      "Null lingue auxiliari international posse esser proposit al munde si it ne ha esset constructet in conditiones garantient que it ha esset realmen inspirat del ultim e max firm resultates del lingue-scientie.",
+      "Desde plu quam 30 annus yo exhauste me repetir que Esperanto ne es plu mult quam un experiment arcaic. Su inventor ne fundat su ovre sur un conception scientic del lingue, ma sur un doctrine obsolet concernent li principies del grammatica general. Il ancor candidmen imaginat se que li tip flexional es li tip perfect del lingue. Li start de Esperanto ha dunc esset un fiasco: li esperantistes posse amusar se per parlachar e scrir Esperanto, ma ili per to ne ha aportat alquel solution al problema de un lingue international.",
+      "Li solution deve esser serchat in li direction indicat per De Wahl e quel anc servit quam base por li labores de IALA. Yo dunc plenmen concorda con vos. (Lettres del 12.7.1947 e 19.7.49 a J. Roux).",
+      "In un triesim lettre Prof. Sauvageot scrit ancor: Li esperantistes mey far se null ilusiones: lor chances es null coram quelcunc assemblé de linguistes.",
+      "Certmen vu lee Cosmoglotta con plesura, ma esque vu ja ha pensat pri li desfacil labor de redaction, printation e expedition? Ti labor es fat gratuitmen e exter li professional labores. Ples sparniar nos li financial cuidas e ples payar strax vor abonnament si vu ne ja ha fat it. Cordial mersí!"
+    ],
+    "5": [
+      "In li nró. 180 (may-junio 1954) de Cosmoglotta, yo assertet — regretabilmen sin citar mi referenties — sub li titul: Esque vu save … que li lingue anglesi hat devenit li lingue max rich del munde e contene 190 000 paroles in current usa.",
+      "Li redaction de nor organ oficial critica li exactitá de ti assertion quel aparet a su ocules «extremmen dubitabil» e mem «proprimen absurd».",
+      "Li afirmation e li ciffres queles yo hat reproductet in Cosmoglotta esset extraet de un articul publicat in li revúe Vie et Langage (Larousse, Paris) nró. 10, januar 1953, pág. 21, sub li titul France-Grande Bretagne e con li signatura de Sta. M.-M. Dubois, chargée de conférences al Sorbonne, quel es, quam on save, li celebri Universitá de Paris. Ti articul esset li triesim de un serie quel li redaction de Vie et Langage qualifica de «bell construction de scientie e inteligentie».",
+      "Sta. Dubois hat scrit in su conclusion:",
+      "«Devenit li lingue max rich del munde, li lingue anglesi conta 190 000 paroles de usa current contra 90 000 in francesi».",
+      "Yo permisset me scrir a ti eminent professor submettent la ti opinion que usa current significa usa vivent, activ, in tal o tal dominia del activitá homan e ne quam comprende nor redaction «usat in li omnidial vive», conosset e usat del imens majorité del homes. Yo anc demandat la justificar li númere de 190 000.",
+      "Vi li response de Sta. M.-M. Dubois, quel ella autorisa me citar ci:",
+      "«Paris, 13 septembre 1954",
+      "«Vu es perfectmen rect distinter usa current (to es vivent) de usa general.",
+      "Li usa current comprende li totalité del termines tecnic, queles es nequande conosset de un singul individue, ma de quel chascun specialist «conosse» su parte, evidentmen familiari a un gruppe. It es li totalité de ti gruppes quel forma li usa current. Ma it vell esser absurd que li electrico mastrisa omni términos de marine e li marinero omni términos de electricitá. To ne impedi que ti diferent vocabules constitue li vocabularium current de un categorie de individues.",
+      "«Cosmoglotta opine sin dúbit que li númere de 190 000 paroles include li totalité dcl vocabularium anglesi. Nu, no! Vu posse afirmar que li lingue anglesi contene 414 825 paroles (to, secun li grand dictionarium de Oxford, publicat sub li direction de Murray). It es rational reducter ti númere impressionant a 190 000 paroles current. Adjunte que ti númere ne comprende li neologismes tre modern.»"
+    ],
+    "6": [
+      "Quam on videt it, yo dat spontanmen al expression «usa current» li sam signification quam fa Sta. Dubois. Ma yo voluntarimen admisse que li tot miscomprense inter li redaction de Cosmoglotta e nos have su orígine in li diferent signification quel noi atribue a ti expression. Yo concede que por li «hom del strade», li términos «usa current» e «usa general» es practicmen (ma regretabilmen) sinonimes.",
+      {
+        "text": "L. B.",
+        "kind": "signature"
+      },
+      "de Guillaume Apollinaire",
+      "Ante circa decidu annus, yo viageat tra Italia. Yo esset in ti epoca un linguist ignorant. Yo parlat tre mal anglesi e german. Pri italian, yo «macaronisat», quo es dir que yo usat paroles francesi a queles yo adjuntet sonosi terminationes; yo usat anc latin paroles; in curt, yo fat me comprendet.",
+      "Yo hat traversat per pede un grand parte de Toscania quande yo arivat un vésper a circa six horas a un jolli village u yo devet pernoctar. In li unic albergo de ti loc, on advertit me que omni chambres esset reservat per un truppe de Angleses. Li albergero consiliat demandar un logí al paroco.",
+      "Ti-ci recivet me tre bon e semblat ravisset de mi lingue hibrid. Il ductet me a su chambre quel il monstrat me. Yo volet refusar, ma to revelat se ínpossibil. Ti digni abate Folengo (nam tal esset su nómine) comprendet li hospedalitá, sin dúbit, de maniere toscanesi, nam il ne mem manifestat li intention changear li lett-linages de su lette. Yo devet jacentar ta e yo ne posset trovar un pretexte por demandar al bon prestro, e sin chocar le, nett lett-linages.",
+      "Yo dineat vis a vis li paroco Folengo. Li manjage esset tant delectabil que yo totmen obliviat li ínoportun lett-linages ... in queles yo jacentat a circa deci horas. Yo strax indormit. Pos du hores de somnie, yo esset avigilat per un bruida de voces quel venit ex li vicin chambre. Dom Folengo esset parlant con su governessa, un respectabil persona in li etá de settant annus, quel hat preparat nos li saporosi repaste quel yo ancor digestet. Li paroco parlat con animation. Su governessa respondet le con un voce dulciamari.",
+      "Un parol, quel sovente revenit in lor conversation frappat me: la lepre (li lepra). Yo questionat me in prim quel rason ili posset haver por parlar pri ti terribil maladie : li lepra.",
+      "Poy, yo reflectet quant inflat esset li abate Folengo. Su manus esset spess.",
+      "Continuant mi rasonament, yo devet aconosser que li prestro toscanesi esset sin barbe, malgré su etá sat avansat. To esset suficent, Li terrore installat se in mi mente. Quelc villages italian, sam quam quelc litt borgos francesi, es ver nestes de lepra. E yo esset cert pri to. Dom Folengo esset leprosi. Yo"
+    ],
+    "7": [
+      "esset jacentat in li lette de un leprose. Li lett-linages ne mem hat esset changeat. In ti moment, li bruida de voces cessat. Li prestro bentost roncat in li vicin chambre. E yo audit cracar li scalunes de un ligni scaliere. Li governessa ascendet al mansarde por dormir. Mi terrore augmentat. Yo pensat que li medicos ne acorda inter se pri li contagiositá del lepra. Ti pensas ne quietat me. Yo dit me quc li abate hat ofertat me su lette in tot charitá, poy hat amemorat se, durant li nocte, que in ti maniere il posset transmetter me su morbe. Il hat parlat pri to con su governessa e, sin dúbit, ante indormir il hat pregat Deo por que su ínprudentie ne mey haver ínfelici consequenties. Covrit de un frigid sudore, yo levat me e eat al fenestre.",
+      "Minocte sonat al horloge del eclesia. Bentost yo ne plu posset suportar li situation. Fatigat, yo sedentat me sur li suol e indormit, apoyat contra li parete. Li friscore del matin avigilat me ye circa quar horas. Yo sternutat un trianten de vezes e frissonat regardante li fatal lette. Abate Folengo, quel mi sternutationes hat avigilat, intrat in li chambre.",
+      "— Quo vu fa sedent con camise contra li fenestre? il demandat me. Yo pensa, mi car gast, que vu vell haver plu mult comforte in li lette.",
+      "Yo regardat li prestro. Su color esset rosi. Il esset grass, ma su sanitá, yo devet confesser it, semblat florescent.",
+      "— Senior, yo dit le, save vu que li climate de Paris, e generalmen ti del",
+      "Ile-de-France, es poc favorabil al developation del lepra? Ti climate mem have li proprietá salutari far retrogradar ti maladie. Mult asiatic leproses, tis de Colombia in America, u ti maladie es tre frequent, da quam scope a lor existentie acumular un summa de moné suficent por far les viver du o tri annus in Paris. Pos ti periode, lor leprositá essent diminuet, ili retorna in lor land por amassar un nov tresor quel va permisser les un nov sejorn sur li rives del Seine.",
+      "— Quo vu vole concluder ex to? questionat abate Folengo. Vu parla, si yo ne erra, del lepra, la lebbra, ti terribil maladie quel fat tant mult victimes in li medievie.",
+      "It ne causa minu mult tales hodie, yo respondet, regardante le severimen. Nu, concernent li prestros queles es frappat de ti morbe, li leproserías de Honolulu e tis de Asia vell esser li propri loc por ili. Ili vell posser curar ta lor companiones de ínfortune.",
+      "—Ma. pro quo vu parla me tant tost pri ti horribil coses? replicat li abatc Folengo. It ne ancor es quin horas. Li sole apen apari al horizont. Li aurora qucl inpúrpura li ciel ne sembla me fat por inspirar tant funebri pensas.",
+      "— Confesse it dunc, senior abate, yo exclamat, vu es leprosi. Yo ha audit vos ti nocte ..."
+    ],
+    "8": [
+      "Dom Folengo semblat stupefat e terret.",
+      "— Senior Francesco, il dit me, vu erra, yo ne es leprosi e yo questiona me qualmen ti desolant idés ha venit in vor mente!",
+      "— No, senior abate, yo preciset, yo ha audit vos ti nocte. Vu parlat pri la lepra con vor governessa, in li chambre vicin.",
+      "Abate Folengo fat exploder un grand sonant rise.",
+      "— Vu Franceses, il dit, continuante rider til lacrimes, vu ne posse venir a Italia sin que un aventura de ti specie eveni, quam testimonia pri to vor Paul-Louis Courier quel fa un raconta totmen simil in un de su lettres. La lepre significa in italian li lépor. Li chasse ha comensat. Quelc dies ante nu un de mi parocianos ha aportat me un lépor superb. Yo parlat pri it ti nocte con mi governessa, nam it sembla me esser just cocinabil. Noi va manjar it hodie ye midí. Vu va regalar vos, felicitante vos har, med un mal nocte, augmentat vor summa de conossenties linguistic.",
+      "Yo esset tot hontosi. Ma li lépor semblat me deliciosi. It es que li max mal coses, mem li lepra posse devenir excellent quande on save preparar les e preparar se a apreciar les! (Trad. Gaston Michaud, Francia)",
+      "Save vu quo es un cilindre? Un radiator? Un cámera de explosion? Un accelerator? Un diferentiale? Naturalmen vu save it, nam vu es un hom modern por qui li max recent progresses del tecnica in li construction de automobiles have null secretes. E naturalmen vu anc save quo es un volante, un placa de contra-pivote, un barillete, un rote de escapament, un pinion de remontuore, un ponte de ancre, un tirette. No? Pardon, yo obliviat: it plu ne acte se ci pri automobiles, ma pri vor horloge, un instrument tant comun que it ne vale li pena dedicar a it plu mult atention quam it merite.",
+      "E quant mult atention posse meriter un objecte quel custa apen li centesim parte de to quo vu paya por un automobile del max modest specie? It es tre comprensibil que vu ne ocupa vos pri it. Except quande it subitmen cessa functionar. Tande vu es captet de un just e sant indignation, vu curre che li horlogero, plendi pri li execrabil qualitá de su merce e postula que il mey reparar vor horloge max rapidmen possibil e, naturalmen, ye un minimum de expenses. Vu comprende perfectmen que vor automobile besona un total revision pos har percurret circa 30 000 kilometres e vu in omni casu ne expecta que it mey esser capabil servir vos durant plu quam 10 annus. Ma vu trova tot natural que li mult plu delicat mecanisme de vor horloge mey laborar die e nocte durant vor tot vive sin perusar se e sin besonar reparation ye alquel moment de su existentie."
+    ],
+    "9": [
+      "Vu es un humorist. Qunlmen vu posse comparar li Jabor fat de un automobile quel percurte milles de kilometres in un annu con ti de un borloge quel, in comparation, furni un cfortic insignificant.",
+      "— Li humorist es vu. Ma vor ignorantie ca pardonabil. Yo va dar vos quele precisiones apt a far changear vor opinion.",
+      "Li micri rote nominat. colante move se con li rapiditá de 90 km-bore.",
+      "Chascun die it complee 432.ooo oscillationes e pcrcurre circa 20 km. In",
+      "5 annus e demí li total distantie percurrct cs 40.000 km, to cs Ji tur del mumde. Pos solmen 10 annus vor horloge ha furnit 20 vezes Ji Jabor de vor automobile. E quel es li fortie developat per li ressor de vor horloge? Cn cent-millionesim de cavall-vapor! Esque vu conosse un altri machine capabil furnir un labor equivalent?",
+      "« To es vermen strangi. Certmen, por obtener un tal resultate, li mate.",
+      "ries usat deve esser de un qualitá ínsuperabil?",
+      "– Vu es just. Ma li secrete ne jace solmen in li bon qualitá del materies, ma anc e mem precipue in li íncredibil precision del metodes de fabrication.",
+      "Prende por exemple li spirale, un del max important e max delicat partes del mecanisme. Su fabrication, extremmen complicat, es tenet secret. Li spirale de un liu horloge pesa solmen 0,002 grammes e su spessore es circa 0.01 mm, i.e. li ters del spessore de un capille. E save vu quant custa un kilogramma de tal spirales? Circa 25.000 sviss francs!",
+      "— To es tre interessant. Ma yo resta sceptic pri li tant laudat precision del sviss horloges. Yo self ha comprat un tal e it retarda 1—2 minutes chascun die. Li horlogero dit me que it es impossibil obtener un plu grand precision.",
+      "— Li horlogero es rect. Li causa de ti manca de precision es que vu ha comprat un horloge del max inferior qualitá. It existe horloges e horloges.",
+      "Vu deve csser pret payar un cert precie si vu vole haver un instrument de alt precision. Li gradu de precision obtenibil es conditionat per li qualitá del mecanisme de escapament. Del tri species de escapament usat in horloges por comun usa — escapament cilindre, Roskopf e ancre — sol li ultim garanti un minimum de precision. Li modo de functionament de ti tri mccanismes ne posse esser explicat sin intrar in tecnic detallies queles vell exceder li cadre de ti articul.",
+      "Naturalmen it existe anc in li gruppe del ancre-horloges divers gradus de qualitá, caracterisat per li qualitá del materies usat, li númere del rubincs c li cuidas usat in li fabrication del horloge. Por li profano li númere dcl rubines es considerat quam li max secur criterie pri li qualitá del horloge; ma in realitá it ne es li factor determinant. Advere un minimum de rubines es necessi. Por exemple un horloge con minu quam 7"
+    ],
+    "10": [
+      "mubines es de bass qualiti. Li medial numere de rubines in horloges de bon qualita es 15 – 17. To quo excede ti númere – except in cronometres de man ime have um valor plu decorativ quam real. It mem es apt dupar li usatoi po bi vei qualita del horloge.",
+      "P’probabilmen li protano ne suspecte li grand importantie quel li tempetatuta cxcrci su h functionament del horloge. Un variation de 5 gradus in hi dial temperatura sufice por far avansar o retardar li horloge un minute in un die. Tt Aa vationes es debit al change de elasticitá. del spirale. Por compensau o changes on usat in prim volantes bi-metallic cupat, ma mersí al invention del -pirale con elasticitá invariabil (de to su nómine «elinvar») on successat eliminar li cause dcl perturbationes e on posset retrovenir al u-a. de volantes monometallic. Ti nov– spirales es usat in omni modern hoiloges.",
+      "forsan vu ja ha remarcat que li indicator del secondes ne avansa in manicre continui, ma per litt sucusses. To es li natural consequentie del modo de functionament del mecanisme de escapament. In facte, li movementes dcl rote de escapament es tre rapid (minu quam 1/100-im de seconde) e it existe un cert intervall inter chascun singul movement. Durant ti inter all li rotes de transmission resta ínmobil e li indicatores ne avansa. Ti periodes de ínmobilitá ne plena minu quam 58 minutes in li hor. Con altri paroles, li rotes e indicatores de un ordinari horloge-ancre torna solmen durant -18 minutes in 21 hores e ili mane ínmobil durant plu quam 23 hores in un die, To es certmen un ne ordinari surprise por li profano.",
+      "Yo ha mentionat, in li comensa de ti articul, li fals opiniones queles cxi-↓e che li «hom dcl strade» pri li gradu de precision quel on posse postular de un horloge ordinari. Tis queles plendi pro que lor horloge ne indica li témpor con un exactitá simil a ti del instrumentes de precision queles difuse li témpor tra li munde per li undes radiofonic, postula un cose materialmcnimpossibil. Li instrumentes usat in li observatorias queles servi al mcsura del témpor cs li max expensiv existent in li munde. Ili es conservat",
+      ">emprein li sam position e in li sam temperatura, durant que li horloges c= de~favorabilmen influentiat per variationes de temperatura, changes de po~ition, chocs de omni specie e per li irregulari tension (armation) del nnore. Li horloge qucl nequande varia mem un fraction de seconde aneor ne es constructet e it cs extremmen improbabil que it va alquande posser cser Labricat. Ma, mersí al modern metodes de metrologie, noi posse diminuer li fontes de inconstantie e producter instrumentes queles es tre suficcnt por Ei exigcotics del omnidial vive e mem por tis del scientie,",
+      "Circa 200 annus ante nu, li variationes dial del horloges atinget circa",
+      "15 minutes. Hodíe on successa fabricar horloges con un precision de poc"
+    ],
+    "11": [
+      "centesimes de seconde. Li record esset, ante ancor ne long témpor 0,033 seconde.",
+      "Tal recordes es li apanage exclusiv del cronometres de marine. Ma mem in horloges por omnidal usa li precision obtenet es presc íncredibil.",
+      "Existe 86’400 secondes in 24 hores. Un tre bon cronometre, malgré li constant changes de position e li variationes de temperatura (intra normal límites) a queles it sta exposit, ne va variar plu quam un seconde in li die. Li erra representa dunc 1/100.000-im. Por obtener un precision identic, un bascul pontal vell dever esser capabil ponderar un vagon de relvia de 20 tonnes con un precision de circa 200 gr.!",
+      "Comprensibilmen, li grand majorité del horloges ne atinge un tal precision. Támen ples ne obliviar que mem un erra de 1/1000-im (vice 1/100.000-im) vell ancor sempre justificar un variation diari de 2 minutes. Un precision plu grand quam 1/1000-im es enorm e representa presc un impossibilitá por li grand majorité de omni instrumentes de mesura. E támen, it es ancor ínsuficent mem por un horloge del ordinari specie!",
+      "Existe special oficies statal por controlar li precision del horloges queles li fabricantes desira far examinar. Li pezzes es submisset al sequent provas:",
+      "Mesura del «marcha» del horloges in varie positiones: horizontal con agullies ad supra e ad infra, vertical con «corona» (stri-rotette por tender li ressor) supra, infra, a levul o a dextri. Mesura del variationes in li stovcámera e in li refrigerator. Li exámine dura 15 dies. Por obtener un certificate de «bon marcha», li variationes constatat ne deve exceder li sequent límites:",
+      "Marcha dial medial, con corona e ciffre-placca in supra, temperatura del locale: —0,4 s.til +10 s.",
+      "± 3 s.",
+      "variation medial.",
+      "5 s.",
+      "max grand variation.",
+      "diferentie inter position vertical e horizontal + 10 s.",
+      "diferentie inter corona in supra e corona a levul o a dextri ± 20 s.",
+      "variation per centigrade (coeficiente termal) . ± 0,5 s.",
+      "Si li resultates resta infra li toleranties admisset, li certificate es completat per un special mention honorific.",
+      "Altri exámines, specialmen por cronometres de marine, es fat in li statal observatorias astronomic. Li provas dura 45 dies e li exigenties es ancor plu alt quam tis indicat in supra.",
+      "Noi posse dir, omnicos considerat, que un ordinari brasselett-horloge es bon quande su variationes dial ne excede 15---20 secondes.*)",
+      "Por qualificar un horloge quam bon, it ne es necessi que it coincide sempre exactmen con li oficial témpor-signes difuset per li observatorias."
+    ],
+    "12": [
+      "Li can dinal vertú del horloge jace in su stabilitá de marcha e in un regulari fumetionament sub omni circumstanties. It ne deve, por exemple, avansar 10 secondes un die e retardar 5 secondes li die sequent. Si un brasseletthorloge vell. por citar un altri exemple, avansar regularimen 3 secondes chascun die. it vell esser considerat quam perfect. Li «Burós de Control» in céteri totalmen desegarda tal regulari diferenties inter li marcha del horloge e li témpor oficial.",
+      {
+        "text": "A. Matejka.",
+        "kind": "signature"
+      },
+      "*) Xed.: Noi possede ja desde 11 annus un brasselett-horloge ordinari",
+      "(ne un eronometre con certificate), ma de tre bon sviss marca, quel varia, secum li periodes del annu, de 1/2 til 1 seconde per die, to es 1 til 2 minutes p*r menst. Noi ane save que ti resultate, quel on posse qualificar quam extraordinari por un brasselett-horloge de serie, ne es exceptional.",
+      "Austria. — Li Oesterreichische Aerztezeitung (Austrian Mensuale del Medicos). numeró de januar 1955, reproductet li conosset articul de Dr. Fischer. quo provocat un nov serie de demandes de information.",
+      "Damia. — INFORMATOR, januar 1955, nró 2, oficial organ del Association por International Servicie (Munkebjergvej 128, Odense), poligrafat in quar págines. Contene, con divers comunicationes, li liste del nov membres e corespondentes.",
+      "Francia. — l’ri li bilinguisme francesi-anglesi. Le Monde, parisan vesperal jurnale printat ye circa 200 000 exemplares, publicat, li 27.8.54, un long articul scrit de sr. Fernand Mossé, professor in li Colegie de Francia, pri li bilinguisme. De it, noi extrae li sequent lineas — pri queles noi peti reflecter particularimen nor francesi letores:",
+      "«Li die u nor ministre del national education vell decider ... far obligatori li studie del anglesi lingue ... quo vell evenir? Automaticmen, omni public etablissementes vell aplicar ti nov plan de studies. E pro que ti plan vell provocar un repercussion sur exámines quam abiturie, omni liber etablissementes, bonvolent o malvolent, vell sequer li movement.",
+      "Ma li anglofonic landes (Anglia, Scotia, Commonwealth, USA) conosse necós simil. Solmen poc etablissementes depende del state o de municipalitás. Scoles, colegies, universitás, in grand majoritá, es ta etablissementes líber liverant chascun lor propri diplomas, secun li regules e li programmas queles ili prefere.",
+      "Altrimen dit, ili vell nullmen aplicar li decision del Bilingual Mundequel"
+    ],
+    "13": [
+      "vell maner in li statu de pie desir, sin grand portada e sin sequentie» (Fernand Mossé).",
+      "Noi opine que null altri comentarie es necessi. F. Leybold.",
+      "— Con tristesse noi esset informat pri li morte li 18 decembre 1954 de nor old pionero, ex-instructor G. Poujet in Reims. Il ha esset un ex li prim adeptes in Francia. propagat mult inter li colegos e esset creator del Association proletari interlinguistic. Benque sempre maladiv il esset sempre activ til que li maladie impedit 1e. Mey il reposar in pace. . .",
+      "In fine de 1954, noi havet li adhesion de pluri seriosi e culturat persones queles certmen posse devenir excellent auxiliatores. Noi lassa al esperantistes li homes queles exchangea du postcartes in un annu e nequande va saver li lingue. Tal persones es un impedient ballast; actualmen noi desira precipue monitores.",
+      "Germania. — In li mensuale «Drei Eichen-Blätter», nró. 22, decembre 1954, (redaction: Auerfeldstrasse 14, München 9), aparit un detalliat articul de Kurt Hamburger «Die Frage der Welthilfssprache» (Li question del Mundlingue auxiliari). Por li annu 1955 es anunciat un cursu de Interlingue in li sam revúe, quel promesse al studiantes li mastrisation de IL, scrit e parlat.",
+      "Nederland. — Just aparit li nov cursu «Interlingue voor Nederlanders» fl. —.95 e li «Woordenlijst Nederlands-Interlingue», broch. fl. 1.75, ligat fl. 2.50. Comendes al Interlingue-Institute Nederland, Oostersingel 14a, Groningen, o al Interlingue-Centrale St.Gallen 7, Svissia. Ti extrem valorosi publicationes va permisser a nor movement far grand progresses in",
+      "Nederland.",
+      "Svissia. — Presse: Die Wochenzeitung, Verlag Jean Frey A.G., Zürich, contene in su nró. 51 del 23.12.54 un extremmen bon presentat articul de nor colaborator E. Lienhard «Das Latein für alle erfüllt den Jugendtraum der Menschheit« («Li Latin Por Omnes realisa li reva de yunesse del homanité»). Li cursus de IL in Zürich es anunciat. Li sequent numeró del 30.12.54 reveni al cose e quam prova da li traduction partial de un articul pri un astrologic tema, aparit in li sam edition in lingue german.",
+      "— Li Casetta Romontscha, Mustér, Grisonia, nró. 96 del 2.12.54, publicat un brevi noticie «In lungatg internazional?» e reproducte li tot provtextu de nor document 190. Li adresse del Interlingue-Centrale St.Gallen es indicat, quo provocat pluri demandes de information.",
+      "— St.Gallen: Li 20 februar nor amico K.W. Strickler festa su 85 annus.",
+      "Il es un del rar interlinguistes ancor vivent, queles ha sequet activmen li"
+    ],
+    "14": [
+      "tot evolution del mundlingue desde Volapük. Ti ultim lingue il aprendet in li annu 1891 quam yun instructor in li canton Zürich e il tenet discurses pri it in Höngg. In li annus 1906–—1908 il aprendet e docet Esperanto in",
+      "Scen proxim Winterthur e poy, translogiante a St.Gallen, il adheret a Ido.",
+      "Desde nor unesim propaganda in St.Gallen il intercssat se por Interlingue e devenit nor membre. Malgré su grand etá il perseque li evolution con vivid interesse e elar mente, c quande in octobre 1953 li SAPI reunit se in",
+      "St.Gallen, il fat nos li honor venir salutar nos e assister a un parte del assemblé. Mey li sanitá e su extraordinari vivacitá spiritual restar acordat le aneor por mult annus!",
+      "— Li association Pro Juventute va distribuer anc ho-annu a omni yunes, queles quitta li scoles, un bell brochura pri li valor de un bon employat liber témpor. Li adjuntet liste de institutiones presentant valorosi ocupationes mentiona anc li Interlingue-Club.",
+      "— Zürich. Un reunion del comité del Sviss Association por Interlingue evenit li 6 februar 1955 in ti cité. Divers important problemas ha esset discusset. Li deliberationes durat de 10.30 h. til 18.30 h. con interruption por li repaste.",
+      "Pro nor futur editiones, li prim problema tractat esset saver esque noi vell dever far concessiones a Interlingua de Dr. Gode. Pos un rich discussion del tot problema e li audition de sr. Matejka e Dr. Pollog, respectivmen president e secretario del Interlingue-Academie, li partiprendentes consentit que:",
+      "1) Li changes in nor lingue deve esser fat solmen pro que li practica revelat les quam necessi (e ne pro Interlingua o altri sistemas, o por alinear nor lingue a un altri).",
+      "2) Solmen li Interlingue-Academie posse far li changes necessi.",
+      "3) Noi ne deve atender li decisiones del I.A. por far nov editiones. Li changes posse sempre esser adjuntet sur folies anexet al libres.",
+      "Sr. K. Hamburger, Interlingue-Centrale in St.Gallen, dat informationes pri li 2-im edition del «Vollständiger Lehrgang» de Matejka, quel ja es presc completmen compostet. Li edition de 10.000 ex. es ja assecurat.",
+      "Li proxim edition in prcparation es li Dictionnaire Français-Interlingue, de prof C. Michaud ( Versailles). Noi espera que li edition va esser realisat durant 1955, nam ti dictionarium es atendet con ínpatientie.",
+      "Li preparation de materiale de propaganda anc ha esset discusset.",
+      "Sr. Hamburger raportat pri li financies del Interlingue-Centrale. Til nu, il successat balanciar li expenses con li incassamentes, ma li problema incassar suficent moné por current necessitás resta sempre acut."
+    ],
+    "15": [
+      "Noi mersia calidmen Major H. Tanner (Bern) har ofertat a nor organisation su stock de «bussoles del colores». Ante acceptar it, noi va studiar si hay possibilitás trovar un venditor capabil.",
+      "Cosmoglotta. Li problema del redaction de nor revúe ha esset completmen tractat. Si li division in comité de selection e comité de revision por li articules esset bon in se self, li practica monstrat que li labor es tro lent.",
+      "In futur, li chef redactor va selecter self li articules, con eventual consul.",
+      "tation de specialistes por cert articules. Li revision va esser assecurat de sr. Matejka e de Dr. Haas.",
+      "Reunion international. Pro un proposition de sr. L.M. de Guesnet, president del Interlingue-Union, nor comité ha discusset li problema. Noi ne posset acceptar Pasca 1955, nam nequel de nor sviss colaboratores have suficent líber témpor in ti moment e adplu li date es tro proxim por invitar li adherentes de extrania.",
+      "Noi opine que un date fixat inter li 24 julí e li 7 august 1955 vell permisser a numerosi coidealistes partiprender a un reunion international in Svissia. Li loc va esser selectet inter li cités Zürich e Luzern.",
+      "Noi peti omni letores de Cosmoglotta scrir al redaction quel date vell convener les. Strax pos har recivet suficent responses noi va fixar li definitiv date e loc.",
+      "Regretabilmen, li manca de témpor ne ha permisset nos tractar omni punctus previdet.",
+      "— Li Revue internationale de sténographie, publicat de sr. Ed. Bieller, 14 Chemin Ritter, Bienne, Svissia, publicat in su numeró de novembredecembre 1954, quam til nu, un articul in Interlingue. Sincer mersí.",
+      "Tchecoslovacia. — Li adherentes de IL in Tchecoslovacia ne cessat cultivar nor lingue. Ili es in continui contacte per medie del corespondentie o del lettres circulant. J. Podobsky organisa li lettres circulant, composi un Historic calendarie interlinguistic con traductiones; c. Kresina, nu viduo pensionat, profita del líber témpor por finir su grand lexico tchec- IL. Il diligentmen traducte. Su bell traduction del raconta de Jiri Marck «Li matre parla» aparit quam 1. nró del «Colection de IL», editet in Nederland. Nu il finit li traduction del celebri tchec poema de K.J. Erben «Camises nuptial». C.T. Ondracek prepara su Almanac international. Il visitat in li passat annu c.Kajs in Brno e c.Podobsky in Rovensko. Anc altri camarades monstra viv interesse pri nor lingue. -sky.",
+      "U.S.A. –Li Equalitarian Bulletin, nró. 98, januar-februar 1955, (3206 West Pico Blvd., Los Angeles 19, California) contene un brevi recension de Cosmoglotta, qualificante lL quam «alquo simil a Esperanto, ma mult plu facilmen e rapidmen aprensibil»."
+    ],
+    "16": [
+      "Generalmen li redaction recive suficent numerosi articules. Si ili vell esser sempre interessant e scrit in un stil current e bon leibil, li labor del redaetion vell esser–un ver plesura. Regretabilmen un grand parte del artieules deve esser classificat in li categorie del manuscrites poc interessant e inleibil.",
+      "Aneor un vez noi peti nor colaboratores queles desira auxiliar Cosmoglotta per li invia de manuscrites benevoler bon reflecter pri li sequent questiones :",
+      "— Esque li articul quel yo va penar scrir o traducter have vermen un grand interesse por li majorité del letores de Cosmoglotta? O esque it have solmen un interesse por me personalmen? Esque ti problema ja ha esset tractat in li grand presse international o esque to es un problema inconosset, ma extremmen interessant? Esque yo scri o traducte fluentmen o esque mi prosa va esser un rebus por li redactores de Cosmoglotta?",
+      "Si pos har examinat cuidosimen li supra questiones vu ha trovat satisfant responses, ples ancor egardar li sequent punctus:",
+      "1) Ples scrir, sin erras, per scri-machine con suficent interspacie sur li 3/4 del dextri parte del folie.",
+      "2) Ples adjunter, por li traductiones, li articules original in li lingue national (A.F.G.H.I.Ned.).",
+      "Noi peti ancor nor colaboratores considerar que li redaction ne have témpor por rescrir articules queles besona tro mult corectiones e que ili ne deve furiar si lor articules ne apari in Cosmoglotta. Plu bon vell esser prender quam modell li lineas queles ha inviat nos un colaborator a quel noi demandat rescrir un important articul: «Si tamen, malgré li long témpor consacrat al traduction del anexet articul, it ne es apt por printation in Cosmoglotta, yo ne va colerar!»",
+      "Car colaboratores, li scrition de un bon articul por Cosmoglotta ne es un sinccura. Noi calidmen mersia nor auxiliatores queles cuida inviar nos maxim possibil perfect contributiones.",
+      {
+        "text": "F.L.",
+        "kind": "signature"
+      },
+      "Precie del abonnament a Cosmoglotta: Sviss Fr. 5.— = 8/4 d. — fr. franc. 500. = Ncd. fl. 4.50 1,25 doll. = DM (West) 6.— = DM (Ost) 7.50 = Lit. 800.",
+      "— Fr. belg. 45.— = Sved. Kr. 6.— = Dan Kr. 8.25 = Norv. 8.25 = 13 responscupones international.",
+      "Editoria: Interlingue-Centrale, St. Gallen 7, Svissia.",
+      "Printeria: Künzler, Printeria S.A., St. Gallen, Svissia."
+    ]
+  }
+}

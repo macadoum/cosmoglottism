@@ -42,3 +42,28 @@ Les seize vues du [PDF de la collection occidental-lang](https://raw.githubuserc
 Le [plan de lecture](cg185_articles.json) remplace le relevé par pages pour ce seul numéro. Chaque partie indique la vue, les premier et dernier blocs inclus dans les corrections (comptés à partir de 1), puis les limites haute et basse de la zone en millièmes de vue. Les vues de la liste « continued » commencent au milieu du dernier paragraphe de la vue précédente. Les fragments sont réunis en conservant la destination de chaque résultat de recherche. Les anciens identifiants par page restent accessibles.
 
 Les dix titres du sommaire de la page 17 sont complétés par la fiche technique qui suit la signature de René Chabaud, le contenu liminaire, les tarifs et les mentions d’édition. La chronique des pages 29 à 32 se termine avant la signature de K. Feder qui introduit la charade. Les initiales K. F. sont conservées pour les deux textes scientifiques. Les signatures locales de la chronique restent auprès de leurs rubriques. Les deux notes de fin renvoient à leurs vues imprimées, y compris celle de la page 25 déplacée après la signature de la page 26.
+
+
+## Seconde lecture de la série 1951–1972, hors n° 185
+
+Les 27 autres fascicules disponibles totalisent 426 vues. Les fichiers cg161_articles.json à cg266_articles.json ne couvrent que les numéros effectivement conservés. Le n° 185 garde son plan et sa transcription. Les quatre lacunes de pagination décrites plus haut restent visibles. Les sommaires des originaux servent aussi à identifier les fragments dont la première page manque, notamment « Li regul de Wahl in Esperanto » et « Ex li imperia del fungos (II) » au n° 187.
+
+La nouvelle lecture des lignes utilise le détecteur mobile et le modèle latin de PaddleOCR v5 sur les images originales, avec un second passage sur les fragments proches de la reliure. Les sorties Windows OCR et Tesseract déjà en cache ont servi de témoins. Le vocabulaire et les suites de mots attestées dans les volumes antérieurs ont aidé à corriger les lectures discordantes. Deux transcriptions partielles du [wiki Cosmoglotta](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage) ont servi de contrôle pour « Li decision de UNESCO » et « Li splittre e li trave ». Les lectures difficiles ont fait l’objet de vérifications ciblées sur les scans. La mention « OCR reviset » signale qu’il reste des incertitudes, surtout dans les noms, accents, petits caractères et passages déformés. Cette passe ne constitue pas une collation manuelle intégrale.
+
+### Édition et maintenance
+
+Chaque plan contient les paragraphes relus dans « pages », indexés par numéro de vue. Les entrées « articles » reprennent le format du n° 185. Les deux valeurs facultatives après les bornes verticales indiquent les limites gauche et droite en millièmes. L’ordre des parties suit l’article. Le contrôle de couverture garantit la présence de chaque bloc une seule fois. « continued » raccorde les paragraphes sur deux vues consécutives sans perdre les repères de recherche. « aliases » conserve les anciens liens. Les notes portent leur folio d’origine et sont rassemblées par l’import après la fin de l’article. Les groupes de colonnes se lisent de haut en bas puis de gauche à droite. Les tableaux conservent leurs cellules par ligne. Les dessins, filets et particularités typographiques complexes restent visibles dans les originaux.
+
+Pour corriger le texte, modifier le fichier du fascicule dans ce dossier puis relancer scripts/import_continuation.py. Les fichiers de données et les pages sont des sorties générées.
+
+### Repères de contrôle
+
+- N° 161, p. 30. La définition du radian donne la fraction 1/(2π) de la circonférence et π/2 pour l’angle droit. La note de la rédaction au-dessus du nouvel article se lit sur deux colonnes.
+- N° 162. Le texte de Matejka reprend p. 51 après l’Informator. « Quo vale ti metodes? » et « Conclusiones » restent des divisions de ce texte. Les 30 articles de la Déclaration sont numérotés. La solution du mot croisé conserve sa grille.
+- Nos 189 et 196. Les deux renvois sur les abonnements concernent Berlin et la zone espagnole. Le catalogue du n° 196 garde les prix en regard des ouvrages.
+- N° 197. Les notes 1 et 2 de la p. 30 et la note 3 de la p. 31 sont réunies après les remarques sur les collections. N° 198, les carrés de lettres et de nombres sont représentés en cellules.
+- N° 200. La lettre commerciale présente l’interlingua à gauche et l’interlingue à droite. Les notes des p. 66–67 suivent l’article de Matejka.
+- Nos 201, 207 et 213. Les index de 1957, 1958 et 1959 associent rubriques, titres et folios. Les références imprimées sont conservées même lorsque le fascicule correspondant est absent.
+- Nos 205, 206, 208 et 209. Les tableaux morphologiques, statistiques et linguistiques sont remis en regard. Les exemples latins du n° 208 alternent avec leur traduction en retrait. La note sur Ovide du n° 209 se rapporte à l’hommage à E. Pigal.
+- N° 215, p. 22–23. Le poème « Criterie » conserve ses strophes sur deux colonnes et se termine par la note concernant A. Kofman.
+- N° 266. Les fins imprimées p. 14 et 15 rejoignent respectivement « Retrospective sur li ovre de De Wahl » et « Li 70-im annu de A. Matejka ». Les quatre pages de calligraphie gardent la lecture manuelle précédente.

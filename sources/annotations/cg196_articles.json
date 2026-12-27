@@ -1,0 +1,799 @@
+{
+  "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
+  "continued": [
+    4,
+    6,
+    10,
+    11,
+    12,
+    13
+  ],
+  "aliases": {
+    "art-4": "art-3",
+    "art-5": "art-3",
+    "art-6": "art-3",
+    "art-13": "art-12",
+    "art-15": "art-14"
+  },
+  "notes": {},
+  "articles": [
+    {
+      "id": "front",
+      "title": "Cosmoglotta · Nr 196 · Januar–Februar 1957",
+      "authors": [],
+      "parts": [
+        [
+          1,
+          1,
+          6,
+          13,
+          475
+        ]
+      ]
+    },
+    {
+      "id": "art-1",
+      "title": "Dr. Joseph Condrau",
+      "authors": [
+        "K. Hamburger"
+      ],
+      "parts": [
+        [
+          1,
+          7,
+          9,
+          490,
+          986
+        ],
+        [
+          2,
+          1,
+          3,
+          13,
+          312
+        ]
+      ]
+    },
+    {
+      "id": "art-2",
+      "title": "International incontra del interlinguistes in 1958",
+      "authors": [],
+      "parts": [
+        [
+          2,
+          4,
+          7,
+          348,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-3",
+      "title": "Li splittre e li trave",
+      "authors": [
+        "A. Matejka"
+      ],
+      "parts": [
+        [
+          3,
+          1,
+          9,
+          87,
+          986
+        ],
+        [
+          4,
+          1,
+          4,
+          13,
+          986
+        ],
+        [
+          5,
+          1,
+          19,
+          13,
+          986
+        ],
+        [
+          6,
+          1,
+          3,
+          13,
+          986
+        ],
+        [
+          7,
+          1,
+          4,
+          13,
+          685
+        ]
+      ]
+    },
+    {
+      "id": "art-7",
+      "title": "Decision che li Europa-Consilie",
+      "authors": [],
+      "parts": [
+        [
+          7,
+          5,
+          5,
+          700,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-8",
+      "title": "Un paradoxe, li cargo-avion minu custosi quam li nave por transportes",
+      "authors": [
+        "R. S."
+      ],
+      "parts": [
+        [
+          8,
+          1,
+          9,
+          103,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-9",
+      "title": "Li hom nu crea li materie",
+      "authors": [],
+      "parts": [
+        [
+          9,
+          1,
+          12,
+          53,
+          986
+        ],
+        [
+          10,
+          1,
+          3,
+          13,
+          348
+        ]
+      ]
+    },
+    {
+      "id": "art-10",
+      "title": "Li autun",
+      "authors": [
+        "Jitka Zverionová"
+      ],
+      "parts": [
+        [
+          10,
+          4,
+          8,
+          363,
+          986
+        ],
+        [
+          11,
+          1,
+          9,
+          13,
+          734
+        ]
+      ]
+    },
+    {
+      "id": "art-11",
+      "title": "Okay",
+      "authors": [
+        "P. Nikolaus Scheeb"
+      ],
+      "parts": [
+        [
+          11,
+          10,
+          11,
+          749,
+          986
+        ],
+        [
+          12,
+          1,
+          6,
+          13,
+          372
+        ]
+      ]
+    },
+    {
+      "id": "art-12",
+      "title": "Cronica",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          7,
+          10,
+          387,
+          986
+        ],
+        [
+          13,
+          1,
+          4,
+          13,
+          778
+        ]
+      ]
+    },
+    {
+      "id": "art-13b",
+      "title": "Prudentie",
+      "authors": [],
+      "parts": [
+        [
+          13,
+          5,
+          5,
+          793,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-14",
+      "title": "Catalog del Interlingue-litteratura",
+      "authors": [],
+      "parts": [
+        [
+          14,
+          1,
+          2,
+          49,
+          986
+        ],
+        [
+          15,
+          1,
+          3,
+          13,
+          632
+        ]
+      ]
+    },
+    {
+      "id": "art-15b",
+      "title": "Interlingue-Centrale, St. Gallen 7, Svissia",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          4,
+          12,
+          646,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-16",
+      "title": "Cosmoglotta 1957",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          1,
+          2,
+          49,
+          464
+        ]
+      ]
+    },
+    {
+      "id": "art-16c",
+      "title": "Attention · Grammatica de Interlingue in Interlingue",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          3,
+          11,
+          479,
+          986
+        ]
+      ]
+    }
+  ],
+  "pages": {
+    "1": [
+      "COSMOGLOTTA · ORGAN OFICIAL DEL INTERLINGUE-UNION",
+      "Redaction: Interlingue-Institute, CHESEAUX s/Lausanne, Svissia",
+      "Administration: Interlingue-Centrale ST. GALLEN 7, Svissia",
+      "Abonnament annual : 1 ex. : sviss Fr. 5.—, 3 ex. : Fr. 9.—, 5 ex. : Fr. 13.—",
+      "36-im annu · Januar–Februar 1957 · Nró 196",
+      "CONTENETE: K. Hamburger: Dr. Joseph Condrau. — International incontra del interlinguistes in 1958. — A. Matejka: Li splittre e li trave. — Decision che li Europa-Consilie. — R.S.: Un paradoxe, li cargo-avion minu custosi quam li nave por transportes. — Construire: Li hom nu crea li materie. — Jitka Zverionová: Li autun. — P. Nikolaus Scheeb: Okay. — Cronica. — Catalog del Interlingue-litteratura. — Cosmoglotta 1957.",
+      "Li sviss Consilie National ha electet quam su presidente por 1957 Dr. Joseph Condrau de Disentis, e, per ti acte, confidet le li max alt oficie, quel li Sviss Confederation posse dar a un de su cives. Por noi interlinguistes it es un eveniment specialmen significativ, proque Dr. Condrau es un de nor max eminent protectores. Quam editor del «Gasetta Romontscha» il repetitmen ofertat nos li possibilitá orientardetalliatmenlisviss population de lingue romantch pri nor lingue e movement, e ti articules mem ha provocat reactiones in extrania.",
+      {
+        "text": "Dr. Joseph Condrau,",
+        "kind": "signature"
+      },
+      "nov presidente del sviss Consilie National"
+    ],
+    "2": [
+      "Li prim interlinguistic noticie ha evocat li interesse de nor hodial cola, borator Dr. P. Flurin Maissen, e es dunc li direct cause del interessantissim experimentes interlinguistic e del Interlingue-cursu, queles nu es in curs in li claustro-scol de Disentis, e pri queles un separat raport va orientar nor letores.",
+      "Dr. Joseph Condrau es un del max reputat personalitás in li sviss politic vive e noi have plen rason joyar pri li grand e bon-meritet honor, quel lì Sviss Confederation testimoniat le per su election. Con nor cordial felicitationes noi presenta le nor sincer desir que li témpor de su oficie mey esser por Svissia e li munde un periode de pacific developation e prosperitá e talmen plenar anc li nobil desires e esperanties de nor eminent protector.",
+      "khp",
+      "Li 9 marte 1948 morit Edgar de Wahl, li ductor del naturalistic scol del movement por li lingue international durant su tot vive. Por honorar su memorie in ocasion del decennarie de su morte, noi va acter conform a su spíritu, augmentante nor activitá in favor de su idés e su inmortal ovre. Li Interlingue-Centrale prepara ja nu un programma publicistic e special manifestationes in ti coherentie. Noi intente coronar ti action per organisar un international incontra del interlinguistes in li region de St.Gallen] Bodensee (Lago de Konstanz) in li prim medie de august 1958.",
+      "Li selection de ti region naturalmen have avantages organisatori pro li proximitá del Centrale, ma apu tis it anc possede un plu profund signification. Vers li fine del ultim secul radiat ex ti region li impulses animat li movement de Volapük, prim movement por un lingue international, quel havet un public success ne plu atinget per alcun altri inter su successores. E ex Volapük developat se poy directmen li naturalistic interlinguistica, mersí al labor de pionero de ing. Rosenberger, quel evitat li schematic misvia persequet de Esperanto e Ido. Li actual situation international impedi nos comemorar li merites del pioneros Rosenberger e Edgar de Wahl in li paises de lor activitá al Baltic Mare, ma tam plu fort rasones noi have far it in li region de quel emanet li prim impulses, decisiv por lor tot vive e ovre, in li region del Bodensee, patria del honorat parocco Schleyer, creator de Volapük.",
+      "Noi exhorta omni nor coidealistes contribuer a realisar nor programma, per inviar a nor Centrale lor suggestiones e precipue per partiprender in li projectet international incontra. Detallies va esser publicat in futuri editiones de Cosmoglotta.",
+      "khp"
+    ],
+    "3": [
+      "(Schematisme e naturalitá in lingues international)",
+      "Sub li titul «LE SCHEMATISMO IN AGONIA» Sr. A. Schild ha publicat in nr. 2 (februar 1957) del revúe CURRERO DEL MUNDO» un articul tre interessant in quel il oposi li naturalisme de ILa al schematisme de ILe. It cúlmina in li constatation que in realitá, si li Occidental de De Wahl es plu natural quam li Esperanto de Zamenhof, anc De Wahl ne ha successat liberar se completmen de ti specie de schematisme quel es li pecca cardinal del sistemas non-naturalistic. Nam si, il argumenta, li regules de derivation de De Wahl ne producte formes tam natural quam ili existe in ILa, tande ili ha fallit lor scope. Un parol quam electibilitá, il di, ne es plu bon quam elektebleco e si noi admisse li unesim quam just, on deve anc justificar mult altri esperantismes.",
+      "«Wenn man’s so hört, möcht's leidlich scheinen",
+      "Steht aber doch immer schief darum.»",
+      "di Goethe in su Faust.",
+      "To es li citation quel veni me in mente, ponderante li argumentes de Sr. Schild. Yo ha nequande contestat que ILa es capabil seducter homes con humanistic cultura e yo anc concede que it es etimologicmen plu vicin al comun fonte de nor civilisation hellenic-latin quam li lingue de De Wahl. Ma de to ancor ne seque que ti-ci deve, pro ti motive, necessimen esser minu natural quam li lingue de IALA.",
+      "Li citation de isolat exemples posse ilustrar precisi punctus de problemas stant in discussion, ma ili pruva nequó. Li discussion deveni fertil solmen quande noi exámina ti exemples in li cadre del general conceptiones quel forma li base de singul sistema.",
+      "Noi va dunc posir nos li question: «Quo es schematisme»? Aplicat al scientie linguistic, it realmen ne sembla dir plu mult quam «crear paroles o frases per formar les secun prefixat modelles e regules». Noi deve aconosser que Zamenhof ha cultivat ti metode in su forme max pur. A it noi debi perles quam onigilo, alakvigi, homidino, malamigi, senkiale, ulego e mult altres. Ili es, quam di tre justmen Sr. Schild «jocas de combination». Or, anc ILe forma su paroles per li combination de radicas con afixes. Malgré to, li formes resultant es, in contrast a tis de Espo, ínmediatmen comprensibil. Pro quo? Pro que in ILe ne solmen li radicas, ma anc li afixes es natural, nam ili es extraet del lingues vivent. E ti resultate ha esset atinget malgré li «schematisme» quel presidet al creation del derivates.",
+      "Li veritá es que on ne posse oposir «schematisme» (tal qual Sr. Schild sembla concepter it) a «naturalitá». Nam schematisme lude un rol important"
+    ],
+    "4": [
+      "mem in li lingues vivent. In quó consiste li labor del grammaticos, si ne in classificar li elementes lingual in categories de queles chascun forma li modelle por un determinat númere de paroles? Ili comensa por ex. per far li distintion inter verbes regulari e irregulari. Poy ili subdivide li verbes regulari in special classes. Chascun parol inrangeat in li sam classe seque li sam regules de formation. It sufice monstrar li formes conjugativ de un sol verbe por haver li clave por li formation de omni altres del sam classe.",
+      "Quo to es, si ne «schematisme»? Li infante quel aprende parlar, seque instinctivmen li sam lege. It es conosset, de altri látere, que omni verbes novimen format es conjugat, sin exception, secun li modelle del verbes regulari. Li schematisme es plu fort quam li tradition e it vell esser pro. primen absurd condamnar it quam «innatural».",
+      "Sr. Schild erra, si il crede que li autores de lingues constructet ha fallit in lor prova, crear lingues «natural» unicmen pro que ili «ne successat desembarassar se del schematisme». In contrari, ili ha recurret al schema. tisme in plen conscientie del facte que it es li sol medie quel li leyes del lingue oferta les por realisar li postulate del facilitá quel es, e malgré omnicos resta, un del pilares fundamental in li construction de un lingue auxiliari. Támen, si li schematisme, per su natura self, es un procede de construction perfectmen natural, su aplication irreflectet posse, quam monstra li exemple de Espo, provocar conflictes con li postulate del naturalitá. It vell esser absurd pretender que De Wahl successat eliminar sin exception omni casus de friction existent. Il esset un genie, ma ne un magico. Ma il successat trovar li max bon solution possibil in su eforties, conciliar li postulate de regularitá (quel es ci sinónim a schematisme) con ti de naturalitá. It es ni just, ni logic, mesurar li valore del resultate atinget per li litt númere de casus irreductibil, i.e. tis queles resistet a su metode de derivation, e silentiar modestmen pri li aplastant majorité (adminim 90%) del casus queles il successat soluer in maniere til nu ínegalat. Por convicter nos pri to, it sufice tornar nor atention al resultates queles IALA obtenet per su metodes, pretendetmen plu scientic e sol natural.",
+      "Lass nos reprender li exemple del parol electibilitá citat de Sr. Schild in su articul. In efecte, ti parol, si it es perfectmen comprensibil, ne es international. Li forme international es eligibilitá quam in ILa. Ma lass nos nu examinar un poc li vertús del metode de IALA in su practic aplication. In un lingue auxiliari quam ILa, dotat de un complet sistema de derivation, li diligent aprensor va desirar profitar del resurses queles oferta le ti sistema e il ne vole esser fortiat consultar li léxico chascun vez quande il deve formar un nov parol. Li exemples visibile, perceptibile, digestibile, compressibile etc. monstra le que li sufixe -ibile es adjuntet al duesim radica"
+    ],
+    "5": [
+      "(li radica supinal). Ma poy il incontra just li parol eligibilitate quel ne es conform a ti modelle, nam it vell logicmen dever esser electibilitate. Por trovar li clave del enigma, il consulta li grammatica e trova ta que li sufixe -ibile adjunte se al duesim radica solmen quande li unesim radica fini in un del consonantes -s, -pt, -st, o.-x. Su curiositá natural ducte le a leer li complet capitul quel tracta pri li leges del formation del «double stem verbs» e il trova tis-ci tre ingeniosi. Tam ingeniosi que yo, in mi torn, va permisser me resumar les in infra.",
+      "Li exposition in li grammatica comensa per indicar li verbes irregulari queles a) fini in li infinitive per -ar",
+      "b) fini in li infinitive per -ir.",
+      "Poy seque 7 regules queles monstra qualmen es modificat li unesim radica por obtener li radica supinal servient al derivationes, a saver",
+      "1) Modification del radica pos li consonantes c, l, n, p, r, u, x.",
+      "2) Modification del radica pos li digramma sc.",
+      "3) Modification del radica pos li consonantes b, g, h, m, qu, v.",
+      "4) F Regul special concernent li consonante r, modificante li regul 1.",
+      "5) Modification del radica pos li consonantes d, t.",
+      "6) Deviationes exceptional del regules 1 e 3.",
+      "7) Exceptiones suplementari afectante alquel del categories ja citat.",
+      "E por finir, seque un liste de verbes totalmen irregulari, i.e. classificabil in nequel del categories ja citat.",
+      "Li total quantité de omni verbes citat es 130. Ma li real númere del verbes irregulari es plu grand.",
+      "Yo ne vole ci extender me sur li extrem complication de ti regulation e li quasi impossibilitá aplicar it in practica, ma yo desira posir al adherentes de ILa du precisi questiones:",
+      "Si vu qualifica li regul De Wahl, por li exposition de quel sufice exactmen 4 lineas (vide mi manuale) quam «schematisme», quo noi deve alor pensar pri li derivation in ILa quel pussa li manie, voler capter li formation del radicas supinal in regules, til crear ne minu quam 9 categories?",
+      "Esque to ne es schematisme potentiat?",
+      "Qualmen vu posse condamnar li regul De Wahl quam vestigie de «schematisme» si vu fa exactmen lu sam, con li sol resultate, que vor regules es complicat til impracticabilitá e que, malgré lor superabundantie, ili lassa ancor plu mult casus ínsoluet quam in Occidental?",
+      "Ma hay ancor un altri aspecte del problema quel merite esser mentionat.",
+      "ILa complica su sistema de derivation til far it practicmen ínaplicabil, unicmen por posser evitar «monstruositás» quam electibilitá, fractibil, consumpter etc. malgré que ti formes es perfectmen comprensibil. Naturalitá"
+    ],
+    "6": [
+      "ante omnicos. Ma esque realmen Sr. Gode crede que por li popules romanic li formes supra indicat es plu natural e minu hideosi quam li formes conjugativ nos paga, vos audi, illes pote etc.? Pro quel motive misteriosi il admisse li schematisme in li formes conjugativ (tam frequent que sin ili on ne posse formar un sol frase) e in contrari vela se li facie quande, in virtú del sam principie, noi di electibilitá vice eligibilitá? Li simplic veritá es que De Wahl, hante un vez adoptet un principie, aplicat it sistematicmen e acceptat su ínevitabil consequenties quam un cose natural e perfectmen logic. Li remarca de Dr. Gode que li occidentalistes «crede se obligate de admirar tal ingeniositates, durante que ille ipse habe vergonia de haber rendite se culpabile de illes» monstra un strangi misrepresentation del real statu de coses. Nam si Sr. Gode crede dever hontar pro har schematisat li formes conjugativ in ILa, quo impedi le «renaturalisar» les secun li exemple de NEOLATIN de Schild? Si, in contrari, il trova que li conjuga. tion de ve esser regulari, benque alor li formes resultant es exactmen tam innatural quam li derivates criticat in ILe, quel motive have il por hontar?",
+      "Ma it ne mem es ver que si ILa accepta li innaturalitá in li formes conjugativ, it ha in cambie eliminat les radicalmen in li derivates. Si noi regarda li derivates execution, preemption, selection, collection, detector, sanction, convulsion, por citar solmen quelc exemples, noi trova que ili es marvelosimen natural e perfectmen irreprochabil. Ma queles es li verbes? Ili es exequer, emer, seliger, colliger, deteger, sancir, conveller. Admirabil resultate! Durant que in ILe perfectmen natural infinitives verbal producte in quelc relativmen rar casus derivates ne sempre realmen international, ma támen perfectmen comprensibil, noi vide que in ILa perfectmen international derivates es in cambie derivat ex verbes queles es in sam témpor ne-international e íncomprensibil. Alor ú es li diferentie? Certmen hay anc in ILe quelc tre poc infinitives queles pecca contra li internationalitá, por ex. fisser, ma esque forsan li forme ILa finder es plu bon?",
+      "Existe ancor altri coses passabilmen strangi. In li unesim alinea del capitul quel, in su INTERLINGUA GRAMMAR, tracta li question del «Double stem verbs», il declara que derivates «regularimen» format quam scribitura, corrumpive, incidition vice li natural scriptura, corruptive, incision ne besona esser considerat quam fals, ma posse esser usat ucunc ili sembla stilisticmen possibil o preferibil. Per ti afirmation il justifica per un sol colpe omni derivates in ILe, nam vermen si on considera quam admissibil un derivate ne solmen ne-international, ma perfectmen íncomprensibil quam incidition, qualmen on posse ancor jocar pri nor electibilitá?"
+    ],
+    "7": [
+      "Yo anc ne vide in quo consiste, por li occidentalistes, li necessitá «dansar sur le corda rigide». It sembla me plutost que ti dansa consiste in pretender, quam fa ILa, persequer in sam témpor postulates íncompatibil con unaltru. Por ex. abolir li géneres grammatical in li nómine del facilitá (admissente un sol articul) e poy far revenir les tra li fenestres sub li forme del vocales final -o e -a, in li nómine del eufonie. O chassar li «schematisme» per admisser omni verbes irregulari con lor duplic e triplic radicas e poy far revenir it tra li fenestre per li prova regularisar li formation del radicas supinal per metodes practicmen ínaplicabil.",
+      "Mi amicos de ILa mey pardonar me si yo ha expresset me in ti exposite con un total francore, sin provar masticar mi paroles. Ili save que yo ha, in ti sam revúe, sat sovente anc dit clarmen quant coses es bon in ILa e quant noi debi al labores de IALA. Ili anc save que yo ha esset e continua esser un partisan convictet del cooperation fructosi inter li du movementes. Ma yo anc pensa que on servi li cose plu bon, si on di apertmen quo on have sur li cordie. Lass nos esser franc: ILa posse, mersí al complexitá de su sistema de derivation deverbal, esser considerat in un cert sense quam plu natural e plu international quam ILe e su finales vocalic rendi li lingue plu eufoniosi (adminu por li sudromanos). Ma in realitá it ha apene fat minu mult concessiones a to quo Sr. Schild nómina «schematisme», e Prof. Sauvageot probabilmen ne erra mult, si il di que ILa es por non-romanes sam desfacil a aprender quam alquel lingue romanic vivent. Peano ha, in mi opinion, esset plu bon inspirat quande il admisset, in li vocabularium de su LATINO SINE FLEXIONE, quam sol criterie ti del internationalitá e renunciat al elaboration de un sistema de derivation quel solmen vell har complicat li coses sin alquel beneficie por li aprensor.",
+      "Por ne indisposir li patient letor, yo renuncia parlar ancor pri li céteri exemples citat de Sr. Schild in su articul. Noi va esperabilmen haver li ocasion revenir a ili in ulteriori articules.",
+      {
+        "text": "A. Matejka.",
+        "kind": "signature"
+      },
+      "In li nró. 192 de Cosmoglotta noi raportat pri un iniciative esperantistic che li Europa-Consilie. In april 1956 su Comission Cultural e Scientific hat discusset li afere sin resultate, e li discussion esset reprendet in un session del sam comission in Oslo del 31 august til 3 septembre. Li votation havet li sam negativ resultate quam in april. Pro li impossibilitá venir a un consentiment, li comission tande decidet ne plu prender li question in su liste de tractandes tam long quam li composition del comission ne va changear. Practicmen ti resolution significa li elimination del iniciative esperantistie in li Europa-Consilie."
+    ],
+    "8": [
+      "Li aer-frete ne parla, ne monstra satisfaction o desplesura. It ne dormi in un lettette, ne trinca champagne, pro to on ne parla mult pri it. Tamen it deveni, lentmen, ma certmen, un fonte interessant de profit por li aer-companies, in sam témpor quam it deveni avantageosi por su utilisatores. Li specialist del american companie T.W.A. quel parla talmen, indica pruvant ciffres.",
+      "«Desde 1954 li revenús provenient del frete augmentat de 21% e it es max probabil que ili va crescer in ti proportiones. In 1955 li trafic-frete ha atinget 13’000 tonnes súper Nord Atlantic, to es un augmentation de 18% relativ 1954, e durante li prim six mensus de 1956, T.W.A., de quel li trafic es solmen un parte del totale, sol ha transportat 32'500 kg. plu quam durante li prim semestre de 1955, it es 20% de augmentation.»",
+      "Li usatores, chascun die plu numerosi, constata que li transport de valorosi materies o objectes es minu custosi per avion quam per nave. Li tarif brutto per kilo de merce es plu alt. Tamen, li inballage ne besonant esser tant solid, pro que hay null choc ni transbordament, it ne es tant expensiv e li assecurantie precipue, pro li plu curt viage, custa minu mult e compensa li diferentie del frete.",
+      "Pro to, on videt in prim li juveles e preciosi merces, poy li artistic e quelc textil articules prender frequentmen li avion.",
+      "Ma li peribil materies anc ha trovat in li avion li ideal medie de transport. Quo es plu peribil quam li actualitá e quo es plu preciosi quam li vivent coses? Li jurnales de un látere, e li animales (cavalles, canes, etc.) de altri látere, ha devenit li customal frequentatores del aeral via.",
+      "Or, ti augmentation del trafic permisse, in consequentie, diminuer li tarifes e aperter li aeral transportationes a nov categories de productes minu preciosi e anc plu mult.",
+      "Li transatlantic frete atinge nu merces voluminosi e ponderosi queles on ne vell har posset dar al avion quelc annus ante hodie. Li guvernament american ha decovrit, pos seriosi studie, que li translocation de su oficiarios misset a extrania custa minu per cargo-avion quam per nave. Du tonnes de mobles expedit de New York til Paris custa Fr. 702'400 francesi per nave e Fr. 690'300 francesi per avion ... quel have in plu li avantage del plu grand rapiditá.",
+      "On posse previder que li future del frete aeral es practicmen sin límites. E Paris, torn-table de Europa, deve devenir li centre del mercate del frete.",
+      {
+        "text": "R.S.",
+        "kind": "signature"
+      }
+    ],
+    "9": [
+      "Li alchimistes del medievie revat far aure ex un metall tam vulgari quam plumbe. Formidabil energie e fantastic summas de moné ha esset dissipat por extravagant experimentes, til que li chimie modern venit demonstrar li ínpossibilitá de un tal chimere.",
+      "Li herós de Jules Verne*, ante un secul revat far plu bon: un de ili realisat un diamant artificial de un grand bellitá. Li historie es racontat in un del ovres del roman-autor quel charmat nor yunesse: Li Stelle del Sud.",
+      "Tamen in li epoca de Jules Verne e mult plu tard, li scientie afirmat que un tal interprense esset destinat a un absolut fiasco.",
+      "Nor epoca, fantastic in mult egardes, posse ne solmen far aure ex quelcunc metall, ma mem ex quocunc, posse realisar diamantes artificial queles ne distinte se del ver diamantes, exceptet per lor precie deci vez inferior, ma anc far materie ex nequó. Li hom, secun li filosofes, deveni presc li egal del",
+      "Creator.",
+      "Energie condensat",
+      "In veritá, li scientistes modern ne crea li materie ex nequó, ma ex li energie, cose ínpalpabil, desfacilmen captibil, presc íncomprensibil. Li energie es ínmaterial, it es un fortie quel manifesta se. Bon comprendet, it besona haver materie por posser revelar se, ma it ne es materie.",
+      "Far materie ex energie, to es un poc quam far un violin per condensar li son de un altri violin, far un pezze de carbon ex calore quel da per brular un altri pezze de carbon. Ples creder que to es un prodigie.",
+      "Teoricmen, li cose esset possibil desde que Einstein hat demonstrat que li energie quel posse esser furnit de un córpor, es egal al masse (al póndere, si vu desira) del córpore multiplicat per li rapiditá del luce al quadrat. Li justitá de ti celebri formul E — mc² ha esset verificat per li bombe atomic. Li materie del bombe quel explode transforma se in max grand parte in energie, it anihila se talmen. Ma on hat verificat li formul solmen in un sol sens, on hat videt que mc² esset egal a E, ma on ne hat videt li inverse.",
+      "Mesones e protones artificial",
+      "Pos har transformat li constituentes del atom in pur energie li scientistes efortiat se realisar li operation invers. Ili just ha successat. Per condensar quantitás fantastic de energie, furnit per extraordinari aparates queles nómina se ciclotrones e betatrones, ili ha in prim successat crear electrones",
+      {
+        "text": "Págine 9 · * Roman-autor francesi (1828–1905) quel scrit ovres de anticipation scientific, queles passionat e ancor passiona li yunité, por ex. Duant mill milies sub li mares, Li Tur del munde in 80 dies, Quin semanes in ballon, etc.",
+        "kind": "footnote"
+      }
+    ],
+    "10": [
+      "e mesones, constituentes tre micri e poc important del atom, poy mettente lor scientie e lor ressurses in comun, ili successat fabricar quelc protones e quelc neutrones, elementes de base del nucleo atomic. Bentost ili va fabricar ex li pur energie complet atomes, córpores artificial queles antey nequande hat existet.",
+      "On posse mem imaginar se plu mult. Hodie nor radio-emissores invía debil quantitás de energie til li max alontanat punctus del globe e nor radares atinge mem li lune e li celesti córpores max proxim. In li future, por simplicmen amusar se, on va metter un object in undes, on va inviar ti undes super li montes e valleyes, e li receptor — probabilmen tam grand quam un edificie de 10 etages — va reconstructer li objecte. Evidentmen li operation ne va esser rentabil, ni mem util, ma it va demonstrar que li scientie posse realisar to quo ante quelc annus aparet totalmen ínpossibil al spíritu max avansat.",
+      {
+        "text": "(Ex Construire)",
+        "kind": "signature"
+      },
+      "(Tchec fea-raconta)",
+      "Chascun seson porta nos su tipic bellitá. Mey it esser li subrident verne, li donaci estive o li blanc hiverne con su Reyessa del Nive.",
+      "Hodie yo va narrar vos, mi cares, alquó pri li Autun. It es un yun adolescente venient a nos, quel have in li natura anc su grand tache. It veni a nos in li medie del mensu septembre. Li Estive dat it li sceptre del domination e li Autun reye ja self. Li sole presenta le su efectiv sucurs. Ante omnicos li Autun deve satisfar omni su deventies. It prepara su pottes de colores, un bell pinsel e it comensa. Li luce ilúmina su labor e auxilia it per su fortie. In prim it colora prunes bell blu. Esque vu ha videt unquande, tost in li matin, pender prunes del árbor, quande ili es tam bell colorat, matur e covrit per rosé del matin? To es ya tam splendid. Nequí in li génere homan vell posser far alquó simil.",
+      "Poy veni li torna del vin-beres, pires e pomes. Omni to deve esser fat del Autun in li términ exactmen stipulat, talmen que it ne possede liber témpor por jocar. Ma posque it ha finit ti labor, in li pottes sempre resta un quantité de colores — tande it petula. Certmen on ne di in van, que li Autun es li max habil pictor.",
+      "It prende in su manu li pinsel e it procura a omni árbores, mem on posse dir, a omni folies un nov vestiment. Un árbor es rubi, li duesim yelbverd, li altri aspecte quam si aurin monetes vell pender in it. Tal es vor impression summari, si vu regarda li árbores. Ma ples alquande in li autun examinar, per vor ocules, solmen un unic árbor o un arbuste plu atentivmen. Ni un folie es identic al altri. E in sam témpor ili es tre charmant. Anc"
+    ],
+    "11": [
+      "li nanos jui lor joya ex li bellitá del autun, quel es diferent de ti, quel vu conosset in li ardent mensus del estive. Advere li flores es poc. In jardines on vide ultim flores de astres e dalias e prim flores de bell crisantemas. Ma ci noi parla pri flores cultivat del homes. Sur prates florea violatri colchicas autunal. In li vésper inter ili dansa charmosi feas lor jolli dansas. Li elfes de ti flores presenta su contribution in li sonada de lor cloches. It es un bellissim juida. Si vu ea alquande in li autun along un prate, ples regardar it atentivmen. It ne es aqua-vapores, queles vu va suposir vider. It es chimeric feas, queles per lor jolli dansas vesperal mersía li Suprem por li bell die, su labores, li natura, per un parol por li tot universe creat.",
+      "Ti abundant bellesse del árbores ne mane por long témpor. Vu omnes save que li Autun have solmen tri mensus disponibil e talmen aproxima se lentmen li témpor, quande denove li terra va trovar se sub li reyentie del Reyessa del Nive. Til tande li Autun deve finir su labor. Sur li árbores li colorat folies ne permane: Li Reyessa del Nive vell esser descontent. It porta con se un altri specie de bellitá e pro to it vole anc trovar li natura preparat por su ariva. E tande li Autun ea visitar li Vent e peti su auxilie. Li Vent veni voluntarimen. It ne posse sofflar li tot annu tam bell per li plen pulmones quam in li autun. It reposat presc li tot annu. Li ventes, queles es activ durant li annu, proveni de su filios Brise e Zefir, ma homoment comensa li labor del Vent. It infla su bocca plen per aer e lansa un soffle. Li folies comensa cader lentmen del árbores, quam un pluvie auratri.",
+      "E li vent soffla e soffla. Li árbores sta ci ja nud e pro to ili expecta con joy li blanc mantel del Reyessa del Nive.",
+      "Li jardineros ha coliet ja omni fructes. Li vinieras trova se anc ja sin uves, e li tot terra atende li ariva del hiverne, del Reyessa del Nive. Li",
+      "Autun regarda ancor un vez li árbores desfoliat e promesse a ili:",
+      "— Nu, ples expectar, pos un annu yo va colorar vos ancor plu bell.",
+      "Poy it presenta li imperatori sceptre al Reyessa del Nive e su domination in li natura es finit.",
+      {
+        "text": "Jitka Zverinová",
+        "kind": "signature"
+      },
+      "Til revide, varie-colori Autun!",
+      "Qui ha inventet ti parol?",
+      "Okay devenit un parol famosi ne solmen in America, ma nu anc in Europa. It provenit de F. W. Steuben. Ti germano emigrat in li annu 1777 a USA. Bentost il devenit inspector general del armé american e mem temporari chef del stab general de Washington. In ti qualitá Steuben devet omni die signar mult raportes, avises e altri documentes. Si li paperes esset in órdine il customat subscrir li du paroles «all correct». Il volet expresser"
+    ],
+    "12": [
+      "per to, que il consenti con lor contenete, i.e. que il ha aconosset que li contenete esset rect.",
+      "Or pro su plu quam ínsuficent saventie del ortografie anglesi, Steuben scrit li parol «all» ne con «a», ma con «o», quam il pronunciat; e «correct» ne con «c» ma con «k», quam il esset acustomat in german, su lingue matrin.",
+      "Quande omni soldates del armé til li ultim stallgarson conosset li sense de «oll korrekt», li inspector general transit a un acurtation. Desde nu il posit li sol lítteres «o.k.» apu su parafe. In anglesi ili esset pronunciat okay, pro que in anglesi li líttere «ka» es pronunciat, «kay».",
+      "Pos que li libertá e índependentie del statal administration de Nord. America por sempre hat esset assecurat per li fortie armat, presc omni soldates posset esser congediat e ili retornat in lor país natal. Ili prendet con se ultra decorationes e cicatres anc li famosi parol okay in lor vive civil.",
+      "Okay divulgat se rapidmen sur li tot continent. In li 20-im secul it per. venit per li soldates american in Europa. Anc ci it esset difuset sam rapidmen.",
+      {
+        "text": "Nikolaus Scheeb",
+        "kind": "signature"
+      },
+      "Anglia. — Noi continua nor campanie in li presse e quam resultate un curt information pri li election de nor nov secretario aparit in Worcester New e Times del 14 januar 1957.",
+      "— Li decentralisation de nor administration possibilisat li production de un duplic numeró de International Memorandum (jan.-marte 57). Noi espera editer altri duplic numerós e vor abonnamentes va auxiliar nos in ti important tache propagandistic. Adresse: Britannic Interlingue Association, 115 Borrowdale Dr., Warndon, Worcester.",
+      "Germania. — Li revúe Erlesenes (Verlag Th. Mann K.G., Postfach 190, Hildesheim) es un «digest» litterari, contenent excerptes ex omni sortes de libres. Por ti, quel vole restar bon informat in li activitá editori, it es un excellent medie de information. In li numeró de januar 1957 es reproductet 5 págines del brochura de nor colaborator W. Blaschke «Die europäische Sprache entsteht», ilustrat con li cliché «Li turre de Babel de Europa» e li portret de E. de Wahl. In su comentarie, li redaction explica ancor li motive del publication e devoe paroles de simpatíe a su autor, In consideration del circules a queles directe se ti informationes pri interlinguistica, ili constitue un specialmen valorosi subten de nor scopes, quo trova su expression anc in li demandes de information, queles ili provocat. Li redaction de «Erlesenes» pro to merite nor maxim sincer gratitá.",
+      "Nederland. — Li Interlingue Institute Nederland, Fresiastraat 12, Baarn, ha editet un nov prospecte de 4 págines A 5, destinat specialmen a educatores"
+    ],
+    "13": [
+      "de lingue nederlandesi. It es tre nettmen multiplicat e, apu general informationes, it contene prov-textus e un catalog de litteratura. Nor amico P. Cleij distribuet ti prospecte in ocasion del annual congress del Association Nederlandesi de Instructores, evenit in li famosi Kurhaus de Scheveningen apu den Haag. Nor max sincer felicitationes pro ti efectiv propaganda!",
+      "Svissia. — In su numeró 1 de januar 1957 li Bulletin Professional del Sviss Societé de Odontologie (SSO) (Buchdruckerei Berichtshaus Zürich) repro-ducte sur 3 págines li version francesi del articul de Dr. Fischer «Interlingue, langue internationale moderne de la science», quel hat aparit antey in li nró 15/1955 del Bulletin del Sviss Medicos. Un textu comparativ Esperanto/Interlingue es dat e li adresses de nor Centrale e del Interlingue-Servicie Paris indicat. Un tre valorosi publication!",
+      "Tchecoslovacia. — In lor regulari mensual reuniones li IL amicos in Praha sempre discusse li aferes del IL-movement. On arangea discurses pri IL de scientific vispunctus. Mg. Ph. J. Petr demonstrat li interlinguistic principies, queles on deve sequer, precipue por atinger li practic, regulari e facil e tamen naturalistic IL. Su detalliat discurs demonstrat nos li rect via de E. de Wahl e li dubitabil deviation de tis, qui in li recent témpor efortia se far un IL «plu perfect» per li introduction del diferentiat articul, coincident acordation del adjective con li substantive secun li génere grammatical e li númere, li diferentiation del verbal conjugation por singul persones e singulare e plurale, plu grand «homogenitá» in li direction del caractere romanic de IL etc. Nam omni to es superflú e fa li lingue desfacil por li aprension e contradí al economie lingual, tam besonat por li hom del modern vive. Sr. Podmele fat propositiones iniciativ por organisar li IL-movement in Tchecoslovacia e por colaborar con CIB (Central Inter-lingue-Buró) directet de Dr. Tichý. Sr. Kresina comensat un instructiv cursu de IL per conversation. Li reuniones es cludet usualmen per declamation de specimenes del IL-istic poesie, recitat de coidealista J. Douchová.",
+      "— CIB prepara por edition li manual vocabularium tchec-IL e li regulari aparition de Clobus-Corespondent, informativ folies por amicos de IL, organisat sur un solid colaboration del colective redactional.",
+      "On posse esser champion del munde del curreros e in sam témpor un «quiet patre» in ordinari vive. Fangio ha just declarat: – Except in li competitiones, yo prefere haver deci minutes de tardentie in ti-ci muude quam duant annus de avansa in li altri .. ."
+    ],
+    "14": [
+      "(*Editiones mimeografat)",
+      {
+        "kind": "table",
+        "text": "ANGLESI Sv. fr. *BIA: Principies de Interlingue —.20 *de Wahl: Esperanto as International Auxiliary Language —.30 *Federn-Kemp-Haislund: Interlingue-English vocabulary —.60 *Ramstedt: The psychological and sociological character of Languages —.30 Reeve: Interlingue for beginners —.80 *Reeve: Complete Interlingue Course 2.50 *Wallace: Brighter Interlinguistics —.30 FRANCESI Berger: Interlingue en 5 leçons, avec voc. 1.— Berger: La question d’une langue universelle —.80 *Berger: Vocabulaire Interlingue-Français —.60 Laeng P.: Une langue auxiliaire? Pourquoi? L’IL? —.30 *Perez: Cours en 15 leçons 3.— GERMAN Blaschke: Die europäische Sprache entsteht 1.10 *de Wahl: Esperanto als Welthilfssprache —.30 Divers autores: Interlingue die Weltsprache, 256 p. 5.— Haas Dr.: Die heutige Situation der Weltsprachenfrage —.30 Haas Dr.: Wieso ist IL die endgültige Welthilfssprache? —.50 Matejka: Interlingue, vollständiger Lehrgang in 20 Lektionen (2-im ed.) 3.— Matejka: Wörterbuch IL-Deutsch und Deutsch-IL, br. 5.— Matejka: Kurze Grammatik der Welthilfssprache IL —.30 ITALIAN Federn-Ritter: Vocabulario Interlingue-Italiano —.40 NEDERLANDESI *Cleij P.: Micri vocabularium IL-Nederlands, 22 pág. —.50 *Cleij P.: Inleiding tot Interlingue —.50 *Cleij P.: Interlingue voor Nederlanders (cursu) 1.10 *Koning: Interlingue (allocution) —.25 *Wilgenhof: Woordenlijst Nederlands-Interlingue, brochat 2.— ligat 2.85 *Wilgenhof: Micri Vocabularium —.40 PORTUGALESI * ***: A lingua internacional Interlingue —.40 SVED Berggren-Blomé-Sköld: Svensk Interlingue Ordbok 7.50 Blomé Dr.: Lärobok i Interlingue, 72 p. 1.80 Sjöstedt Dr.: Dubbel Interlingue Ordbok, 98 p. 1.80",
+        "cells": [
+          [
+            "ANGLESI",
+            "Sv. fr."
+          ],
+          [
+            "*BIA: Principies de Interlingue",
+            "—.20"
+          ],
+          [
+            "*de Wahl: Esperanto as International Auxiliary Language",
+            "—.30"
+          ],
+          [
+            "*Federn-Kemp-Haislund: Interlingue-English vocabulary",
+            "—.60"
+          ],
+          [
+            "*Ramstedt: The psychological and sociological character of Languages",
+            "—.30"
+          ],
+          [
+            "Reeve: Interlingue for beginners",
+            "—.80"
+          ],
+          [
+            "*Reeve: Complete Interlingue Course",
+            "2.50"
+          ],
+          [
+            "*Wallace: Brighter Interlinguistics",
+            "—.30"
+          ],
+          [
+            "FRANCESI",
+            ""
+          ],
+          [
+            "Berger: Interlingue en 5 leçons, avec voc.",
+            "1.—"
+          ],
+          [
+            "Berger: La question d’une langue universelle",
+            "—.80"
+          ],
+          [
+            "*Berger: Vocabulaire Interlingue-Français",
+            "—.60"
+          ],
+          [
+            "Laeng P.: Une langue auxiliaire? Pourquoi? L’IL?",
+            "—.30"
+          ],
+          [
+            "*Perez: Cours en 15 leçons",
+            "3.—"
+          ],
+          [
+            "GERMAN",
+            ""
+          ],
+          [
+            "Blaschke: Die europäische Sprache entsteht",
+            "1.10"
+          ],
+          [
+            "*de Wahl: Esperanto als Welthilfssprache",
+            "—.30"
+          ],
+          [
+            "Divers autores: Interlingue die Weltsprache, 256 p.",
+            "5.—"
+          ],
+          [
+            "Haas Dr.: Die heutige Situation der Weltsprachenfrage",
+            "—.30"
+          ],
+          [
+            "Haas Dr.: Wieso ist IL die endgültige Welthilfssprache?",
+            "—.50"
+          ],
+          [
+            "Matejka: Interlingue, vollständiger Lehrgang in 20 Lektionen (2-im ed.)",
+            "3.—"
+          ],
+          [
+            "Matejka: Wörterbuch IL-Deutsch und Deutsch-IL, br.",
+            "5.—"
+          ],
+          [
+            "Matejka: Kurze Grammatik der Welthilfssprache IL",
+            "—.30"
+          ],
+          [
+            "ITALIAN",
+            ""
+          ],
+          [
+            "Federn-Ritter: Vocabulario Interlingue-Italiano",
+            "—.40"
+          ],
+          [
+            "NEDERLANDESI",
+            ""
+          ],
+          [
+            "*Cleij P.: Micri vocabularium IL-Nederlands, 22 pág.",
+            "—.50"
+          ],
+          [
+            "*Cleij P.: Inleiding tot Interlingue",
+            "—.50"
+          ],
+          [
+            "*Cleij P.: Interlingue voor Nederlanders (cursu)",
+            "1.10"
+          ],
+          [
+            "*Koning: Interlingue (allocution)",
+            "—.25"
+          ],
+          [
+            "*Wilgenhof: Woordenlijst Nederlands-Interlingue, brochat",
+            "2.—"
+          ],
+          [
+            "ligat",
+            "2.85"
+          ],
+          [
+            "*Wilgenhof: Micri Vocabularium",
+            "—.40"
+          ],
+          [
+            "PORTUGALESI",
+            ""
+          ],
+          [
+            "* ***: A lingua internacional Interlingue",
+            "—.40"
+          ],
+          [
+            "SVED",
+            ""
+          ],
+          [
+            "Berggren-Blomé-Sköld: Svensk Interlingue Ordbok",
+            "7.50"
+          ],
+          [
+            "Blomé Dr.: Lärobok i Interlingue, 72 p.",
+            "1.80"
+          ],
+          [
+            "Sjöstedt Dr.: Dubbel Interlingue Ordbok, 98 p.",
+            "1.80"
+          ]
+        ]
+      }
+    ],
+    "15": [
+      {
+        "text": "PUBLICATIONES IN INTERLINGUE",
+        "kind": "heading"
+      },
+      {
+        "kind": "table",
+        "text": "Berger: Cursu de Interlingue in Interlingue —.60 Berger: Edgar de Wahl, autor de Interlingue (Cg. Nr. 130) —.80 *Berger: Fundamental vocabularium de IL, 164 p., in cadernes 4.— *Berger: Li lingue international justificat —.60 *Berger: Lexico del finales in li L.I. 1.20 Berger: Li expression del sentimentes per li dessin (Cg. 155) —.80 *BIA: Li lingue de IALA —.15 *BIA: Proverbies Interlinguistic —.20 *Blomé-Frodelund: Cursu per corespondentie in 5 leciones (completmen in IL) 1.— *de Wahl: Spíritu de Interlingue (cadernes ancor recivibil 1.2.5.) li caderne 1.— Feder K.: Vocabularium filatelic —.40 Haas Dr.: Grammatica de Interlingue in Interlingue 1.50 Hamburger: Unesco e Mundlingue 1.— *Interlinguisticus: Logica in li lingue international —.60 Kajs J.: Fraseologie de Interlingue —.80 Kajs J.: Krasina, original roman 1.60 *Littlewood: Vers un instruction lingual plu rational —.60 *Marek: Li matre parla (monolog) —.20 Matejka: Autonomie e regularitá (Cg. 136) —.80 *Multatuli: Li allocution al chefes de Lebac —.20 *Ramstedt: Li psichologic e sociologic caractere del lingues —.20 Stevenson: Logí por un nocte, novelle (Cg. 166) —.60 DIVERS Ancian collectiones de Cosmoglotta. Secun li annus sv. fr 4.— — 30.— Covertes, postcartes de propaganda, 100 ex. 2.50 Disco de grammofon: Interlingue, li L.I., de Dr. Haas 6.— Duplic verd carte de propaganda, 10 ex. —.50 Insigne, solid pingle metallic (12 mm) 2.50 Postcartes artistic ilustrat, 10 ex. —.80",
+        "cells": [
+          [
+            "Berger: Cursu de Interlingue in Interlingue",
+            "—.60"
+          ],
+          [
+            "Berger: Edgar de Wahl, autor de Interlingue (Cg. Nr. 130)",
+            "—.80"
+          ],
+          [
+            "*Berger: Fundamental vocabularium de IL, 164 p., in cadernes",
+            "4.—"
+          ],
+          [
+            "*Berger: Li lingue international justificat",
+            "—.60"
+          ],
+          [
+            "*Berger: Lexico del finales in li L.I.",
+            "1.20"
+          ],
+          [
+            "Berger: Li expression del sentimentes per li dessin (Cg. 155)",
+            "—.80"
+          ],
+          [
+            "*BIA: Li lingue de IALA",
+            "—.15"
+          ],
+          [
+            "*BIA: Proverbies Interlinguistic",
+            "—.20"
+          ],
+          [
+            "*Blomé-Frodelund: Cursu per corespondentie in 5 leciones (completmen in IL)",
+            "1.—"
+          ],
+          [
+            "*de Wahl: Spíritu de Interlingue (cadernes ancor recivibil 1.2.5.) li caderne",
+            "1.—"
+          ],
+          [
+            "Feder K.: Vocabularium filatelic",
+            "—.40"
+          ],
+          [
+            "Haas Dr.: Grammatica de Interlingue in Interlingue",
+            "1.50"
+          ],
+          [
+            "Hamburger: Unesco e Mundlingue",
+            "1.—"
+          ],
+          [
+            "*Interlinguisticus: Logica in li lingue international",
+            "—.60"
+          ],
+          [
+            "Kajs J.: Fraseologie de Interlingue",
+            "—.80"
+          ],
+          [
+            "Kajs J.: Krasina, original roman",
+            "1.60"
+          ],
+          [
+            "*Littlewood: Vers un instruction lingual plu rational",
+            "—.60"
+          ],
+          [
+            "*Marek: Li matre parla (monolog)",
+            "—.20"
+          ],
+          [
+            "Matejka: Autonomie e regularitá (Cg. 136)",
+            "—.80"
+          ],
+          [
+            "*Multatuli: Li allocution al chefes de Lebac",
+            "—.20"
+          ],
+          [
+            "*Ramstedt: Li psichologic e sociologic caractere del lingues",
+            "—.20"
+          ],
+          [
+            "Stevenson: Logí por un nocte, novelle (Cg. 166)",
+            "—.60"
+          ],
+          [
+            "DIVERS",
+            ""
+          ],
+          [
+            "Ancian collectiones de Cosmoglotta. Secun li annus",
+            "sv. fr 4.— — 30.—"
+          ],
+          [
+            "Covertes, postcartes de propaganda, 100 ex.",
+            "2.50"
+          ],
+          [
+            "Disco de grammofon: Interlingue, li L.I., de Dr. Haas",
+            "6.—"
+          ],
+          [
+            "Duplic verd carte de propaganda, 10 ex.",
+            "—.50"
+          ],
+          [
+            "Insigne, solid pingle metallic (12 mm)",
+            "2.50"
+          ],
+          [
+            "Postcartes artistic ilustrat, 10 ex.",
+            "—.80"
+          ]
+        ]
+      },
+      "A comendes de minu quam sv. fr. 1.— ples adjunter li porte.",
+      "Tel. 071/24.12.93 Pch.conto: IX10 666",
+      "Li payamentes por li sequent landes deve esser fat al nómine del Interlingue-Institute, Cheseaux, Svissia; Belgia: Bruxelles 350445; Dania: Copenhag 26972; Svedia: Stockholm 74395. Por omni altri landes inviar li moné per mandate international,",
+      "Noi anc accepta bank-notes in monés exchangeabil in Svissia (dollars, sterling.",
+      "Fr. francesi, etc.) . Postal abonnament a Cosmoglotta",
+      "Chascun post-oficie del sequent landes accepta li abonnament direct a Cosmoglotta:",
+      "Algeria — Austria — Belgia — Dania — Finland — Francia — Germania* Italia — Luxemburg — Marocco** Nederland — Norvegia — Portugal — Sarre —",
+      "Svedia — Vatican.",
+      {
+        "text": "Págine 15 · *Solmen por Germania-West, includet li West-sectores de Berlin.",
+        "kind": "footnote"
+      },
+      {
+        "text": "Págine 15 · **Sin li zone hispan.",
+        "kind": "footnote"
+      }
+    ],
+    "16": [
+      "Malgré un nov augmentation del custes de paper e printation, wé. tene li precie de abonnament de nor revúe. Noi espera que li creyznt nózs, de abonnates va compensar li resultant manco. Por li landes, in qula », possede un postchec-conto, noi adjunte un bulletin de versament al pz numeró. Pro li prescritiones postal noi deve junter it a omni exempz:». mem a tis, de queles li destinatarios ja ha payat lor abonnament. Jí z, comprender li circumstanties e forsan usar li bulletin por comend» é litteratura.",
+      "Proque noi deve expedir Cosmoglotta a mult landes, ex queles nul tz» ferte de moné es possibil, noi es anc tre grat por li donationes de ti zuý». a queles lor situation permisse un voluntari contribution. In ultim tézzy nor organisation esset considerabilmen ameliorat, quo permise nos z plu mult pri li contenete de nor revúe e precipue anc far aparir it plo » gularimen. Ma omnicos depende anc del financial subten de nor kus. Ples dunc payar vor abonnament inmediatmen! Cordial premersi!",
+      "Just ha aparit",
+      {
+        "text": "GRAMMATICA DE INTERLINGUE",
+        "kind": "heading"
+      },
+      {
+        "text": "IN INTERLINGUE",
+        "kind": "heading"
+      },
+      "de Dr. F. Haas",
+      "Li maxim complet grammatica sistematic de Interlingue, con mult exemples ilustrativ al regules. Excellentmen printat brochure representativ de 40 págines. Precie sv. Fr. 1.50",
+      "Comendas al Interlingue-Centrale St.Gallen 7",
+      "Precie del abonnament a Cosmoglotta: Sviss Fr. 5.— = 8/4 d. = fr. franc. S0- = Ned. fl. 4.50 = 1,25 doll. — DM (West) 5.— = DM (Ost) 7.50 = Lit. 8ù- = Fr. belg. 45.— = Sved. Kr. 6.— = Dan Kr. 8.25 = Norv. 8.25 = 13 resps cupones international.",
+      "Editoria: Interlingue-Centrale, St. Gallen 7, Svissia.",
+      "Printeria: Künzler, Printeria S.A., St. Gallen, Svissia."
+    ]
+  }
+}

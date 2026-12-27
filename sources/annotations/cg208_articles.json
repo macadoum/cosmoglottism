@@ -1,0 +1,783 @@
+{
+  "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
+  "continued": [
+    2,
+    9
+  ],
+  "aliases": {
+    "art-2": "art-1",
+    "art-4": "art-3",
+    "art-5": "art-3",
+    "art-7": "art-6c",
+    "art-9": "art-8",
+    "art-11": "art-10",
+    "art-15": "art-14",
+    "art-16": "art-14"
+  },
+  "notes": {},
+  "articles": [
+    {
+      "id": "front",
+      "title": "Cosmoglotta · Nr 208 · Januar–Februar 1959",
+      "authors": [],
+      "parts": [
+        [
+          1,
+          1,
+          6,
+          13,
+          422
+        ]
+      ]
+    },
+    {
+      "id": "art-1",
+      "title": "Comité de studie del términos tecnic francesi",
+      "authors": [
+        "L. M. de Guesnet"
+      ],
+      "parts": [
+        [
+          1,
+          7,
+          8,
+          437,
+          986
+        ],
+        [
+          2,
+          1,
+          8,
+          13,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-3",
+      "title": "Section liber · «Latinitad» — slogan e facte",
+      "authors": [
+        "Homo"
+      ],
+      "parts": [
+        [
+          3,
+          1,
+          14,
+          154,
+          986
+        ],
+        [
+          4,
+          1,
+          32,
+          13,
+          986
+        ],
+        [
+          5,
+          1,
+          13,
+          13,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-6",
+      "title": "Rubrica lingual · Asian — Asiatico",
+      "authors": [],
+      "parts": [
+        [
+          6,
+          1,
+          4,
+          155,
+          751
+        ]
+      ]
+    },
+    {
+      "id": "art-6c",
+      "title": "Un linguistic problema",
+      "authors": [],
+      "parts": [
+        [
+          6,
+          5,
+          6,
+          766,
+          986
+        ],
+        [
+          7,
+          1,
+          8,
+          13,
+          541
+        ]
+      ]
+    },
+    {
+      "id": "art-7b",
+      "title": "Color-Code por lingues",
+      "authors": [],
+      "parts": [
+        [
+          7,
+          9,
+          13,
+          556,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-8",
+      "title": "Li sonregistrator",
+      "authors": [
+        "F. R. Pope"
+      ],
+      "parts": [
+        [
+          8,
+          1,
+          11,
+          78,
+          986
+        ],
+        [
+          9,
+          1,
+          7,
+          13,
+          537
+        ]
+      ]
+    },
+    {
+      "id": "art-9b",
+      "title": "Li lingues usat per li Organisationes international",
+      "authors": [],
+      "parts": [
+        [
+          9,
+          8,
+          10,
+          552,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-10",
+      "title": "Sonbandes con textus in Interlingue",
+      "authors": [
+        "Dr. F. Haas"
+      ],
+      "parts": [
+        [
+          10,
+          1,
+          19,
+          101,
+          986
+        ],
+        [
+          11,
+          1,
+          13,
+          13,
+          622
+        ]
+      ]
+    },
+    {
+      "id": "art-11b",
+      "title": "Interlingue adressarium",
+      "authors": [],
+      "parts": [
+        [
+          11,
+          14,
+          20,
+          637,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-12",
+      "title": "Ilusiones",
+      "authors": [
+        "L. M. de Guesnet"
+      ],
+      "parts": [
+        [
+          12,
+          1,
+          7,
+          120,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-13",
+      "title": "Bibliografie",
+      "authors": [],
+      "parts": [
+        [
+          13,
+          1,
+          10,
+          120,
+          986
+        ],
+        [
+          14,
+          1,
+          7,
+          13,
+          730
+        ]
+      ]
+    },
+    {
+      "id": "art-14",
+      "title": "Cronica",
+      "authors": [],
+      "parts": [
+        [
+          14,
+          8,
+          8,
+          745,
+          986
+        ],
+        [
+          15,
+          1,
+          6,
+          13,
+          986
+        ],
+        [
+          16,
+          1,
+          11,
+          13,
+          838
+        ]
+      ]
+    },
+    {
+      "id": "edition",
+      "title": "Editoria e printeria",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          12,
+          13,
+          838,
+          986
+        ]
+      ]
+    }
+  ],
+  "pages": {
+    "1": [
+      "COSMOGLOTTA · ORGAN OFICIAL DEL INTERLINGUE-UNION",
+      "Redaction: A. Matejka, 8, Av. Léop. Robert, LA CHAUX-DE-FONDS, Svissia",
+      "Administration: Interlingue-Centrale ST. GALLEN 7, Svissia",
+      "Abonnament annual : 1 ex. : sviss Fr. 5.—, 3 ex. : Fr. 9.—, 5 ex. : Fr. 13.—",
+      "38-im annu · Januar–Februar 1959 · Nró 208",
+      "CONTENETE: L. M. de Guesnet: Comité de studie del términos tecnic francesi. — Homo: «Latinitad» — slogan e facte. — Diverses: Asian/Asiatico. — Un linguistic problema. — Color-code por lingues. — Li lingues usat per li organisationes international. — F. R. Pope: Li sonregistrator. — Dr. F. Haas: Sonbandes con textus in Interlingue. — L. M. de Guesnet: Ilusiones. — Bibliografie. — Cronica.",
+      "Li lingue tecnic francesi es sempre plu invadet de términos foren, max sovente anglo-saxonic. Transcrit con lor ortografie de orígine e, in consequentie, desfacil a pronunciar, ti paroles transforma por li ne-initiates li letura de mani articules de information tecnic a un serie de enigmas. Ma, precipue, li exactitá del lingue es anihilat, nam ti foren paroles es sovente usat con un fals sens, con un signification diferent de ti quel ili have in lor lingue de orígine. E it anc eveni que du industrie usa li sam término con un sens diferent. Tal es li parol «reforming» secun que it es usat del tecnicos del gas o del petroleo. Tamen it importa que on possede un lingue tecnic precisi. It es por ti scope que esset creat li Comité de Studie del Términos Tecnic Francesi.",
+      "On ne va imitar Germania de Wilhelm II quel supresset omni paroles german de orígine francesi. Mani términos foren ha esset introductet in li lingue, por ex. li parol film (in li restrictet sens de film fotografic), sam quam, antey, rail, tramway o wagon. Li Comité have null spíritu de linguistic nationalisme e opine, in contrari, que it importa electer paroles, queles in francesi es maxim vicin al términos ja usat in extrania, por talmen progresser vers un internationalisation practic del lingue tecnie. Li Comité have quam scope definir li contenete exact de un cert númere de términos, de queles li usation cresce e queles es contrari al spíritu del lingue francesi, serchar un o pluri equivalentes por ili, far propositiones a organismes e persones queles, in chascun industrie, interessa se al questiones de"
+    ],
+    "2": [
+      "terminologie, sam quam al directores de revúes tecnic, e al linguistes. Li Comité proposi poy al revúes e al scoles tecnic li usation del términos electet.",
+      "In ti comité quel es presidet de Sr. Combet, Director General del Gas de Francia, sede ja professores de universitás, delegates del Comissariatu al Energie Atomic, del Union del Industries Chimical, del Électricitá de Francia, del Gas de Francia, del Carbones de Francia, del Comité Consultativ del Energie, del Société National del Ferrovias, del Direction del Carburantes e anc specialisat linguistes. Li secretario es Sr. Agron.",
+      "Durante quar annus circa 200 paroles foren generalmen usat in li max divers industries ha esset studiat. Ex ti 200 paroles tre pocos — minu quam un decen — ha esset acceptat in lor forme foren. To es fat quande li parol choca ni li fonetica ni li structura del lingue francesi. On ha acceptat por ex. test, film, e on prendet paroles solmen por un cose quel ne ja possede su nómine in francesi. Talmen on repulset dispatching, nam ja existe répartition, abstract vice abrégé o analyse; building vice bâtiment, immeuble, maison; symposium vice colloque. It es desfacil ear contra li custom, ma por ex. standing ja es sovente viceat per nivell de vive, e public relations ha devenit relations extérieures.",
+      "Quande li objecte o process es nov e ja baptisat in anglo-saxonic, ma ne in francesi, on posse haver du atitudes: sive francesisar li parol quam unquande on fat por paquebot (packet boat), redingote (riding coat), sive traducter it. Ti pruntages es sat rari, pro que li saventie de lingues foren es tro difuset por que li transformation mey esser fat spontanmen. Tamen li Comité proposi li pronunciation francesi de pipe-line, quel ja es in usa. Sovente li pruntage consiste solmen in li transformation del finale ING a AGE: cockage, craquage, parcage, vice cocking, cracking, parking. On have ja circa duant pruntages de ti tipe. On adoptet gazole por gas oil.",
+      "Li metode max usat es ti del traduction, sive que on usa it litteralmen: hot point deveni point chaud; cock-car deveni chariot à coke, sive on efortia se trovar un equivalente: bull dozer posse devenir pousse-bloc o chasse-terre etc.",
+      "Li Companie AIR FRANCE ha fat un consultation por li adaptation de mult paroles anglo-american al lingue francesi e ja ottant paroles es adoptet e usat, por ex. booking-clerk ha devenit agent vendeur, finger: jetée, galley : office, noshow: défaillant, through flight: transdirect.",
+      "On posse remarcar li tre grand interesse de tal studies e que, in facte, ili ea in li sam direction quam li developation e evolution de nor Interlingue. Max sovente noi posse acceptar li decisiones del Comité, nam tam li traduction equivalent quam li grafisme incórpora se in nor lingue in maniere natural.",
+      {
+        "text": "L. M. de Guesnet",
+        "kind": "signature"
+      }
+    ],
+    "3": [
+      "On audi sovente li assertion que tal o tal prejecte interlingual es un «Democratic Latin». Ti affirmation, un favorit requisite del propaganda interlingual, es a acceptar con grand reserve, nam it es plu o minu multo solmente un s l o g a n quel on ama applicar coram li non critic publico, in li intention acquirer adherentes tam facilmente quam possibil.",
+      "In casus plu rar on audi anc opiniones contrari queles refusa li «latinitad», in parte por defender innatural formes de parole, in parte por sublinear li pretension de «modernitad» in contraste al latin «antiquat».",
+      "In veritad, li formes latin o latinid, in tanto que illi es li fundament del lingua del cultura christian e del scienties etc., es simultanmente li expression del vivent «Latinita d European ». E un synthese interlingual es tanto plu immediatmente intelligibil quanto it contene non mutilat paroles international, i.e.— ante omne — paroles de o r i gi n e l a t i n, ma impleet con sense a c t u a l.",
+      "U n forme de interlingua quel corresponde non solmente a ti condition, ma quel es anque multo affin al constitution sonal e accentual del classic latin, es Interlingua Occidental, tal qual it presenta se, ci-sequent, in confrontation de alcuni populari hexametres e distiches original latin con lor version a d m a x im f i del in nostri interlingua. Li lectore volia observar in ambi textus li conformitad del rhythme.",
+      {
+        "text": "Hexametres",
+        "kind": "heading"
+      },
+      {
+        "text": "Est deus in nobis agitante calescimus illo.",
+        "kind": "verse"
+      },
+      {
+        "text": "Deo noi have in nos, agitando il da nos ardore.",
+        "kind": "translation"
+      },
+      {
+        "text": "Tu quamcumque deus tibi fortunaverit horam\ngrata sume manu neu dulcia differ in altum.",
+        "kind": "verse"
+      },
+      {
+        "text": "Tu, quandocunc li celestes ha benedicet tui hora,\ncapi con manu grat sin procrastinar quo es dulci.",
+        "kind": "translation"
+      },
+      {
+        "text": "Naturam expellas furca tamen usque recurret",
+        "kind": "verse"
+      },
+      {
+        "text": "Expeller li natura es van, li natura recurre.",
+        "kind": "translation"
+      },
+      {
+        "text": "Nitimur in vetitum semper cupimusque negata",
+        "kind": "verse"
+      },
+      {
+        "text": "Verso lo prohibet tende noi, desirando it semper.",
+        "kind": "translation"
+      },
+      {
+        "text": "Págine 3 · * Por evitar maximalmente li accentus graphic e por evitar anc attaccabil formes del plurale (in -itás), li autore de ti articule servi se del forme -itad con d final debil o mut in li singulare, e de -itades con d normalmente pronunciat in li plurale.",
+        "kind": "footnote"
+      }
+    ],
+    "4": [
+      {
+        "text": "Iliacos intra muros peccatur et extra",
+        "kind": "verse"
+      },
+      {
+        "text": "Intra li muros de Troia li homines pecca — anc extra.",
+        "kind": "translation"
+      },
+      {
+        "text": "Tu ne cede malis sed contra audentior ito",
+        "kind": "verse"
+      },
+      {
+        "text": "Nunquam cede al male, ma brava it audacimen.",
+        "kind": "translation"
+      },
+      {
+        "text": "Principiis obsta, sero medicina paratur",
+        "kind": "verse"
+      },
+      {
+        "text": "Ja in comence obstar! Medicina veni tro tarde.",
+        "kind": "translation"
+      },
+      {
+        "text": "Ut desint vires tamen est laudanda voluntas",
+        "kind": "verse"
+      },
+      {
+        "text": "Forties etsi caduc — li vole es tamen laudabil.",
+        "kind": "translation"
+      },
+      {
+        "text": "Tua iam res agitur proximus si paries ardet",
+        "kind": "verse"
+      },
+      {
+        "text": "Tui affar’ it es ja, si li casa vicin sta in flammes.",
+        "kind": "translation"
+      },
+      {
+        "text": "Et semel emissum volat irrevocabile verbum",
+        "kind": "verse"
+      },
+      {
+        "text": "Unves pronunciat, li parol vola irrevocabil.",
+        "kind": "translation"
+      },
+      {
+        "text": "Quidquid agis prudenter agas et respice finem",
+        "kind": "verse"
+      },
+      {
+        "text": "Quocunc tu face, procede prudent e pensa al fine.",
+        "kind": "translation"
+      },
+      {
+        "text": "Est modus in rebus, sunt certi denique fines",
+        "kind": "verse"
+      },
+      {
+        "text": "Coses have lor modo, lor leges, e cert es li fines.",
+        "kind": "translation"
+      },
+      {
+        "text": "Munera, crede mihi, placant hominesque deosque",
+        "kind": "verse"
+      },
+      {
+        "text": "Crede me: dones calma li homines, calma li deos.",
+        "kind": "translation"
+      },
+      {
+        "text": "Orandum est ut sit mens sana in corpore sano",
+        "kind": "verse"
+      },
+      {
+        "text": "Mente san in corpore san: nihil plu desirabil.",
+        "kind": "translation"
+      },
+      {
+        "text": "Pentametres",
+        "kind": "heading"
+      },
+      {
+        "text": "Fortiter ille facit     qui miser esse potest",
+        "kind": "verse"
+      },
+      {
+        "text": "Ille vermente es fort     qui posse miser’ esser.",
+        "kind": "translation"
+      },
+      {
+        "text": "Quod natura negat     reddere nemo potest",
+        "kind": "verse"
+      },
+      {
+        "text": "Quo li natur’ ha negat,     isto nequí posse dar.",
+        "kind": "translation"
+      },
+      {
+        "text": "Multa quae dum fiunt     turpia, facta placent",
+        "kind": "verse"
+      },
+      {
+        "text": "Multo quo vil in facer     place sitost it es fat.",
+        "kind": "translation"
+      },
+      {
+        "text": "Dummodo sit dives     barbarus ipse placet",
+        "kind": "verse"
+      },
+      {
+        "text": "Supposti, il es ric,     mem un barbar va placer.",
+        "kind": "translation"
+      },
+      {
+        "text": "Distiches",
+        "kind": "heading"
+      },
+      {
+        "text": "Si quotiens peccant homines sua fulmina mittat\nJuppiter, exiguo     tempore inermis erit.",
+        "kind": "verse"
+      },
+      {
+        "text": "Si omni-ves quando homines pecca, Jove mittesse\nfulmines, ille bentost     sin armes velle esser!",
+        "kind": "translation"
+      }
+    ],
+    "5": [
+      {
+        "text": "Donec eris sospes multos numerabis amicos,\ntempora si fuerint     nubila, solus eris.",
+        "kind": "verse"
+      },
+      {
+        "text": "Quando tu es fortunat, tu va contar mult amicos,\nma in tempor’ obscur     tu va esser con te sol.",
+        "kind": "translation"
+      },
+      {
+        "text": "Crescunt et opes et opum furiosa cupido\net cum possideant     plurima, plura petunt.",
+        "kind": "verse"
+      },
+      {
+        "text": "Con li fortunes cresce li cupiditad furiosi;\nqui posside ja mult     plus il ancor vol’ haver.",
+        "kind": "translation"
+      },
+      {
+        "text": "Curando fieri quaedam maiora videmus\nvulnera quae melius     non tetigisse fuit",
+        "kind": "verse"
+      },
+      {
+        "text": "Es cert vulneres devenient plu grav per curar les,\nqueles on velle aver     fat melior sin tanger.",
+        "kind": "translation"
+      },
+      {
+        "text": "Hectora quis nosset si felix Troia fuisset?\nPublica virtuti     per mala facta via est.",
+        "kind": "verse"
+      },
+      {
+        "text": "Héctor, qui vell’ conosser li heroe, si Troia felici?\nVías al glorie vast     per malfortune es fat!",
+        "kind": "translation"
+      },
+      {
+        "text": "Dic hospes Spartae nos te hic vidisse iacentes\ndum sanctis patriae     legibus obsequimur.",
+        "kind": "verse"
+      },
+      {
+        "text": "Di’, viatore, in Sparta que ci jacer tu videt nos\npropter aver obedit     leges del patria sanct.",
+        "kind": "translation"
+      },
+      "Como on vide particularmente clar p. ex. in li verses «Tua iam res agitur ...» o «Curando fieri...» li metrica « q u a n t i t a n t » latin, basat sur un differentiation distinct de long e de curt syllabes, exige sovente un arrangeament irregulari del paroles quel diminue li intelligibilitad immediat. Ma Interlingua Occidental, monstrant un vocalic quantitad (longore) plu o minu medial, representa li metrica « a c c e n t u a n t »; it conserva li accentuation habitual del lingua parlat e li position normal del paroles, in maniere que anc in li stil elevat li comprension es tam facil quam in simplic prosa.",
+      "Per nostri parvi excurse in li metrica noi absolutmente n o n vole incoragear inclinationes fatal de taluno o taluna por fabricar rimes o componer «poemas» o por traducer just lyric poesies dal litteraturas national. Ma quo presta se in modo apt e ampli al ambitiones del advocates de un «stil elevat» anc in un affare tam «cerebral» quam un «interlingua,» to es ante omne: sententies, epigrammes, proverbies. In isto noi espera trovar li plen consense del benevolent lectore.",
+      {
+        "text": "Homo",
+        "kind": "signature"
+      }
+    ],
+    "6": [
+      "Yo proposi que li parol asiatic mey esser viceat per asian in omni futur editiones de Cosmoglotta.",
+      "Motivation: 1. Li parol asiatic choca li habitantes de Asia pro que it implica un notion de inferioritá. To veni de que it ha esset usat, durant generationes, in expressiones, revelant poc inteligentie, de persones queles considerat quam axiomatic que «Asiaticos» es inferior a Europanes. 2. Pro ti rason li parol Asiatic ha interim esset presc completmen viceat per Asian in li lingue anglesi. Certmen it es atestat ja in li grec «asiatikós» ma ne mem Dr. Gode vell posser pretender que li plu nov parol es ínnatural o schematic, quande milliones de persones parlant anglesi ha usat it sin alcun restriction durant li recent epidemie de influenza asian. Li sam persones vell har parlat pri «influenza asiatic» ante apen 5 annus. In li sam maniere li parol «tuberculosis» ha viceat «consumption» in Australia. «Polio» es hodie li término comun por «infantile paralysis» e li parol international «radio» suplanta «wireless». On nu anc prova, in li professiones medical e li branches associat, eliminar li paroles «leprosy» e «deaf and dumb» pro li innecessi ofensa queles ili implica. 3. Nequó impedi li usa del parol asian in ILe, nam it ja figura in li Vocabularium Fundamental. It vell esser comprendet de omnes e ofender nequí. Adplu it have li avantage esser plu regulari, pro que analog a australian, american etc.",
+      {
+        "text": "Barry Prentice (Australia)",
+        "kind": "signature"
+      },
+      "Nota del redaction. In un cert sense it es regretabil que li ira del Asianes directe se contra un cert parol unicmen pro li sense depreciativ quel it prendet in li bocca de un litt quantitá de stúpidos. Nam si, in ILe, li remedie es facil, lu sam ne vale por li popules romanic qui adplu have tam min mult motive vicear li término asiatico per asian que por ili li parol asiatico nequande implicat li minim nuancie pejorativ.",
+      "Pri «sovietic» e «sovetic»",
+      "Secun un articul del Esperanto-ductor in UdSSR (prof. E. A. Bokarev che l’Institute por linguistic scienties in Moskva) in nró. 69/70 de «La Esperantista laboristo» (may—august 1958)."
+    ],
+    "7": [
+      "Bokarev ta dice, que durant 1930 35 li forma (esperantic) «soveta»",
+      "(vice «sovieta» o «sovjeta») hat stat usat presc exclusivmen de sovetic esperantistes. Actualmen ti usa ha devenit general. Ti -i- o -j. (— y) naivmen es intercalat pro li moll pronunciation del vocal «e» in vocábules venient ex li russ. Ma secun li opinion de Bokarev — quel posse esser anc li nostri (del Interlinguistes) — li indication del mollesse vell esser necessi in phonetic transscription, ma absolutmen ne in practic scritura.",
+      "In céteri, anc in IL noi scrive:",
+      {
+        "kind": "table",
+        "text": "ni Pyetrograd ni Pietrograd ma Petrograd » Lyeningrad » Lieningrad » Leningrad » Kiyev » Kiiev » Kiev » Odyessa » Odiessa » Odessa » Yerewan » Ierewan » Erewan » Syergyeyev » Siergieiev » Sergeyev » Bokaryev » Bokariev » Bokarev",
+        "cells": [
+          [
+            "ni Pyetrograd",
+            "ni Pietrograd",
+            "ma Petrograd"
+          ],
+          [
+            "» Lyeningrad",
+            "» Lieningrad",
+            "» Leningrad"
+          ],
+          [
+            "» Kiyev",
+            "» Kiiev",
+            "» Kiev"
+          ],
+          [
+            "» Odyessa",
+            "» Odiessa",
+            "» Odessa"
+          ],
+          [
+            "» Yerewan",
+            "» Ierewan",
+            "» Erewan"
+          ],
+          [
+            "» Syergyeyev",
+            "» Siergieiev",
+            "» Sergeyev"
+          ],
+          [
+            "» Bokaryev",
+            "» Bokariev",
+            "» Bokarev"
+          ]
+        ]
+      },
+      "ergo anc «sovetic» e «Sovet(ic)-Union».",
+      "Phoneticmen noi anc ne scrive vocábules ex altri lingues, per ex.: Pari vice Paris, Londn vice London etc.",
+      "Noi confesse francmen har apprendet anc del esperantistes.",
+      {
+        "text": "Raédler, DDR",
+        "kind": "signature"
+      },
+      "Unesco, in su publicationes, usa por li titules sur li covertes: rubi por anglesi, blu por francesi e verd por hispan. It precisa que ne existe un code standard por to, ma que it es recomendabil sequer li procede del Comunité Europan de Carbon e Stal in Luxemburg:",
+      {
+        "kind": "table",
+        "text": "Francesi blu verdatri German yelb brunatri Italian verd tre levi",
+        "cells": [
+          [
+            "Francesi",
+            "blu verdatri"
+          ],
+          [
+            "German",
+            "yelb brunatri"
+          ],
+          [
+            "Italian",
+            "verd tre levi"
+          ]
+        ]
+      },
+      "Li sam colores es usat per li Organisation del Mercate Comun Europan e, con addition de blanc por anglesi, per Euratom (Europan Atomic Energie Comunité). Ti code permisse distinter a prim vise li lingue de alcun publication, e es usabil anc por cartotecas, indexes etc.",
+      "(Unesco, Monthly Bulletin on Scientific",
+      "Documentation and Terminology, nró, 10/1958)"
+    ],
+    "8": [
+      "Durante li ultim quin annus li sonregistrator ha devenit tre populari ne solmen in li States Unit e Grand Britannia, man anc in altri landes. It permisse un contacte plu intim e plu personal quam un lettre, e pro que li usabilitá del sonbande es enorm, li custas de operation es modic comparat con tis del torna-disco quel exige li repetit compration de nov discos. Per li sonregistrator on posse far regulari contactes con parentes e amicos logiant in distant partes del sam land, e it es apartmen util ta u on desira tener conexion con familianes trans li mare.",
+      "Por reproduction de programmas de radio it es excellent e mult compratores es seductet del possibilitá conservar li voces de lor cares ye ocasiones important de lor carieras.",
+      "Ho-annu anglesi interlinguistes salutat per sonbande lor confratres reunit in Svissia. In cambie li voces de quelc ductores de Interlingue esset transmisset per li sam medie a britannic subtentores.",
+      "Quo on posse inregistrar? It es possibil inregistrar",
+      "a) per microfon: alocutiones coram un assemblé, concertes musical, evenimentes in li hem, provas de discurses e dramas — important por li actor e orator.",
+      "b) per radio-receptor: omni emissiones. It es preferibil prender li tension ínmediatmen pos li detection, t.v.d. per cable del radio-receptor al prise marcat radio-diode del sonregistrator.",
+      "c) per torna-disco: On posse copiar li contenete de un serie de discos sur sonbande.",
+      "d) per adaptator telefonic: e li voce del demandator e ti del apellate posse esser inregistrat.",
+      "Li bande self, larg de 6,25 mm e de divers longore, secun li dura de inregistration desirat, es fabricat ex P.V.C. o con base acetatic, e es magnetisat. Hay bandes normal e extra-long. Li spul portant li bande es mettet sur li levul porta-bobine del aparate. On derula quelc centimetres del bande e fa glissar it per li manu inter li fensura covrient li capes registrativ e tande sur li vacui bobine a dextri. Si li machine possede pluri rapiditás on nu selecte li rapiditá desirat, torna li buton de contacte por metter li aparate sub tension e alor on es pret reproducter li bande, o pos har acuplat un cable al microfon o radio-receptor, pret a far alcun inregistrament.",
+      "Li surimpression: Per li buton de surimpression it es possibil superposir un comentarie a, por exemple, un programma musical ja efectuat.",
+      "Li tele-comande: Un additional rafinament es un tele-comande per quel"
+    ],
+    "9": [
+      "on posse a distantie interrupter li reproduction e far retrorular li bande por li repetition de paroles e frases ne bon audit.",
+      "Comprensibilmen it es facil acuplar un alt-parlator suplementari e desconexer li alt-parlatores incorporat. Usante un alt-parlator de alt fidelitá on ameliora sensibilmen li qualitá del reproduction.",
+      "Li modern sonregistrator dispone du o mem quar pistes (D. Spur, A. track). li un de levul a dextri, li altri vers li dextri. Con quar pistes on have li possibilitá far inregistramentes stereosonic, li max nov amelioration quel furni un vivid realisme íncredibil a tis queles conosse solmen li reproduction «monorelari». It ne es necessi translocar li bobine, li mecanisme de rebobinage rapid transporta li bande in circa du minutes al vacui spul.",
+      "Li control del modulation durante li inregistration es efectuat per un «ocul magic»; si un halta monstra se desirabil on presse li buton de halta momentan quel in céteri assecura li inregistrament. Un contator facilisa li retrova del exact position sur li bande u comensa li programma desirat.",
+      "Li control de tonalitá permisse emfasar li alt, medial o bass response del reproduction, important por adjustar li son al acustic proprietás del particulari sala usat.",
+      "Sempre plu on trova li sonregistrator in li hem, in li buró, in li fabrica; it es usat del policie, del scientist e reserchator, bentost micrissim sonemissores va fórsan esser in orbite circum li lune ... e poy?",
+      {
+        "text": "F. R. Pope, novembre 1958",
+        "kind": "signature"
+      },
+      "Li Union del Associationes International ha fat un inquesta concernent li structura del organisationes international. Li resultates es exposit in tabelles detalliat con textu explicativ, tre instructiv in pluri regardes. Ci noi vole indicar solmen li lingues usat per ti organisationes. Li statistica es basat sur li responses de 880 organisationes non-guvernamental e 109 organisationes inter-guvernamental, dunc total 989. Por lor relationes",
+      {
+        "kind": "table",
+        "text": "780 de ili usa francesi 33 de ili usa portugalesi 775 de ili usa anglesi 31 de ili usa russ 313 de ili usa german 30 de ili usa nederlandesi 190 de ili usa hispan 115 de ili usa altri lingues 67 de ili usa italian",
+        "cells": [
+          [
+            "780 de ili usa francesi",
+            "33 de ili usa portugalesi"
+          ],
+          [
+            "775 de ili usa anglesi",
+            "31 de ili usa russ"
+          ],
+          [
+            "313 de ili usa german",
+            "30 de ili usa nederlandesi"
+          ],
+          [
+            "190 de ili usa hispan",
+            "115 de ili usa altri lingues"
+          ],
+          [
+            "67 de ili usa italian",
+            ""
+          ]
+        ]
+      },
+      "Li «altri lingues» usat es: arabic, chinesi, danesi, hebreic, japanesi, kiswahili, latin, hungarian, norvegian, polonesi, yugoslavic, slovenic, svedesi, yiddish, ma anc esperanto, ido e interlingue."
+    ],
+    "10": [
+      "Noi posse comunicar vos que es liverabil desde nu ultra li Disco de Grammofon con li discurs de Dr. F. Haas, intitulat «Occidental, li lingue vermen international» (rapiditá 78) anc sonbandes con textus in Interlingue (rapiditá 9,5 cm).",
+      "Es liverabil li textus sequent :",
+      "1. Textu del du láteres del disco con li nómine «Interlingue» vice «Occidental» (textu reprintat in li Grammatica de Interlingue in Interlingue).",
+      "2. Textus ex li Manuale Complet de A. Matejka:",
+      "a) Li Creator de Interlingue: Edgar de Wahl.",
+      "b) Li Armenian qui vendit su cavall (russ legende).",
+      "c ) Un proposition de maritage (anecdote pri Bernhard Shaw).",
+      "3. Quelc poemas:",
+      "a ) Li nave de nor vive, de A. Z. Ramstedt.",
+      "b) Li voce del cloches, de Jaroslaw Podobsky.",
+      "c ) Li blu puella, de Niels Kaas-Johansen.",
+      "d) Suavi passa tra mi ment, de Heinrich Heine, traduction de E. de Wahl.",
+      "e ) Li flech e li cant, de Longfellow, traduction de Edgar de Wahl.",
+      "f ) Canzon vesperal, de Mathias Claudius, traduction de Kurt Feder.",
+      "4. Frases sistematic por omni essential regules grammatical.",
+      "Ti frases es arangeat progressivmen, talmen que presc consequentmen li precedent frase explica li sequent. Qui ha releet li 9 curt alineas, printabil sur un sol págine, ha repetit li tot grammatica de Interlingue inclusive li sintax. Li textu es printat in li Grammatica de Interlingue in Interlingue.",
+      "5. Paroles specimenic por li pronunciation de Interlingue. Ti bande da li paroles specimenic indicat in li capitul «Pronunciation» del Grammatica de Interlingue in Interlingue. Interlingue ya ne have un pronunciation absolutmen rigid. Li band just monstra que litt variationes in li pronunciation ne es genant por li comprension inmediat anc por ti persones, queles pronuncia cert paroles un poc diferentmen.",
+      "6. Textu del Disco parlat tre rapidmen in 3 minutes vice in 6 minutes secun position 1 supra. Ti bande pruva que Interlingue — quam lingue vermen modern — besona tre poc respiration e es dunc pronunciabil extrem rapidmen, e que it es tamen tre bon comprensibil (in contrast a cert lingues de caracter arcaic).",
+      "7. Sonal caractere de Interlingue (Reflectiones ex un articul de E. de Wahl in Cosmoglotta)."
+    ],
+    "11": [
+      "Li bandes es liverabil a precies tre modic (desde fr. sv. 3.— secun longore), in omni casu plu modic quam li normal precie de compra de un spul de egal diametre plus band de egal longore payand por bandes vacui.",
+      "Li interessates es petit indicar al Interlingue-Servicie Winterthur, Svissia, lor eventual desires provisori o lor comendas definitiv. Li selection del bandes ex li compositiones existent va esser fat tam exactmen corespondent quam possibil.",
+      {
+        "text": "Dr.F. Haas",
+        "kind": "signature"
+      },
+      "Textus, dura e precie del sonbandes disponibil",
+      "D3: Di* : 2 reles de 3 min.: fr. sv. 3.—",
+      "L6: Di — Ar Pr Na Bl Vo Fl: 2 ×6 min.: Fr. 3.90",
+      "G8: Di Ar — Fr: 2× 8 min.: fr. 4.50",
+      "L9: Di Ar Pr — Cr Fl Su Na Bl Vo: 2 × 9 min.: fr. 4.80",
+      "G12: Di Ar Pr Na Bl Vo Fl Su — Fr Ra: 2× 12 min.: fr. 5.70",
+      "G20: Di Ar Pr Na Bl Vo Fl Su Ca So — Cr Ra Fr Pa: 2× 20 min.: fr. 8.10",
+      "Li precies indicat include un spul de diametre 11 cm. Augmentation del precies fr. —.30 por diametre de 2 cm in plu (liverabil spules de 11, 13, 15 e 18 cm), e de fr. —.80 por spules de 11, 13 e 18 cm e cartones specialmen solid.",
+      "Comendas anc al Interlingue-Centrale St.Gallen 7, Svissia.",
+      {
+        "text": "Págine 11 · * Abreviationes del paroles caracterisant secun li liste del temas supraindicat: 1 Di · 2a Cr · 2b Ar · 2c Pr · 3a Na · 3b Vo · 3c Bl · 3d Su · 3e Fl · 3f Ca · 4 Fr · 5 Pa · 6 Ra · 7 So",
+        "kind": "footnote"
+      },
+      "organisa un circul de traductores e accepta por practic usation (sin obligation) traductiones in IL de divers interessant e important articules o summaries;",
+      "A. de general contenete",
+      "B. con temas humanistic (maxim desirabil medicina)",
+      "C. con temas tecnic (maxim desirabil machineria).",
+      "Ples scrir Vor adresse e li conosset lingues (sufice IL e Vor lingue matrin) a:",
+      "T. Ondráček, blok 16, Zdár nad Sázavou, Tchecoslovacia",
+      "W. R. Wallace, 115 Borrowdale Drive, Worcester, Anglia."
+    ],
+    "12": [
+      "Denov on vide apelles por petir li nomination de un comité international de linguistes, de international organismes: UNO, UNESCO o de guvernamentes por li selection o elaboration de un lingue auxiliari. Inter ili noi ha recivet ti de prof. Paul Mitrovich, de Sarajevo, de Dr. med. Monnerot-Dumaine, Nice, e anc del Ido-Grupo del Amicos del Lingue Universal in Kiev.",
+      "Certmen noi admira li bonfide del initiatores de tal apelles, ma regretabil. men noi ne mult crede in lor eficacitá. Til nu tal provas ha obtenet solmen resultates tot deceptiv: Noi amemora li apell del American Philosophical Society in 1887, quel esset aprobat de circa duant societés, inter queles The American Association for Advancement of Science, e quel havet null success, poy li Delegation por li Adoption de un Lingue Auxiliari International, de quel li Comité reformat Esperanto e creat Ido, sin successar far transir li masse del esperantistes al nov dialecte. Malgré tre grand autoritá e medies financial li International Auxiliary Language Association (I.A.L.A.) ne soluet li question per li elaboration de Interlingua, nam quasi omni adherentes de altri sistemas refusat it. De altri parte — except poc linguistes queles ha comprendet li principies de internationalitá e naturalitá: A. Meillet, Albert Guérard, C. W. von Sydow, Aurélien Sauvageot, André Martinet, F. Mossé",
+      "— li majorité sembla haver opiniones tot teoretic pri li question. Noi fa memorar pri prof. Jespersen e li fiasco de su Novial pro su reformant ortografie fonetic, li conceptiones de Sapir por un lingue analitic, etc. etc.",
+      "Ti doct professores vell far melior, ante proposir solutiones ja rejectet desde long témpor pro lor intrinsic impossibilitá, consultar li practicantes del du gruppes de lingues: tipe schematic — Esperanto/Ido, tipe naturalistic",
+      "— Interlingue/Interlingua. Tis-ci, queles have ja un grand experientie del question, es apt por practic solutiones.",
+      "In altri parte it es un ilusion creder que UNESCO have alcun interesse por constructet lingues auxiliari. Solmen per interventiones personal e un raport misguidant Universala Esperanto Associo successat esser acceptat quam membre consultant. Ma it es un facte evident que UNESCO favorisa li practica e difusion del lingue anglesi, mem al detriment del francesi. On vide to per li quantitá de ovres publicat unicmen in anglesi e li inscritiones in li Palace de UNESCO in Paris. Li guvernamentes ne va far un decision in favor de un lingue constructet, ma ili vell fórsan ratificar it .., si li lingue vell ja haver un grand difusion e usation. Ma ti facte, regretabilmen, ne es por deman...",
+      {
+        "text": "L. M. de Guesnet.",
+        "kind": "signature"
+      }
+    ],
+    "13": [
+      "Dr. phil. Wolfram Zaunmüller: Bibliographisches Handbuch der Sprachwörterbücher. (Bibliografie del dictionaries lingual.) Sub. titul anglesi: An Annotated Bibliography of Language Dictionaries. Subtitul franccsi: Bibliographie critique des dictionnaires linguistiques. Editoria: Anton Hiersemann, Stuttgart 1958. Tom in quarto in linage XVJ, 2 18 pag.. DM1 50.—. Edition american: Bibliographisches Handbuch der",
+      "Sprachwörterbücher. A critical bibliography of language dictionaries. Hafner Publishing Company, New York & London 1958.",
+      "Ti bibliografie contene un liste de 5600 dictionaries del annus 1460–",
+      "1958 por plu quam 500 lingues e dialectes. Desde 1847, dunc desde plu quam 100 annus, un encyclopedie de dictionaries lingual ne plu ha esset publicat.",
+      "Dr. Wolfram Zaunmüller, un modern philolog austrian, es possessor de un grand colection de dictionaries; pro to il posset crear li prim complet bibliografie modern e international de ti specie. Por li grand lingues es dat",
+      "10 sectiones: dictionaries monolingual, bilingual, plurilingual; dictionaries indicant ortografie e pronunciation, dictionaries synonymic, antonymic, stilistic, rimant e ilustrat; dictionaries del lingue usual, professional, special e vulgari; dictionaries de paroles foren e pruntat; dictionaries etymologic e radical; dictionaries del ancian formes lingual.",
+      "Ti bibliografie posse esser usat in multissim manieres: scientistes, technicos, comerciantes, diplomates, interpretes, traductores, instructores etc. posse profitar de it.",
+      "Por nos interlinguistes ti ovre es particularimen remarcabil proque it contene anc li dictionaries planlingual: Volapük, Esperanto, Ido, Novial, Occidental e Interlingua (Gode e Peano) ; anc Nuove Roman (Joh. Puchner) e Mondial (H. Heimer) ne es obliviat.",
+      "Li autor, Dr. Wolfram Zaunmüller, Linz-Donau, Austria, Auersbergstrasse 19, peti comunicar le omni nov-editiones de dictionaries national e planlingual.",
+      "Arvid Brenner: Un adío. In Cosmoglotta nró. 206 noi ha anunciat li edition del du brochures Un Desertor de Bo Bergman, e Episode con perspectives de H. Herdal, per sr. Eric Ahlström, Uppsalagatan 4, Malmö S, Svedia. Quam triesim ovrette in ti serie nu ha sequet Un adío de Arvid Brenner. 6 págines in excellentissim poligrafation. Precie: 2 respons-cupones. Ne solmen li litteratura in nor lingue es inrichat per ti editiones, ma ili in sam témpor conossenta nos con scritores, queles, pro lor lingue matrin, usualmen ne have un access tam facil al munde litterari international."
+    ],
+    "14": [
+      "4 documentes in lingue anglesi, aparit in nov edition. Li Britannic Interlingue Association, 115 Borrowdale Drive, Worcester, Anglia, presenta in nov edition li documentes Esperanto as an international auxiliary language, This world language business, An international language exists already, e Why we need Interlingue. Un exemplare de chascun de ti documentes = 1 respons-cupon. Ili es excellent medies propagandistic. Mey nor amicos usar les abundantmen e con li success, quel ili merite pro lor presentation modellic.",
+      "International Memorandum, nró. 38, Britannic Interlingue-Association. Contenete: The cultural value of Interlingue — Li defense de un lingue",
+      "— Lingue anglesi e lingue international — Our readers write — Concurs de traduction — Looking back on 1958 — divers noticies e comunicationes. Abonnament annual: 4 respons-cupones (4 numerós). Organ con alt nivell, maxim recomendabil!",
+      "Interlingue-Informationes, nró. 20/21, Interlingue Institute Nederland, Fresiastraat 12, Baarn. Contenete: It es francés — Aprender li arte de leger un lingue foren — Het Werkwoord in Interlingue — Qui facet les tam terrer? — Li japanés talliator de petre — Raconta satiric — Progresse del poliomielite, etc. 24 págines, con textus alternativ Interlingue/nederlandesi. Ples demandar prov-numerós de ti interessantissim e cuidat revuette!",
+      "Amicitá Europan, nró. 4/1958, post-bux 1140, Luzern 2, Svissia. Contenete: Experienties e pensas de un voluntario de Abbé Pierre — Quo es nor intentiones? — Diarum del Fraternité europan del Constructores — E to es nor planes ... Abonnament annual: sv. fr. 5.—.",
+      "Li Gymnasiast, nró. 6, Scole claustral Disentis, Svissia. Contenete: Li fructe del justitie es li pace — Li asine e li dulce cardone — Li infante incantant — Sanct Natale in témpore de guerre — Roma, li centre del munde",
+      "— Gymnasiast e labore de vacanties (II) — Lude e labore: Remagnetisation del receptores telephonic, etc. Abonnament sv. fr. 3.—. Ti numeró excelle per un bellissim presentation grafic.",
+      "Italia. — Presse-articules de nor representant, prof. A. R. Giampietro, ha provocat un serie de demandes de information de nov interessates. Noi va revenir a ti action propagandistic, por quel noi interim mersia cordialmen prof. Giampietro. Ples notar li change de su adresse, quel es nu 13, Via Roccatagliata, Roma."
+    ],
+    "15": [
+      "Francia.— De Paris atinge nos li nova que nor car e ínfatigabil amico Louis de Guesnet, presidente del I.U., devet intrar in hospitale pro un infarcte de cordie. Felicimen su curation fa bon progresses e, in li moment quande apare ti lineas, il va, in omni probabilitá, ja har reintegrat su hem. In li nómine de omni amicos de ILe, noi expresse le nor cordial simpatíe e forma nor max fervid voes por su tost e max complet resanation.",
+      "Svedia. — Li EXON-Club, Landskrona, Svedia, publica un bell printat organ periodic por corespondentie international e exchanges filatelistic etc., li EXON-journalen. In su numeró de decembre 1958 it contene un articul detalliat pri li problema linguistic, quel mentiona li maxim important provas por soluer ti question e fini per indicar mult detallies de Interlingue. Nor litteratura es recomendat. Pos un apell por colaboration li sequent oferte es lansat al interlinguistes: «Anuncies (nómin e adresse plus un textu de 10 paroles maximalmen) pri corespondentie, exchange de objectes por colectores etc. es insertet gratuitmen in nor bulletin. Li materiale deve esser dat al posta max tard li 31 marte 1959. Vu es petit scrir facilmen lectibil, con lítteres latin. Si vu ne usa scri-machine, ples caligrafiar!» Omni nor adherentes, interessat in corespondentie e exchange international, es petit demandar un prov-exemplare, sive directmen, sive a nor Centrale. Un ocasion excellentissim por nodar mult relationes!",
+      "Svissia. — Romanshorn. In un manifestation organisat li 1. 12. 58 del Yun Eclesie, in quel partiprendet anc membres de altri gruppes de yunité, discurset sr. Zoller, presidente central del Circul europan de Amicitá, e sr. Hamburger de nor Centrale. Ti discurses evocat vivid interesse por Interlingue.",
+      "— St.Gallen. Li 13/14 septembre e li 16 novembre 1958 evenit in St.Gallen reuniones de labor del Fraternité europan del Constructores, in queles ambi vezes 6 nationes esset representat. Li activitá de ti yun organisation, section de Circul europan de Amicitá, es maxim intensiv e successosi, e include anc li aplication e propagation de nor lingue. Nor representante posset nodar mult preciosi relationes personal in ti du incontras.",
+      "— In su numeró 16 del 11 januar li St.Galler Tagblatt publicat un articul",
+      "«Fachsprachen aller Berufe — vereinigt euch!» (lingues specialistic de omni professiones — uni vos!). It ilustra li necessitá del standardisation terminologic e parla del eforties fat in ti regard per li maxim divers organisationes. Ti standardisation finalmen ducte a un lingue international, identic a nor Interlingue, de quel li articul, in su fine, furni un prov-textu con indication del adresse de nor Centrale."
+    ],
+    "16": [
+      "— Li Centrale desira expresser li maxim sincer gratitá por li grand nú. mere de missages de felicitation recivet in ocasion del fest-dics. Continui supercargation per labor– regretabilmen impedi nos responder. Noi reci. proca in ti via omni li bon desires e joya comunicar que in comena de 19509 li situation monstra se extremmen favorabil. Grand progresses es imminent e fa nos esperar que ti annu va esser successosi por Interlingue in mult regardes.",
+      "— Li cursu de introduction in li revúe Stadt Gottes (Steinhausen ZG), anuneiat in nor cronica precedent, ha comensat in li numeró de decembre e continua in chascun edition, pos que un considerabil númere de letores bat expresset lor interesse. It es li cursu con li maxim alt ciffre de edition al.",
+      "quande publicat por Interlingue, e noi have pruvas que it evoca mult aten.",
+      "tion in larg circules.",
+      "— Anc li cursu por infantes in li revuette Der Jesusknabe del sam editoria continua. 80 yun letores ganiat un litt vocabularium quam premie por lor partiprension in un concurs interlinguistic.",
+      "— Li nró. 9/1958 del revuette Junges Volk (yun popul), post-bux 72, Ol.",
+      "ten, contene un recomendation del cursu complet in german de A. Matejka.",
+      "USA. — Nor colaborator Dunbar Aitkens, 2531 Ridge Road, Berkeley 9, California, edite un nov revuette trimestral poligrafat Particle. It es redactet in lingue anglesi e destinat por studiantes del scienties natural. Abonnament $ 1.20 per annu. Nor cooperation intentet con ti organ va aperter perspectivesinteressant.",
+      "Abonnament por 1959",
+      "Mult lettres de nor car letores pruva nos que ili aprecia li aparition de",
+      "Cosmoglotta actualmen plu regulari quam in li annus precedent, e que ili atende con impatientie chascun numeró. Ti facte fa nos grand plesura, ma noi peti nor amicos subtener nor eforties per li payation rapid de lor abonnament e, si possibil, per donationes voluntari. Por ti scope noi adjunte postchec-buletines a ti numeró in ti landes, u existe un conto. Qui ja ha payat mey excusar, si — pro motives tecnic — anc su exemplare contene un tal formulare.",
+      "Editoria: Interlingue-Centrale, St. Gallen 7, Svissia.",
+      "Printeria: Künzler, Printeria S.A., St. Gallen, Svissia."
+    ]
+  }
+}

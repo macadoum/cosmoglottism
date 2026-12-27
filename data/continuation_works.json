@@ -60,79 +60,81 @@
       "title": "Miscomprendet scientie"
     }
   ],
-  "k-hamburger": [
+  "dr-c-a-pfeiffer": [
     {
-      "year": 1955,
-      "code": "Cosmoglotta · Nr 184",
+      "year": 1951,
+      "code": "Cosmoglotta · Nr 161",
       "series": "G",
       "kind": "bulletin",
-      "issue": "cg184",
-      "signed": "K. Hamburger",
-      "anchor": "art-1",
-      "path": "/lectura/cg184/",
-      "title": "Li decision de UNESCO"
-    },
-    {
-      "year": 1957,
-      "code": "Cosmoglotta · Nr 196",
-      "series": "G",
-      "kind": "bulletin",
-      "issue": "cg196",
-      "signed": "K. Hamburger",
-      "anchor": "art-1",
-      "path": "/lectura/cg196/",
-      "title": "Dr. Joseph Condrau"
-    },
-    {
-      "year": 1958,
-      "code": "Cosmoglotta · Nr 203",
-      "series": "G",
-      "kind": "bulletin",
-      "issue": "cg203",
-      "signed": "K. Hamburger",
-      "anchor": "art-2",
-      "path": "/lectura/cg203/",
-      "title": "Li Säntis"
-    },
-    {
-      "year": 1958,
-      "code": "Cosmoglotta · Nr 207",
-      "series": "G",
-      "kind": "bulletin",
-      "issue": "cg207",
-      "signed": "K. Hamburger",
-      "anchor": "art-1",
-      "path": "/lectura/cg207/",
-      "title": "Un nov annu"
+      "issue": "cg161",
+      "signed": "Dr C. A. Pfeiffer",
+      "anchor": "art-7",
+      "path": "/lectura/cg161/",
+      "title": "Li continent sudpolari"
     }
   ],
-  "l-b": [
+  "geo-listens": [
     {
-      "year": 1955,
-      "code": "Cosmoglotta · Nr 184",
+      "year": 1951,
+      "code": "Cosmoglotta · Nr 161",
       "series": "G",
       "kind": "bulletin",
-      "issue": "cg184",
-      "signed": "L. B.",
-      "anchor": "art-5",
-      "path": "/lectura/cg184/",
-      "title": "Li 190 000 paroles del lingue anglesi"
+      "issue": "cg161",
+      "signed": "Geo Listens",
+      "anchor": "art-10",
+      "path": "/lectura/cg161/",
+      "title": "Foto-aparates de carton"
     }
   ],
-  "guillaume-apollinaire": [
+  "lismar": [
     {
-      "year": 1955,
-      "code": "Cosmoglotta · Nr 184",
+      "year": 1951,
+      "code": "Cosmoglotta · Nr 161",
       "series": "G",
       "kind": "bulletin",
-      "issue": "cg184",
-      "signed": "Guillaume Apollinaire",
+      "issue": "cg161",
+      "signed": "Lismar",
+      "anchor": "art-12b",
+      "path": "/lectura/cg161/",
+      "title": "Prim provas del «Escopette» con li motor «Forn-Tub»"
+    },
+    {
+      "year": 1959,
+      "code": "Cosmoglotta · Nr 210",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg210",
+      "signed": "Lismar",
       "anchor": "art-6",
-      "path": "/lectura/cg184/",
-      "title": "Un terribil aventura"
+      "path": "/lectura/cg210/",
+      "title": "Sur li direction del evolution de Interlingue"
+    }
+  ],
+  "mark-twain": [
+    {
+      "year": 1951,
+      "code": "Cosmoglotta · Nr 161",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg161",
+      "signed": "Mark Twain",
+      "anchor": "art-13",
+      "path": "/lectura/cg161/",
+      "title": "Un scientic fraude — li formica"
     }
   ],
   "alphonse-matejka": [
+    {
+      "year": 1951,
+      "code": "Cosmoglotta · Nr 162",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg162",
+      "signed": "A. Matejka",
+      "anchor": "art-2",
+      "path": "/lectura/cg162/",
+      "title": "Li dictionarium Interlingua-English de IALA"
+    },
     {
       "year": 1955,
       "code": "Cosmoglotta · Nr 184",
@@ -157,6 +159,17 @@
     },
     {
       "year": 1957,
+      "code": "Cosmoglotta · Nr 197",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg197",
+      "signed": "A. Matejka",
+      "anchor": "art-5",
+      "path": "/lectura/cg197/",
+      "title": "Angul linguistic · Li usation del témpores in ILe"
+    },
+    {
+      "year": 1957,
       "code": "Cosmoglotta · Nr 199",
       "series": "G",
       "kind": "bulletin",
@@ -176,6 +189,17 @@
       "anchor": "art-1",
       "path": "/lectura/cg200/",
       "title": "Interlingue e Interlingua"
+    },
+    {
+      "year": 1958,
+      "code": "Cosmoglotta · Nr 203",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg203",
+      "signed": "A. Matejka",
+      "anchor": "art-11",
+      "path": "/lectura/cg203/",
+      "title": "Prof. Dr. Albert Debrunner †"
     },
     {
       "year": 1958,
@@ -253,6 +277,78 @@
       "anchor": "art-3",
       "path": "/lectura/cg266/",
       "title": "Retrospective sur li ovre de De Wahl"
+    }
+  ],
+  "k-hamburger": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 184",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg184",
+      "signed": "K. Hamburger",
+      "anchor": "art-1",
+      "path": "/lectura/cg184/",
+      "title": "Li decision de UNESCO"
+    },
+    {
+      "year": 1957,
+      "code": "Cosmoglotta · Nr 196",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg196",
+      "signed": "K. Hamburger",
+      "anchor": "art-1",
+      "path": "/lectura/cg196/",
+      "title": "Dr. Joseph Condrau"
+    },
+    {
+      "year": 1958,
+      "code": "Cosmoglotta · Nr 203",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg203",
+      "signed": "K. Hamburger",
+      "anchor": "art-2",
+      "path": "/lectura/cg203/",
+      "title": "Li Säntis"
+    },
+    {
+      "year": 1958,
+      "code": "Cosmoglotta · Nr 207",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg207",
+      "signed": "K. Hamburger",
+      "anchor": "art-1",
+      "path": "/lectura/cg207/",
+      "title": "Un nov annu"
+    }
+  ],
+  "l-b": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 184",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg184",
+      "signed": "L. B.",
+      "anchor": "art-5",
+      "path": "/lectura/cg184/",
+      "title": "Li 190 000 paroles del lingue anglesi"
+    }
+  ],
+  "guillaume-apollinaire": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 184",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg184",
+      "signed": "Guillaume Apollinaire",
+      "anchor": "art-6",
+      "path": "/lectura/cg184/",
+      "title": "Un terribil aventura"
     }
   ],
   "f-l": [
@@ -392,6 +488,17 @@
       "title": "† Jan Amos Kajs"
     },
     {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 187",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg187",
+      "signed": "Jaroslav Podobsky",
+      "anchor": "art-10c",
+      "path": "/lectura/cg187/",
+      "title": "Ex li imperia del fungos (II) [fine]"
+    },
+    {
       "year": 2025,
       "code": "Cosmoglotta Comunité · Nr 1",
       "series": "C",
@@ -425,6 +532,17 @@
       "anchor": "art-5",
       "path": "/lectura/cg186/",
       "title": "Reformation del german ortografie?"
+    },
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 187",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg187",
+      "signed": "K. Feder",
+      "anchor": "art-5c",
+      "path": "/lectura/cg187/",
+      "title": "Li fate e li Bayaderas"
     },
     {
       "year": 1955,
@@ -549,6 +667,30 @@
       "anchor": "art-7",
       "path": "/lectura/cg187/",
       "title": "Senior Metano"
+    }
+  ],
+  "k-wilgenhof": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 187",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg187",
+      "signed": "K. Wilgenhof",
+      "anchor": "art-9b",
+      "path": "/lectura/cg187/",
+      "title": "Li regul de Wahl in Esperanto [fine]"
+    },
+    {
+      "year": 1958,
+      "code": "Cosmoglotta · Nr 207",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg207",
+      "signed": "K. Wilgenhof",
+      "anchor": "art-3",
+      "path": "/lectura/cg207/",
+      "title": "Section liber · Li linguage de correspondence con officies guvernamental"
     }
   ],
   "louis-marie-de-guesnet": [
@@ -692,7 +834,20 @@
       "signed": "L. F.",
       "anchor": "art-6",
       "path": "/lectura/cg188/",
-      "title": "Li fate e li Bayderas"
+      "title": "Li fate e li Bayaderas"
+    }
+  ],
+  "sophie-calou": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 188",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg188",
+      "signed": "Sophie Calou",
+      "anchor": "art-8",
+      "path": "/lectura/cg188/",
+      "title": "Novas del planet Mars — strangi banquett"
     }
   ],
   "jak": [
@@ -706,6 +861,30 @@
       "anchor": "art-9",
       "path": "/lectura/cg188/",
       "title": "Questiones lingual"
+    }
+  ],
+  "h-p-frodelund": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 188",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg188",
+      "signed": "Trad. H. P. Frodelund",
+      "anchor": "art-11c",
+      "path": "/lectura/cg188/",
+      "title": "Alarm-horloge posse crear sentiment de timore"
+    },
+    {
+      "year": 1957,
+      "code": "Cosmoglotta · Nr 197",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg197",
+      "signed": "H. P. Frodelund",
+      "anchor": "art-4",
+      "path": "/lectura/cg197/",
+      "title": "Un oposition contra cert paroles foren"
     }
   ],
   "kurd-lasswitz": [
@@ -812,19 +991,6 @@
       "title": "Glorie e misere del traductor"
     }
   ],
-  "h-p-frodelund": [
-    {
-      "year": 1957,
-      "code": "Cosmoglotta · Nr 197",
-      "series": "G",
-      "kind": "bulletin",
-      "issue": "cg197",
-      "signed": "H. P. Frodelund",
-      "anchor": "art-4",
-      "path": "/lectura/cg197/",
-      "title": "Un oposition contra cert paroles foren"
-    }
-  ],
   "gerspach": [
     {
       "year": 1957,
@@ -914,6 +1080,19 @@
       "anchor": "art-3",
       "path": "/lectura/cg201/",
       "title": "Utopie e realitá"
+    }
+  ],
+  "h-homolka": [
+    {
+      "year": 1958,
+      "code": "Cosmoglotta · Nr 203",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg203",
+      "signed": "H. Homolka",
+      "anchor": "art-11",
+      "path": "/lectura/cg203/",
+      "title": "Prof. Dr. Albert Debrunner †"
     }
   ],
   "dr-j-duft": [
@@ -1009,7 +1188,33 @@
       "signed": "Dr. F. Maissen",
       "anchor": "art-8",
       "path": "/lectura/cg206/",
-      "title": "Li cristalleros"
+      "title": "Li cristalleros — Cristalles ex li Alpes"
+    }
+  ],
+  "w-blaschke": [
+    {
+      "year": 1958,
+      "code": "Cosmoglotta · Nr 207",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg207",
+      "signed": "W. Blaschke",
+      "anchor": "art-2c",
+      "path": "/lectura/cg207/",
+      "title": "Dr. Eugen Wüster — 60 annus"
+    }
+  ],
+  "homo": [
+    {
+      "year": 1959,
+      "code": "Cosmoglotta · Nr 208",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg208",
+      "signed": "Homo",
+      "anchor": "art-3",
+      "path": "/lectura/cg208/",
+      "title": "Section liber · «Latinitad» — slogan e facte"
     }
   ],
   "f-r-pope": [
@@ -1044,7 +1249,7 @@
       "signed": "F. R. Pope",
       "anchor": "art-12",
       "path": "/lectura/cg213/",
-      "title": "Li transistor"
+      "title": "Li transistor — pigmeo potentissim"
     },
     {
       "year": 1960,
@@ -1069,6 +1274,19 @@
       "anchor": "art-10",
       "path": "/lectura/cg208/",
       "title": "Sonbandes con textus in Interlingue"
+    }
+  ],
+  "dr-homo": [
+    {
+      "year": 1959,
+      "code": "Cosmoglotta · Nr 209",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg209",
+      "signed": "Dr Homo",
+      "anchor": "art-10b",
+      "path": "/lectura/cg209/",
+      "title": "Ing. E. Pigal — sexantennario"
     }
   ],
   "eddie-cantor": [
@@ -1108,19 +1326,6 @@
       "anchor": "art-2",
       "path": "/lectura/cg210/",
       "title": "Li sonal caractere de Interlingue"
-    }
-  ],
-  "lismar": [
-    {
-      "year": 1959,
-      "code": "Cosmoglotta · Nr 210",
-      "series": "G",
-      "kind": "bulletin",
-      "issue": "cg210",
-      "signed": "Lismar",
-      "anchor": "art-6",
-      "path": "/lectura/cg210/",
-      "title": "Sur li direction del evolution de Interlingue"
     }
   ],
   "l-m-g": [
@@ -1251,6 +1456,17 @@
       "anchor": "art-7",
       "path": "/lectura/cg266/",
       "title": "Practic caligrafie · Li arte por chascun"
+    },
+    {
+      "year": 1972,
+      "code": "Cosmoglotta · Nr 266",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg266",
+      "signed": "Adrian J. Pilgrim",
+      "anchor": "art-11",
+      "path": "/lectura/cg266/",
+      "title": "Un «lingua franca» por li munde?"
     }
   ],
   "dr-c-e-sjostedt": [

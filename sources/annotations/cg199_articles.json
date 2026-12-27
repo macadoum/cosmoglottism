@@ -1,0 +1,499 @@
+{
+  "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
+  "continued": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    9
+  ],
+  "aliases": {
+    "art-2": "art-1",
+    "art-3": "art-1",
+    "art-4": "art-1",
+    "art-5": "art-1",
+    "art-6": "art-1",
+    "art-8": "art-7",
+    "art-9": "art-7",
+    "art-10": "art-7"
+  },
+  "notes": {},
+  "articles": [
+    {
+      "id": "front",
+      "title": "Cosmoglotta · Nr 199 · Julí–August 1957",
+      "authors": [],
+      "parts": [
+        [
+          1,
+          1,
+          8,
+          13,
+          451
+        ]
+      ]
+    },
+    {
+      "id": "art-1",
+      "title": "Interlingua-English Dictionary e Interlingua Grammar",
+      "authors": [
+        "André Martinet"
+      ],
+      "parts": [
+        [
+          1,
+          9,
+          11,
+          489,
+          986
+        ],
+        [
+          2,
+          1,
+          2,
+          13,
+          986
+        ],
+        [
+          3,
+          1,
+          2,
+          13,
+          986
+        ],
+        [
+          4,
+          1,
+          3,
+          13,
+          986
+        ],
+        [
+          5,
+          1,
+          2,
+          13,
+          986
+        ],
+        [
+          6,
+          1,
+          4,
+          13,
+          531
+        ]
+      ]
+    },
+    {
+      "id": "art-6b",
+      "title": "Li juvelero prevident",
+      "authors": [],
+      "parts": [
+        [
+          6,
+          5,
+          13,
+          546,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-7",
+      "title": "Nor relationes con Interlingua",
+      "authors": [
+        "A. Matejka"
+      ],
+      "parts": [
+        [
+          7,
+          1,
+          8,
+          81,
+          986
+        ],
+        [
+          8,
+          1,
+          4,
+          13,
+          986
+        ],
+        [
+          9,
+          1,
+          7,
+          13,
+          986
+        ],
+        [
+          10,
+          1,
+          4,
+          13,
+          986
+        ],
+        [
+          11,
+          1,
+          2,
+          13,
+          237
+        ]
+      ]
+    },
+    {
+      "id": "art-11",
+      "title": "Un afere personal",
+      "authors": [
+        "L. M. de Guesnet"
+      ],
+      "parts": [
+        [
+          11,
+          3,
+          7,
+          252,
+          799
+        ]
+      ]
+    },
+    {
+      "id": "art-11c",
+      "title": "Catalog del Interlingue-Litteratura",
+      "authors": [],
+      "parts": [
+        [
+          11,
+          8,
+          8,
+          814,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-12",
+      "title": "Avise al colaboratores",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          1,
+          2,
+          111,
+          307
+        ]
+      ]
+    },
+    {
+      "id": "art-12c",
+      "title": "Donationes por Cosmoglotta",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          3,
+          6,
+          322,
+          623
+        ]
+      ]
+    },
+    {
+      "id": "art-12d",
+      "title": "Li fals amicos",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          7,
+          10,
+          638,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-13",
+      "title": "Cronica",
+      "authors": [],
+      "parts": [
+        [
+          13,
+          1,
+          8,
+          83,
+          986
+        ],
+        [
+          14,
+          1,
+          3,
+          13,
+          605
+        ]
+      ]
+    },
+    {
+      "id": "art-14",
+      "title": "Hay divers homes",
+      "authors": [],
+      "parts": [
+        [
+          14,
+          4,
+          7,
+          620,
+          986
+        ],
+        [
+          15,
+          1,
+          2,
+          13,
+          251
+        ]
+      ]
+    },
+    {
+      "id": "art-15",
+      "title": "Reforma del ortografie in li Unit States de America",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          3,
+          9,
+          290,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-16",
+      "title": "Angul linguistic",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          1,
+          4,
+          105,
+          558
+        ]
+      ]
+    },
+    {
+      "id": "art-16c",
+      "title": "Just aparit",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          5,
+          8,
+          573,
+          766
+        ]
+      ]
+    },
+    {
+      "id": "art-16d",
+      "title": "Precie del abonnament a Cosmoglotta",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          9,
+          10,
+          766,
+          854
+        ]
+      ]
+    },
+    {
+      "id": "edition",
+      "title": "Editoria e printeria",
+      "authors": [],
+      "parts": [
+        [
+          16,
+          11,
+          12,
+          854,
+          986
+        ]
+      ]
+    }
+  ],
+  "pages": {
+    "1": [
+      "COSMOGLOTTA · ORGAN OFICIAL DEL INTERLINGUE-UNION",
+      "Redaction: Interlingue-Institute, CHESEAUX s/Lausanne, Svissia",
+      "Administration: Interlingue-Centrale ST. GALLEN 7, Svissia",
+      "Abonnament annual : 1 ex. : sviss Fr. 5.—, 3 ex. : Fr. 9.—, 5 ex. : Fr. 13.—",
+      "36-im annu · Julí–August 1957 · Nró 199",
+      "CONTENETE: Prof. André Martinet: Interlingua-English Dictionary e Interlingua Grammar. — * Li juvelero prevident * — A. Matejka: Nor relationes con Interlingua.",
+      "— L. M. De Guesnet: Un afere personal. — Avise al colaboratores. — Donationes por Cosmoglotta. — Li fals amicos. — Cronica. — Hay divers homes ..",
+      "Reforma del ortografie in li Unit States de America. — Angul linguistic.",
+      "Traduction del recension publicat in li revúe WORD Vol. 8, no. 2,",
+      "August 1952 de Prof. André Martinet del Columbia University",
+      "Interlingua es li final producte de plu quam 25 annus de seriosi e cuidosi, benque quelcvez imperfectmen coordinat, resercha a quel colaborat altmen qualificat specialistes e linguistes professional del rang de Eduard Sapir, Otto Jespersen e Nikolaus Van Wijk. Si linguistic erudition e dur labor vell esser li sol qualitás necessi por securar li success de un tal interprense, Interlingua vell haver omni chances devenir unquande li general medie de comunication international. Desfelicimen, li real problema, quel consiste in convicter li munde que it besona un lingue auxiliari, es mult tro complex por posser esser soluet de un equipe de specialistes in linguistica. Li erra comun de presc omni inventores de lingues es ereder in li existentie de un demande quel in realitá ne existe. Bon conosset e perfectmen usabil lingues artificial existe nu ja desde plu quam 70 annus. Chascun save pri Esperanto, ma nequí except un manuade de idealistes senti li beson aprender it. Li cause de to ne es desfacil a trovar: except por linguistes professional e quelc amatores, un lingue nequande es un fine in se self. It es un utensile per quel on expecta atinger determinat"
+    ],
+    "2": [
+      "resultates. Un americano quel intente far un viage a Europa va fórsan decider aprender un poc de francesi pro que il pensa que li conossentie de ti lingue va rendir su tur plu agreabil o intelectualmen e artisticmen plu profitabil. O un medico va decider aprender german, un lingue per li medie de quel il posse expectar augmentar su conossenties professional. Ma qui va prender li pena aprender mem li lingue maxim simplic, si it es íncapabil dar le access a nov valores? Esque it ne vell esser logic, ante lansar se in li elaboration de un nov lingue, examinar in prim, esque it es possibil crear nov valores queles posse esser atinget solmen per li medie lingual proposit? Si it es impossibil decovrir tales, it vell certmen esser plu bon abandonar li idé desde li comensa. Null person o association, quantcunc potent financiarimen o in altri maniere, posse esperar persuader alquel gremie impor. tant de homes con prestigie, servir se exclusivmen de ti nov medie in lor relationes con li contemporaneos. It anc ne es cert esque on vell successar obtener de prominent penseros con important missages por li munde que ili consenti difuser ti messages in li nov lingue, ma ti possibilitá vell adminim dever esser investigat. Si un tal cose vell monstrar se practicabil, it vell in grand mesura determinar li forme quel on deve dar al lingue. Ti-ci vell naturalmen dever esser constructet in tal maniere que it vell esser maxim simplic por tis qui es suposit reacter maxim promptmen a ti missages. It vell depender del natura del missage a difuser esque it convene atribuer plu mult importantie a comprension oral o visual o a ambi. Pro que it es in general incomparabilmen plu facil identificar un parol international in su forme scrit quam in su forme parlat, li conclusion vell probabilmen imposir se que it va esser preferibil difuser li missage per print plutost quam per radio. De to seque que chascun vez quande existe un conflicte inter li internationalitá de grafisme e facilitá de pronunciation o regularitá de corespondentie de líttere a fonema, ti ultim deve esser sin hesitation sacrificat al prim. In curt, li producte deve esser fabricat solmen si it es possibil crear un demande, e si to es li casu, it deve esser apt a satisfar ti demande. Li subsignate, quel esset temporarimen director del stab linguistic de IALA, presentat su demission quande il devet convicter se que li fundator, director e cardinal subtentor financiari, havet ni li intention subtener un tal programma, ni probabilmen li medies necessi por su execution.",
+      "Interlingua es in essentie un lingue auxiliari destinat a usa universal de quel li tip functional es tre analog a ti de su precessores. It ne ha esset elaborat in consideration de un specific tip de procede de lansament. It es mem dubitabil esque un lingue international ha jamá esset elaborat con tam poc egard a su practicabilitá final. Su autores, con Alexander Gode quam"
+    ],
+    "3": [
+      "lor ductor, havet desde li comensa quam fix scope elaborar un tecnica por determinar quel paroles deve esser considerat quam international e qualmen lor forme grafic deve esser standardisat. Li objecte fundamental dunc plu ne consistet in decovrir li forme maxim extendetmen identificabil de alquel concepte de quel liinternationalitá hat esset etablisset, main colecter formes international de sam signification in li lingues u ili have li maxim grand chances de aparition, sin considerar, adminim teoricmen, esque ili esset apt o ne, producter un lingue acceptabil in li practica. It vell totvez esser possibil, obtener, mersí a ti procede un recolte abundant, si li altmen relativ concepte de «internationalitá» vell esser extendet in drastic maniere. In facte ti extension eat tam for que alquel parol latin esset considerat quam potentialmen international, si solmen li concepte quel it representa apari «in li un o altri forme in li lingues modern». Talmen it ha esset possibil constructer un lingue presentant omni requisites, ma li predicate «international» es interpretat in sense tam liberal, que li lingue superabunda in exact sinonimes. Por li notion «manjar» noi have li possibilitá electer inter adminim 3 paroles, a saver eder, mangiar e manducar. To posse presentar un avantage por li usatores activ (un gruppe tre restrictet in li periode de lansament), ma certmen it es un embarass tre real por tis qui va dever memorar li tri formes.",
+      "On vide li sam indiferentie por li practic látere del problema in li procede adoptet por standardisar li formes international. To quo on visa ne es li forme maxim proxim al majorité del lingues in queles it trova se, ma un prototip etimologic, i.e. li forme quel li parol es suposit har havet ante que li divers lingues comensat disbranchar in diferent vias fonologic. Por que ti procede mey posser esser aplicat con success e excluder decisiones arbitrari, it vell esser necessi que noi save considerabilmen plu mult quam noi efectivmen save pri li detallies del evolution fonologic del concernet lingues. Esque noi posse esser cert que li latin -u- del finales del paroxitones transformat se in o ante que it cadet? Si ne, li parol «lago» vell dever esser lacu e ne laco, «svin» porcu e ne porco. Li automatic aplication del «prototip-procede» productet quelcvez resultates tant extravagant que, in un cert stadie del investigationes, on decidet desegardar deviationes queles on trovat in un sol lingue. Per ti maniere on successat aproximar li formes de Interlingua plu mult al medial valore international, quam quande on fat carat ex chilate. Ma nequande on sembla har comprendet que li procede del etimologisation es totalmen inadequat quande it es aplicat al creation de un lingue auxiliari modern. To quo es international in li ILa parol instrumento es instrument-, un radica usat sin altri addition in anglesi, francesi, german, russ e mult altri lingues. Li finale -o es nequó altri quam"
+    ],
+    "4": [
+      "un particularitá del lingues sud-romanic, exactmen quam li absentie del unesim n in italian istrumento es simplicmen un deviation italian del norm international. On vell posser objecter que li parol va sonar plu bell con un vocal final, que hispanes, italianes, polinesianes e altres vell possibilmen haver desfacilitás in pronunciar li final digramma consonantic -nt, que si un vocal es considerat quam necessi, -o va esser plu «natural» quam quelcunc altri vocal. Omni to ne deve esser escartat quam irrelevant ante que noi ha decidet quo noi vole far con li lingue. Si noi decide que li maxim bon politica es ganiar por nor cose in prim loc e ante omnicos li cantatores professional, tande li -o final va probabilmen monstrar se quam un índiscussibil avantage. Si li lingue es destinat a esser usat precipue in print, tande on va probabilmen preferer li forme plu curt sin -o final. Ma null argumentation fundat sur considerationes de etimologie va jamá convicter nos que li -o final forma un parte integrant del parol international por «instrument».",
+      "Subjectiv preferenties por formes arcaic, travestit quam rigor scientic, ha tro sovente ductet a selectiones maxim inatendet. Li parol subinde quel in ILa significa «sovente» oferta nos pri to un frappant exemple. It es in facte un parol latin, atestat in Horatius e Livius, quel vole dir «successivmen, inmediatmen». In Gallo-romanic li parol reaparit con un nov signification, sub li forme sovent de u li francesi souvent. Li italian sovente es considerat quam un pruntate ex provenzal o ancian francesi. Li prototip etimologic vell esser sovent quel in ILa vell har esset normalisat in sovente si ne vell exister li regul que li apoy de du lingues ne sufice por posser qualificar li parol quam international. It vell har esset logic expectar que li autores del lingue vell opter in ti casu por li classic latin saepe quel vell har havet li avantage esser comprendet de omni latinistes. Ma tre strangimen, on preferet subinde, con li resultate que nequí, except filologos romanic, va esser capabil identificar li parol.",
+      "Chascun va comprender, pos li factes exposit in supra, que li vocabularie de Interlingua es essentialmen neo-latin. On posse mem dir que it es, in un cert sense, exclusivmen neo-latin, considerante que, abstraet de formes latin, null parol posse esser admisset in li lingue si su presentie ne es atestat in un grand parte de Romania. Ti tendentie a romanisme quel tam sovente astona li profano, specialmen si il self parla un lingue romanic, caracterisa li maxim mult recent projectes de L.I. e it posse esser facilmen explicat. Li ver vocabularie international have tre generalmen un aspecte classic o neo-latin. Pro to li adoption de formes latin o romanic secura li unitá de stil in casus desfacil e li experientie monstra que ti particularitá es un avantage por li lingues artificial, pro que it da a ili li aparentie de"
+    ],
+    "5": [
+      "un producte linguistic natural. Adplu, éxter li area anglo-romanic, mult paroles international es ancor sempre «Fremdwörter» (paroles foren), quo significa que lor real usation es restrictet a persones instructet. To implica que li medial germano, scandinavo o russo ne vell posser comprender li lingue international a prim vise, mem si por suplementar li paroles realmen international, on vell electer formes exclusivmen german o slavic. Per adopter formes neo-latin on posse in contrari securar practicmen li comprension a prim vise por quelcunc romanic-parlanto nativ alquantmen instructet, durante que mem poc, ma frequentmen usat paroles non-romanic vell posser interdicter a tal persones li access al masse del usatores passiv.",
+      "Ti altmen pragmatic e un poc cinic argumentes in favore de formes romanic es rarmen presentat tam crudmen per li autores de lingues auxiliari. E min quam quicunc per li autores de ILa, queles sempre monstrat un grand indiferentie concernent practic problemas de lingue-difusion. To ne impedi que ti argumentes es li real justificationes por un extendet practica interlinguistic. Til quel gradu ili concurre al sclavic imitation de romanic particularitás lingual e morfologic o sintactic modelles va esser decidet solmen per li future. Comprension a prim vise nequande es indangerat per li viceation de idiotismes per expressiones plu logic e generalmen ti expressiones apare quam tot «natural» a quicunc lee por li prim vez un págine in un lingue international. Pro que li elimination de idiotismes aporta un simplification general, it vell dever esser considerat quam un procede altmen desirabil. Desegardation del regules reyent li «natural» sintaxe romanic va apen desfacilisar li inmediat comprension visual, e solmen persones conossent pluri lingues romanic va detecter in to li caractere artificial del lingue. Plu grav es li alteration del romanic categories grammatical. In regul general li comprension visual ne va per to esser impedit, ma omni romanic-parlante va esser chocat per le belle feminas o nos desira. To significa que un autor de L.I. con practic mente ne va hesitar sacrificar idiotismes «natural» e provar schematisar li sintaxe romanic in alquel maniere. In li categories morfologic il va provar inter-conciliar li contrastant postulates de «naturalitá» e simplicitá e lassar su experientie decider in favore del un o altri principie, si it monstra se impossibil victer li contradiction. Li autores de ILa sentit se ligat per lor metode a adopter idiotismes pan-romanic, ma per to ili ha sin necessitá complicat li tache de aprendentes non-romanic, Concernent li categories morfologic ili tamen sentit que li complexitá romanic ne posse realmen esser gratificat per li epitete «international» e ili ha pro to circumeat li obstacul per adopter li regul que solmen distintiones comun a anglesi e romanic posse esser retenet in ILa. Un del resultates de ti mecanic, benque apen"
+    ],
+    "6": [
+      "logic aplication de ti regul es li adoption del optional, irregulari son quam plurale del presente indicativ e era quam li passate de esser. On have li jure dubitar esque romanic-parlantes va trovar vos son plu facilmen glottibil quam li regulari vos es.",
+      "It es impossibil decider esque ILa, in tot, es superior o ne a su numerosi concurrentes. Un lingue, mem si it es artificial, es un fenomen tro complex por posser esser submisset a un crud classification. Li autor de ti articul, quel have un grand experientie in ti tip de lingues, es favorabilmen impresset per tal contributiones concernent general problemas cultural queles ha aparentmen esset scrit directmen in ILa per Alexander Gode. It sembla que li autor de ILa ha comprendet qualmen ducter su pensada in li cadre de to quo es li ver vocabularie international. Ma traductiones, mem quande ili tracta li sam materie, fa un impression minu favorabil al letor. Quande li lingue es usat por temas plu simplic e plu omnidial, it sovente aspecte, e vell probabilmen anc sonar, ínhabil e pedantic. De to seque, que quam medie de comunication intelectual, ILa vell esser apt a rendir omni servicies queles on posse expectar de un lingue de su specie. Null ex li divers defectes signalat in supra vell realmen impedir su acceptation general, si solmen it vell esser possibil persuader li munde aprender e usar un lingue auxiliari international.",
+      {
+        "text": "André Martinet",
+        "kind": "signature"
+      },
+      "Columbia University",
+      "Un mann venit che un juvelero por pruntar un balancie e pesar un poc de aure.",
+      "«For-éa,» respondet li juvelero, «yo ne have un cribelle.»",
+      "«Da me li balancie.» dit li altru, «e ne perdi témpore per jocar.»",
+      "«Hay null balay in mi butica,» dit li juvelero.",
+      "«To sufice» dit li mann, «cessa nu jocar. Da me li balancie por quel yo peti e ne parla non-sens.»",
+      "«Yo audit quo tu dit,» respondet li juvelero, «yo ne es surd; e ples ne pensar que yo parla non-sens. Yo audit tui petida; ma tu es old: tui manu treme, tui córpor es curvat. Inplu, tui aure consiste in micrissim scrapaturas e va cader de tui manus trement. Alor tu va dir: 'Senior, ples aportar me un balay, por que yo mey serchar mi aure in li polve.' E quande tu va har colectet li balayatura, tu va dir me que tu besona un cribelle.",
+      "Yo, desde li comensa, previdet li fine complet. For-éa dunc altriloc. Adío.»",
+      "(Ex li «Masnavi», sacri libre del islamic secte de Sufis.",
+      "Re-traductet del anglesi version de I.F.)"
+    ],
+    "7": [
+      "Un clarification necessi.",
+      "Noi recivet de Prof. André Martinet, ex-director del stab linguistic de IALA, li copie de un lettre quel il misset li 4 may 1957 a Sr. Ric. Berger,",
+      "Morges. Vi su traduction in Interlingue:",
+      "Estimat senior, l’o lce, in un circulare quel on transmisset me, extractes de un raporte de quel vu es li autor e quel ha esset publicat in CURRERO DEL MUNDO. Ti raporte tende a far creder que existet inter Sr. Gode e me, un substantial concordantie de opinion pri li forme quel it convene dar a Interlingua. Nequó es plu ínexact. Li oposition inter li «lingue Martinet» e li «lingue Gode» totmen ne es un legende. Del 4 variantes del sondages de 1947, P representat li forme recomendat de Sr. Gode e K ti quel havet li preferentie de Sra. Morris. Por mi parte, yo recomendat un solution intermediari inter C (naturalisme schematic) e M (naturalisme modernisant) quam monstra li protocoll redactet de Sr. De Guesnet quel vu cita in vor raporte. Ti solution vell har esset, per su spíritu, mult plu proxim a Interlingue quam al hodial Interlingua: li preferentie por li formes romanic mesme, iste, ora e li finale facultativ -e del adjectives, in contrast a sam, ti, nu e -i de Occidental have null importantie in facie de analogies fundamental de structura. Ples releer, por convicter vos pri to, li recension del Dictionarie e del Grammatica de Interlingua quel yo publicat in li revúe πORD (vol. 8 pp 163—167). Por preventer steril controverses, it vell esser util publicar in quelcunc del du interlingues, ti recension in extenso.",
+      "sig. A. Martinet",
+      "Yo es, Senior etc …",
+      "Reproductente li textu de ti lettre, noi defere a un desir formal expreset de su autor. Por comprender su signification, it va totvez esser necessi dar quel explicationes pri li genese del afere.",
+      "In Januar 1957, Sr. Ric Berger publicat in li revúe CURRERO DEL MUNDO (organ oficial del ILa-istes) un appell al occidentalistes, invitante les transir in bloc a ILa. Ti proclamation cúlmina in li afirmation que ILa es superior al lingue de De Wahl e que it representa li solution definitiv del problema mundlingual. Sr. Berger efortia se adplu demonstrar que li pretendet divergenties de opinion inter Prof. Martinet e Dr. Gode es un pur legende, que sempre existet e ancor hodie existe inter ili un absolut concordantie de opinion concernent li forme del LI, que li pretendet «deviation» de Dr. Gode es purmen imaginari e que in realitá li lingue del «Interlingua-English Dictionary» de Dr. Gode es, except litt detallies irrelevant, identic a ti elaborat sub li direction de Prof. Martinet."
+    ],
+    "8": [
+      "Quam pruva por su alegationes Sr. Berger basa se sur quelc textus datant del epoca* 1946–48 queles monstra secun il, li perfect identitá del «lingue Martinet» con li hodial «lingue Gode».",
+      "Li debilitá de ti demonstration salta al ocules de quicunc es alquantmen familiari con li conditiones a queles es subordinat li resercha scientic. Haustente li exemples ex un fase arbitrarimen selectet del epoca u li lingue de LALA esset ancor in plen gestation, on posse pruvar quo on vole, ma in veritá on pruva nequó. It es just pro ti rason que li representantes actual de nor movement gardat se cuidosimen, durant li aludet epoca, intervenir publicmen in li discussion. Ili savet que un tal intervention, in li stadie preparatori, vell solmen har genat li perduction del labor linguistic de IALA, e pro to ili sagimen reservat lor judicament definitiv por li témpor quande li resultate final del labores vat esser presentat al publico. Sr. Berger ne solmen sembla esser li sol quel monstra se impermeabil a ti evidentie, ma il mem ea til afirmar que li resultates del labor de IALA, tal qual ili presentat se in un del multiplic fases de investigation scientic, es identic con li personal conceptiones de Prof. Martinet. Benque il ha self esset membre del Academie Interimari de Occidental e dunc vell dever saver plu bon quam quicunc quant mult li resultate de un labor colectiv posse diverger, in li un o altri punctu, del conviction personal del un o altri membre del gremie, il persiste in rendir Prof. Martinet personalmen responsabil pri li resultates provisori de omni fases de labor perductet sub su direction. Or, li sol colaborator de IALA quel havet li unic chance, posser imposir su propri conceptiones e far prevaler les contra omni opositores, es Dr. Alexander Gode. Li lingue ILa, tal qual it presenta se al publico, ne es li resultate del labor colectiv del stab de IALA, ma li creation personal de Dr. Gode, li materialisation de su propri filosofie lingual. Quam autor del Interlingua-English Dictionary e del INTERLINGUA CRAMMAR, Dr. Gode porta dunc, coram li forum del scientie, li sol responsabilitá pri li forme final del lingue, a quel LALA hat colaborat solmen quam furnitor del crud materie.",
+      "Que Prof. Martinet ne juit li sam independentie e libertá de action quam director temporari del stab linguistic de IALA, resulta con omni claritá ex li lettre quel il misset li 6 may a sr. De Guesnet e ex quel noi cita lu sequent :",
+      "•….. Desfelicimen yo ne have li témpor por exposir e preciser in detallie omni circumstanties queles explica mi rol in ti afere. Por comprender it, on deve ne obliviar que yo nequande havet li manus líber in li duction del aferes. Quande yo arivat a 1ALA, yo trovat ta un equipe de un demi-dozen de romanistes, inconditionalmen devoet a Gode, queles ne genat se dir"
+    ],
+    "9": [
+      "apertmen que ili ne crede in li lingue international. Blair esset li sol quel prendet li cose seriosimen. Dr. Gode, de su látere, prendet li atitude de un mann quel hat, sin reflecter, lansat se in un aventura baroc. De omni coses queles yo publicat durant li témpor de mi colaboration a IALA, li unesim de mi raportes al Congress de Paris es li sol quel reflecte fidelmen mi opiniones personal. Mi vispunctu personal pri li natura del lingue ha esset exposit in mi recension de W’ORD e it es pro ti precisi motive que yo refere Berger a ti publication.",
+      "Por responder ancor a un altri acusation de Sr. Berger, Prof. Martinet fini su lettre per li sequent declaration:",
+      "«Yo vell vos esser grat si vu vell benevoler preciser, in reponse al afirmationes de Berger, que yo ha nequande esset occidentalist in li sense u un occidentalist usat Occidental in parol e in li scrites, ma que, hant esset interessat in li tendentie quel Occidenal representat quam sol sistema in ti epoca, yo fat quo yo devet far por reciver Cosmoglotta. Yo retirat me quande yo comensat mi contactes con IALA, ca. 1938 yo crede, por bon marcar que yo accepta null «vassalitá», quo, in céteri, ha sempre esset li casu, mem quande yo payat ancor mi abonnament a Cosmoglotta.»",
+      "Mersiante Prof. Martinet pro su precisiones, noi voluntarimen accepta su invitation, publicar in ti sam numeró li traduction de su articul de WORD. Noi ne dúbita que Sr. Berger va far lu sam in «Currero del",
+      "Mundo».",
+      "Nor car letores mey pardonar nos si noi renuncia a discusser ci in detallie omni afirmationes e argumentes contenet in li pamflete de Sr. Berger. Noi va exposir nor idés pri li látere linguistic del problema in un special studie comparativ «Interlingue-Interlingua» quel va esser publicat in un del proxim numerós de Cosmoglotta. Pos ti publication noi espera posser cluder li discussion, nam noi senti null inclination inaugurar in nor organ oficial un nov periode de polemicas in li specie de tis queles caracterisat li revúe sub li redactoratu de Sr. Berger. Noi posse solmen regretar que li statu de pacific coexistentie del du movementes, quel noi mantenet desde li departe de Sr. Berger in li annu 1951, ha esset denov trublat in li exact moment quande Sr. Berger fat su reintrada spectaculari in li arena interlinguistic.",
+      "Ancor un curt remarca ante finir: Sr. Berger afirma in su pamflete que il es li person max bon documentat pri li historie de lLa, «pro har esset tenet al currente, mensu pos mensu (sic), de omni discussiones e har recivet raportes confidential e copies de lettres (precipue de Sr. De Wahl)»"
+    ],
+    "10": [
+      "concernent li labor de IALA. Ti documentation unic va, secun il, servir bentost por un «Historie del Lingue International». Noi confesse haver sat mult pena por creder que Sr. Berger ha efectivmen, mersí a un special decrete del Providentie, esset gratificat per li functionarios de IALA de plu mult materiale informativ quam li altres e noi va dunc permisser nos considerar su pretention quam ne plu mult quam un tre innocent fanfaronada. Tamen, un cose sembla esser cert: Li factes queles noi raporta in supra monstra que it ne sufice haver a su disposition un rich materiale de documentation. On deve ancor saver interpretar it. È con omni respecte quel noi have por li grand ardore de Sr. Berger, noi time que su autoritá quam futur historiograf del mundlingue ha recivet un colpe decisiv quande noi constata que omni conclusiones queles il ha laborosimen tirat ex ti unic documentation es qualificat quam totalmen fals per li actor principal del pezze.",
+      {
+        "text": "COSMOGLOTTA",
+        "kind": "signature"
+      },
+      "NOTA. Li subsignate ha recivet un tam grand númere de lettres aprobativ concernent su «Response a Sr. Berger» e su articul «Li splittre e li trave», publicat in Cosmoglotta 196, que it es le materialmen impossibil, responder individualmen a su amabil corespondentes. Il dunc permisse se, usar li hospedalitá de Cosmoglotta por dir les quant il aprecia lor spontan manifestation de simpatíe e por mersiar les omnes tre sincermen pro lor preciosi incorageamentes e apoy. A. Matejka.",
+      "NOTA DEL REDACTION: Li supra articul ja stat scrit quande noi recivet li nov circulare de Sr. Berger in quel ti-ci responde al lettres de Prof. Martinet. Con un luxu de detallies Sr. Berger interprende pruvar que Prof. M. erra in su presentation del factes e que il, (Berger), es sol competent por explicar e interpretar li ver convictiones personal de su colocutor. Noi vell voluntarimen discusser amicalmen con Sr. Berger omni punctus de divergentie queles existe inter nos, ma it monstra se que un discussion seriosi e objectiv con il es simplicmen impossibil. Su maniere de polemisar monstra que il rarmen prende li pena leer un lettre atentivmen e quande il detecte in it argumentes desfacilmen refutabil, il simplicmen supresse les o responde apu li question. Con astonament noi vide que malgré li tre clar explicationes queles furnit le Prof. Martinet pri li conditiones a queles il esset subjectet durant li periode de su colaboration activ a IALA, Sr. Berger continua ignorar les. Il sembla esser íncapabil comprender que li convictiones de un scientist ne posse esser altricos quam li fidel reflexe del resultates efectiv de su reserchas e que pro to ili anc necessimen varia con tis-ci. Ma que su propri convictiones ha, desde 1953, ne solmen levimen variat, ma descrit un rotation de 180 gradus, to sembla le tre natural."
+    ],
+    "11": [
+      "Li personal querelle quel Sr. Berger ha startat con Prof. Martinet ne concerne nos directmen, ma noi ha judicat bon recomendar a Prof. Martinet far quam noi e ne continuar perdir su preciosi témpor in un discussion con un adversario con quel il va nequande successar haver li ultim parol.",
+      "Noi ha in ti numeró de Cosmoglotta dit quo noi havet a dir in response al recent polemicas de Sr. Berger. Per li supra declaration noi clude irrevocabilmen li discussion. Noi have coses plu inteligent a far e nov taches plu urgent atende nos.",
+      "Mult de nor amicos ha recivet un circulare de Sr. Ric. Berger, titulat «Esque le judicio de IALA non ha essite impartial?». In ti pamflete, destinat a justificar li labores e li action de IALA, li autor refere se a lettres e documentes queles yo misset le por su information confidential e privat. Or, il ne solmen divulga li contenete de ti documentes, ma ancor regreta publicmen ne har comettet ti indiscretion ja desde li comensa.",
+      "Sur li págine 5 del sam pamflete, Sr. Berger prova ridiculisar mi oposition al arcaismes de ILa, afirmante que it esset yo self qui, in mi lettre del 28.1.49 a Dr. Gode, intervenit che IALA por far acceptar les. Li veritá es que, in ti lettre yo ne solmen ne recomendat li arcaismes, ma in contrari combattet les quam íncompatibil con li exigenties de un L.I. modern. Ti parte capital de mi lettre es escamotat in su pamflete e viceat per un altri in quel yo recomenda tolerar li ortografie historic apu li ortografie simplificat. Pro que it es permisset creder que Sr. Berger es ancor sat inteligent por saver far li distintion inter «ortografie historic» e «arcaismes», yo ne posse vider, in su presentation del factes, altricos quam li prova recurrer a un conscient falsification del real statu del coses, por far dir me exactmen lu contrari de to quo yo ha dit in realitá.",
+      "Yo have null desir sequer Sr. Berger sur un tam bass nivelle de polemica. Chascun letor de Cosmoglotta mey judicar por se self esque li conduida de Sr. Berger concernent tam li divulgation de documentes confidential quam su ataccas directet contra me personalmen, apare le compatibil con li universal notion de probitá e con li maniere de acter quel on expecta de un gentleman.",
+      {
+        "text": "L. M. De Guesnet",
+        "kind": "signature"
+      },
+      {
+        "text": "President Interlingue Union.",
+        "kind": "signature"
+      },
+      "Un nov e reviset edition ha aparit: 2 págines A 5, printat. Ples comendar li quantitá, quel vu besona por vor propaganda."
+    ],
+    "12": [
+      "Noi ha recivet pluri manuscrites con li petida publicar les ye un fix date. Noi regreta dever dir que to in general es impossibil, adminim por long articules. Si nor colaboratores have un special motive por far tal demandas, ili deve misser nos lor manuscrites adminim 4–-5 mensus ante li desirat date de publication.",
+      ". Li numeró 200 (septembre/octobre) es reservat por un scope special e articules ancor ne publicat in li present numeró va pro to ne posser aparir ante novembre/decembre.",
+      "Nor apell in li pre-últim numeró de nor organ havet un tre favorabil eco. Ja ha intrat li sequent donationes:",
+      "F. Biondini fr. 42.50, R. Chabaud fr. 5.—, C. Englöf fr. 3.50, F. Sonnier fr. 5.—, J. Fairbank fr. 2.50, P. Laeng fr. 2.50, J. Pascual fr. 5.—, Dr. O. R. Haas fr. 5.—, A. Matejka fr. 40.—, B. Scheck fr. 6.—, Dr.J. Probst fr. 12.50, W. Blaschke fr. 10.—, srtta. H. Rohner fr. 1.—, K. Nitta fr. 3.35.",
+      "total fr. 153.85.",
+      "Noi es cert que ti payamentes es solmen un comensa, in li sense del paroles, con queles nor amico W. Blaschke acompania su donation: «Esperante que ancor 99 coidealistes va donar fr. 10.—, subtraente ti micri summa de lor budgete de vacanties». Ti auxilie va permisser nos ameliorar nor organ sempre in omni regardes, proque it mey plenar sempre plu bon su mission. Cordial mersí al generosi donatores!",
+      "In Cosmoglotta A. 164 Junio 1951, nor regretat amico Georges Aguiré scrit un articul pri «Li fals amicos», it es li paroles queles es comun in aparentie a du o pluri lingues, ma de queles li signification es o posse esser quelcvez diferent. Pro ex. in A. editor = chef-redactor etc. Ultra li libre",
+      {
+        "text": "«LES FAUX AMIS OU LES TRAHISONS DU VOCABULAIRE AN-",
+        "kind": "heading"
+      },
+      "GLAIS», de M. Koessler e J. Derocquigny (Librairie Vibert Paris) aparit un complement, nu exhaustet, «LE VRAI AMI DU TRADUCTEUR» anglesi-francesi e francesi-anglesi de Felix Boillot. Just aparit un nov ovre de ti autor «LE SECOND VRAI AMI DU TRADUCTEUR», quel es un ver tresor de paroles utilissim por evitar mistraductiones (Editor Oliven",
+      "Paris, precie 870 frfr plus porto)."
+    ],
+    "13": [
+      "Anglia. — Federal Union (20 Buckingham Street, Strand, London W.C. 2) just publicat un brochura «A permanent United Nations Force», in quel es resumat li principies etablisset per un special comission quel studiat li possibilitás crear permanent policie-forties al disposition del Unit Nationes. In consideration del alt competentie del colaboratores in ti programma, li document recive un tot special signification. Interessant por nos es li § 26, quel demanda que in un tal truppe deve exister un sol lingue operational, e li § 27, quel demanda que chascun recrute deve esser apt a aprender ti lingue. Li § 25 postula que ne plu mult quam 10% del total personale de un tal truppe deve esser del sam nation, por far it vermen international. De to sembla nos sequer que anc su comun lingue ne posse esser un lingue national, ma que, pro li sam rasones, solmen un neutral auxiliari lingue posse esser considerat quam apt.",
+      "— The Voice (8, Watling Road, Southwick, Brighton, Sussex) es un revúe religiosi apert por omni credes. It ha iniciat un special rubrica por traducter li «Universal Prega» in omni lingues del munde. In li nró. 22/ 1957 noi trova inter altri versiones anc tis in Esperanto, Interlingue e Mondi Lingua.",
+      "Francia. — Pour des Institutions Mondiales, bulletin del Consilie francesi por li Assemblé constituent del Popules (Cive del Munde), may-junio, publicat un long articul pri li problema del L.I. Benque it es scrit de un esperantist, ti articul es relativmen ínpartial e cita Interlingue e Interlingua.",
+      "Ma li autor sembla creder al possibilitá de coexistentie de du mundlingues, un por li masses, quel vell esser Esperanto, pro su regularitá (?) e neutralitá lingual; li altri, minu regulari e plu romanic vell convener al specialistes (scientistes, tecnicos, medicos, etc.) e vell esser plu naturalistic, p.ex. Inter-lingua/Interlingue.",
+      "Cermania. — Noi ja ha raportat pri li excellent articul, aparit in li revúe Erlesenes. It ha provocat li objectiones de du Esperantistes, a queles in li nró. de junio 1957 nor colaborator W. Blaschke respondet detalliatmen.",
+      "Hungaria. — Li Centrale ha just recivet li manuscrite del «Curt ma complet Grammatica de Interlingue» in lingue hungarian, de István Lippai.",
+      "Noi espera posser editer bentost ti important ovre. Cordial mersí e sincer felicitationes a su autor!",
+      "Japan. — Noi recivet un nov foliette de propaganda in lingue japanesi titulat «Un lingue es usabil tra li munde — Interlingue». Bravo T.Kageyama!"
+    ],
+    "14": [
+      "Svissia. —— Schweizerische Republikanische Blätter (editor : Gasser & Co., Rapperswil SG) publicat ja in 194 li fundamental studie de Dr. Haas «Die heutige Situation der Weltsprachenfrage»– (Li hodial situation del problema de un lingue mundal). Continuante ti tradition, ili nu contene in li nrós 45 e 46 in ocasion de Pentecoste un long articul de Kurt Hamburger «Kleines Pfingstwunder» (Micri miracul de Pentecoste), quel evocat un tre favorabil ecó. In un special noticie li redactor peti li letores dcmandar ulteriori informationes de nor Centrale, quo procurat nos contactes con numerosi nov interessates. De ti articul ha aparit un separat tirage sub li titul «Keine Angst vor Fremdwörtern und Fremdsprachen» (Null anxietá pro paroles foren e lingues foren). Ples vider li separat anuncie! Dr. E. Stäuble, redactor e editor de ti reputat revúe, mey acceptar li expression de nor sincer gratitá pro su benevolent promotion de nor cose!",
+      "— Studiantes e professores del famosi claustre-scol de Engelberg esset detalliatmen orientat pri Interlingue per un discurs de sr. Kurt Helbling. Li assistentes audit nor disco de grammofon e acceptat tre favorabilmen li exposé e li demonstrationes de nor colaborator.",
+      "— Per un excellent brevi alocution, sr. Thüer propagat Interlingue che su constudiantes in li claustre-scol de Disentis GR. Patre Dr. Flurin Maissen ha inregistrat sur ton-bandes un cursu de introduction in 8 leciones e prepara un duesim simil cursu por scoleros secundari. Interlingue gania sempre plu mult adherentes inter li studiantes de ti scol, queles, per lor provenientie ex li maxim divers regiones de Svissia, poy difuse li conossentie de nor lingue tra li tot land.",
+      "On posse classificar li homes in tri categories, secun lor gradu de evolution.",
+      "1 — Tis queles es ancor in li stadie del pur egoisme, queles vive solmen por se self, serchante plesuras, juidas, e considerante li altres, e li exterior munde in general, quam medies de atinger lor personal scopes.",
+      "2 — Tis queles ha cessat viver unicmen por se self, e queles senti li beson auxiliar li altres, acter in favor del homanité, devoer se, consacrante un parte de lor témpor por colaborar a ovres desinteressat, con li sol scope esser util.",
+      "3 — Tis queles neplu vive por se self, ma por altres, aleviante li miseras, orientante li homes vers lor real destin, e essente colaboratores del potentie quel directe li evolution."
+    ],
+    "15": [
+      "Li real destin del hom es indicat per su evolution, quel demonstra clarmen que li form superior de existentie es li vive spiritual. Li developation del homal inteligentie indica al hom que su future es in li dominia del spíritu, que it es in ti dominia que il deve progresser, per un constant perfection, per li mastrisation de se self, con li scope liberar se del domination del materie e aquisiter li serenitá indispensabil por li ver felicitá.",
+      {
+        "text": "D.B. (Vie Libre)",
+        "kind": "signature"
+      },
+      "Un membre del chambre del Representantes, Sr Harian Hagen (democrat de California) raporta que il va proposir un projecte de lege quel va revolutionar li ortografie anglesi. Li New York Herald Tribune transcrit su declaration quam seque: THER AR STIL SUM DETALS TO BE WURKT OUT, BUT A TENTUTIV DRAFT HAS BEEN FINISHT. To es hodie ancor sCrit: THERE ARE STILL SOME DETAILS TO BE WORKED OUT, BUT A TENTATIVE DRAFT HAS BEEN FINISHED. E it significa que quelc detallies deve esser ancor studiat, ma que li prim projecte es terminat ... Si ti lege es acceptat, un comission de quin membres designat del president vell esser comisset por publicar un dictionarium oficial del Unit States, a quel vell esser obligat referar se omni guvernamental servicies. Li ortografie vell esser simplificat, alcun paroles inutil vell esser supresset, ma li comission vell posser crear nov paroles.",
+      "It es probabil que li Congress del Unit States, con su imens sagesse, ne va votar un lege quel vell aprofundar ancor plu mult li fosse inter America e Britannia. Li american pronunciation del lingue anglesi ne es sempre facil a interpretar. Ma on ne vell remediar a to, transformante it a rebus ...",
+      {
+        "text": "(Secun Le Monde, Paris)",
+        "kind": "signature"
+      },
+      "Noi adjunte, que just ha aparit in Paris (Editions du Dauphin, 43 Rue de la Tombe Issoire), un tre interessant «Dictionnaire d’Americanismes» de Etienne Deak. On save que mult paroles have divers significationes in li du dialectes. Adplu on trova mult neologismes in USA e anc diferenties in ortografie.",
+      {
+        "text": "L.M.G.",
+        "kind": "signature"
+      },
+      "Existe un sol plazza u on posse trovar success sin labor, e to es in li dictionarium.",
+      "Solmen poc success posse esser obtenet per provar supresser to quo es mal; nor grand esperantie jace in developar to quo es bon."
+    ],
+    "16": [
+      "INTERGLOTT GERMANIA (Adr. Postschließfach 402, Gelsenkirchen-Buer) submisse li sequent question al coidealistes francesi :",
+      "Qualmen on motiva li duplic m in F commencer, venient de latin cominitiare (1 cominciare)? Esque anc in ti casu it acte se pri un decision del Academie Francesi? Qualmen motivar un tal misdecision? In Ile li parol commensar es etimologicmen fals: com-mens!",
+      "Response. Li Academie Francesi have nequó a far con li ortografie de ti parol. On in facte conecte li parol commencer al forme bass-latin cominitiare o cum-initiare, ma ti formes es solmen conjectural (ne efectivmen atestat). In francesi ancian li ortografie esset comencier. Li hodial forme commencer data del 12-im secul. Pri li motive del duplication del m (quel in céteri existe anc in anglesi) noi atende voluntarimen li explication de linguistes.",
+      "In Ile li parol es comensar e ne commensar. Li forme comenciar (o comencear) ha esset usat sporadicmen in Occidental, ma it ne esset aprobat per De Wahl. On posse in facte questionar se esque it es justificabil sacrificar li internationalitá de pronunciation a un grafisme basat sur un etimologie plu o minu conjectural.",
+      "Keine Angst vor Fremdwörtern und Fremdsprachen!",
+      "de Kurt Hamburger",
+      "Brochurette de propaganda por german-parlantes, 16 págines A 6, printat, specialmen apt por includer in lettres.",
+      "1 exemplare sv. fr. —.30 o 1 international respons-cupon desde 10 exemplares sv. fr. —.20 li exemplare.",
+      "Precie del abonnament a Cosmoglotta: Sviss Fr. 5.— = 8/4 d. = fr. franc. 500.— = Ned. fl. 4.50 = 1,25 doll. = DM (West) 5.— = DM (ost) 7.50 =Lit. 800.—",
+      "— Fr. belg. 45.— = Sved. Kr. 6.— = Dan Kr. 8.25 = Norv. 8.25 = 13 respons. cupones international.",
+      "Editoria: Interlingue-Centrale, St. Gallen 7, Svissia.",
+      "Printeria: Künzler, Printeria S.A., St. Gallen, Svissia."
+    ]
+  }
+}

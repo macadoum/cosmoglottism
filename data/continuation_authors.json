@@ -12,6 +12,24 @@
     "works": []
   },
   {
+    "slug": "dr-c-a-pfeiffer",
+    "name": "Dr C. A. Pfeiffer",
+    "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "geo-listens",
+    "name": "Geo Listens",
+    "letter": "L",
+    "works": []
+  },
+  {
+    "slug": "lismar",
+    "name": "Lismar",
+    "letter": "L",
+    "works": []
+  },
+  {
     "slug": "l-b",
     "name": "L. B.",
     "letter": "B",
@@ -90,6 +108,12 @@
     "works": []
   },
   {
+    "slug": "k-wilgenhof",
+    "name": "K. Wilgenhof",
+    "letter": "W",
+    "works": []
+  },
+  {
     "slug": "s-s",
     "name": "S. S.",
     "letter": "S",
@@ -111,6 +135,12 @@
     "slug": "l-f",
     "name": "L. F.",
     "letter": "F",
+    "works": []
+  },
+  {
+    "slug": "sophie-calou",
+    "name": "Sophie Calou",
+    "letter": "C",
     "works": []
   },
   {
@@ -204,6 +234,12 @@
     "works": []
   },
   {
+    "slug": "h-homolka",
+    "name": "H. Homolka",
+    "letter": "H",
+    "works": []
+  },
+  {
     "slug": "dr-j-duft",
     "name": "Dr. J. Duft",
     "letter": "D",
@@ -222,9 +258,27 @@
     "works": []
   },
   {
+    "slug": "w-blaschke",
+    "name": "W. Blaschke",
+    "letter": "B",
+    "works": []
+  },
+  {
+    "slug": "homo",
+    "name": "Homo",
+    "letter": "H",
+    "works": []
+  },
+  {
     "slug": "f-r-pope",
     "name": "F. R. Pope",
     "letter": "P",
+    "works": []
+  },
+  {
+    "slug": "dr-homo",
+    "name": "Dr Homo",
+    "letter": "H",
     "works": []
   },
   {
@@ -237,12 +291,6 @@
     "slug": "prof-j-meynaud",
     "name": "Prof. J. Meynaud",
     "letter": "M",
-    "works": []
-  },
-  {
-    "slug": "lismar",
-    "name": "Lismar",
-    "letter": "L",
     "works": []
   },
   {

@@ -1,0 +1,659 @@
+{
+  "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. In li PDF manca: p. 95.",
+  "continued": [
+    3,
+    14
+  ],
+  "aliases": {
+    "art-3": "art-2",
+    "art-4": "art-2",
+    "art-5": "art-2",
+    "art-6": "art-2",
+    "art-12": "art-12b",
+    "art-14": "art-13"
+  },
+  "notes": {},
+  "articles": [
+    {
+      "id": "front",
+      "title": "Cosmoglotta · Nr 189 · Novembre–Decembre 1955",
+      "authors": [],
+      "parts": [
+        [
+          1,
+          1,
+          7,
+          13,
+          522
+        ]
+      ]
+    },
+    {
+      "id": "art-1",
+      "title": "Ilustri print-erras",
+      "authors": [
+        "K. F."
+      ],
+      "parts": [
+        [
+          1,
+          8,
+          13,
+          537,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-2",
+      "title": "Li biblioteca universal",
+      "authors": [
+        "Kurd Lasswitz"
+      ],
+      "parts": [
+        [
+          2,
+          1,
+          13,
+          70,
+          986
+        ],
+        [
+          3,
+          1,
+          13,
+          13,
+          986
+        ],
+        [
+          4,
+          1,
+          10,
+          13,
+          986
+        ],
+        [
+          5,
+          1,
+          12,
+          13,
+          986
+        ],
+        [
+          6,
+          1,
+          11,
+          13,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-7",
+      "title": "Qual joya!",
+      "authors": [
+        "Anton Tchekhov"
+      ],
+      "parts": [
+        [
+          7,
+          1,
+          20,
+          73,
+          986
+        ],
+        [
+          8,
+          1,
+          17,
+          13,
+          700
+        ]
+      ]
+    },
+    {
+      "id": "art-8",
+      "title": "Al ancian colaboratores de J. A. Kajs",
+      "authors": [],
+      "parts": [
+        [
+          8,
+          18,
+          21,
+          715,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-9",
+      "title": "Si tu vell har nascet quam colorato?",
+      "authors": [
+        "S. O. A."
+      ],
+      "parts": [
+        [
+          9,
+          1,
+          6,
+          87,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-10",
+      "title": "Li angul del nov paroles",
+      "authors": [
+        "K. H. P."
+      ],
+      "parts": [
+        [
+          10,
+          1,
+          3,
+          44,
+          447
+        ]
+      ]
+    },
+    {
+      "id": "art-10c",
+      "title": "Oves bon conservat",
+      "authors": [],
+      "parts": [
+        [
+          10,
+          4,
+          5,
+          462,
+          677
+        ]
+      ]
+    },
+    {
+      "id": "art-10d",
+      "title": "Potentie del fabules",
+      "authors": [],
+      "parts": [
+        [
+          10,
+          6,
+          8,
+          692,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-11",
+      "title": "Pensas de Cato",
+      "authors": [],
+      "parts": [
+        [
+          11,
+          1,
+          9,
+          80,
+          455
+        ]
+      ]
+    },
+    {
+      "id": "art-11c",
+      "title": "Li jurnalist e li specialist",
+      "authors": [],
+      "parts": [
+        [
+          11,
+          10,
+          10,
+          470,
+          747
+        ]
+      ]
+    },
+    {
+      "id": "art-11d",
+      "title": "Esque vu save…",
+      "authors": [],
+      "parts": [
+        [
+          11,
+          11,
+          14,
+          762,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-12b",
+      "title": "Li idés",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          1,
+          3,
+          53,
+          361
+        ]
+      ]
+    },
+    {
+      "id": "art-12c",
+      "title": "Li enciclopedic professor",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          4,
+          6,
+          376,
+          637
+        ]
+      ]
+    },
+    {
+      "id": "art-12e",
+      "title": "Revenja",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          7,
+          13,
+          652,
+          852
+        ]
+      ]
+    },
+    {
+      "id": "art-12d",
+      "title": "Por nor proxim numeró",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          14,
+          14,
+          867,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-13",
+      "title": "Cronica",
+      "authors": [],
+      "parts": [
+        [
+          13,
+          1,
+          6,
+          43,
+          986
+        ],
+        [
+          14,
+          1,
+          11,
+          13,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-15",
+      "title": "Agenties de Cosmoglotta",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          1,
+          25,
+          70,
+          575
+        ]
+      ]
+    },
+    {
+      "id": "art-15e",
+      "title": "Postal abonnament a Cosmoglotta",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          26,
+          30,
+          590,
+          714
+        ]
+      ]
+    },
+    {
+      "id": "art-15c",
+      "title": "Precie del abonnament a Cosmoglotta",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          31,
+          32,
+          714,
+          798
+        ]
+      ]
+    },
+    {
+      "id": "art-15d",
+      "title": "A nor letores",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          33,
+          33,
+          813,
+          915
+        ]
+      ]
+    },
+    {
+      "id": "edition",
+      "title": "Editoria e printeria",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          34,
+          35,
+          915,
+          986
+        ]
+      ]
+    }
+  ],
+  "pages": {
+    "1": [
+      "COSMOGLOTTA · ORGAN OFICIAL DEL INTERLINGUE-UNION",
+      "Redaction: Interlingue-Institute, CHESEAUX s/Lausanne, Svissia",
+      "Administration: Interlingue-Centrale ST. GALLEN 7, Svissia",
+      "Abonnament annual : 1 ex. : sviss Fr. 5.—, 3 ex. : Fr. 9.—, 5 ex. : Fr. 13.—",
+      "34-im annu · Novembre–Decembre 1955 · Nró 189",
+      "CONTENETE: — K. F.: Ilustri print-erras. — Kurd Lasswitz: Li biblioteca universal.",
+      "— Anton Tchekhov: Qual joya! —S. O. A.: Si tu vell har nascet quam colorato? — K. H. P.: Li angul del nov paroles. — Diverses: Oves bon conservat. — Potentie del fabules. — Pensas de Cato. — Li jurnalist e li specialist. — Esque vu save... — Li idés. — Li enciclopedic professor. — Cronica. — Index. — Agenties de Cosmoglotta.",
+      "Qui save quo es un mouson? Certmen solmen tre poc homes! On conosse solmen li monsun, un tipic vent del Indic Ocean. Li «monsun» debi su existentie a un print-erra. Un cobold de composition hat fat un n ex li u, e talmen it restat.",
+      "Li punctu vertical del ciel esset nominat del arabic astronomes «semt», ex quo li hispanes fat «zemt». Quande poy in Europa on printat li unesim libre astronomic, un mosca eternisat se super li triesim trate del m e fat ex it un i, talmen que li compostor leet «zenit» vice «zemt». E talmen it restat tra li secules.",
+      "Pos 1933 on presc ha lapidat un redactor de Nürnberg pro que un compostor hat compostet «Heilt Hitler!» (Ples sanar H.) vice «Heil Hitler!»",
+      "(Salute a H.).",
+      "Ilustri devenit anc un altri print-erra. Quande li nordic senior Pedersen in li etá de decinin annus editet su unesim libre, il serchat un bel-sonori pseudonim. Il selectet: Knut Hamsund. Li compostor fat ex - sund un simplic «-sun». Talmen li poet, sempre plu successosi, devenit conosset del tot munde quam Knut Hamsun.",
+      {
+        "text": "K.F.",
+        "kind": "signature"
+      }
+    ],
+    "2": [
+      "Noi reproducte in infra un tre interessant pezze ex li libre «Traumkristalle. Nene",
+      "Märchen» de Kurd Lasswitz, eliminante de it omni fiorituras ne indispensabil a exposition del tema. Por ne dar a ti extracte li aspecte de un sicc e doct trart».",
+      "de matematica, noi arangea it in forme de un conversation inter un profesor de matematica e un de su amicos, redactor de jurnal.",
+      "— On posse, dit li professor, representar per lítteres omnicos quo al quande posse esser dat al homanité, quam descritiones historic, saventie scientific, vigor poetic, doctrine filosofic. Adminim omnicos quo posse esse, expresset per li lingue. Nam in facte nor libres transmisse li saventie del homanité e conserva li tresor acumulat per li labor del pensada. Ma li númere del possibil combinationes de un cert quantitá de lítteres es finit. Omm litteratura quel in tot es possibil posse esser includet in un finit númere de libres.",
+      "— Nu old amico, ex te parla plu li matematico quam li filosof. Qualmen vell esser finit lu ínexhaustibil?",
+      "— Si tu permisse, yo va strax calcular quant volumes li biblioteca unjversal va contener.",
+      "— In ti casu, ples ne obliviar prender tui tabul de logaritmes.",
+      "— No, to ne es necessi. Yo questiona: si on vole esser economic, i.e. renunciar a estetic metodes de presentation special per diferent sortes de lítteres e egardar solmen un letor quel ne postula tro grand comoditá, quel solmen vole comprender li sense. Quant lítteres on va besonar alor por li bell litteratura in general?",
+      "— Nu, in ti casu noi posse limitar li beson al majuscules e minuscules del latin alfabet, al comun signes de interpunction, al ciffres e naturalmen ane al interspacies. To ne vell esser tro mult. Ma por scientic libres! quel quaatitá de simboles vu matematicos usa!",
+      "Ma ili es indexes, micri ciffres adscrit in supra o infra al lítteres del alfabet, quam ao, a1, a2 etc. Por to noi besona solmen un duesim e triesim serie del ciffres de 0 a 9. E con ti medie on vell mem posser representar conventionalmen sones ex lingues foren.",
+      "— To vell esser possibil. Yo adminim va conceder tant inteligentie a tui letor ideal. Con ti supositiones yo evalua que noi ne besona plu quam ca. cent diferent signes por posser expresser in scritura omnicos possibil.",
+      "— Bon. E quel amplore noi va dar al singul volumes?",
+      "— Yo pensa que on posse suficentmen exhauster un tema scriente pri it un libre de 500 págines. Si noi suposi alor in chascun págine ca. 40 lineas chascun de 50 lítteres (sempre includet, naturalmen, li interspacies, signes"
+    ],
+    "3": [
+      "de interpunction etc.) noi have por un volume 40×50×500 signes, to fa ... eh, yo lassa te li calculation.",
+      "— Un million. Alor, si on composi nor cent signes, con alcun númere de repetitiones, in alcun órdine tam sovente que ili plena un volume de un million signes, noi recive alquel ovre printat. E si on imágina omni possibil combinationes queles posse esser fat, in purmen mecanic maniere, per ti metode, noi recive exactmen e sin exception omni ovres litterari queles jamá ha esset scrit o va esser scrit in future.",
+      "— Amico, ples inregistrar me quam abonnate a tui biblioteca universal. Alor yo have omni futur volumes de mi revúe ja pret por dar al compostor. Yo plu ne besona serchar contributiones. To es magnific por li editor, to es li elimination del autor ex li production litterari, li remplazzament del scritor per li machine combinatori, li triumf del tecnica.",
+      "— Exactmen. E omnicos va esser contenet in ti biblioteca. Anc li tot Goethe. E li Bible. E li complet editiones del ovres de omni filosofes queles alquande ha vivet. Tu va trovar les mem con omni variationes a queles til nu nequí ha pensat. Tu trova ta anc omni perdit scrites de Platon o Tacitus con lor traductiones in omni lingues. Anc omni nor futur ovres, omni parlament-discurses ja obliviat o ne ancor fat, li pacte de pace mundan e li historie del guerres resultant ex ili ...",
+      "— E li horarie del relvias?",
+      "— Certmen, e li complet colection de tui german scol-compositiones.",
+      "— Hm, ma lass nos ne obliviar li interspacies. Li max micri versette de un poema posse haver un volume por se self e sol, li rest es in blanc. Ma li biblioteca vell contener anc li max long ovres, nam si un volume ne sufice, noi posse serchar li continuation in un altri. Advere to vell esser un enorm labor de serchar e yo voluntarimen renuncia a it.",
+      "— To vell certmen ne esser tre facil. Támen it vell semblar que li serchada es facilisat per li circumstantie que li biblioteca va contener anc su propri catalog.",
+      "— Ah bon ...",
+      "— Yes, ma qualmen tu vole trovar it? E si tu ha trovat un volume de it, to ne vell auxiliar te mult, nam it contene ne solmen omni corect titules e signaturas, ma anc omni fals!",
+      "— Diábol, to es ver!",
+      "— Hm, it existe ancor quelc altri desfacilitás. Lass nos regardar por exemple li unesim volume de nor biblioteca. Li unesim págine es vacui, li duesim egalmen, etc. Li tot quincent págines es vacui. It es li volume con li interspacie repetit un million vezes.",
+      "— Adminim ti volume ne posse contener non-sens."
+    ],
+    "4": [
+      "— Un consolation! E nu li duesim volume, ancor vacui, totalmen vacui, solmen in li ultim págine, infra in li ultim linea, al loc del millionesim signe, sta timidmen un litt a. E to repeti se in li triesim volume, solmen li a ha precedet un passu e li ultim loc es ocupat per un interspacie. E talmen li a precede un passu in chascun sequent volume, tra un million de tomes, til que in li unesim volume del duesim million it ha successat arivar al unesim loc in li unesim págine.To es omnicos quo contene ti interessant libre.",
+      "E to repeti se tra li unesim cent milliones de nor volumes til que omni cent signes ha percurret lor solitari via del ultim al unesim loc. Li sam cose repeti se ancor con aa e con chascun altri combination de du signes. Un volume contene solmen punctus, un altri solmen signes de interrogation.",
+      "— Nu, on vell bentost reconosser ti volumes sin contenete real e eliminar les.",
+      "— Hm, yes, ma noi va incontrar un desfacilitá ancor plu grand si noi ha trovat un volume quel sembla contener alquó rasonabil. Tu sercha por ex.",
+      "alquó in li «Faust» e tu have li chance trovar li volume con li comensa de ti ovre. Ma apen tu ha leet un poc, it continua con «hopla, topla, necós e tá!",
+      "o simplicmen con aaaaaaa … o un tabul de logaritmes seque, ma tu ne save esque it es corect. Nam nor biblioteca contene ne solmen omnicos corect, ma anc omnicos fals! On ne deve lassar se misducter per li titules.",
+      "Fórsan un volume comensa: «Historie del guerre de 30 annus» e poy continua: «Pos que li principe Blücher hat maritat in li Thermopylas li reyessa de Dahomey ...»",
+      "— Ah, alor yo vell trovar ta anc li long lettre quel yo ha scrit vos e quel subitmen desaparit quande yo volet expedir it.",
+      "— Certmen, e ne solmen omni tui lettres, ma anc omni discurses queles tu ha fat o va ancor far. Ma tu ne besona far te sucies pro to, nam ili trova se ta ne solmen con tui nómin, ma anc con ti de Goethe e generalmen signat de omni nómines del tot munde. Tu va trovar ta, con tui signatura responsabil, mem articules pecant contra omni leges e prescritiones de presse e censura, talmen que tui tot vive ne va suficer por finir li resultant punitiones de prison. It trova se ta anc un libre in quel, pos chascun frase es dit que it es fals, e un altri in quel pos li sam frases es jurat que ili es pur veritá.",
+      "— Nu, ples finir! Yo savet que tu vat presentar me un terribil joca. No, yo ne va abonnar me al biblioteca universal, nam it es impossibil distinter li sens del non-sens e lu corect de lu fals. Si yo trova milliones e milliones de tomes queles omnes pretende contener li ver historie del Imperie German in li 20-im secul, ma queles contradí unaltru completmen, yo posse plu facilmen leer li ovres del historicos self. Yo renuncia."
+    ],
+    "5": [
+      "— To es tre prudent, nam tu vell har imposit te un jolli labor. In céteri yo ne menti. Yo ne ha dit que tu vell posser trovar lu usabil, ma solmen que on 1 po fixar exactmen li númere de tomes queles composi nor biblioteca univei il e in queles, apu omnicos absurd, anc li tot litteratura sensat quel on posse imaginar, deve esser contenet.",
+      "Alor ples calcular quant volumes va resultar.",
+      "— Ma to es tre simplic, yo posse far to mem per calcul mental. Noi solmen besona reflecter in quel maniere noi compila nor biblioteca. In prim loc, noi scri un vez chascun de nor 100 signes. Pos to noi addi a chascun signe denov chascun del cent signes, de quel operation resulta cent vezes cent gruppes de du signes chascun. Addiente por li triesim vez chascun signe, noi recive 100×100×100 gruppes de tri signes chascun, etc. etc. Havente a nor disposition un million locos in un volume, noi va haver tant volumes quant indica un ciffre quel resulta per posir quam factor un million vez li ciffre 100. Ma 100 es egal a 10×10, a deci al duesim potentie, e on recive li sam ciffre scriente du million vezes quam factor li ciffre 10. To es tot simplicmen un ciffre con du milliones de nulles. Vi ti ciffre: deci al dumillionesim potentie: 102'000'ooo. It sta scrit sur ti paper blanc.",
+      "— Vermen, vu matematicos facilisa vos li vive. Ma ples scrir ti ciffre completmen.",
+      "— Mersí por li invitation! Yo vell dever scrir durant adminim 2 semanes, die e nocte. In print li ciffre vell haver un longore de 4 km.",
+      "—Hu! E qualmen it es pronunciat?",
+      "— Noi ne have un nómine por it. In facte it existe null medie por dar un idé mem solmen aproximativ de it, tant gigantic es ti númere, benque it es definit e finit. Quantcunc enorm quantitás imaginabil suffre null comparation con ti aritmetic monstru.",
+      "— Esque on posse expresser it in trilliones?",
+      "— Nu, un trillion es un jolli númere, un million billiones, i.e. li ciffre 1 con 18 nulles. Si tu divide li númere de nor tomes per un trillion, tu posse strecar 18 del 2 milliones de nulles e tu have alor un ciffre con l’999’982 nulles de quel tu anc ne posse formar te un idé. Ma, un moment, ples permisser me far un litt calculation. .",
+      "— Yo savet que tu vat finir per calcular.",
+      "— Li calculation ja es fat. Esque tu save quo ti ciffre significa por nor biblioteca? Lass nos suposir que chascun de nor volumes have un spessore de du centimetres e que noi ha alineat les in un sol range, quant long, pensa tu, que ti range va esser?",
+      "— Nu, it sembla me que it va haver li duplic longore, expresset in centimetres, del númere del volumes del biblioteca."
+    ],
+    "6": [
+      "— Bravo, Ma lass nos regardar ti ciffre un poc plu atentivmen. Tu save que li luce percurre in un seconde ca. 300’ooo km, dunc in un annu ca.",
+      "deci billiones de kilometres quo coresponde a un trillion de centimetres.",
+      "Dunc, si li bibliotecario vehicula along li range de nor volumes con li velocitá del luce, il va besonar du annus por passar un sol trillion de tomes.",
+      "E por arivar al ultim volume del biblioteca, il vell besonar li duplic númere de annus corespondent al númere del tomes dividet per un trillion. To es, quam dit antey, un númere con l’999’982 nulles. Yo volet demonstrar per to solmen li facte que it es tam impossibil far se un idé del númere de annus quel li luce vell besonar por passar li range del volumes, quam formar se un conception del númere del volumes self. To monstra max clarmen que it es un van efortie voler figurar se ti ciffre, benque it es finit.",
+      "— Si tu permisse, yo desira formular ancor un question. Yo fortmen suspecte que tu ha calculat un biblioteca por quel li munde ne possede suficent spacie.",
+      "— To es facilmen verificabil. Lassa me calcular ancor un vez ...",
+      "— Mersí. — Vi li response: Si noi impacca li biblioteca in tal maniere que mill volumes ocupa un metre cubic, tande on vell besonar, por plazzar it, tant mult universes, calculat til li max distant nebules stellari queles noi conosse, que li númere de ti plen-paccat universes vell haver solmen 60 nulles de minu quam li ciffre con du million de nulles quel es ti del númere del volumes. Con altri paroles, noi vell besonar 101'999’940 universes. Dunc, it es ínutil, noi posse in null maniere far nos un idé de ti ciffre monstruosi.",
+      "— Tu vide, yo havet rason: it es ínexhaustibil!",
+      "— Totmen ne. Subtrae it de itself — e tu recive null. Li ciffre es fixat e definit quam notion. Suprisant es solmen to: con poc ciffres noi scri li númere de volumes in queles es contenet li semblant infinit quantitá de omni litteratura imaginabil. Ma si noi prova recepter in nor experientie ti contenete, far nos un idé de it, si noi prova por exemple serchar un definit volume de nor biblioteca universal, ti clar creation de nor intelectu representa se a nos quam alquó infinit e ínimaginabil. - —Yes, li intelectu es ínfinitmen plu grand quam li inteligentie. Noi posse corectmen pensar infinitmen plu quam noi posse reconosser per nor experientie. Lu logic es infinitmen plu potent quam lu sensal.",
+      "— To es un elevant pensada. Lu sensal es efemeri, it passa con li témpor, ma lu logic es índependent de omni témpor, it vale por li eternitá. E proque lu logic significa nequó altri quam li pensada del homanité self, noi have per ti sintemporan possedage un parte in li ínchangeabil leges de lu divin, in li destin del infinit potentie creatori. To es li justification fundamental del matematica.",
+      {
+        "text": "(Trad. Dr. C. H. Pollog)",
+        "kind": "signature"
+      }
+    ],
+    "7": [
+      "de Anton Tchekhov",
+      "It esset mi-nocte. Mitia Kuldárov, tre excitat e con capilles desfrisat, fat iruption in li logí de su genitores e comensat, per passus rapid, traversar omni chambres. Li genitores ja hat eat cuchar se. Li sestra jacet in lette e finit leer li ultim págines de un roman. Li fratres, eleves del gimnasie, esset dormient.",
+      "— De u tu veni? questionat li genitores con astonament. Quo ha evenit?",
+      "— Oh, ne questiona! Yo totmen ne expectat un tal cose! No, absolutmen ne! To es. . . to es íncredibil!",
+      "Mitia ridet bruosimen e sedentat se in li fotel. Il ne havet li fortie tener se sur su gambes pro joya.",
+      "— To es íncredibil! Vu ne posse imaginar to. Ples regardar ci!",
+      "Li sestra levat se del lette e, invelopante se in un lettetoale venit vers su fratre. Li gimnasiastes avigilat se.",
+      "— Quo ha evenit? Tu sembla esser exter te!",
+      "— To es pro joya, mamá! Nu yo es ya conosset in tot Russia! In tot. Russia! Til nu, solmen vu savet que in ti munde existe un colegie-registrator* Dmitri Kuldárov, ma nu tot Russia save pri it! Oh mamá! Oh Deos!",
+      "Mitia saltat up, traversat omni chambres e denov sedet.",
+      "— Ma quo ha evenit? Parla rasonabilmen!",
+      "— Vu vive quam animales savagi, vu ne lee li jurnales e totmen ne atente quo eveni in li munde, e támen in li jurnales sta tant mult novas interessant! Quande alquó eveni, on strax raporta pri it; nequó posse maner celat! Ho, Deo! Li jurnales ya raporta solmen pri celebri persones.e vi subitmen ili anc printa pri me!",
+      "— Quo tu di? U?",
+      "Li papá pallidijat. Mamá tornat se vers li Sant Image e fat li signe de cruce. Li gimnasiastes saltat ex li lettes e, vestit in lor curt camises de nocte, quam ili esset, curret vers lor plu old fratre.",
+      "— Yes, pri me ili printat! Nu tot Russia save pri me. Vu, mamá, ples conservar ti-ci numeró quam memorie! Noi va posser releer it de témpor a témpor. Ples regardar!",
+      "Mitia tirat ex su tasca li jurnal e monstrat per li fingre un loc marcat per blu crayon.",
+      "— Ples leer!",
+      "Li patre mettet su binocules.",
+      "— Ma ples leer!",
+      "Li matre regardat li Sant Image e fat li signe del cruce."
+    ],
+    "8": [
+      "Li patre tussetat e comensat leer:",
+      "«Li 29 decembre ye 11 horas in li véspere, li collegie-registrator Dmiti",
+      "Kuldárov ...",
+      "—— Esque vu vide? Ples continuar!",
+      "… li collegie-registrator Dmitri Kuldárov, surtiente ex li taverne quel trova se in li Málaya Brónnaya**) in li dom de Kosíkhin e trovante se in statu de ebrietá ...",
+      "— To esset yo con Simyón Petróvich ... Omnicos es tre precisimen descrit! Ples continuar! Escuta!",
+      "— E trovante se in statu de ebrietá, glissat sur li strade e cadet avan li cavall del cochero Ivan Drótov, rurano ex li village Durykina, Dept.Yúkh.",
+      "nov. Li cavall terret, passuante sur Kuldárov e tirante super il li slitt in quel trovat se li comerciant de 2-im guilde Stepán Lúkov, departet subitmen e esset haltat de domesticos. Kuldárov, in comensa ínconscient, esset portat in li comissariatu de policie e examinat ta per un medico. Li colp quel il hat recivet in li nuc. . .",
+      "— to venit del timon, Papá. Ples continuar leer!",
+      "— quel il recivet in li nuc monstrat se quam sin gravitá. Lu evenit esset consignat per protocol. Al accidentate esset dat medical assistentie.",
+      "— On ordonat me humidar mi tempies per frigid aqua. Esque vu nu ha leet? Ah? Nu, it ha eat tra tot Russia. Ples retrodar me li jurnal!",
+      "Mitia prendet li jurnal, plicat it e posit it in li tasca.",
+      "— Yo va strax currer che lis Makárov por monstrar it a ili. Yo deve ancor monstrar it a lis Ivanitsky, a Natalia Ivánovna e Aníssim Vassílyitch. Yo curre! Til revide!",
+      "Mitia mettet li uniform-chap con li cocarde e triumfante, radiante pro joya, surtit in li strade.",
+      {
+        "text": "Trad. A. M.",
+        "kind": "signature"
+      },
+      {
+        "text": "Págine 88 · *) Rang max inferiori del hierarchie administrativ de Russia Imperial",
+        "kind": "footnote"
+      },
+      {
+        "text": "Págine 88 · **) Strade in Moskva",
+        "kind": "footnote"
+      },
+      "Su bon amico, Dr. Jaroslav Tichy (Gottwaldova 21, Jablonec nad Nisou Tchecoslovacia) quel es su legal successor, have li manuscrite de Kajs",
+      "Ex li memories de un interlinguist. Il desira identificar omni colaboratores de J. A. Kajs e il vell mersiar les benevoler dar le su adresse.",
+      "Quande on deveni old, on comprende que li sol felicitá es in un bon comprendet amicitá, li sol recompensa es in li satisfaction har actet secun su propri conscientie, e li sol esperantie es que lu poc bene quel on ha fat sur terra va fructificar in futur.",
+      {
+        "text": "G. de Lacaze Duthiers",
+        "kind": "signature"
+      }
+    ],
+    "9": [
+      "Li americano Stringfellow Barr, in su libre «Citizen of the world, Communism, Hunger and Foreign Policy»– (cive del munde, comunisme, fame e extran politica) peti su letor estimar su probabilitás de existentie, si il vell esser un del circa 200’000 infantes, queles nu nasce chascun die in Ji tot munde. Il di le: Tu vell haver un chance de solmen 5 % nascer in li U.S.A., un poc plu mult in li U.R.S.S. Tui chance nascer quam blanco vell esser mult plu litt, quam esser colorat; it es 1 : 4, quam indian 1 : 9.",
+      "Tui chance nascer quam crist es solmen 1 : 4; plu grand it es quam adherent de Kung fu tse, quam buddhist, quam muslim (musulman), o quam taoist. Nascet in li U.S.A. tu va certmen superviver tui prim annu de vive, in India ti chance vell esser solmen 1 : 4, in altri landes ancor minu grand. Pos tui prim annu, tui chance devenir adult (majorenn) es ancor 50% in India. Nascet colorat, tui predominant perspective es un cronic suffrentie pri malaria, tuberculose, o parasites, fórsan anc lepra, o adminim esser insuficentmen nutrit, nam li probabilitá haver un nutritura quantitativmen e qualitativmen suficent es 1 : 2. It mem posse evenir que tu aprende quo es un ver famine e qualmen gusta li cortice del árbores. Quam colorat, tui chance aprender leer e scrir es 1 : 4. Versimilmen tu va habitar in un argilin cabane con tecte de pallie, sin suol. Tu va laborar li terre e liverar presc omnicos al proprietario del terren o payar a un prestator de moné interestes de 30 til 100 % per annu.",
+      "Quel es li scope de ti indicationes? Ili fa comprender nos que noi ne deve contentar nos de nor favorisat situation, de quel noi profita pro li chance de nor nascentie in un altmen developat land, si ne anc nor confratres, havent un minu bon fate, es liberat de beson e misere.",
+      "Partú on dunc efortia se diminuer e far desaparir li misere in li subdevelopat regiones. Anc Svissia mey ofertar ci su contribution. Li recentmen fundat «Ovre de auxilie por extra-europan regiones» vole interessar li tot popul sviss por ti tache. Por li moment it projecte li sequent actiones: cooperation por li construction de un village de infantes in Irak por li numerosi corporalmen e spiritualmen negliget infantes, amelioration del lacteríe, creation de institutiones consultatori por matres e locos de formation por rural mestieres in li montaniosi land Nepal in li nord de India.",
+      "(Sviss Ovre auxiliari por extra-europan regiones, Langstr. 231, Zürich 5)",
+      "Comensa per acordar vor actiones con vor idés, Tande, solmen, vu va haver li jure predicar al altres li sentimentes e vertús queles vu self practica, vice repetir sin cessa: «Fa quo yo di, ne quo yo fa»."
+    ],
+    "10": [
+      "Scientie, tecnica, sport etc. crea nov paroles quasi chascun die. In y rubrica de nor revúe noi vole presentar les a nor letores. Ma noi atende ane lor contributiones. Si, in li discussion o letura, vu incontra alcun ancor ínaudit parol, quel vu judica apt por aplication in IL, ples comunicar it a nor redaction. Ma fórsan anc nor redactores ne ancor conosse it. Dunc ple, anc explicar con brevi paroles su signification. Sincer mersí in anticipation pro vor numerosi contributiones!",
+      "Telex — telexar",
+      "In li lettre-capes de grand firmas on sempre plu frequentmen vide ne solmen li indication del numerós del telefon e del postchec-conto, ma ane li «tele nró.», i.e. li numeró del tele-scritor. A tal coses on es rapidmen habituat, ma, li altri die yo támen esset un poc stupefat, quande un employ. ato de un firma de transportes international dit in li telefon: «Noi va saver in poc momentes, ca li vapornave con li atendet machine ja ha arivat. Yo va ínmediatmen telexar a Antwerp.» Ah, li progress es sin fine: anteyer on telegrafat, yer on telefonat, e hodie on posse telexar ... khp",
+      "On ha just decovrit in Tanganyika fossil oves posit ta de prehistoric reptiles ante milliones de annus. On crede que ili es oves de dinosaures hant vivet in li periode jurassic o triasic. Si ti hipotese es confirmat, ti oves va esser, quam on posse imaginar facilmen, max interessant secun li scientific vispunctu, nam it es li prim decovrition de ti sorte quel on fat in Africa; li sol altri specimenes de tal oves ha esset trovat in Francia e Mongolia. Li geologos del British Museum efortia se nu determinar li etá de ti fossiles tam exactmen quam possibil.",
+      {
+        "text": "G. Michaud",
+        "kind": "signature"
+      },
+      "Ja ante long témpor Henri Poincaré constatat que «si Kepler e Tycho Brahe posset viver, it es pro que ili vendit a naiv reyes preditiones fundat sur li conjunturas del astres.» Desde plu long ancor, felicimen, li astronomes ne plu besona por viver li naivitá del reyes, ma it sembla que li astrologos trova eternimen por viver li ínsondabil naivitá del turbes. Ili certmen ne plu have mult capes coronat a queles ili posse anunciar li changeamentes de ministeries, ma ili conserva li universal aprobation del credaces assetet de lu ocult o marvelosi. (Ex Le Figaro)",
+      {
+        "text": "Goethe.",
+        "kind": "signature"
+      },
+      "Li ovre ne exige solmen arte e scientie, necessi es anc patientie."
+    ],
+    "11": [
+      "Noi deve haver li corage dir li veritá precipue quande noi parla pri li veritá.",
+      "Li honor e li profit ne es sempre interconciliabil.",
+      "In omnicos li extremitás es rar e poc numerosi; in contrari li coses medial es tre comun e poc apreciat.",
+      "Li homan vive besona harmonie e dignitá.",
+      "1t es un injusticie ne aprobar ti quel di li veritá.",
+      "It ne es possibil conosser li natura del anim si on ne conosse li natura universal.",
+      "It ne es ti quel posse producter un bell harmonie, acordante li lire o altri instrumentes, quel on deve considerar quam un musicant veritabil, ma ti quel posse far, per su propri vive, li max bell harmonie, etablissente li acord inter su paroles e su actiones.",
+      "Noi deve efortiar nos dar e comprender li rason de chascun cose, nam li coses ínmaterial queles es tam grand e tam bell, posse unicmen esser explicat clarmen per li rason self.",
+      {
+        "text": "Trad. Pierre Bondelu",
+        "kind": "signature"
+      },
+      "Li St.Galler Tagblatt raporta pri li crescent specialisation in li scientie, quel esset specialmen remarcabil in li recent atom-conferentie in Genève. Li jurnalistes havet grand desfacilitás producter digestibil raportes por li grand publica e sovente self ne comprendet completmen li complicat factes. Un humoristic observator dunc pictet li sequent image del du extremes: Li specialist es un hom, quel compila un sempre plu grand quantité de conossenties pri un materie sempre plu restrictet. Possedente sempre plu mult conossenties pri sempre minu mult coses, il finalmen ariva a saver omnicos pri necos. Li jurnalist de su látere es un hom, quel deve raportar pri sempre plu mult coses in un témpor sempre plu restrictet. Con altri paroles: Savente sempre minu mult pri sempre plu mult coses, il finalmen va arivar a saver necos pri omnicos .. .",
+      "... que li fémina del sud-american castor paludal, li nutria, have li mamelles sur su dorse e que ella alacta svimmante su yunes?",
+      "... que li leon, quel have un important rol in li economie del natura, abatte solmen chascun triesim o quaresim die un animale, dunc solmen tam mult quam il e su familie besona por nutrir se?",
+      "... que ante 90 annus in Friedrichsdorf apu Bad Homburg v. d. H. (Germania), li instructor Philipp Reis, inventor del telefon, fat li unesim telefonate (conversation telefonic) in li munde?",
+      {
+        "text": "K.F.",
+        "kind": "signature"
+      }
+    ],
+    "12": [
+      "Li manca de idés ne importa mult in témpor de revolution e de guerre, ma sin idés on ne posse progresser in témpores de pace. Nam si li idés deveni rar in témpores de pace, tande li venida de témpores de revolution e de guerre es ínevitabil. On ne besona idés por far li guerre e li revolutiones. Por mantener li pace on besona idés, si ne li guerres e li revolutiones va fatalmen venir. E ci existe un intern conection spiritual. È omni declamationes pri li pace servi a necos si li ductores responsabil, queles tene in lor manus li fate del popules, ne efortia se haver idés just in témpores de pace. E quande it acte se pri idés social, ili deve mem provenir del regiones trans li munde material. Quande un era deveni povri de idés, tande li pace desapari de ti era.",
+      {
+        "text": "trad. A. M.",
+        "kind": "signature"
+      },
+      "(Dr. R. Steiner, novembre 1918)",
+      "Li instructores e professores de un famosi universitá in Britannia es tre trublat. It es sempre ti old professor Blanc, li max erudit ex omnes, quel successat pruvar per factes e autoritativ libres, per citationes del max estimat mannes, que il es sin dúbit un mann con sapientie presc íncredibil. On ne posse mentionar alcun tema pri quel li oldon ne save omnicos quo on posse saver. Sempre e con íncontroversibil autoritá professor Blanc stat completmen informat.",
+      "Un die, du yun instructores decidet far introducter un tema til tande índiscusset e serchat tra li folies de Encyclopaedia Britannica, u ili trovat alquó apt.",
+      "Durant li discussion in li sequent die ili successat far mention de ti tema. Quande professor Blanc venit in li chambre e audit li discussion, il esset silent e li yunes joyat e questionat le. «Nu, dit li sagio, yo unquande submisset un litt paragraf al Encyclopedia Britannica pri ti tema, ma ultra to yo save ne mult.»",
+      "Li filia de un arabo curre a su patre e plendi:",
+      "— Patre, venja me... mi marito ha battet me. Venja mi honor!",
+      "Li patre da un guancie-batte a su filia:",
+      "— Nu tu es bon venjat. Tu posse dir a tui marito que, por venjar mi filia, yo guancie-battet su marita...",
+      "Li chirurgo al dama de qui li marito, operat, ha just morit :",
+      "— Ples saver, seniora, que li operation hat successat perfectmen. Vor marito ha morit, cert! Ma il morit curat.",
+      {
+        "text": "(Ex Vie et Langage, Paris)",
+        "kind": "signature"
+      },
+      "... noi expecta un curt articul de vos, sive un traduction, sive un original textu. Ples ne obliviar! Premersí!"
+    ],
+    "13": [
+      "Brasilia. — Li revúe A Cigarra, li mensuale con li maxim grand difusion de Brasilia, dedica un tot págine de su numeró de octobre 1955 a Interlingue (redaction: Rua do Livramento, 191, 7.º andar, Rio de Janeiro). In it nor eminent colaborator prof. Bölting exposi li essential qualitás de nor lingue e reproducte lettres recivet de Francia, Svissia e Tchecoslovacia. Except un brevi introduction, li tot textu es scrit in IL, e li successiv aparition de un serie de articules es anunciat, «por demonstrar quam it es facil aprender IL e comprender ti lingue international directmen, sin grand studie».",
+      "— Li numeró 11 (novembre 1955) del grand revúe A Cigarra devoe denove du complet págines al prim lecion de un introductiv Manuale de Interlingue. Li portret de sr. L.-M. de Guesnet es reproductet, e li adresses de nor informatorias in Rio, Paris e St.Gallen indicat, omnicos sub li titul «Uma Utopia se torna Realidade». Li cursu va continuar in li sequent numerós.",
+      "— A Cigarra, li maxim grand ilustrat revúe de Brasilia, continua publicar in chascun numeró du págines pri Interlingue: un lecion del cursu de Prof. Bölting, corespondentie, informationes etc. Chascun mensu li redaction publica un «lettre al letor». Ti de decembre 1955 es consacrat completmen a Interlingue. Sempre es publicat nor adresses de Rio, Paris e St.Gallen, e ja mult letores demandat informationes. Un excellent propaganda! —— Li 4 decembre a 7 horas Prof. Bölting parlat in Interlingue del Radio Tamoio, por exposir li principies de IL. Probabilmen plu mult emissiones va sequer. — Un pezze de teatre es preparat. It va esser presentat in mult cités sudamerican con li concurs de professional actores e studiantes. Bentost noi va posser publicar plu mult progresses de nor eminent pioneros in ti land.",
+      "Germania. — In li revúe Freie Presse, nró. 257 del 5.11.55, aparit un noticie pri IL con indication del adresse de nor centrale. Per li multiplic publicationes in li german presse, li númere de nor adherentes in ti land ha injoyantmen augmentat in ultim témpor.",
+      "— Li revúe Fernmelde-Praxis (Franz Westphal Verlag, Wolfshagen-Scharbeutz, Lübecker Bucht) publicat in su nró 22/1955 li articul aparit in li Hochschul-Dienst, pri quel noi raportat in li cronica de Cosmogl. nró 188.",
+      "Svissia. — Bern: Sub li presidentie del presidente del Interlingue-Union, sr. L.-M. de Guesnet, Paris, reunit se li 14 august li sviss functionarios e principal colaboratores de nor movement. Ti assemblé esset quasi ínoficial e havet quam scope aclarar per un líber discussion li actual situation e li"
+    ],
+    "14": [
+      "futur taches de Interlingue. Inter li temas tractat, ti del intersistemal coope.",
+      "ration esset li cardinal. Li presentes audit un raport de Dr. Fischer pri su impressiones durant li international convenida in Tours (Francia), e quam resultate del vivid discussion sequent on posse constatar que tal intersistemal contactes, mem si ili ne have inmediat efectes, es certmen valorosi e infor.",
+      "mativ, e que ili deve esser continuat in li sam privat maniere tis, , queles ha iniciat les. Proque li Union Mundial pro Interlingua va organisar versi.",
+      "milmen un international incontra solmen chascun duesim annu, un simil reunion va esser perductet in 1956 per li sviss Interlingue-movement. Sr.",
+      "Lienhard ofertat su servicies por su organisation in Grindelwald. Detallies va sequer in un proxim numeró de Cosmoglotta.",
+      "Un important resolution esset prendet concernent li Association por Inter.",
+      "national Servicie (APIS), quel es un section del Interlingue-Union. Su administration e li edition de su organ «Informator» esset assecurat durant li ultim témpor de sr. Frodelund e su colaboratores in Dania. Malgré li modellic labor de ti amicos, ti section ne developat se in satisfant maniere e li duplicitá organisatori causat desfacilitás. Quam maxim bon solution por li moment on dunc resoluet, renunciar al separat edition de un organ de APIS e reunir su administration denov con ti del Interlingue-Union e",
+      "Cosmoglotta. Li contribution por APIS ne plu va esser separat, ma includet in li abonnament de Cosmoglotta, quel va publicar anc li listes del informatores e corespondentes. On va fixar un modest taxe de insertion por li adresses e comunicationes. A sr. Frodelund e su colaboratores noi expresse li maxim sincer mersí por lor devotion e sacrificies in favor de ti important branche de nor activitá.",
+      "— Presse. «Europan Amicitá» nómina se li organ del «Circul de Amicitá» (central secretariatu: post-bux 1140, Luzern 2, Svissia). In su nró. 5/1955 es contenet un detalliat articul pri IL in german, sequet de un brevi resumate in francesi e hispan. Un altri colaborator tracta in li sam numeró li question Esque un artificial mundlingue es desirabil o ne? Ti revuette, quel in altri numerós publica anc articules in altri lingues, quam p.ex. anglesi e nederlandesi, es recomendabil por omni amatores de privat discussiones concernent un federativ Europa.",
+      "— Jungmannschaft, nró. 45 del 10.11.55, li organ del sviss catolic yunité, contene un amusant articul de patre Flurin Maissen. Nor litteratura es recomendat e li adresse del Centrale indicat. Separat folies de ti articul es recivibil. Excellentissim por propaganda inter yunes.",
+      "Tchecoslovacia. — In li jurnal Zár Vysociny aparit un detalliat articul «Pri li question del lingue international» de nor amico T. Ondrácek. Noi recivet anc li Interlingue-Adressarium 1955 con interessant contenete."
+    ],
+    "15": [
+      "Anglia: Britannic Interlingue Association, 61 Northcroft Road, WEST EWELl,",
+      "(Surrey).",
+      "Argentinia: Sr. Enrique R. González, casilla de correo 421, MENDOZA.",
+      "Austria: L. Eckel, Henslerstr. 3/5, WIEN III/40 (pch. Wien 194.992).",
+      "Australia: R. Bradfield, VAUGHAN via Castlemaine (Victoria).",
+      "Belgia: Interlingue-Institute, CHESEAUX s/Lausanne, Svissia (pch. Bruxelles-Brussel",
+      "350 445).",
+      "Brasilia: Prof. Rud. Bölting, Av. Pres. Vargas 595, RIO DE JANEIRO.",
+      "Cuba:Bonneval e Fuentes, Arguelles 204, CIENFUEGOS.",
+      "Dania: Interlingue-Institute, CHESEAUX s/Lausanne, Svissia(pch.Köbenhavn",
+      "26 972).",
+      "Interlingue Centrale, sproglaerer Harild, Nörrebrogade 156, Copenhag.",
+      "Finland: J. Kainulainen, S-backa, JÄVENPÄÄ.",
+      "Francia: L. M. de Guesnet, 83 rue Rochechouart, PARIS 9 (pch. Paris 26 437).",
+      "Germania: Librería R. Möller, Heidelbergerstr. 48, STUTTGART-CANNSTATT",
+      "(pch. Stuttgart 68 861).",
+      "Italia: Dr. F. Mascanzoni, 27 via Calefati, BARI.",
+      "Japan:T. Kageyama, 194 Makigaya, SHIZUOKA.",
+      "Nederland:P. Cleij, Fresiastraat 12, BAARN, (Pch. 576 962)",
+      "Norvegia: A. Engen, Oestre Ring 22, STAVANGER.",
+      "San Salvador: Dr. Ing. Piero Gatty, Apartado 643, SAN SALVADOR, Centramerica.",
+      "Svedia: Sved Interlingue Federation, Box 171, STOCKHOLM (pch. Stock-",
+      "holm 70 315).",
+      "Interlingue-Institute, CHESEAUX s/Lausanne (pch. Stockholm 74 395).",
+      "Svissia e altri landes:Interlingue-Institute, CHESEAUX s/Lausanne (pch. II 1969).",
+      "Chascun post-oficie del sequent landes accepta li abonnament direct a Cosmoglotta:",
+      "Algeria — Austria — Belgia — Dania — Finland — Francia — Germania* — Italia — Luxemburg — Marocco** — Nederland — Norvegia — Portugal — Sarre —",
+      "Svedia — Vatican.",
+      {
+        "text": "Págine 96 · *Solmen por Germania-West, includet li West-sectores de Berlin.",
+        "kind": "footnote"
+      },
+      {
+        "text": "Págine 96 · **Sin li zone hispan.",
+        "kind": "footnote"
+      },
+      "Precie del abonnament a Cosmoglotta:Sviss Fr. 5.— = 8/4 d. — fr. franc. 500.— Ned. fl. 4.50== 1,25 doll. = DM (West) 5.— = DM (Ost) 7.50 = Lit. 800.—",
+      "— Fr. belg. 45.— = Sved. Kr. 6.— = Dan Kr. 8.25 = Norv.8.25 = 13 responscupones international.",
+      "Certmen vu lee Cosmoglotta con plesura, ma esque vu ja ha pensat pri li desfacil labor de redaction, printation e expedition? Ti labor es fat gratuitmen e exter li professional labores. Ples sparniar nos li financial cuidas e ples payar strax vor abonnament si vu ne ja ha fat it. Cordial mersí!",
+      "Editoria: Interlingue-Centrale, St. Gallen 7, Svissia.",
+      "Printeria: Künzler, Printeria S.A., St. Gallen, Svissia."
+    ]
+  }
+}

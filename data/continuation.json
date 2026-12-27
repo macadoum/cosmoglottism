@@ -14,13 +14,21 @@
     "url": "/lectura/cg161/",
     "total": 15,
     "cover": "/continuation/cg161/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules. In li PDF manca: p. 43.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. In li PDF manca: p. 43.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_161.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_161.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-4": "art-3",
+      "art-5": "art-3",
+      "art-8": "art-7",
+      "art-12": "art-11",
+      "art-14": "art-13"
+    }
   },
   {
     "id": "cg162",
@@ -37,13 +45,25 @@
     "url": "/lectura/cg162/",
     "total": 16,
     "cover": "/continuation/cg162/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules. Pos págine 50 seque li quar págines del Informator (A.P.I.S.).",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. Li Informator seque págine 50 in li facsimile. Li articul de A. Matejka continua sur págine 51.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_162.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_162.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-4": "art-2",
+      "art-5": "art-2",
+      "art-6": "art-2",
+      "art-9": "art-8",
+      "art-11": "art-2",
+      "art-13": "art-12",
+      "art-14": "art-12",
+      "art-16": "art-16b"
+    }
   },
   {
     "id": "cg184",
@@ -60,13 +80,25 @@
     "url": "/lectura/cg184/",
     "total": 16,
     "cover": "/continuation/cg184/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_I.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_I.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-7": "art-6",
+      "art-9": "art-8",
+      "art-10": "art-8",
+      "art-11": "art-8",
+      "art-13": "art-12",
+      "art-14": "art-12",
+      "art-15": "art-12"
+    }
   },
   {
     "id": "cg185",
@@ -116,13 +148,23 @@
     "url": "/lectura/cg186/",
     "total": 15,
     "cover": "/continuation/cg186/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules. In li PDF manca: p. 47.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. In li PDF manca: p. 47.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_III.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_III.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-6": "art-5",
+      "art-8": "art-7",
+      "art-9": "art-7",
+      "art-10": "art-7",
+      "art-12": "art-11"
+    }
   },
   {
     "id": "cg187",
@@ -139,13 +181,19 @@
     "url": "/lectura/cg187/",
     "total": 13,
     "cover": "/continuation/cg187/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules. In li PDF manca: p. 57, p. 59, p. 63.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. In li PDF manca: p. 57, p. 59, p. 63.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_IV.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_IV.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-4": "art-3",
+      "art-9": "art-9b"
+    }
   },
   {
     "id": "cg188",
@@ -162,13 +210,20 @@
     "url": "/lectura/cg188/",
     "total": 16,
     "cover": "/continuation/cg188/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_V.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_V.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-4": "art-3",
+      "art-10": "art-9",
+      "art-13": "art-12c",
+      "art-15": "art-14"
+    }
   },
   {
     "id": "cg189",
@@ -185,13 +240,22 @@
     "url": "/lectura/cg189/",
     "total": 15,
     "cover": "/continuation/cg189/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules. In li PDF manca: p. 95.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. In li PDF manca: p. 95.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_VI.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_VI.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-4": "art-2",
+      "art-5": "art-2",
+      "art-6": "art-2",
+      "art-12": "art-12b",
+      "art-14": "art-13"
+    }
   },
   {
     "id": "cg196",
@@ -208,13 +272,21 @@
     "url": "/lectura/cg196/",
     "total": 16,
     "cover": "/continuation/cg196/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/Cosmoglotta_1957_I.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/Cosmoglotta_1957_I.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-4": "art-3",
+      "art-5": "art-3",
+      "art-6": "art-3",
+      "art-13": "art-12",
+      "art-15": "art-14"
+    }
   },
   {
     "id": "cg197",
@@ -231,13 +303,21 @@
     "url": "/lectura/cg197/",
     "total": 16,
     "cover": "/continuation/cg197/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_197.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_197.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-6": "art-5",
+      "art-10": "art-9",
+      "art-13": "art-13b"
+    }
   },
   {
     "id": "cg198",
@@ -254,13 +334,25 @@
     "url": "/lectura/cg198/",
     "total": 16,
     "cover": "/continuation/cg198/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_198.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_198.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-4": "art-2",
+      "art-5": "art-2",
+      "art-6": "art-2",
+      "art-7": "art-2",
+      "art-8": "art-2",
+      "art-10": "art-9",
+      "art-12": "art-11",
+      "art-13": "art-11"
+    }
   },
   {
     "id": "cg199",
@@ -277,13 +369,24 @@
     "url": "/lectura/cg199/",
     "total": 16,
     "cover": "/continuation/cg199/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_199.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_199.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-4": "art-1",
+      "art-5": "art-1",
+      "art-6": "art-1",
+      "art-8": "art-7",
+      "art-9": "art-7",
+      "art-10": "art-7"
+    }
   },
   {
     "id": "cg200",
@@ -300,13 +403,30 @@
     "url": "/lectura/cg200/",
     "total": 16,
     "cover": "/continuation/cg200/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_200.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_200.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-4": "art-1",
+      "art-5": "art-1",
+      "art-6": "art-1",
+      "art-7": "art-1",
+      "art-8": "art-1",
+      "art-9": "art-1",
+      "art-10": "art-1",
+      "art-11": "art-1",
+      "art-12": "art-1",
+      "art-13": "art-1",
+      "art-14": "art-1",
+      "art-15": "art-1"
+    }
   },
   {
     "id": "cg201",
@@ -323,13 +443,27 @@
     "url": "/lectura/cg201/",
     "total": 16,
     "cover": "/continuation/cg201/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_201.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_201.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-4": "art-3",
+      "art-5": "art-3",
+      "art-6": "art-3",
+      "art-8": "art-7",
+      "art-10": "art-9",
+      "art-11": "art-9",
+      "art-12": "art-9",
+      "art-13": "art-9",
+      "art-14": "art-9",
+      "art-15": "art-9",
+      "art-16": "art-15c"
+    }
   },
   {
     "id": "cg203",
@@ -346,13 +480,25 @@
     "url": "/lectura/cg203/",
     "total": 16,
     "cover": "/continuation/cg203/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_203.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_203.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-4": "art-3",
+      "art-5": "art-3",
+      "art-7": "art-6",
+      "art-8": "art-6",
+      "art-9": "art-6",
+      "art-10": "art-6",
+      "art-12": "art-11",
+      "art-14": "art-13",
+      "art-15": "art-15b"
+    }
   },
   {
     "id": "cg204",
@@ -369,13 +515,24 @@
     "url": "/lectura/cg204/",
     "total": 16,
     "cover": "/continuation/cg204/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_204.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_204.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-5": "art-4",
+      "art-6": "art-4",
+      "art-8": "art-7",
+      "art-11": "art-10",
+      "art-13": "art-12",
+      "art-14": "art-12",
+      "art-16": "art-15"
+    }
   },
   {
     "id": "cg205",
@@ -392,13 +549,26 @@
     "url": "/lectura/cg205/",
     "total": 16,
     "cover": "/continuation/cg205/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_205.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_205.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-5": "art-4",
+      "art-6": "art-4",
+      "art-8": "art-7",
+      "art-9": "art-7",
+      "art-10": "art-7",
+      "art-11": "art-7",
+      "art-14": "art-13",
+      "art-15": "art-13",
+      "art-16": "art-13"
+    }
   },
   {
     "id": "cg206",
@@ -415,13 +585,22 @@
     "url": "/lectura/cg206/",
     "total": 16,
     "cover": "/continuation/cg206/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_206.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_206.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-4": "art-1",
+      "art-7": "art-6",
+      "art-9": "art-8",
+      "art-15": "art-14"
+    }
   },
   {
     "id": "cg207",
@@ -438,13 +617,28 @@
     "url": "/lectura/cg207/",
     "total": 16,
     "cover": "/continuation/cg207/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_207.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_207.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-4": "art-3",
+      "art-6": "art-5",
+      "art-7": "art-5",
+      "art-8": "art-5",
+      "art-9": "art-5",
+      "art-10": "art-5",
+      "art-11": "art-5",
+      "art-12": "art-5",
+      "art-14": "art-13",
+      "art-15": "art-15b",
+      "art-16": "art-16b"
+    }
   },
   {
     "id": "cg208",
@@ -461,13 +655,24 @@
     "url": "/lectura/cg208/",
     "total": 16,
     "cover": "/continuation/cg208/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_208.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_208.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-4": "art-3",
+      "art-5": "art-3",
+      "art-7": "art-6c",
+      "art-9": "art-8",
+      "art-11": "art-10",
+      "art-15": "art-14",
+      "art-16": "art-14"
+    }
   },
   {
     "id": "cg209",
@@ -484,13 +689,24 @@
     "url": "/lectura/cg209/",
     "total": 16,
     "cover": "/continuation/cg209/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_209.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_209.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-5": "art-4",
+      "art-6": "art-4",
+      "art-7": "art-4",
+      "art-9": "art-8",
+      "art-10": "art-10b",
+      "art-13": "art-12",
+      "art-16": "art-15"
+    }
   },
   {
     "id": "cg210",
@@ -507,13 +723,24 @@
     "url": "/lectura/cg210/",
     "total": 16,
     "cover": "/continuation/cg210/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_210.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_210.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-5": "art-4",
+      "art-8": "art-7",
+      "art-12": "art-11",
+      "art-13": "art-11",
+      "art-14": "art-11",
+      "art-15": "art-11",
+      "art-16": "art-15b"
+    }
   },
   {
     "id": "cg211",
@@ -530,13 +757,24 @@
     "url": "/lectura/cg211/",
     "total": 16,
     "cover": "/continuation/cg211/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_211.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_211.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-4": "art-1",
+      "art-5": "art-1",
+      "art-6": "art-1",
+      "art-9": "art-8",
+      "art-11": "art-10",
+      "art-14": "art-13"
+    }
   },
   {
     "id": "cg212",
@@ -553,13 +791,27 @@
     "url": "/lectura/cg212/",
     "total": 16,
     "cover": "/continuation/cg212/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_212.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_212.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-4": "art-3",
+      "art-6": "art-5",
+      "art-7": "art-5",
+      "art-8": "art-5",
+      "art-9": "art-5",
+      "art-10": "art-5",
+      "art-11": "art-5",
+      "art-13": "art-12",
+      "art-14": "art-12",
+      "art-15": "art-12"
+    }
   },
   {
     "id": "cg213",
@@ -576,13 +828,24 @@
     "url": "/lectura/cg213/",
     "total": 16,
     "cover": "/continuation/cg213/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_213.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_213.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-4": "art-2",
+      "art-5": "art-2",
+      "art-6": "art-2",
+      "art-7": "art-2",
+      "art-8": "art-2",
+      "art-9": "art-2",
+      "art-13": "art-12"
+    }
   },
   {
     "id": "cg214",
@@ -599,13 +862,21 @@
     "url": "/lectura/cg214/",
     "total": 16,
     "cover": "/continuation/cg214/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_214.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_214.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-3": "art-2",
+      "art-4": "art-2",
+      "art-5": "art-2",
+      "art-6": "art-2",
+      "art-15": "art-14"
+    }
   },
   {
     "id": "cg215",
@@ -622,13 +893,24 @@
     "url": "/lectura/cg215/",
     "total": 16,
     "cover": "/continuation/cg215/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_215.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_215.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-5": "art-4",
+      "art-8": "art-7",
+      "art-9": "art-7",
+      "art-10": "art-7",
+      "art-11": "art-7",
+      "art-13": "art-12"
+    }
   },
   {
     "id": "cg266",
@@ -645,13 +927,24 @@
     "url": "/lectura/cg266/",
     "total": 16,
     "cover": "/continuation/cg266/001-s.webp",
-    "status": "OCR provisori",
-    "hasOCR": true,
-    "notice": "Li textu per OCR es provisori. Ples verificar it in li facsimile. Li índex indica li págines e selectet titules. Li págines 7–10 es transcrit a manu.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. Li págines 7–10 es transcrit a manu. Li continuationes sur págines 14 e 15 es juntet al articules.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_266.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_266.pdf",
-    "transcript": null
+    "transcript": null,
+    "revised": true,
+    "aliases": {
+      "art-4": "art-3",
+      "art-5": "art-3",
+      "art-8": "art-7",
+      "art-9": "art-7",
+      "art-10": "art-7",
+      "art-13": "art-12",
+      "art-14": "art-12",
+      "art-16": "art-15e"
+    }
   },
   {
     "id": "cm326",

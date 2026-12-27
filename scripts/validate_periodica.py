@@ -44,6 +44,18 @@ for item in issues:
     if 'license' in item:assert item['license'] in reader.xpath('//a/@href')
     assert primary.xpath('//details[@class="contents"]//a/@href')==[
         '#'+('ocr-' if a['ocr'] else '')+a['id'] for a in content[uid]['articles']]
+    if item['series']=='G':
+        assert not item['hasOCR']
+        for view in range(1,item['total']+1):
+            primary.get_element_by_id('ocr-art-'+str(view))
+            reader.get_element_by_id('art-'+str(view))
+        for page in content[uid]['pages']:
+            primary.get_element_by_id('p-'+page['label'].split()[-1])
+        for node in (primary,reader):
+            for section in node.xpath('//section[@class="review-article"]'):
+                assert not section.xpath('./p[@role="doc-footnote"]/following-sibling::*[not(@role="doc-footnote")]')
+            if uid=='cg200':
+                assert node.xpath('//*[@class="print-columns"]/div/h3/text()')==['INTERLINGUA','INTERLINGUE']
     if uid=='cg185':
         assert len(meta['articles'])==14 and not item['hasOCR']
         assert len(primary.xpath('//section[@class="review-article"]'))==14
@@ -90,8 +102,8 @@ for item in issues:
         for node in [section,source]:
             assert text(node[0])==a['title'],(uid,ref)
             parts=[s for b in a['blocks'] for s in b.get('segments',[b])]
-            nodes=node.xpath('./p[@data-view] | ./h3[@data-view] | ./p/span[@data-scan-segment]')
-            assert [(int(p.get('data-view')),text(p)) for p in nodes]==[(b['view'],b['text']) for b in parts],(uid,ref)
+            nodes=node.xpath('.//p[@data-view] | .//h3[@data-view] | .//p/span[@data-scan-segment]')
+            assert [(int(p.get('data-view')),text(p)) for p in nodes]==[(b['view'],' '.join(b['text'].split())) for b in parts],(uid,ref)
         for block in [a,*parts]:
             assert ref+'/p-'+str(block['view']) in targets,(uid,ref)
 assert len(seen)==296+490 and len([p for p in seen if p.startswith('/continuation/')])==490

@@ -1,0 +1,1060 @@
+{
+  "notice": "Textu per OCR reviset e ordinat secun li articules. Alcun lectiones resta íncert. Ples comparar con li facsimile. In li PDF manca: p. 43.",
+  "continued": [],
+  "aliases": {
+    "art-4": "art-3",
+    "art-5": "art-3",
+    "art-8": "art-7",
+    "art-12": "art-11",
+    "art-14": "art-13"
+  },
+  "notes": {},
+  "articles": [
+    {
+      "id": "front",
+      "title": "Cosmoglotta · Nr 161 · Marte 1951",
+      "authors": [],
+      "parts": [
+        [
+          1,
+          1,
+          5,
+          13,
+          348
+        ]
+      ]
+    },
+    {
+      "id": "art-1",
+      "title": "Nu li scientie mey haver su propri lingue",
+      "authors": [],
+      "parts": [
+        [
+          1,
+          6,
+          15,
+          363,
+          986
+        ],
+        [
+          2,
+          1,
+          6,
+          13,
+          396
+        ]
+      ]
+    },
+    {
+      "id": "art-2",
+      "title": "Li mesura del angules",
+      "authors": [
+        "Dr G. Morin"
+      ],
+      "parts": [
+        [
+          2,
+          7,
+          11,
+          411,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-3",
+      "title": "Li curiosi munde del atomes e del molecules",
+      "authors": [
+        "Paul Laeng"
+      ],
+      "parts": [
+        [
+          3,
+          1,
+          23,
+          107,
+          986
+        ],
+        [
+          4,
+          1,
+          21,
+          13,
+          986
+        ],
+        [
+          5,
+          1,
+          20,
+          13,
+          986
+        ],
+        [
+          6,
+          1,
+          4,
+          13,
+          183
+        ]
+      ]
+    },
+    {
+      "id": "art-6",
+      "title": "Miscomprendet scientie",
+      "authors": [
+        "Dr C. H. Pollog"
+      ],
+      "parts": [
+        [
+          6,
+          5,
+          8,
+          198,
+          636
+        ]
+      ]
+    },
+    {
+      "id": "art-6c",
+      "title": "Lege natural del historie del progress — e Interlingue",
+      "authors": [],
+      "parts": [
+        [
+          6,
+          9,
+          14,
+          651,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-7",
+      "title": "Li continent sudpolari",
+      "authors": [
+        "Dr C. A. Pfeiffer"
+      ],
+      "parts": [
+        [
+          7,
+          1,
+          6,
+          101,
+          986
+        ],
+        [
+          8,
+          1,
+          8,
+          13,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-9",
+      "title": "Temperamentes e caracteres",
+      "authors": [
+        "Dr G. Morin"
+      ],
+      "parts": [
+        [
+          9,
+          1,
+          17,
+          96,
+          986
+        ],
+        [
+          10,
+          1,
+          9,
+          13,
+          679
+        ]
+      ]
+    },
+    {
+      "id": "art-10",
+      "title": "Foto-aparates de carton",
+      "authors": [
+        "Geo Listens"
+      ],
+      "parts": [
+        [
+          10,
+          10,
+          12,
+          694,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-11",
+      "title": "Li sole e li homan vive",
+      "authors": [],
+      "parts": [
+        [
+          11,
+          1,
+          5,
+          92,
+          986
+        ],
+        [
+          12,
+          1,
+          2,
+          13,
+          186
+        ]
+      ]
+    },
+    {
+      "id": "art-12b",
+      "title": "Prim provas del «Escopette» con li motor «Forn-Tub»",
+      "authors": [
+        "Lismar"
+      ],
+      "parts": [
+        [
+          12,
+          3,
+          6,
+          201,
+          657
+        ]
+      ]
+    },
+    {
+      "id": "art-12c",
+      "title": "Pensas",
+      "authors": [],
+      "parts": [
+        [
+          12,
+          7,
+          18,
+          657,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-13",
+      "title": "Un scientic fraude — li formica",
+      "authors": [
+        "Mark Twain"
+      ],
+      "parts": [
+        [
+          13,
+          1,
+          3,
+          56,
+          986
+        ],
+        [
+          14,
+          1,
+          8,
+          13,
+          986
+        ]
+      ]
+    },
+    {
+      "id": "art-15c",
+      "title": "[Continuation · Págine 43 manca]",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          1,
+          2,
+          46,
+          172
+        ]
+      ]
+    },
+    {
+      "id": "art-15",
+      "title": "Erra e omission",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          3,
+          5,
+          187,
+          296
+        ]
+      ]
+    },
+    {
+      "id": "art-15d",
+      "title": "Cosmoglotta",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          6,
+          9,
+          311,
+          472
+        ]
+      ]
+    },
+    {
+      "id": "art-15e",
+      "title": "Interlingue-litteratura",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          10,
+          15,
+          487,
+          636
+        ]
+      ]
+    },
+    {
+      "id": "art-15f",
+      "title": "Interlingua-English Dictionary",
+      "authors": [],
+      "parts": [
+        [
+          15,
+          16,
+          20,
+          651,
+          986
+        ]
+      ]
+    }
+  ],
+  "pages": {
+    "1": [
+      "COSMOGLOTTA · OFICIAL ORGAN MENSUAL DEL INTERLINGUE-UNION",
+      "Redaction e Administration : INTERLINGUE-INSTITUTE, CHESEAUX s/Lausanne, Svissia",
+      "Expedition: INTERLINGUE-SERVICIE WINTERTHUR, Svissia",
+      "Abonnament annual : 1 ex. : sviss Fr. 8.—, 3 ex. : Fr. 14.—, 5 ex. : Fr. 20.—",
+      "30-im annu · Marte 1951 · Nr A.161",
+      "Del chef-medico Knud H. Krabbe, retornante de un viage in Brasil",
+      "\"Tragic que grand scientic ovres es interrat pro li lingue\".",
+      "Chef-medico Knud H. Krabbe del Hospital Comunal in Copenhag ha retornat de un viage lectional in Brasil u il restat quin semanes.",
+      "-- Qualmen passat li viage a Brasil? questionat li diale POLITIKEN.",
+      "- Yo esset invitat del grand modern Instituto Oswaldi Cruz de Rio, un imposant institut de reserchas microbiologic con li nómin de Dr Oswaldi Cruz qui in su témpor liberat li cités de Brasil del yelb febre. Yo devet far un serie de lectiones pri li evolution cerebral che li feto e raportar pri altri reserchas anatomic. It esset un success ; li institut va editer mi lectiones in un ovre complet in li lingue de Brasil.",
+      "Yo mult joyat pri li sejorn, ma it docet me un cose pri quel yo ne joya. Li institut publica plurvez chascun annu gross ovres scientific con iong articules pri un tot serie de branches scientific quam febrifuges, lepra, ancor trovabil in li land, temas fisiologic e chimic, articules queles li munde vell dever conosser.",
+      "Anglesi un mal solution.",
+      "Ci noi have un tragic exemple instructiv de grand ovres scientific interrat por li munde pro li lingue. Yo ha durant mi viage venit a ti conclusion, que li scientie deve haver su propri lingue international, comprensibil a omni exploratores. Imágina solmen li rich litteratura in Russia, India e poc a poc in China. Noi ha in li occidente electet anglesi quam scientific lingue international. To es solmen un solution mal e ínsuficent, quel ni li slavic ni li romanic gruppes lingual posse acceptar. In ancian témpor on havet li latin, quel fat mannes quam Steno e Bartholin conosset in li tot munde, durant que altri exploratores egalmen habil, qui solmen scrit in dan, es obliviat. Ma latin es tro ínpractic hodie, su structura es desfacil, un multité de noviformationes es necessi por adaptar it.",
+      "Tache de UNESCO.",
+      "-- Forsan esperanto es li solution (?). It es adminim un grammaticalmen facil lingue aprendibil in un mensu o minu (?). Yo solmen save que it es un scandal que vital scientie es perdit por tant multes, que li"
+    ],
+    "2": [
+      {
+        "text": "scientific reciprocitá es excludet per causes lingual.",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "-- It deve esser un tache desirabil por un organisation quam UNESCO, cuidar pri ti problema, i.e. formar un international comission de expertes linguistic por crear o fixar un lingue international util al difusion del scientie. Noi apen save que Brasil have un tre rich litteratura de reserchas. To save solmen homes parlant portugalesi, durant que ili in revancha save necos pri dan ovres scientific scrit in dan. Dania mey marchar in avan por li introduction de un tal auxiliari lingue international del scientie.",
+        "kind": "text"
+      },
+      {
+        "text": "Nota del redaction :",
+        "kind": "text"
+      },
+      {
+        "text": "Ti contribution a un del max important problemas nascet pro li diversitá",
+        "kind": "text"
+      },
+      {
+        "text": "del lingues es tam plu interessant que it emane precismen de un scientist quel experit li grav inconvenienties causat per li manca de un idioma universal. In realitá on ne posse dir \"manca\", nam li lingue besonat ja existe in nor INTERLINGUE. Lu comic es que li autor, non-versat in interlinguistica e dupat per li fanfaronadas de cert fanaticos queles picte Esp-o quam un sistema facilissim, crede possibil trovar li remedie in li adoption de un lingue de quel li nomenclatura torna li dors al terminologie scientic, ja international e fidelmen conservat in nor INTERLINGUE.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "Nor amicos dan va certmen har profitat ti ocasion a conossentar Sr Knud H. Krabbe con li solution ja pret por remediar al male.",
+        "kind": "text",
+        "endColumns": true
+      },
+      {
+        "text": "Li geometres qui vole mesurar angules have a lor disponentie divers unitás de queles li max conosset es li \"gradu\", e noi save que un gradu coresponde a 1/360 del circumferentie. Talmen li rect angul mesura 90 gradus, queles noi indica per li abreviation : 90°. Li cifre 360 ha esset selectet pro que it es proxim del dies del annu. Ti sistema have anc li avantage del divisibilitá de 360 per 2, 3, 5, ma es poc practic in cert calculationes pro que it ne es un decimal sistema (complicat in plu per li division del gradu in 60 minutes e del minute in 60 secondes)",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "Tamen, in trigonometrie, on usa in cert locos un altri unitá nominat radian. Ti unitá anc ne es decimal, ma it ne es arbitrari quam li gradu, nam it es basat sur li númere π quel es li raport del circumferentie al diametre. Un radian es li angul inter li du radius de un circul inter queles li arc del circul es egal al radius. Li radian es dunc egal a 1/(2π) del circumferentie e li rect angul mesura se per π/2.",
+        "kind": "text"
+      },
+      {
+        "text": "On ha anc provat introducter li sistema decimal in li mesuration del angul. Un nov unitá ha esset definit li grade, quel es li 1/400 del circumferentie. Por to on departet del",
+        "kind": "text"
+      },
+      {
+        "text": "rect angul quel es prendet quam unitá, e on dividet li angul per 100.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "In realitá, li grade es poc usat. Forsan it es un erra selecter li rect angul quam unitá. Li ver unité, si noi considera li importantie del ciclic fenomenes in fisica e biologie e li rol del periodic functiones in matematica, es li \"cicle\", altrimen dit li circul self. Si noi divide li cicle in 100, noi have li centi-cicle quel vell esser li ver matematical gradu. 100 es divisibil per 2 e 5, ma ne per 3. Forsan to es un micri desavantage, ma quel es inherent al tot decimal numeration. Li numeration ideal vell esser ti con li base 12 (con du ciffres suplementari : X = 10 e Y = 11) ma li sistema con base 10 es tro customari desde que li hom comensat contar sur li fingres. It es dunc logic extender plu ti sistema de mesuration del angules. - Finalmen, li du sol rational unitás por to es, de un parte li radian e de altri parte, li centesimal grade, quel noi ha definit cisupra. Tamen li classic gradu va esser ancor utilisat durant long témpor, sam quam es sempre utilisat li arcaic ne-metric sistemas in li anglo-american landes. Dr G. MORIN",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "3": [
+      {
+        "text": "Desde que noi have li chance, quam di li unes, o li desfortune, quam di li altres, viver in li",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "\"era atomic\", nequi ignora plu hodíe que li materie es constituet de particules excessivmen micri, queles on nómina \"atomes\". Mult persones posse ancor preciser que to es ver ne solmen pri li munde inanimat, quam li paper di ti-ci revúe, ma anc pri ii munde vivent, quam li plantes, li animales e noi self. Ma, quo es ti atomes? To, on save minu bon e mult erras circula chascun die pri ti question. Pro to, noi va explorar junt li munde del atomes, munde quei esset ancor tre mal conosset ante un demi-secul.",
+        "kind": "text"
+      },
+      {
+        "text": "Quo es li atomes?",
+        "kind": "text"
+      },
+      {
+        "text": "Li atomes es tre micri particules, tam micri que nequi ha ancor posset vider les, mem tra nor max potent microscopes, includet li miscroscop electronic quel agrandi 60.ooo vez, e li recent protonic microscop, quel agrandi 500.000 vez e mem plu. Ma, pos un minute de reflection, vu va dir: \"Quo? ti revúe Cosmoglotta, quel yo tene in manu, es fat de necos altri quam atomes, queles yo ne posse vider malgré que yo vide tre bon li revúe: to es impossibil!\" In contrari, to es tre possibil:",
+        "kind": "text"
+      },
+      {
+        "text": "quande vu regarda de lontan un amasse de sable, esque vu vide li sable-granes? No, ne ver? Pri li atomes, to es li sam cose. Li sol diferentie es: quande vu va aproximar vos al amasse de sable, vu va vider li sable-granes; ma vu nequande va vider ii atomes, regardante de proxim ti-ci págine de Cosnoglotta.",
+        "kind": "text"
+      },
+      {
+        "text": "Hay pluri tipes de atomes.",
+        "kind": "text"
+      },
+      {
+        "text": "Sam quam ti articul esset scrit med li 26 litteres del latin alfabete, li tot universe esset creat med 92 tipes de atomes.",
+        "kind": "text"
+      },
+      {
+        "text": "Chascun tip ha recivet un nómine, un numeró, dit \"numeró atomic\" e mem es representat per un scritura simbolic. Un \"simbol\", in li sense chimic de ti parol, consiste in un majuscul, sequet de un",
+        "kind": "text"
+      },
+      {
+        "text": "minuscul, si to es necessi por far distintion. Exemples:",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "H = hidrogen-atom o atom nr.",
+        "kind": "text"
+      },
+      {
+        "text": "N = azot-atom o atom nr.",
+        "kind": "text"
+      },
+      {
+        "text": "0 = oxigen-atom o atom nr.",
+        "kind": "text"
+      },
+      {
+        "text": "U = uranium-atom o atom nr. 92 C = carbon-atom o atom nr. 6 Cu = cupre-atom o atom nr. 29 Ca = calcium-atom o atom nr. 20 Cl = clor-atom o atom nr. 17",
+        "kind": "text"
+      },
+      {
+        "text": "(li complet liste sta publicat in nro. A 144 (Marte 1949) de Cosmoglotta).",
+        "kind": "text"
+      },
+      {
+        "text": "Quo es un molecul?",
+        "kind": "text"
+      },
+      {
+        "text": "Max sovente, in li materie, li atomes ne sta isolat li unes del altres; in contrari, ili posse junter se du e du, tri e tri etc. por formar un micri edificie quel on nómina \"un molecul\". To amemora nos li litteres del alfabete, queles anc posse junter se por formar vocabules. E sam quam existe mult vocabules format med li 26 litteres, existe ancor plu mult species de molecules constituet med li 92 atom-tipes.",
+        "kind": "text"
+      },
+      {
+        "text": "Exemples de molecules.",
+        "kind": "text"
+      },
+      {
+        "text": "HH In consequentie, li",
+        "kind": "text"
+      },
+      {
+        "text": "HH max micri parte de",
+        "kind": "text"
+      },
+      {
+        "text": "HH HH materie ne es altri-HH cos quam un colec-HH HH tion de molecules.",
+        "kind": "text"
+      },
+      {
+        "text": "HH Vi exemples:",
+        "kind": "text"
+      },
+      {
+        "text": "HH In li gaz \"hidrogen\" existe un sol specie fig 1 de molecules, omnes identic, queles nómina se evidentmen \"hidrogen- molecules.",
+        "kind": "text"
+      },
+      {
+        "text": "Un de tis es fat de du hidrogenatomes. Schematicmen, on posse dunc simbolisar li hidrogen-molecul per li scritura HH o H2. Ti simbolic scritura es anc nominat \"formul de hidrogen\". Li fig. l indica clarmen que: l)in li gaz hidrogen, existe un sol specie de molecules. 2) chascun de ili resulta del association de du atomes H. 3) ti molecules dista li unes del altres, li spacie existent inter ti molecules essent totmen vacui de materie. Ma, li",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "4": [
+      {
+        "text": "sam figura ne indica: l) qualmen li atomes H es fat e qualmen ili junte se du e du por dar hidrogen molecules (noi va examinar to plu infra) - 2)que ti molecules es tre alontanat li unes del altres relativmen a lor micritá, precipue in li casu del gazes.",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "fig 2",
+        "kind": "text"
+      },
+      {
+        "text": "Li fig. 2 monstra nos",
+        "kind": "text"
+      },
+      {
+        "text": "NN NN que, in aer, hay du species de molecules:",
+        "kind": "text"
+      },
+      {
+        "text": "NN 00 NN azot-molecules NN e oxigen-molecules",
+        "kind": "text"
+      },
+      {
+        "text": "00 NN NN 00, li unesimes essent ca. 4 vez",
+        "kind": "text"
+      },
+      {
+        "text": "NN plu abundant quam li duesimes.",
+        "kind": "text"
+      },
+      {
+        "text": "Nu, secun li fig. 3, noi vide qualmen aqua es fat. Ún aqua-molecul es fat de du hidrogen-atomes e un oxigen-atom. On com- HOH prende nu pro quo HOH li bon conosset HOH formul del aqua es HOH scrit HOH o H20. HOH",
+        "kind": "text"
+      },
+      {
+        "text": "Existe ancor mole- HOH cules plu complicat, por ex.: sucremolecul: C12 H22 O11 fig 3",
+        "kind": "text"
+      },
+      {
+        "text": "Li númere de molecules contenet in li max micri parte del materie es … astronomic.",
+        "kind": "text"
+      },
+      {
+        "text": "Por ex. in un sol guttette de aqua, hay ca. 1700 milliardes de milliardes de molecules (to es li numere 17 sequet de 20 nulles). Por contar ti númere ... astronomic, on vell dever requisiter, die e nocte, li du milliard habitantes de nor terra durante 265 secules!",
+        "kind": "text"
+      },
+      {
+        "text": "Structura del atomes.",
+        "kind": "text"
+      },
+      {
+        "text": "Sin har videt un sol de ti particules, li scientistes posse hodie dir vos qualmen li atomes es fat, quant iii mesura, pesa etc. Un tam astonant resultate ha esset obtenet, pos 50 annus de reserchas, per li calcul e li rasonament … In prim, lass nos parlar pri li max simplic de omni atomes: li hidrogen-atom.",
+        "kind": "text"
+      },
+      {
+        "text": "Micritá del hidrogen-atom.",
+        "kind": "text"
+      },
+      {
+        "text": "Li diametre de ti particul es 1/100.000.000 de centimetre. Por",
+        "kind": "text"
+      },
+      {
+        "text": "dar un idé de ti micritá, noi va suposir que un vespe, un capille e un hidrogen-atom sta li un juxt al altri, e noi va nu agrandir li munde tiique li atom va devenir tam gross quam un monete.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "In prim, lass nos agrandir li munde cent vezes: li vespe va esser gross quam un vacca, li capille larg de un cm, ma li atom va maner Invisibil. Lass nos dunc far un nov agrandition de 100 vezes: li vespe va esser alt quam li ters del Turre Eiffel in Paris li capille va esser larg de l me. tre, ma li atom ancor ne va monstrar se. Pos un nov agrandition de lo0 vezes, li capille va prender un diametre de ioo metres, e li atom va esser apen visibil. In fine, un ultim multiplication del munde de cent vezes va far li atom gross quam un monete, ma li capiile va haver un diametre de deci kilometres!",
+        "kind": "text"
+      },
+      {
+        "text": "Structura del hidrogen-atom.",
+        "kind": "text"
+      },
+      {
+        "text": "Li hidrogen-atom, li max simplic de omnes es fat de un nucleo circum quel gravita un particul tre levi, nominat",
+        "kind": "text"
+      },
+      {
+        "text": "\"electron\" (fig. 4).",
+        "kind": "text"
+      },
+      {
+        "text": "(K) Quam on vide, li atom H es, in tre micri scale, li image del lune quel gravita sin cessa circum li terfig 4 ra. Por evaluer li dimensiones del atomes, on ha doptet un unité \"atomic\" de longore. Ti unité es li \"metre atomic\" quel es un million de milliard vezes plu micri quam li ordinari metre. Li diametre del nucleo del hidrogen-atom vale un metre atomic, li diametre del electron ca. 2 metres atomic e li distantie del nucleo al electron vale 53.000 metres atomic o 53 kilometres atomic! .. On comprende nu to quo li scientistes vole dir, quande ili di que, in li atomic scale, li materie es presc 100% de vacuo. Benque li nucleo del atom H es plu micri quam li electron, it es tamen plu ponderosi (ca. 1840 vez). To explica nos li sequent expression, sovente usat del fisicos e del chimistes:",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "5": [
+      {
+        "text": "\"Li tot pesa del atom reside in su nucleo\". To permisse nos anc comprender ti suggestiv comparation: \"Si li nucleo es simboiisat per un micri bul, li electron es alor comparabií a un ... sapon-bul\".",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "Structura del oxigen-atom.",
+        "kind": "text"
+      },
+      {
+        "text": "Li oxigen-atom es anc constituet de l nucleo, ma circum quel gravita 8 electro- (L) nes (fig. 5). Li nucleo del atom",
+        "kind": "text"
+      },
+      {
+        "text": "0 es 16 vezes plu pesant quam ti del a- (x ) tom H, e consequentmen it es plu gross. In revancha, omni 8 electrones es identic al sol electron fig 5 del atom H.",
+        "kind": "text"
+      },
+      {
+        "text": "Du ex li 8 electrones circula sur to quo on nómina li \"orbite K\"(diametre probabil: 7 km atomic). Li 6 altres gravita sur li \"orbite L\" (diametre probabil:",
+        "kind": "text"
+      },
+      {
+        "text": "36 km atomic).",
+        "kind": "text"
+      },
+      {
+        "text": "Structura del altri atomes.",
+        "kind": "text"
+      },
+      {
+        "text": "Omni altri atomes es constructet secun li sam modelle: un sol nucleo, circum quel gravita con tre grand rapiditá pluri electrones, li númere de ti electrones essent exactmen egal al numeró atomic del atom considerat. Exemple: li azot-atom o atom nr. 7 have 7 electrones e li uraniumatom, 0 atom nr. 92 have 92 electrones. Li electrones es repartit sur un, du o pluri orbites queles es designat, secun li necessitá, per li sequent litteres K,L,M,N,0,P,Q (li Líttere K es reservat al orbite max proxim al nucleo).",
+        "kind": "text"
+      },
+      {
+        "text": "Structura del aqua-molecul.",
+        "kind": "text"
+      },
+      {
+        "text": "Li númere maximal de electrones quel li orbite L de qualcunc atom posse haver, es 8. Ón di alor que li orbite L es \"saturat\". Ti atom\"desira\" dunc sempre completar su íncomplet orbite per du electrones suplementari. Ti saturation va esser possibil, si hay in li vicinità de",
+        "kind": "text"
+      },
+      {
+        "text": "ti atom O du atomes H. Nam, chascun de ili havent un sol electron, va esser atraet del atom O. Li electrones complementari va plazzar se sur li incomplet orbite L",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "fig 6",
+        "kind": "heading"
+      },
+      {
+        "text": "del oxigen-atom por completar it. Li aqua-molecul es alor constituet (fig. 6). On comprende nu pro quo li formul del aqua es",
+        "kind": "text"
+      },
+      {
+        "text": "HOH o Hz0 e ne HzO o altricos.",
+        "kind": "text"
+      },
+      {
+        "text": "On explica de ti maniere li formules de un tre grand númere de composites: amoniac HzN, natrium-clorid Nacl etc. etc.",
+        "kind": "text"
+      },
+      {
+        "text": "Mobilitá del molecules.",
+        "kind": "text"
+      },
+      {
+        "text": "Li molecules ne es ínmobil; ili sin cessa es agitat. Ti moleculari agitation es tant plu vivaci quant li temperatura es plu alt. Ín realitá, on deve dir preferibilmen que, quande li molecules es plu agitat, li temperatura es plu alt; nam to quo on nómina temperatura es necos altri quam li homan perception de ti moleculari agitation. Si dunc li mobilitá del molecules cresce, li temperatura augmenta. In contrari, si li agitation moleculari diminue, anc li temperatura diminue.",
+        "kind": "text"
+      },
+      {
+        "text": "Or, on demonstra in fisica, que li temperatura de necun specie de materie posse descender infra minus 273,190. Ti temperatura es ancor nominat \"zero absolut\".",
+        "kind": "text"
+      },
+      {
+        "text": "Por explicar li existentie de ti limite inferior del temperaturas, li scientistes suposi que li zero absolut coresponde al complet inmobilitá del molecules. In céteri, li experimentes confirma totmen li existentie de ti \"zero absolut\", nam li max bass temperatura realisat til hodie es",
+        "kind": "text"
+      },
+      {
+        "text": "-2730,187.",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "6": [
+      {
+        "text": "In ti articul, li structura del nucleo e li cargas electric del electron e del nucleo ha esset intentionalmen omisset; li spacie manca por condensar in un sol articul un problema tam complex. Ti questiones va esser studiat un altri",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "vez, quande noi va tractar li energie atomic e li corpusculari atructura del electricitá.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "PAUL LAENG",
+        "kind": "signature"
+      },
+      {
+        "text": "Professor de fisica (Francia)",
+        "kind": "text",
+        "endColumns": true
+      },
+      {
+        "text": "Ante quelc annus morit in Canada un cert senior Stephen Leacock. Li nómin de ti senior esset tre conosset in du completmen diferent dominias. A un láter il esset professor del scienties economic in li universitá de Montreal e un coriféo de fame international in su branche scientic, al altri láter un scritor humoristic, li libres de quel atinget editiones de centenes de millenes e esset traductet in mult foren lingues - in ceteri un combination de activitás quel vell har esset inpossibil in mult altri landes, o adminim sr. Leacock vell har videt se fortiat publicar su ovres humoristic sub un pseudonime, por evitar que li scientistes vell considerar le quam un bon humorist e li scritores humoristic quam un bon scientist. In omni casu sr. Leacock havet du completmen diferent circules de letores e admiratores queles certmen presc necú tuchat se - proque generalmen li economistes ne lee libres humoristic e li amatores de litteratura humoristic ne trova guste in ovres de economie.",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "Or, un die un admirator del numo rist Leacock videt in li vitrine de un libreria un libre con li caption \"Li novissim ovre de Stephen Leacock! Just aparit !\". Intrar in li butica e comprar li libre esset por le li max natural resolution ael moment, e li vésper, pos li supé, il installat se comfortabilmen in su fotel e, con un bon pipe de tabac, comensat leer li recentissim elaborate de su autor preferet. Ja al unesim págine il devet rider, e su hilaritá augmentat de págine a págine. Ma poc a poc pluri coses tuchat le quam strangi, e quande il arivat al medie del libre, il retrofoliettat a comensa por leer li prefacie, quel il hat omisset in prim. E in facte il trovat coroborat su aúbitas : li libre esset un completmen seriosi manuale del scienties economic!",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "Ma quande on considera cert teories e factes del economie hoáial, li errore del bon mann sembla absolutmen comprensibil e pardonabil...",
+        "kind": "text"
+      },
+      {
+        "text": "Dr C.H. Pollog",
+        "kind": "signature",
+        "endColumns": true
+      },
+      {
+        "text": "Ante li start del unesim apt aeroplanes, li autoritás oficial ha declarat quam utopie li idé voler volar per machines \"plu pesant quam aer\". Ma hodie li universitates, li porta-voces del autoritás oficial, doce qualmen on deve constructer li aeroplanes inventet de profanes.",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "Tamen anc hodie li progress in conetructer plu apt machines rarmen veni del universitates, ma max sovente de ti profanes e tecnicos queles o usa o constructe li machines. Poy al autoritás oficial apartene editer certificates pri ti ci",
+        "kind": "text"
+      },
+      {
+        "text": "progress atinget, it es : confirmar oficialmen to quo ja existe.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "Ti\"lege natural del historie del progress\" es valid anc por li presente e future del Interlingue : Al profan protagonistes e porta-banieres veteran del interlinguistica apartene permaner laborar e egardar por que li universitates doce rect e por que li autoritates oficial edite certificates aprobant ti formes e regules de Interlingue queles es max util in li aplication por li homanité.",
+        "kind": "text"
+      },
+      {
+        "text": "Wahlist Nr 3",
+        "kind": "signature"
+      },
+      {
+        "text": "---==000000==---",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "7": [
+      {
+        "text": "Dr C. A. Pfeiffer",
+        "kind": "signature"
+      },
+      "L. A. = Little America.",
+      {
+        "text": "It es tre remarcabil que pos li ultim guerre li interesse por li continent sud polari ha mult augmentat. Ja in li annus 1928-30 e",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "1933-35, admiral R.E. Byrd del USNavy fat du excellent expeditiones al continent sudpolari por studiar li relationes geografic, meteorologic e geologic, e por augmentar nor conossenties del richesses del suol Ma ti expeditiones es imensmen superat ae tis queles esset interprendet pos li guerre ; li nov tecnic experienties fat durant li guerre, principalmen concernent li aeronautica, dat li possibilitá extender li explorationes super plu grand regiones. Li grand interesse de omni states del munde al continent sud-polari es vermen remarcabil ; certmen li sercha por li richesses del suol es un del factores queles causa ti interesse. In li raport de su expedition de 1946-48,Byrd parla ancor del possibilitá studiar divers tecnic novationes in li arctic regiones ; certmen on pensa al possibilitá de un guerre arctic e on vole colecter experienties concernent",
+        "kind": "text"
+      },
+      {
+        "text": "li nutritura del homes in ti regiones, li aviation e li tractores usat ye un tre grand frigore e sur un suol covrit solmen de nive e glacie. Ma quelc altri expeditiones interprendet pos li guerre, monstra que it existe ancor homes queles have solmen un interesse por li geografic e altri scientic problemas.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "Li unesim grand expedition, quel esset li max grand inviat al continent suapolari, esset interprendet del US-state, e conductet de admiral Byrd ; in li annus 1946-47 tri grand gruppes de naves visitat presc li tot continent. Li gruppe principal desembarcat in Little-America, un loc del Ross-glacie-barriere al sudic fine del Ross-mare, u Byrd hat passat ja durant li annus 1928- 30 e 1933-35. Per aeroplanes, motorslittes e mem slittes traet de canes, on fat imens decovritiones in omni partes del scienties, e li experienties colectet por un restada in li polari regiones esset egalmen important. Li altri gruppes studiat li altri partes del sudpolari continent e provat far un detalliat carte",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "8": [
+      {
+        "text": "del coste del continent, quel til nu ancor es minu conosset. Solmen li sector del Weddell-mare ne es explorat.",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "Qui ne ha leet un raport del expeditiones sudpoiari, ne posse far se un image del desfacilitás. Ja li aproximation del naves al costes del continent es desfacil e mem it es absolutmen ínpossibil penetrar li zone del pacc-glacie quel protecte li coste contra presc chascun aproximation del hom. Ti cintura de paco glaciecircumda presc li tot continent ; e it es un tre grand hasará, quande un nave successa penetrar ti cintura. Solmen in li Ross-mare ti cintura es interruptet chascun annu; ma malgré to li navigatores deve haver grand patientie e experienties por penetrar li cintura mem in ti region por atinger li apert mare quel es inter ti cintura del pacc-glacie e li Ross-glacie-barriere. Mem li grand glacie-ruptores, to es li naves queles es constructet specialmen por navigar in un mare covrit de presset glacie-campes, ne posse penetrar sovente ti cintura del pacc-glacie del suáic continent ; li unesim expedition australian fallit pro li Ínpossibilitá penetrar ti cintura. Un altri desfacilitá sur li sudpolari continent (si on ha atinget li continent) es por li perfinition del explorationes li tempe quel changea in un maniere presc ínprevisibil. It es clar que on solmen posse far explorationes con aeroplanes si li tempe es calm e clar. Ma un tal tempe es rar in ti regiones, e it es solmen previsibil poc hores in avan ; e it dura solmen poc hores. Li normal tempe de ti regiones es li ciel covrit de bass nuves e li tempeste, sovente con niveada.",
+        "kind": "text"
+      },
+      {
+        "text": "Malgré ti desfacilitás li expeditiones interprendet pos li guerre havet grand successes. Mult nov regiones de montanies esset decovrit, precipue in li grand vast planes, extendet inter li Ross-mare e li Graham-lana. Ti region, quel es barrat de un inpenetrabil pacc-glacie sur li mare, esset til nu presc ínconosset. Ma hodie li aeroplanes queles volat trans ti partes del continent. dat nos tre remarcabil geografic resultates.",
+        "kind": "text"
+      },
+      {
+        "text": "Certmen, til nodie null pede de un hom ha marchat sur ti costes e sur li imens glacie-campes del interior del land.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "Tre interessant es li question, ca li continent suapolari es partit in du partes. On ha suposit que in ter li Weddell-mare e li Ross-nare es un marin juntion, talmen que li continent separa se in du ínegal partes, li un in facie de Sudamerica. Ja li explorationes de Byrd",
+        "kind": "text"
+      },
+      {
+        "text": "1933-35 fat al coste del Ross-mare, ha provat soluer ti problema. It semblat ínprobabil que ti juntion marin inter li du grand golfes existe ; nam Byrd constatat que li ostic coste del Ross-barriere leva se lentmen a un altore de quelccent metres. In li annus 1947-48 Commander F. Ronne del US-Navy fat un expedition al Graham-land, por studiar ti problema ; il desembarcat al westic coste de Graham-land e fat quelc tre important volas con aeroplanes in li max sudic partes del Weddell-mare. Il provat far un geografic carte del sudic coste del",
+        "kind": "text"
+      },
+      {
+        "text": "Weddell-mare ; e su resultates confirma li opinion que un tal juntion inter li du golfes ne existe ; nam anc Ronne constatat que al sud del Weadell-mare li glacie leva se a un altore de quelc cent metres, e, lentmen montant, it transea in grand montanies, queles extende se del au costes del Weadell-mare al sud e queles apróxima se vers li sud.",
+        "kind": "text"
+      },
+      {
+        "text": "Poc a poc li sidpolari continent revela su visage : ma certmen ancor mult expeditiones deve esser fat til que on conosse exactmen ti interessant parte del terra. Un imens glacie-planura covri presc li tot continent, e solmen li montanial regiones monstra nos de quel geologic formationes li subsuol es constructet. It es principalmen li costes del Ross-mare e del Graham-land, e li grand montanies queles extende se del Ross-mare al sud, queles da nos li possibilitá far explorationes geologic. Certmen, on ha trovat por exemple carbon in li Queen Maud Range, a un latitudine de 85° sud. Esque on va trovar un die cités de exploratores de ti richesses in ti strangi parte del terra? Dr C.A.P.",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "9": [
+      "Un classification rational del homan tipes.",
+      {
+        "text": "Li filosofes de omni témpores ha sempre tentat diferentiar general tipes inter li diversitá del natura homan.",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "Li prim classification conosset es ti de Hippocrates qui apoyat se sur li notion del \"humor\". Al quar elementes : aer, foy, terre e aqua, queles esset considerat quam li fundamentes de omni córpores, corespondet quar humores del vivente : bilie, nerve, limfe, sangue.",
+        "kind": "text"
+      },
+      {
+        "text": "Secun li predominantie de un de ti humo- servose res in li structura del individue, noi ceqtric posse descrir un bi- 180 liose, un nervose, un sanguinico o un limfatico.",
+        "kind": "text"
+      },
+      {
+        "text": "natico",
+        "kind": "text"
+      },
+      {
+        "text": "Durant long témpor li scientie contentat se del conossentie de ti quar tipes homan.",
+        "kind": "text"
+      },
+      {
+        "text": "Ma hodíe, durante que li studie del quar elementes ha esset abandonat e mantenet se solmen in ocultisme quam simboles del quar aspectes del universal materie, li conception del temperamentes ha infortiat e developat se.",
+        "kind": "text"
+      },
+      {
+        "text": "Evidentmen li modern fisiologie ne posse admisser sin discussion li notion del humor sub su form primitiv. On prefere hodíe parlar de",
+        "kind": "text"
+      },
+      {
+        "text": "\"sistemas\" : sistema nervosi, digestiv, etc. Ma li decovrition del hormones (secretiones del glandules endocrin) queles circula in li sangue e regula nor diferent status fisiologic, ha redat nn base material al tese humoral.",
+        "kind": "text"
+      },
+      {
+        "text": "Mult autores ancor hodíe considera li classification hippocratic quam valid. Dr Perriot, in particulari, analisa in li córpor quar functiones primordial de chascun vivente : 1) Li nutritivitá quel secura li aporte del materiales necessi a nor córpor, 2) li sexualitá quel permisse li reproduction del ente, 3) li perceptivitá quel informa pri li medie exterior, 4) li reactivitá quel permisse acter sur",
+        "kind": "text"
+      },
+      {
+        "text": "ti exteriori medie. Chascun de ti quar functiones es predominant in un del tipes homan : noi have sempre li quar fundamental tipes classic, presentat ci in li órdine :",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "limfatic, sanguinic, nervosi e biliosi.",
+        "kind": "text"
+      },
+      {
+        "text": "Un altri modern classification es ti de Dr Allendy, fundat sur li reactiones fisiologic in lor corespondentie con li morfo- 90% logie. Allendy distinte li individues \"tonic\", presentant un ac-Bilioso tivitá considerabil con un grand energie (e to por li fisiologic láte- 0º re) e li individues",
+        "kind": "text"
+      },
+      {
+        "text": "\"plastic\", representant excen! un developament corpo-Sanquni ral maximal (por li morfologic látere). Il conclude de ta quar combinationes de tipes: 970% 1) Li tonic-plastic co-Cadran del caracteres respondent al sanguinosi, 2) li tonic-aplastic, corespondent al' biliosi, 3) li atonicplastic, corespondent al limfatico, e 4) li atonic-aplastio, corespondent al nervosi. Ti sintese es dunc solmen un modern adaptation del hippocratic teories.",
+        "kind": "text"
+      },
+      {
+        "text": "Noi va citar ancor li classification de Sigaud, quel es fundat precipue sur li morfologie. Ti autor studia egalmen quar tipes: respirativ, digestiv, muscul ri, cerebral e except por li tip respirativ qui ne coresponde exactmer: al sanguinosi, noi retrova li hab. tual distintion e li habitual caracteres de chascun temperament.",
+        "kind": "text"
+      },
+      {
+        "text": "Ti ultim classification ha esset completat per ti de Kretschmer qui ha etablisset li corespondenties inter li morfologie e li psicologie. In facte, secun Kretschmer, noi have du fundamental temperamentes : li cicloid e li schizoid, e chascun de tis-ci presenta un form de sanitá e un form maladiv.",
+        "kind": "text"
+      },
+      {
+        "text": "Inter li cicloides on descri individues con natura activ, sociabil, con spíritu apertet. Ili in prim es",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "10": [
+      {
+        "text": "fervid por coses concret. Ili es anc nominat \"extra-vertet\", pro lor caractere expansiv. In contra, li schizoides es individues de caractere retractiv, poc sociabil. Lor activitá inteleotual es grand, ma ili lassa poc vider de se self : ili es \"intra-vertet\".",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "Chascun de ti classificationes es dunc ligat directmen o indirectmen al tradition hippocratic e it es ti conceptiones queles ha dat nascentie al idé de un nov representation del natura homan in li diversitá del temperamentes e del caracteres.",
+        "kind": "text"
+      },
+      {
+        "text": "Si noi dessina li classic schema del quar temperamentes : biliosi, nervosi, limfatic e sanguinic quam un disco sur quel noi vide li oposition biliosi-limfatic de un parte, e nervosi-sanguinic del altri parte, noi posse considerar li existentie de un graduation ael caracteres sur li disco, graduation quel marca li diferent intermediari aspectes del personalitá. Por exemple li caracteres del bilioses va esser representat sur li cadran per omni gradus inter O e 90. Noi va usar, departente de ta, un sistema de coordinates polari u chascun \"punctu caracteral\" va esser definit per un angul de centre 0 indicant li gradu sur li scale del caracteres, e per su distantie al centre O indicant li valore del \"intensitá\" de ti caractere. Altrimen dit, noi descri un infinitá de \"trates\" del caracteres queles va esser plu o min salient secun li tip studiat. Li totalité del punctus caracteral de individue",
+        "kind": "text"
+      },
+      {
+        "text": "trova se dunc sur un curve quel noi va nominar \"curve individual\".",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "Nor observationes ha ductet nos a representar li majorité del inai. vidues per un elipse. In facte, li max grand númere del entes homan ne es constructet sur un sol tip, ma possede omni caracteres del disco con intensitá plu o min grand. In general noi trova du caracteres principal queles es li poles del individue.",
+        "kind": "text"
+      },
+      {
+        "text": "Secun li form o li situation del curve in un region o un altri del disco, e secun li superficie covrit per ti curve noi va distinter a) Li centricos, de queles li curve trova se circum li centre O : Ili es individues bon equilibrat con harmonie in córpor e in mente. b) Li excentricos : Tis qui trova se in li dextri parte del figura (dominia del bilioses e del sanguinicos) es extravertet e tis del levul parte intravertet.",
+        "kind": "text"
+      },
+      {
+        "text": "Li individues de queles li superficie representativ es micri have poc personalitá (noi va dir que ili have poc \"stoff\") e li individues queles have un grand superficie representativ va haver potentialitás plu grand. Talmen per un sol regard al schema representativ del individue noi va posser conosser omni particularitás del temperament con omni nuancies util. Ti metode grafic, quel posse in céteri aplicar se a numerosi notiones in altri dominias, aporta dunc un practic complement al conossentie del hom.",
+        "kind": "text"
+      },
+      {
+        "text": "Dr G. Morin",
+        "kind": "signature"
+      },
+      {
+        "text": "1(Villefranche-sur-Mer, Francia)",
+        "kind": "text",
+        "endColumns": true
+      },
+      "Li númere de persones queles ne have li possibilitá comprar un foto-aparat es tre grand e mani possessores de aparates oblivia les in un tiruore quande ili departe al campania, mare o montania. Ti du constatationes ductet un american societé a promoer li vende de un foto-aparat de carton, a tre modic precie, quel on posse obtener partú, in li buticas de foto-articules, li drogue-butícas, li jurnal-venderías etc. Ti aparat es vendit cargat, e pos har tirat 12 fotos, li comprator inscri su nómin e adresse, glutina un postmarca sur it e jetta it in alcun post-bux. Pos quelc dies, il recive per li posta li clichés e li copies agrandat del formate 76 x 102 mm. Li societé quel cuida pri li developation del clichés, e de quel li adresse es printat sur li aparat, posi un nov covritura de carton sur li aparat e mette it denov in circulation, pos har cargat it de un nov film. Secun information del revúe Business Week, it es li Photo Pac Camera",
+      "Manufacturing Co de New York quel promoet ti nov metode e cuida pri omni operationes.",
+      {
+        "text": "Geo Listens (trad. L.M.G.)",
+        "kind": "signature"
+      }
+    ],
+    "11": [
+      {
+        "text": "Dr C.A. Pfeiffer",
+        "kind": "heading"
+      },
+      "Li homes sovente questiona pri un possibil influentie del sole al vive homan. Certmen, on save, que in ultim fine li tot vive depende del sole, de su calore e su radiation. Ma noi ne questiona pri ti selfevident dependentie, ma pri ti influenties queles sovente esset assertet, sovente negat.",
+      "Si noi observa li sole durante pluri annus, e precipue con li divers instrumentes special, constructet del astronomes, noi aprende que li sole ne es un córpor radiant annu pos annu con un absolutmen constant intensitá. Noi observa divers strangi processes queles eveni sur li superficie del sole. Ti processes, tre variabil secun lor maniere e secun lor intensitá in parte catastrofal, noi ne posse imaginar nos in lor grandiosi forties e violenties. Li telescop monstra nos solmen macules, queles es grand locs u reye un temperatura inferior a ti del altri partes del sole-superficie. Ma li plu complicat instrumentes del astronomes desvela ancor altri strangi processes sur li sole, li protuberanties e li filamentes, grand eruptiones de extrem calid gas-masses, queles es jettat con un imens velocitá in li spacie del cosmo.",
+      "Desde pluri annus li astronomes del terra observa li sole chascun die per omni ti complicat aparates, talmen que noi possede un continui serie de observationes, e on posse dir, que nuil process sur li sole va maner ínobservat. On anc aprendet e mesurat, que cert grand fenomenes sur li sole have un grand influentie sur li terra e su atmosfere. It existe principalmen du diferent sortes de radiation, queles varia su intensitá imensmen, quande grand protuberanties eclata sur li sole. Tis ne es li radiationes visibil, ma li talnominat ultraviolett luce e li radiation corpusculari. Li radiation ultraviolett es un electromagnetic oscillation (simil al visibil luce) con un tre curt unde-longore. In contrarie a to li radiation corpusculari consiste in un currentie de atomes e iones, queles es ejettat del sole in un velocitá de looo - 2ooo kilometres per seconde. Poy li homes sur li terra observa un grand agitation in li magnetic agullie del compasses; on nómina tal variationes del magnetic agullie un magnetic tempest. E altri scientistes, e anc li radioamatores save que durante tal eruptiones sur li sole, on ne posse audir li radioprogrammasemisset por exemple de America a Europa.",
+      "Ma ti perturbationes sur li sole possede anc un grand influentie al vive homan. Ja li conosset professor B.Düll ha monstrat que li númere del mortes es plu grand, quande tal radiationes corpusculari e ultraviolett veni del sole. Por explorar ti relationes, il usat un tre grand materiale basat sur li morte de pluri loooo homes in divers cités. Ma su labores ne esset fundat sur un base absolutmen secur. In li ultim annus noi fat denove tal explorationes, e noi posset pruvar que precipue li radiationes ultraviolett, queles es spontanmen jettat del sole durante grand eruptiones sur su central superficie, have un tre grand e mal influentie sur li nervosi sistema vegetativ del homes. Noi aprendet que mult casus de infractes de cordie (un maladie aparient tre subitmen e maxim sovente causant li morte) coincide con tal eruptiones sur li sole, li influentie de queles sur nor terra noi mesurat con un tre sentibil magnetic agullie quel registrat su variationes sur un fotografic paper. E anc altri maladies tormentant nos subitmen e interrelatet con functiones del sistema vegetativ del nerves, es influentiat del egal fenomenes sur lisole."
+    ],
+    "12": [
+      "Hodie noi save to, ma noi apen posse etablisser alquel protection contra ti efectes. E noi anc ne posse advertir li homes, nam si un eruption eclata sur li sole, li efecte sur li terra atinge nos pos solmen 8 minutes. Pro to noi deve portar ti strangi influenties del sole con grand patientie, e solmen li scientistes joya que ili trovat un nov fenomene in li relationes inter li cosmo e li hom.",
+      {
+        "text": "Dr C.A. Pfeiffer",
+        "kind": "signature"
+      },
+      "Li 30 novembre 1950 evenit li prim vola del francesi planator \"Emouchet\" del firma Minnie Aviation, equipat de quar pulso-reactores SNEcMa, gruppat per du, sub li ale de chascun látere del fuselage.",
+      "Li pulso-reactor es un ex li max simplic e max facil a realisar inter li propulsores per reaction. In ti tip de motores, in seque de lor principie self, li inpulsion al fix punctu es quasi null. Li functionament es possibil solmen quande li aparat ha atinget un cert rapiditá. Pro to, ili deve esser projectet in li spacie, per un avion portatori, per raketes o per catapult. Li turbo-reactores queles equipa li actual reactionaviones besona un compressor. In contrari, che li Escopette, li impulsion al fix punctu sufice por que li avion mey startar sol, prender su rapiditá e exvolar per su propri medies. Li pulso-reactor consiste in un tub de stal-tol, long de circa du metres, de quel li avanparte contene un ex-plosion-chambre con un ignition-candel, un injector de benzin e un lever de regulation. Li córpor del tub have dilatat e strettat partes, in queles jace li secret. In li casu del experiment, li startation es obtenet per un pistol ye compresset aer, quel, insoflant aer in li bocca de intrada fa startar li fenomen. Un tre sonori ronca es audit. Li Emouchet rula, prende rapiditá, exvola e vola sam quam un avion con motor. Chascun tub pesa 4,5 kg e da 10 kg de inpulsion, it es circa 10 Cv. Li consumation de benzin es poc superior a ti del turbo-reactores actualmen in servicie. It posse functionar per kerosen o gas-oleo. Existe null movet pezzas, null glit-valve e null clapp. Quande on regarda in un extremitá, on vide li jorn--luce in li altri. In li surtida li gases de escapament es presc frigid e on posse posir li manu apert sin haver li impression de brulada. In li classic turbo-reactores, li temperatura del gases in li surtida es circa 6oo°.",
+      "Li aparate posse ja esser utilisat por li propulsion de planatores e levi aviones. Por li aparates de guerre autopropulsat, it es li ideal motor, robust, poc custosi e facil a constructer. It sembla que un decisiv etappe es preterpassat.",
+      {
+        "text": "Lismar",
+        "kind": "signature"
+      },
+      "Idealisme augmenta in direct proportion al distantie del problema.",
+      {
+        "text": "John Galsworthy",
+        "kind": "signature"
+      },
+      "Yo besonat 15 annus por decovrir que yo ne have alcun talent scritori, ma yo ne posset abandonar, pro que tande yo ja esset celebri.",
+      {
+        "text": "Robert Benchley",
+        "kind": "signature"
+      },
+      "It existe sempre un facil solution por omni problemas homan - elegant, plausibil e fals.",
+      {
+        "text": "H.L. Mencken",
+        "kind": "signature"
+      },
+      "Botanica es li arte insultar li flores in grec e latin.",
+      {
+        "text": "Alphonse Karr",
+        "kind": "signature"
+      },
+      "Experientie es li nómine quel chascun da a su erras.",
+      {
+        "text": "Oscar Wilde",
+        "kind": "signature"
+      },
+      "Nequó es jamá acompleet de un comité except si ti-ci consiste ex tri membres de queles un es per hasarde malad e un altri absent.",
+      {
+        "text": "Hendrik van Loon",
+        "kind": "signature"
+      }
+    ],
+    "13": [
+      {
+        "text": "De témpor a témpor, durant nor reposa, noi observat li labor assiduosi del formica. Yo trovat nequó nov in il - certmen nequó capabil capabil changear mi opinion pri ii. It sembla me que, concernent su inteligentie, li formíca es un avie strangimen supervaluat. Yo ha studiat li formica ja durant mult estives e yo ancor ne ha incontrat un sol formíca quel sembla haver plu mult san rason quam un morit tal. Yo certmen aconosse su assiduositá: it es li creatura max laboraci in li munde - quande alqui regarda ma to quo yo reprocha le es su total manca de san rason. Il surti por serchar nutritura, trova un raptage e poy quo il fa? Retornar a su hem? No, il ea in omni possibil directiones except ti de su hem. Il ne save u es su hem. Forsan it dista solmen de un metre, totmen egal, il ne save trovar it. Il fa su captura, quam yo dit; generalmen it es alquó havent ne li minim valore, ni por il ni por quicunc. Presc sempre ti raptage es sett vezes tro grand quam it vell dever esser; ii formica leva it in li aer con grand fortie e departe - ne vers su hem, ma in li direction oposit, ne calmmen e reilectetmen, ma con un hasta desordinat e fortie-exhaustori.Il trova un lápid sur li via e, vice circumear li obstacul il grimpa sur it, retromarchante e tirante li captage detra se, recade sur li altri látere, salta up in colere, sucussa li polve de su vestes, sputa in li manus, recapte su proprietá furiosimen, pussa it in un direction, poy in li altri, glissa it super se durant un moment, retorna se e tira it pos se un aitri moment, deveni sempre plu furiosi, hissa it in li aer e tira it denov in un totalmen altri direction, ariva a un malherbe, e il nequant pensa circumear it. No, il deve grimpar sur it, e il grimpa sur it, trae su invalorosi proprietá tii li cúlmine; quande li ariva ta, il trova que it ne es li just ioc. jetta un circumregarde sur li scenerie e retrogrimpa a bass o",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "recade sur li terra e redeparte ancor un vez - quam sempre in un nov direction. Ye li fine de un demi- hor 11 trova se in un loc distant de quelo centimetres de n il ha departet in comensa e deposi su captage. Durant ti demi-hor il ha percurret li tot terren situat intra un circul de 2 m del punctu de departe e grimpat sur omni lápides e malherbes queles il incontrat.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "Nu il terge li sudore de sn broves, streca su gambes e redeparte sin direction, in li sam grand hasta. Il traversa, zigzi.gante, un grand parte de terren e bentost mispassua sur li sam captage. Il ne memora har jamá videt it antey; il regarda circum se por vider quel es li via quel ne ducte a su hem, recapte su pacca e departe. Il ea tra li sam aventuras queles il havet antey; finalmen halta por reposar e un amico rejunte le. Naturalmen li amíco trova que un gambe de locust del annu precedent es un nobli aquisition e informa se pri u il trovat it. Evidentmen li proprietario ne memora exactmen de u il have it, ma il pensa que it deve esser \"alcú in ii circumitá\" Li amico oferta se strax por auxiliar le transportar it ad-hem. Poy li du formícas capte li du oposit extremitás del gambe de locust e comensa tirar per omni lor forties in oposit directiones. Bentost ili reposa e interconfere. Ili decide que alquó ne es in órdine, ma ili ne successa decovrir quó. Poy ili reprende li labor, just quam antey. Sam recultate, sequet de mutual recriminationes. Visibilmen chascun acusa li altri esser un obstructionist. Ili calentija e li discussion degenera in combatte. Ili strettmen interlacea se e mordi se reciprocmen li machuores. Poy ili rula e cade sur li suol til que un del antagonistes perdi un corne o un gambe e retira se por reparar li damage. Poy ili reconcilia se e recomensa li labor in li sam idiotic maniere, ma li mutilato es handicapat; quantcuno il tira, li altri fortrae li captage, con su",
+        "kind": "text",
+        "endColumns": true
+      }
+    ],
+    "14": [
+      {
+        "text": "colego ye li extremitá de it. Vice abandonar li lucte, ti-ci crampona se al pacca e contusiona su tibies sur omni obstacules queles il incontra. Plu tard, pos que li gambe de locust ha esset traet un novi vez sur li sam conosset terren, li formícas abandona it in aproximativmen li sam loc u it jacet in comensa. Ili inspecte it atentivmen e decide que, omnicos considerat, un sicc gambe de locust es un povri specie de proprietá e poy chascun redeparte in un altri direction por vider esque il ne posse trovar un old clove o alquó altri suficentmen ponderosi por promesser divertiment e in sam témpor suficentmen invalorosi por provocar in un formíca li desir posseder it.",
+        "kind": "text",
+        "columns": 2
+      },
+      {
+        "text": "In li Nigri Foreste yo videt un formica ofertar un exhibition del supra specie con un mort arané adminim 10 vezes plu ponderosi quam il self. Li arané ancor ne esset completmen mort, ma ja tro debilisat por posser ofertar ancor resistentie. Il havet un corpor del grossore de un pise. Li iitt formica, - vidente que yo observat le - retornat ie sur li dorse, plantat su dentes in su gurgul, hissat le in li aer e departet vigorosimen con il, mispassuante sur litt lápides, marchante sur li gambes del arané, desembarassante se de ili, tirante le in retro, glissante le super se, traente ie sur lápides de i0 centimetres de altore vice circumear les, grimpante sur malherbes duanti vez plu alt quam il self e saltante a bass de lor sómmites - por finalmen abandonar le in li medie del via por esser confiscat de un altri idiote de formica quel desirat haver le.",
+        "kind": "text"
+      },
+      {
+        "text": "Yo mesurat li via quel ti ásino percurret e arivat al conclusion que to quo il compleet in 20 minutes vell equivaler - relativmen al hom - aproximativmen li sequent performantie: ligar junt du cavalles pesant ca. 400 kiios chascun, portar les sur un distantie de 600 metres sur (ne circum) bloccos de petre de 2 m de altore e, durant li viage, grimpar sur e saltar de li sómmite de",
+        "kind": "text"
+      },
+      {
+        "text": "un precipitie quam li Niagara e tri turres de eclesia, chascun alt de 30 metres, poy deposir li cavalles in un loc exposit sin nequi por supervigilar les, e departer por serchar delicie in un altri idiotic miracul pro simplio vanitá.",
+        "kind": "text",
+        "nextColumn": true
+      },
+      {
+        "text": "It es, desde poc témpor, scienticmen pruvat que li formica ne constitue alcun reserves alimentari por li hiverne. To va til un cert gradu changear li opinion quel noi have pri il. Il ne labora, except quande alqui regarda le, e anc tande solmen quande li observator sembla esser un amator de scientie natural inexpert quel sembla far noticies. To equivale un duperie e lede su reputation che li scoles de soledi. Il ne have suficent inteligentie por saver distinter inter quo es bon por manjar e quo ne. To trahi su ignorantie e fa le perdir li respecte del munde. Il ne posse circumear un trunc e retrovar li via ad-hem. To demonstra su idio tie e, unvez que ti facte damageant es definitivmen etablisset, persones rasonabil plu ne va admirar le e li sentimentales va cessar dorlotar le. Su mult laudat industriositá es solmen un efecte de vanitá e it es sin utilitá, pro que il nequande successa retrovenir in hem con quocunc il departe in comensa. To anihila li ultim parcelle de su reputation e totalmen destructe su grand usabilitá quam agente moral, nam li pigrones va nu hesitar prender ie quam modelle.",
+        "kind": "text"
+      },
+      {
+        "text": "It es un cose extraordinari e incomprensibil que un humbug tam manifest quam li formica ha successat dupar tant mult nationes e que ti fraude ha posset esser mantenet durant tant mult eras sin esser decovrit.",
+        "kind": "text"
+      },
+      {
+        "text": "Ex: A Tramp Abroad de Mark Twain",
+        "kind": "text"
+      },
+      {
+        "text": "trad. A.M.",
+        "kind": "heading",
+        "endColumns": true
+      }
+    ],
+    "15": [
+      "dales e desde tri annus adjuntet un litt motor. Pos long experimentes it ameliorat li nov automobilette, quel have li avantage de precie modic e es plu comfortabil quam un motociclette con lateral carre. In fact it es constructet de motociclette-partes ja experientiat. Total longore 2.45 m., largore 1.13 m., altore (sin capot) 1.20 m., rot-distantie l.70 m., escartament del rotes 0.98 m. Póndere ciroa 150 kg.",
+      {
+        "text": "L.M.G.",
+        "kind": "signature"
+      },
+      "In li nró de januar 1951, sub li cap de caderne un regretabil erra escapat a nor atention : Vu deve leer januar 1951, Nr A.159 (vice 1950).",
+      "In li ultim págine (págine 16), in li liste del agentes de Cosmoglotta esset omisset nor nov agente in Germania :",
+      "Librería Robert M8ller, Heidelberger Strasse 48, STUTTGART-CANNSTaTT. (pch. Stuttgart 6 88 61). Omni payamentes destinat al Interlingue-Institute, CHEsEAux s/Lausanne, deve esser inviat a ti adresse.",
+      "Noi peti omni abonnates payar lor abonnamentes tam rapidmen quan possibil sive a nor agentes, sive directmen a Cheseaux. Noi save que hay che quelc abonnates desfacil situation financiari : Noi peti les informar nos pri lor desfacilitás e noi va patientar por lor payament e permisser les far it in pluri rates secun lor desires. Noi insiste tamen por que ili fa nos conosser ti desires e talmen evitar ínutil reclamationes.",
+      "Custa del abonnament 1951 :",
+      "Sviss Fr. 8.- = 13 s. 4 d. = Fr. 640.- franc. = ned.fl. 7.- = 2 dollars = DM 10.- = Lit. 1200 = Fr. 70.- belg = sved Kr. 9.60 = dan Kr. 13.20 = norv. Kr. 13.20 = Kčs 90.- = pol.zloty 700.- = Soviet rubles 8.--.",
+      "AnCor un petition : RECRUTA ADMINIM UN NOV ABONNAMENT IN I95l!",
+      "Noi rememora li sequent libres o brochuras recentmen editet :",
+      "INTERLINGUE DIE WELTSPRACHE, 256 págines, brochat, Fr. 5.- afrancat.",
+      "DIE EUROPAISCHE SPRACHE ENTSTEHT, de W. Blaschke, Fr. 1.1O afrancat.",
+      "UNE LANGUE AUXILIAIRE? POURQUOI? L'INTERLINGUE, langue de compréhension immédiate, de Paul Laeng, Fr. O.30 afrancat.",
+      "Li prospecte 8 G., du págines, format Cosmoglotta, bon printat, just esset editet por li landes de german lingue. Ples demandar it a Cheseaux o a nor agente in Stuttgart.",
+      "Anc nov prospectes ha esset printat in anglesi, dan, etc. Ne omisse usar les in vor lettres destinat a extrania. Interlingue-Institute",
+      "Ti long atendet dictionarium ha aparit e li Interlingue-Institute in Cheseaux posse liverar it al sequent conditiones : Export-edition (ropulari) Fr. i3.30 e luxu-edition Fr. 21.80 (ligat e printat sur special pa per). Solmen comendes payat anticipatmen es executet.",
+      "CONTENETe : Dr Knud H. Krabbe : Nu li scientie mey haver su propri lingue -) Dr G. Morin : Li mesura del angules. - Paul Laeng: Li curiosi munde del atomes e del molecules. - Dr C.H. Pollog : Miscomprendet scientie. - Wahlist Nr 3: Lege natural del historie del progress - e Interlingue. Dr C.A. Pfeiffer : Li continent sudpolari. - Dr G. Morin : Temperamentes e caracteres. - Geo Listens: Foto-aparates de carton. - Dr C.A. Pfeiffer: Li sole e li homan vive. Lismar: Prim provas del \"Escopette\" con li motor \"forn-tub\". –1 MARK TWAIN : Un scientic fraude - li formica.",
+      "G. Aguiré : Li automobil del coidealist. - L.M.G. : Li automobilette Ch.",
+      "Mochet 125 ccm.",
+      "Redaction e Administration : Interlingue-Institute, CHESEAUX s/Lausanne"
+    ]
+  }
+}

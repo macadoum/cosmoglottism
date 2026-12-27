@@ -16,6 +16,9 @@ data-view="{{ b.view }}" data-leaf="p-{{ b.view }}"{% if b.anchor|default %} id=
       <h2 id="{{ a.id }}-title" data-view="{{ a.view }}" data-leaf="p-{{ a.view }}">{{ a.title }}</h2>
       {% for b in a.blocks %}
         {% if not viewer and b.folio|default %}{{ _self.marker(b, false) }}{% endif %}
+        {%- if b.columns|default %}<div class="print-columns" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:0 1.35rem;align-items:start"><div style="min-width:0;overflow-wrap:anywhere">
+        {%- elseif b.nextColumn|default %}</div><div style="min-width:0;overflow-wrap:anywhere">
+        {%- endif %}
         {% if b.segments|default %}
           <p>
             {%- for s in b.segments -%}
@@ -25,6 +28,16 @@ data-view="{{ b.view }}" data-leaf="p-{{ b.view }}"{% if b.anchor|default %} id=
               <span data-scan-segment {{ _self.position(s) }}>{{ s.text }}</span>
             {%- endfor -%}
           </p>
+        {% elseif b.cells|default %}
+          <p {{ _self.position(b) }} role="table" style="overflow:auto;text-align:left;text-indent:0;max-width:100%;overflow-wrap:anywhere">
+            {%- for row in b.cells -%}
+              <span role="row" style="display:grid;grid-template-columns:repeat({{ row|length }},minmax({{ row|length > 6 ? "1.5em" : "4.5em" }},1fr));gap:.5em">{% for cell in row %}<span role="cell">{{ cell }} </span>{% endfor %}</span>
+            {%- endfor -%}
+          </p>
+        {% elseif b.translation|default %}
+          <p {{ _self.position(b) }} style="white-space:pre-wrap;text-align:left;text-indent:0;margin-inline-start:18%;margin-top:0">{{ b.text }}</p>
+        {% elseif b.verse|default %}
+          <p {{ _self.position(b) }} style="white-space:pre-wrap;text-align:left;text-indent:0"><em>{{ b.text }}</em></p>
         {% elseif b.runs|default %}
           <h3 {{ _self.position(b) }}>{{ b.text }}</h3>
         {% elseif b.footnote|default %}
@@ -33,7 +46,7 @@ data-view="{{ b.view }}" data-leaf="p-{{ b.view }}"{% if b.anchor|default %} id=
           <p {{ _self.position(b) }} class="edition-credit"><em>{{ b.text }}</em></p>
         {% else %}
           <p {{ _self.position(b) }}{% if b.dash|default %} class="dash-line"{% endif %}>{{ b.text }}</p>
-        {% endif %}
+        {% endif %}{% if b.endColumns|default %}</div></div>{% endif %}
       {% endfor %}
     </section>
   {% endfor %}
