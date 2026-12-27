@@ -45,6 +45,18 @@ class DigestTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Total'):
                 api.inventory('/deploys/demo/files')
 
+    def test_config(self):
+        config = {api.CONFIG: api.SEED[api.CONFIG]}
+        with self.assertRaisesRegex(ValueError, 'règle'):
+            api.protect(config, {api.CONFIG:sha(b'local')}, set())
+        with self.assertRaisesRegex(ValueError, 'Chemin'):
+            api.safe(api.CONFIG)
+        pages = [([dict(path=api.CONFIG,sha=config[api.CONFIG])],
+                  {'Link':'<url?page=2>; rel="next", <url?page=2>; rel="last"'}),
+                 ([dict(path='/a',sha=sha(b'a'))],{})]
+        with patch.object(api,'call',side_effect=pages), patch.object(api,'validate'):
+            self.assertEqual(api.inventory('/deploys/demo/files'), {**config,'/a':sha(b'a')})
+
     def test_resume(self):
         data = b'public'
         key = sha(data)

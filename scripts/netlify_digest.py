@@ -15,7 +15,11 @@ SITE = '76a640f1-20c4-41bc-9a6b-bfe683375311'
 API = 'https://api.netlify.com/api/v1'
 PROJECT = '/sites/' + SITE
 MEDIA = re.compile(r'^/(?:thumbnails|facsimiles|lectura/(?:scans|preview)|jonathan/(?:dessins|img|audio))/|\.(?:webp|jpe?g|gif|png|pdf|svg|mp3|woff2)$', re.I)
-SEED = {'/js/theme.js': 'cfe000d19b2c85e151524e9d15f3e0811ddc997d',
+CONFIG = '/netlify.toml'
+# Configuration réservée du bundle d'origine. Ne jamais substituer le fichier
+# local, qui appartient à un autre mode de compilation.
+SEED = {CONFIG: 'ad328904a7b995127a4c6b13882000a98dab5659',
+        '/js/theme.js': 'cfe000d19b2c85e151524e9d15f3e0811ddc997d',
         '/lectura/reader.js': 'b1e42134fa0ac6c511d719192e8c9d5e2c917796',
         '/lectura/b105/issue.json': '0216d6fef0ecb10bfdc1ba0b02c05d7e2376fd78',
         CHAPTER: '744897e3c4d7feff6a3cc5ba0466dd8b6729b748'}
@@ -75,21 +79,42 @@ def safe(path):
 
 
 def inventory(endpoint):
-    files = {}
-    page = 1
-    while True:
-        rows, head = call(endpoint + f'?per_page=1000&page={page}', headers=True)
+    def fetch(page):
+        rows, head = call(endpoint + f'?per_page=100&page={page}', headers=True)
         require(isinstance(rows, list) and rows, 'Liste tronquée')
+        return rows, head
+
+    files = {}
+    def append(result):
+        rows, head = result
         for row in rows:
             path = row['path']
-            safe(path)
+            if path == CONFIG:
+                require(row['sha'] == SEED[CONFIG], 'Configuration Netlify inconnue')
+            else:
+                safe(path)
             require(path not in files and re.fullmatch('[a-f0-9]{40}', row['sha']), 'Doublon ou SHA invalide ' + path)
             files[path] = row['sha']
-        if not re.search(r'rel="?next\b', head.get('Link', '')):
-            total = head.get('X-Total-Count')
-            require(not total or int(total) == len(files), 'Total incohérent')
-            break
-        page += 1
+        return bool(re.search(r'rel="?next\b', head.get('Link', '')))
+
+    first = fetch(1)
+    more = append(first)
+    last = re.search(r'[?&]page=(\d+)>;\s*rel="?last\b', first[1].get('Link',''))
+    if last:
+        count = int(last[1])
+        require(1 <= count <= 1000, 'Nombre de pages incohérent')
+        with concurrent.futures.ThreadPoolExecutor(8) as pool:
+            for result in pool.map(fetch, range(2, count + 1)):
+                require(more, 'Pagination interrompue')
+                more = append(result)
+        require(not more, 'Pagination incomplète')
+    else:
+        page = 1
+        while more:
+            page += 1
+            more = append(fetch(page))
+    total = first[1].get('X-Total-Count')
+    require(not total or int(total) == len(files), 'Total incohérent')
     validate(files)
     return files
 
@@ -116,7 +141,7 @@ def fingerprint(files):
 def protect(old, new, removed):
     require(old.keys() - new.keys() == set(removed), 'Suppression imprévue')
     for p in old.keys() | new.keys():
-        if MEDIA.search(p) or p in ('/_headers','/_redirects'):
+        if MEDIA.search(p) or p in (CONFIG,'/_headers','/_redirects'):
             require(old.get(p) == new.get(p), 'Média ou règle modifié ou absent ' + p)
     validate(new)
 
@@ -137,11 +162,13 @@ def reference(dep):
         files = inventory('/deploys/' + deploy + '/files')
         require(files == inventory(PROJECT + '/files'), 'Inventaires site et déploiement différents')
     if deploy == DEPLOY:
+        require(fingerprint(files) == '61c503ef7a5abdb28dd77cd213fd88ccacdff6eb463579cd8cbc57d3d418284d',
+                'Inventaire différent de la production initiale')
         require(SEED.items() <= files.items(), 'Les témoins publics ne correspondent plus à bc0106a')
     else:
         require(fingerprint(files) == match[2], 'Empreinte du manifeste différente du titre')
     if deploy == DEPLOY:
-        require(sum(not p.startswith('/pagefind/') for p in files) == 20933 and
+        require(sum(not p.startswith('/pagefind/') for p in files) == 20934 and
                 sum(p.endswith('.pf_fragment') for p in files) == 512,
                 'Nombre de fichiers différent du modèle initial, vérifier les écarts')
     return ref, files
