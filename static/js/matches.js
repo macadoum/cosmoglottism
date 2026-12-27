@@ -1,4 +1,5 @@
-const blockSelector = 'summary, h2, h3, h4, h5, h6, p, li, th, td, pre, blockquote, .footnote';
+// Two inline fragments of a single paragraph can belong to different scans.
+const blockSelector = 'span[data-scan-segment], summary, h2, h3, h4, h5, h6, p, li, th, td, pre, blockquote, .footnote';
 const ignored = '[data-edition], [data-pagefind-ignore="all"], .printed-page-end';
 
 function fold(character) {

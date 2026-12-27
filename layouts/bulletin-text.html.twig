@@ -1,4 +1,6 @@
-{% for provisional in [false,true] %}
+{% if issue.revised|default(false) and not issue.hasOCR %}
+  {% include 'continuation-articles.html.twig' %}
+{% else %}{% for provisional in [false,true] %}
   {% set parts = bulletin.articles|filter(a => a.ocr == provisional) %}
   {% if parts|length %}
   <div class="{{ provisional ? 'ocr-supplement' : 'transcription' }}" {% if viewer %}data-pagefind-ignore="all"{% else %}data-pagefind-body{% endif %}>
@@ -37,3 +39,4 @@
   </div>
   {% endif %}
 {% endfor %}
+{% endif %}

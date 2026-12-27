@@ -268,6 +268,32 @@
       "title": "Articules por Cosmoglotta"
     }
   ],
+  "dr-pierre-matthey": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 185",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg185",
+      "signed": "Dr. Pierre Matthey",
+      "anchor": "art-1",
+      "path": "/lectura/cg185/",
+      "title": "Contra li tonsillectomie"
+    }
+  ],
+  "hans-peter-rusch": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 185",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg185",
+      "signed": "Hans Peter Rusch",
+      "anchor": "art-1",
+      "path": "/lectura/cg185/",
+      "title": "Contra li tonsillectomie"
+    }
+  ],
   "rene-chabaud": [
     {
       "year": 1955,
@@ -291,7 +317,7 @@
       "signed": "Pierre Bondelu",
       "anchor": "art-7",
       "path": "/lectura/cg185/",
-      "title": "Interlingue Memorandum"
+      "title": "«Interlingue Memorandum»"
     }
   ],
   "l-boutreux": [
@@ -318,6 +344,17 @@
       "anchor": "art-10",
       "path": "/lectura/cg185/",
       "title": "China abandona li pictografie"
+    },
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 185",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg185",
+      "signed": "K. F.",
+      "anchor": "art-10b",
+      "path": "/lectura/cg185/",
+      "title": "«Invertet munde» decovrit"
     },
     {
       "year": 1955,
@@ -366,20 +403,18 @@
       "title": "Radio e li munde"
     }
   ],
-  "t-ondracek": [
+  "kurt-feder": [
     {
       "year": 1955,
-      "code": "Cosmoglotta · Nr 186",
+      "code": "Cosmoglotta · Nr 185",
       "series": "G",
       "kind": "bulletin",
-      "issue": "cg186",
-      "signed": "T. Ondracek",
-      "anchor": "art-4",
-      "path": "/lectura/cg186/",
-      "title": "60 annus de Jaroslav Podobsky"
-    }
-  ],
-  "kurt-feder": [
+      "issue": "cg185",
+      "signed": "K. Feder",
+      "anchor": "art-16",
+      "path": "/lectura/cg185/",
+      "title": "Charade"
+    },
     {
       "year": 1955,
       "code": "Cosmoglotta · Nr 186",
@@ -412,6 +447,43 @@
       "anchor": "art-11",
       "path": "/lectura/cg213/",
       "title": "Solmen un cane"
+    }
+  ],
+  "a-koning": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 185",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg185",
+      "signed": "Trad. A. Koning",
+      "anchor": "art-16b",
+      "path": "/lectura/cg185/",
+      "title": "Li talpe de Boakel"
+    },
+    {
+      "year": 1959,
+      "code": "Cosmoglotta · Nr 210",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg210",
+      "signed": "A. Koning",
+      "anchor": "art-7",
+      "path": "/lectura/cg210/",
+      "title": "Morris de Ketelaere"
+    }
+  ],
+  "t-ondracek": [
+    {
+      "year": 1955,
+      "code": "Cosmoglotta · Nr 186",
+      "series": "G",
+      "kind": "bulletin",
+      "issue": "cg186",
+      "signed": "T. Ondracek",
+      "anchor": "art-4",
+      "path": "/lectura/cg186/",
+      "title": "60 annus de Jaroslav Podobsky"
     }
   ],
   "h-littlewood": [
@@ -1049,19 +1121,6 @@
       "anchor": "art-6",
       "path": "/lectura/cg210/",
       "title": "Sur li direction del evolution de Interlingue"
-    }
-  ],
-  "a-koning": [
-    {
-      "year": 1959,
-      "code": "Cosmoglotta · Nr 210",
-      "series": "G",
-      "kind": "bulletin",
-      "issue": "cg210",
-      "signed": "A. Koning",
-      "anchor": "art-7",
-      "path": "/lectura/cg210/",
-      "title": "Morris de Ketelaere"
     }
   ],
   "l-m-g": [

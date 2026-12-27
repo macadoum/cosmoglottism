@@ -1,0 +1,21 @@
+{
+  "continued": [2,3,4,6,8,11,14,15],
+  "aliases": {"art-2":"art-1","art-3":"art-1","art-4":"art-1","art-9":"art-8","art-12":"art-11","art-14":"art-13","art-15":"art-13"},
+  "notes": {"10":9,"12":12},
+  "articles": [
+    {"id": "front", "title": "Contenete", "authors": [], "parts": [[1,1,6,5,423]]},
+    {"id": "art-1", "title": "Contra li tonsillectomie", "authors": ["Dr. Pierre Matthey", "Hans Peter Rusch"], "parts": [[1,7,12,423,922],[2,1,6,43,945],[3,1,7,56,915],[4,1,6,36,950]]},
+    {"id": "art-5", "title": "Nederlandeses ha inventet li motor a calid-aer", "authors": ["Trad. René Chabaud"], "parts": [[5,1,11,60,905],[6,1,5,32,590]]},
+    {"id": "art-6", "title": "Tecnic detallies pri li motor a calid-aer", "authors": [], "parts": [[6,6,11,590,917],[7,1,6,60,450]]},
+    {"id": "art-7", "title": "«Interlingue Memorandum»", "authors": ["Pierre Bondelu"], "parts": [[7,7,13,450,915],[8,1,4,15,222]]},
+    {"id": "art-8", "title": "Li reform ortografic in Francia", "authors": ["L. Boutreux"], "parts": [[8,5,11,222,943],[9,1,8,52,915],[10,1,4,12,181]]},
+    {"id": "art-10", "title": "China abandona li pictografie", "authors": ["K. F."], "parts": [[10,5,9,181,610]]},
+    {"id": "art-10b", "title": "«Invertet munde» decovrit", "authors": ["K. F."], "parts": [[10,10,12,610,952],[11,1,2,54,201]]},
+    {"id": "art-11", "title": "Ex li imperia del fungos", "authors": ["Jaroslav Podobsky"], "parts": [[11,3,9,201,905],[12,1,9,6,852]]},
+    {"id": "art-12b", "title": "Precie del abonnament a Cosmoglotta", "authors": [], "parts": [[12,10,10,852,958]]},
+    {"id": "art-13", "title": "Cronica", "authors": [], "parts": [[13,1,11,23,904],[14,1,14,12,952],[15,1,8,65,901],[16,1,1,21,199]]},
+    {"id": "art-16", "title": "Charade", "authors": ["K. Feder"], "parts": [[16,2,7,199,521]]},
+    {"id": "art-16b", "title": "Li talpe de Boakel", "authors": ["Trad. A. Koning"], "parts": [[16,8,17,521,877]]},
+    {"id": "art-16c", "title": "Editoria e printeria", "authors": [], "parts": [[16,18,19,877,925]]}
+  ]
+}

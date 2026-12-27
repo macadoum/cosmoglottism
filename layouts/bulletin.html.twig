@@ -37,6 +37,12 @@
           {% endfor %}</ol>
         </nav>
       </details>
+{% if issue.revised|default(false) and not issue.hasOCR %}
+      <details class="page-index">
+        <summary>Págines original</summary>
+        <nav aria-label="Págines original">{% for p in bulletin.pages %}{% set folio = p.label|split(' ')|last %}<a href="#p-{{ folio }}">{{ folio }}</a>{% endfor %}</nav>
+      </details>
+{% endif %}
     </aside>
     <div class="reading">
       <p class="editorial-note">{% if issue.transcript %}PBworks · {% elseif not historic %}{{ issue.status }} · {% endif %}{{ issue.notice }}</p>

@@ -10462,11 +10462,11 @@
     ],
     "articles": [
       {
-        "id": "art-1",
+        "id": "front",
         "view": 1,
-        "title": "Págine 17 · Contra li tonsillectomie",
+        "title": "Contenete",
         "authors": [],
-        "ocr": true,
+        "ocr": false,
         "blocks": [
           {
             "view": 1,
@@ -10491,16 +10491,20 @@
           {
             "view": 1,
             "text": "CONTENETE: — Dr. Todeschini, Prof. Calderoli, Prof. Dr. H. P. Rusch: Contra li tonsillectomie. — René Chabaud (trad.): Nederlandeses ha inventet li motor a calid-aer. — Pierre Bondelu: «Interlingue Memorandum». — L. Boutreux: Li reform ortografic in Francia. — K. F.: China abandona li pictografie. — «Invertet munde» decovrit. — Jaroslav Podobsky: Ex li imperia del fungos (I) — Cronica. — Charade. — A. Koning (trad.): Li talpe de Boakel."
-          },
-          {
-            "view": 1,
-            "text": "CONTRA LI TONSILLECTOMIE",
-            "runs": [
-              "",
-              "CONTRA LI TONSILLECTOMIE",
-              ""
-            ]
-          },
+          }
+        ],
+        "folio": "17"
+      },
+      {
+        "id": "art-1",
+        "view": 1,
+        "title": "Contra li tonsillectomie",
+        "authors": [
+          "Dr. Pierre Matthey",
+          "Hans Peter Rusch"
+        ],
+        "ocr": false,
+        "blocks": [
           {
             "view": 1,
             "text": "Li ablation del tonsilles causa anomalies psichofisic.",
@@ -10525,20 +10529,19 @@
           },
           {
             "view": 1,
-            "text": "To es li casu pri li tonsilles queles ha esset forprendet a decenes de milliones de persones, precipue in America. On amputa les preventivmen, in"
-          }
-        ]
-      },
-      {
-        "id": "art-2",
-        "view": 2,
-        "title": "Págine 18",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
-          {
-            "view": 2,
-            "text": "li conviction que lor presentie es solmen un fonte de perturbationes. On totalmen desegarda li facte que ili representa un anelle del caten endocrin e que, ergo, on ne posse eliminar les sin perturbar li caten endocrinic self e sin provocar li desórdines functional queles obligatorimen resulta ex ti intervention."
+            "text": "To es li casu pri li tonsilles queles ha esset forprendet a decenes de milliones de persones, precipue in America. On amputa les preventivmen, in li conviction que lor presentie es solmen un fonte de perturbationes. On totalmen desegarda li facte que ili representa un anelle del caten endocrin e que, ergo, on ne posse eliminar les sin perturbar li caten endocrinic self e sin provocar li desórdines functional queles obligatorimen resulta ex ti intervention.",
+            "segments": [
+              {
+                "view": 1,
+                "text": "To es li casu pri li tonsilles queles ha esset forprendet a decenes de milliones de persones, precipue in America. On amputa les preventivmen, in"
+              },
+              {
+                "view": 2,
+                "text": "li conviction que lor presentie es solmen un fonte de perturbationes. On totalmen desegarda li facte que ili representa un anelle del caten endocrin e que, ergo, on ne posse eliminar les sin perturbar li caten endocrinic self e sin provocar li desórdines functional queles obligatorimen resulta ex ti intervention.",
+                "anchor": "art-2",
+                "folio": "18"
+              }
+            ]
           },
           {
             "view": 2,
@@ -10558,20 +10561,19 @@
           },
           {
             "view": 2,
-            "text": "Tal es li constatationes scientic queles resultat del 20’000 casus examinat del prof. Calderoli. E pro que li studie del casus es por li medicos to quo"
-          }
-        ]
-      },
-      {
-        "id": "art-3",
-        "view": 3,
-        "title": "Págine 19",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
-          {
-            "view": 3,
-            "text": "es li practic experiment por li fisico, li tese del anti-tonsillectomie, subtenet e difuset in numerosi scrites per li pioneros italian, ha finit per imposir se gradualmen per li fortie del factes. In comensa negliget o combattet, su scientic valore, exposit in divers congresses international de medicos (particularimen tis de Torino in 1947 e 1951 e tis de Parma e London in 1950) ha nu esset definitivmen consacrat."
+            "text": "Tal es li constatationes scientic queles resultat del 20’000 casus examinat del prof. Calderoli. E pro que li studie del casus es por li medicos to quo es li practic experiment por li fisico, li tese del anti-tonsillectomie, subtenet e difuset in numerosi scrites per li pioneros italian, ha finit per imposir se gradualmen per li fortie del factes. In comensa negliget o combattet, su scientic valore, exposit in divers congresses international de medicos (particularimen tis de Torino in 1947 e 1951 e tis de Parma e London in 1950) ha nu esset definitivmen consacrat.",
+            "segments": [
+              {
+                "view": 2,
+                "text": "Tal es li constatationes scientic queles resultat del 20’000 casus examinat del prof. Calderoli. E pro que li studie del casus es por li medicos to quo"
+              },
+              {
+                "view": 3,
+                "text": "es li practic experiment por li fisico, li tese del anti-tonsillectomie, subtenet e difuset in numerosi scrites per li pioneros italian, ha finit per imposir se gradualmen per li fortie del factes. In comensa negliget o combattet, su scientic valore, exposit in divers congresses international de medicos (particularimen tis de Torino in 1947 e 1951 e tis de Parma e London in 1950) ha nu esset definitivmen consacrat.",
+                "anchor": "art-3",
+                "folio": "19"
+              }
+            ]
           },
           {
             "view": 3,
@@ -10596,20 +10598,19 @@
           },
           {
             "view": 3,
-            "text": "Ma yo deve confesser que in prim yo ne credet un sol parol de to quo dit me mi colego. Yo hat conosset ja mult altri medicos queles practicat un tot special metode quam lor propri hobby, metodes queles, ye plu profund examination, revelat se quam conosset, exagerat o sin valor. Quam chirurg"
-          }
-        ]
-      },
-      {
-        "id": "art-4",
-        "view": 4,
-        "title": "Págine 20",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
-          {
-            "view": 4,
-            "text": "e acuchero yo hat aprendet considerar li bacteries quam un dangere tot special. Qualmen admisser que un terapeutica consistent in far glottir grand quantitás de vivent bacteries, e mem streptococcos, conosset quam maxim dangerosi, vell revelar se quam ínofensiv e mem util."
+            "text": "Ma yo deve confesser que in prim yo ne credet un sol parol de to quo dit me mi colego. Yo hat conosset ja mult altri medicos queles practicat un tot special metode quam lor propri hobby, metodes queles, ye plu profund examination, revelat se quam conosset, exagerat o sin valor. Quam chirurg e acuchero yo hat aprendet considerar li bacteries quam un dangere tot special. Qualmen admisser que un terapeutica consistent in far glottir grand quantitás de vivent bacteries, e mem streptococcos, conosset quam maxim dangerosi, vell revelar se quam ínofensiv e mem util.",
+            "segments": [
+              {
+                "view": 3,
+                "text": "Ma yo deve confesser que in prim yo ne credet un sol parol de to quo dit me mi colego. Yo hat conosset ja mult altri medicos queles practicat un tot special metode quam lor propri hobby, metodes queles, ye plu profund examination, revelat se quam conosset, exagerat o sin valor. Quam chirurg"
+              },
+              {
+                "view": 4,
+                "text": "e acuchero yo hat aprendet considerar li bacteries quam un dangere tot special. Qualmen admisser que un terapeutica consistent in far glottir grand quantitás de vivent bacteries, e mem streptococcos, conosset quam maxim dangerosi, vell revelar se quam ínofensiv e mem util.",
+                "anchor": "art-4",
+                "folio": "20"
+              }
+            ]
           },
           {
             "view": 4,
@@ -10637,11 +10638,11 @@
       {
         "id": "art-5",
         "view": 5,
-        "title": "Págine 21 · Nederlandeses ha inventet li motor a calid-aer",
+        "title": "Nederlandeses ha inventet li motor a calid-aer",
         "authors": [
           "Trad. René Chabaud"
         ],
-        "ocr": true,
+        "ocr": false,
         "blocks": [
           {
             "view": 5,
@@ -10657,7 +10658,8 @@
           },
           {
             "view": 5,
-            "text": "— To es exact, il declarat al jurnalistes. Desde deci annus, noi studia un nov motor. Nor studies es terminat e noi posse dir que noi ha atinget nor scope. Li experienties fat durant li inundationes de februar ha aportat li pruva que nor motor es presc pret. It es possibil que li fabrication in serie va comensar in un proxim futur. It es exact anc que it ne es necessi posseder special conossenties por utilisar it. It es un «motor a calid-aer»."
+            "text": "— To es exact, il declarat al jurnalistes. Desde deci annus, noi studia un nov motor. Nor studies es terminat e noi posse dir que noi ha atinget nor scope. Li experienties fat durant li inundationes de februar ha aportat li pruva que nor motor es presc pret. It es possibil que li fabrication in serie va comensar in un proxim futur. It es exact anc que it ne es necessi posseder special conossenties por utilisar it. It es un «motor a calid-aer».",
+            "dash": true
           },
           {
             "view": 5,
@@ -10691,20 +10693,19 @@
           },
           {
             "view": 5,
-            "text": "— Yo confirma que nor invention es vermen un motor a calid-aer. Li tecnicos queles esset informat pri nor projectes, opinet til nu, que it esset"
-          }
-        ]
-      },
-      {
-        "id": "art-6",
-        "view": 6,
-        "title": "Págine 22",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
-          {
-            "view": 6,
-            "text": "un mirage. Li motores queles noi ha utilisat in li territorias sinistrat e queles omni es experimental motores, have un dimension de 20 x 35 cm. It es dunc un del max micri motores del munde. Ti motor labora sur li base del dilatation del recalentat aer e del compression del volúmine del refrigidat aer. To es un motor a combustion a quar témpores: condensation del frigid aer por quel li energie es liverat a un cert gradu, recalentation del condensat aer, expansion del recalentat aer u li energie es liberat, e refrigidation del aer pos li durada de labor."
+            "text": "— Yo confirma que nor invention es vermen un motor a calid-aer. Li tecnicos queles esset informat pri nor projectes, opinet til nu, que it esset un mirage. Li motores queles noi ha utilisat in li territorias sinistrat e queles omni es experimental motores, have un dimension de 20 x 35 cm. It es dunc un del max micri motores del munde. Ti motor labora sur li base del dilatation del recalentat aer e del compression del volúmine del refrigidat aer. To es un motor a combustion a quar témpores: condensation del frigid aer por quel li energie es liverat a un cert gradu, recalentation del condensat aer, expansion del recalentat aer u li energie es liberat, e refrigidation del aer pos li durada de labor.",
+            "segments": [
+              {
+                "view": 5,
+                "text": "— Yo confirma que nor invention es vermen un motor a calid-aer. Li tecnicos queles esset informat pri nor projectes, opinet til nu, que it esset",
+                "dash": true
+              },
+              {
+                "view": 6,
+                "text": "un mirage. Li motores queles noi ha utilisat in li territorias sinistrat e queles omni es experimental motores, have un dimension de 20 x 35 cm. It es dunc un del max micri motores del munde. Ti motor labora sur li base del dilatation del recalentat aer e del compression del volúmine del refrigidat aer. To es un motor a combustion a quar témpores: condensation del frigid aer por quel li energie es liverat a un cert gradu, recalentation del condensat aer, expansion del recalentat aer u li energie es liberat, e refrigidation del aer pos li durada de labor.",
+                "folio": "22"
+              }
+            ]
           },
           {
             "view": 6,
@@ -10717,7 +10718,8 @@
           },
           {
             "view": 6,
-            "text": "— Li principal parte del invention es li maniere secun quel li aer es acumulat e anc ti quel, in ti parte del machine, possibilisa li recuperation del termic perdes. Li motor posse utilisar omni conosset carburantes, sin distintion: gasolin, petroleo, lumin-gas, gases de carbon, e sempre con sam bon resultates."
+            "text": "— Li principal parte del invention es li maniere secun quel li aer es acumulat e anc ti quel, in ti parte del machine, possibilisa li recuperation del termic perdes. Li motor posse utilisar omni conosset carburantes, sin distintion: gasolin, petroleo, lumin-gas, gases de carbon, e sempre con sam bon resultates.",
+            "dash": true
           },
           {
             "view": 6,
@@ -10727,16 +10729,17 @@
             "view": 6,
             "text": "(Ex La Dépêche de Constantine, trad. René Chabaud)",
             "signature": true
-          },
-          {
-            "view": 6,
-            "text": "Tecnic detallies pri li motor a calid-aer",
-            "runs": [
-              "",
-              "Tecnic detallies pri li motor a calid-aer",
-              ""
-            ]
-          },
+          }
+        ],
+        "folio": "21"
+      },
+      {
+        "id": "art-6",
+        "view": 6,
+        "title": "Tecnic detallies pri li motor a calid-aer",
+        "authors": [],
+        "ocr": false,
+        "blocks": [
           {
             "view": 6,
             "text": "Li motor es fabricat per Philips S. A., li grand mundal firma, quo es un garantie de seriositá."
@@ -10756,21 +10759,11 @@
           {
             "view": 6,
             "text": "a) Un rescaldator, constituet per un canal conductori possedent, mersí a un combination de cilindres con alettes, un tre grand superficie intern e extern."
-          }
-        ]
-      },
-      {
-        "id": "art-7",
-        "view": 7,
-        "title": "Págine 23 · Interlingue Memorandum",
-        "authors": [
-          "Pierre Bondelu"
-        ],
-        "ocr": true,
-        "blocks": [
+          },
           {
             "view": 7,
-            "text": "b) Un regenerator, quel recupera, a chascun cicle, li calories evacuat (tri vezes superior a tis furnit per li rescaldator) e descarga ti calore acumulat. It es pro ti rol de ti condensator que li volúmine de aer posse esser acrescet in 1/150 de seconde de 80° til 650° e invers."
+            "text": "b) Un regenerator, quel recupera, a chascun cicle, li calories evacuat (tri vezes superior a tis furnit per li rescaldator) e descarga ti calore acumulat. It es pro ti rol de ti condensator que li volúmine de aer posse esser acrescet in 1/150 de seconde de 80° til 650° e invers.",
+            "folio": "23"
           },
           {
             "view": 7,
@@ -10791,16 +10784,18 @@
           {
             "view": 7,
             "text": "Li usation de qualcunc fonte de calor: li gas e li electricitá, li atomic energie e omni carburantes til nu ínusat."
-          },
-          {
-            "view": 7,
-            "text": "«INTERLINGUE MEMORANDUM»",
-            "runs": [
-              "",
-              "«INTERLINGUE MEMORANDUM»",
-              ""
-            ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "art-7",
+        "view": 7,
+        "title": "«Interlingue Memorandum»",
+        "authors": [
+          "Pierre Bondelu"
+        ],
+        "ocr": false,
+        "blocks": [
           {
             "view": 7,
             "text": "Inter li divers medies queles noi posse usar por auxiliar li propagation de nor movement, it es un, quel nequí deve negliger: abonnar li litt revuettes queles nor extran coidealistes efortia far aparir."
@@ -10823,22 +10818,18 @@
           },
           {
             "view": 7,
-            "text": "In facte, si noi ne vole que anglesi deveni unquande li lingue universalmen adoptet, (si, desfelicimen, to eveni, crede me, coidealistes, it ne vell esser un bene por li angleses, nam sin dúbit, lor lingue va esser continualmen"
-          }
-        ]
-      },
-      {
-        "id": "art-8",
-        "view": 8,
-        "title": "Págine 24 · Li reform ortografic in Francia",
-        "authors": [
-          "L. Boutreux"
-        ],
-        "ocr": true,
-        "blocks": [
-          {
-            "view": 8,
-            "text": "deformat e misusat) noi deve efortiar nos propagar Interlingue, just anc inter li angleses, por que ili self mey vider clarmen que lor lingue vell esser tro desfacil e ínapt por un tal usation."
+            "text": "In facte, si noi ne vole que anglesi deveni unquande li lingue universalmen adoptet, (si, desfelicimen, to eveni, crede me, coidealistes, it ne vell esser un bene por li angleses, nam sin dúbit, lor lingue va esser continualmen deformat e misusat) noi deve efortiar nos propagar Interlingue, just anc inter li angleses, por que ili self mey vider clarmen que lor lingue vell esser tro desfacil e ínapt por un tal usation.",
+            "segments": [
+              {
+                "view": 7,
+                "text": "In facte, si noi ne vole que anglesi deveni unquande li lingue universalmen adoptet, (si, desfelicimen, to eveni, crede me, coidealistes, it ne vell esser un bene por li angleses, nam sin dúbit, lor lingue va esser continualmen"
+              },
+              {
+                "view": 8,
+                "text": "deformat e misusat) noi deve efortiar nos propagar Interlingue, just anc inter li angleses, por que ili self mey vider clarmen que lor lingue vell esser tro desfacil e ínapt por un tal usation.",
+                "folio": "24"
+              }
+            ]
           },
           {
             "view": 8,
@@ -10852,16 +10843,18 @@
             "view": 8,
             "text": "Pierre Bondelu.",
             "signature": true
-          },
-          {
-            "view": 8,
-            "text": "LI REFORM ORTOGRAFIC IN FRANCIA",
-            "runs": [
-              "",
-              "LI REFORM ORTOGRAFIC IN FRANCIA",
-              ""
-            ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "art-8",
+        "view": 8,
+        "title": "Li reform ortografic in Francia",
+        "authors": [
+          "L. Boutreux"
+        ],
+        "ocr": false,
+        "blocks": [
           {
             "view": 8,
             "text": "On ha leet in mult jurnales, anc in Cosmoglotta, informationes íncomplet e mem ínexact pri li «solution» (dit negativ) de ti problema quel es national por li Franceses, ma interessa mult linguistes, poliglottes, erudites, persones cultivat in mult landes e notabilmen li adherentes del lingues international, che queles li question ortografic anc ne es sempre soluet."
@@ -10885,19 +10878,12 @@
           {
             "view": 8,
             "text": "2) Ti del alineament, sur li participie in -ant, del adjectives e verbal substantives in -ent e -ence, quel vell har dat: néglijant (adjective o participie present) e néglijance vice négligent (adj.), négligeant (part. pr.) e négligence; présidant (subst. o part. pr.) vice président (subst.) e présidant (part. pr.); présidance vice présidence; diférant vice différent ..."
-          }
-        ]
-      },
-      {
-        "id": "art-9",
-        "view": 9,
-        "title": "Págine 25",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
+          },
           {
             "view": 9,
-            "text": "Nota que sr. Aguiré, in li articul citat supra, previdet opositiones pri ti du articules."
+            "text": "Nota que sr. Aguiré, in li articul citat supra, previdet opositiones pri ti du articules.",
+            "anchor": "art-9",
+            "folio": "25"
           },
           {
             "view": 9,
@@ -10926,21 +10912,11 @@
           {
             "view": 9,
             "text": "It es dunc probabil que li C. S. va acceptar un projecte analog a ti de sr. Dauzat e que li ministre, quel ne es ligat per li avise del C. S. (ni del Academie) va promoer ... un reform."
-          }
-        ]
-      },
-      {
-        "id": "art-10",
-        "view": 10,
-        "title": "Págine 26 · China abandona li pictografie",
-        "authors": [
-          "K. F."
-        ],
-        "ocr": true,
-        "blocks": [
+          },
           {
             "view": 10,
-            "text": "On posse opiner que ti reform ne va esser grav, e multes va qualificar it quam ínsuficent, ma chascun generation fa su reform. In ti dominia quam in altres li scientistes es plu reformistic quam li publica semi-cultivat de quel li instincte es naturalmen conservatori."
+            "text": "On posse opiner que ti reform ne va esser grav, e multes va qualificar it quam ínsuficent, ma chascun generation fa su reform. In ti dominia quam in altres li scientistes es plu reformistic quam li publica semi-cultivat de quel li instincte es naturalmen conservatori.",
+            "folio": "26"
           },
           {
             "view": 10,
@@ -10952,19 +10928,21 @@
             "signature": true
           },
           {
-            "view": 10,
+            "view": 9,
             "text": "Nota (1) · Págine 25. On deve ne obliviar que ti reform esset comensat del «Académie française» self, in li passate, e que ja desde long on scri in F = trône, rapsode, fantôme, fantaisie, colère, scrofule ... sin h pos t, r, c, ni ph por f.",
             "footnote": true
-          },
-          {
-            "view": 10,
-            "text": "CHINA ABANDONA LI PICTOGRAFIE",
-            "runs": [
-              "",
-              "CHINA ABANDONA LI PICTOGRAFIE",
-              ""
-            ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "art-10",
+        "view": 10,
+        "title": "China abandona li pictografie",
+        "authors": [
+          "K. F."
+        ],
+        "ocr": false,
+        "blocks": [
           {
             "view": 10,
             "text": "Secun un plan aprobat recentmen del guvernament de Peking on intente abolir in du etappes de quin e deci annus li chinesi scritura e vicear it per un alfabetic sistema. Junt con to, on vole crear un modern lingue litterari. Actualmen on fa investigationes ca li alfabet deve esser constructet per latin litteres o per cirillic litteres quam usat del russes."
@@ -10981,57 +10959,57 @@
             "view": 10,
             "text": "K. F.",
             "signature": true
-          },
-          {
-            "view": 10,
-            "text": "«INVERTET MUNDE» DECOVRIT",
-            "runs": [
-              "",
-              "«INVERTET MUNDE» DECOVRIT",
-              ""
-            ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "art-10b",
+        "view": 10,
+        "title": "«Invertet munde» decovrit",
+        "authors": [
+          "K. F."
+        ],
+        "ocr": false,
+        "blocks": [
           {
             "view": 10,
             "text": "Dr. Marcel Schein, li director del Fisical Institut del universitá de Chicago revelat, qualmen il recentmen ha successat decovrir li unesim indicies del existentie de un «invertet» munde, consistent ex atomes constructet inversmen. Li «invertet» munde quel secun li opinion del scientistes probabilmen es trovabil in li «oposit fine del cosmo», ne consiste ex negativ electrones e positiv protones, ma probabilmen ex positiv electrones e negativ «antiprotones». Dr. Schein ha recentmen constatat un tal «antiproton». Ti decovrition provocat un sensation che li american scientistes."
           },
           {
             "view": 10,
-            "text": "Dr. Schein, comisset del american marine, laborat pri un projecte de exploration visant li cosmic radiation. Un pacca de fotografic filmes esset inviat med un ballon in un altore de circa 33 kilometres. Quande on developat li filmes on constatat que un til nu ínconosset córpor hat atinget"
+            "text": "Dr. Schein, comisset del american marine, laborat pri un projecte de exploration visant li cosmic radiation. Un pacca de fotografic filmes esset inviat med un ballon in un altore de circa 33 kilometres. Quande on developat li filmes on constatat que un til nu ínconosset córpor hat atinget li filmpacca per un energie ne judicat til nu quam possibil, simil a un projectil volant tra un complet pacca de lud-cartes. Ti córpor esset un «antiproton» de quel li energie es evaluat de Dr. Schein a quelc milliardes de volt. Ma il adjuntet que to es un tre caut evaluation. «Yo es cert», il dit, «que li energie es mult plu grand. It posse esser quin-millionplic plu grand quam ti de un uran-atom.»",
+            "segments": [
+              {
+                "view": 10,
+                "text": "Dr. Schein, comisset del american marine, laborat pri un projecte de exploration visant li cosmic radiation. Un pacca de fotografic filmes esset inviat med un ballon in un altore de circa 33 kilometres. Quande on developat li filmes on constatat que un til nu ínconosset córpor hat atinget"
+              },
+              {
+                "view": 11,
+                "text": "li filmpacca per un energie ne judicat til nu quam possibil, simil a un projectil volant tra un complet pacca de lud-cartes. Ti córpor esset un «antiproton» de quel li energie es evaluat de Dr. Schein a quelc milliardes de volt. Ma il adjuntet que to es un tre caut evaluation. «Yo es cert», il dit, «que li energie es mult plu grand. It posse esser quin-millionplic plu grand quam ti de un uran-atom.»",
+                "folio": "27"
+              }
+            ]
+          },
+          {
+            "view": 11,
+            "text": "K. F.",
+            "signature": true
           }
         ]
       },
       {
         "id": "art-11",
         "view": 11,
-        "title": "Págine 27 · Ex li imperia del fungos",
+        "title": "Ex li imperia del fungos",
         "authors": [
           "Jaroslav Podobsky"
         ],
-        "ocr": true,
+        "ocr": false,
         "blocks": [
-          {
-            "view": 11,
-            "text": "li filmpacca per un energie ne judicat til nu quam possibil, simil a un projectil volant tra un complet pacca de lud-cartes. Ti córpor esset un «antiproton» de quel li energie es evaluat de Dr. Schein a quelc milliardes de volt. Ma il adjuntet que to es un tre caut evaluation. «Yo es cert», il dit, «que li energie es mult plu grand. It posse esser quin-millionplic plu grand quam ti de un uran-atom.»"
-          },
-          {
-            "view": 11,
-            "text": "K. F.",
-            "signature": true
-          },
           {
             "view": 11,
             "text": "Jaroslav Podobsky",
             "signature": true
-          },
-          {
-            "view": 11,
-            "text": "EX LI IMPERIA DEL FUNGOS",
-            "runs": [
-              "",
-              "EX LI IMPERIA DEL FUNGOS",
-              ""
-            ]
           },
           {
             "view": 11,
@@ -11052,19 +11030,12 @@
           {
             "view": 11,
             "text": "Un del maxim apreciat fungos in li ancian Roma esset li Amanita caesarea Scopoli. Su prim descrition noi debi a Plinius sen. Il nómina it «Boletus Romanorum», anc «volva» o «cibus deorum». Plinius e li Romanes bon discernet li Amanita caesarea del amanitas venenosi, quo es atestat per li remarca de Plinius, «que on ha usat li amanitas venenosi por scopes mortatori». Juvenalis raconta, que li imperatressa Agrippina ha intoxicat su marito Claudius per adjunter li venen a su repaste de amanitas caesarea, esperante, que su morte va esser tot naturalmen atribuet al intoxication per amanitas venenosi. Imperator Claudius havet por amanitas caesarea un predilection passionat."
-          }
-        ]
-      },
-      {
-        "id": "art-12",
-        "view": 12,
-        "title": "Págine 28",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
+          },
           {
             "view": 12,
-            "text": "Li poet Martialis in su ovre «Epigrammata» (tom XIII, nró. 48) celebrat li amanitas caesarea per li verses (1): «Argentum atque aurum facile est, laenamque togamque mittere; boletos mittere difficile est.» In traduction: «It es facil renunciar a argent, aure, mantell e toga; ma renunciar al boletes es desfacil»."
+            "text": "Li poet Martialis in su ovre «Epigrammata» (tom XIII, nró. 48) celebrat li amanitas caesarea per li verses (1): «Argentum atque aurum facile est, laenamque togamque mittere; boletos mittere difficile est.» In traduction: «It es facil renunciar a argent, aure, mantell e toga; ma renunciar al boletes es desfacil».",
+            "anchor": "art-12",
+            "folio": "28"
           },
           {
             "view": 12,
@@ -11099,36 +11070,37 @@
             "view": 12,
             "text": "Nota (1) · Págine 28. Citat secun li edition de Martialis in Amsterodam, 1644, con comentaries de Farnabius.",
             "footnote": true
-          },
+          }
+        ]
+      },
+      {
+        "id": "art-12b",
+        "view": 12,
+        "title": "Precie del abonnament a Cosmoglotta",
+        "authors": [],
+        "ocr": false,
+        "blocks": [
           {
             "view": 12,
-            "text": "Precie del abonnament a Cosmoglotta: Sviss Fr. 5.— = 8/4 d. = fr. franc. 500.— = Ned. fl. 4.50 = 1,25 doll. = DM (West) 6.— = DM (Ost) 7.50 = Lit. 800.— = Fr. belg. 45.— = Sved. Kr. 6.— = Dan Kr. 8.25 = Norv. 8.25 = 13 respons-cupones international."
+            "text": "Sviss Fr. 5.— = 8/4 d. = fr. franc. 500.— = Ned. fl. 4.50 = 1,25 doll. = DM (West) 6.— = DM (Ost) 7.50 = Lit. 800.— = Fr. belg. 45.— = Sved. Kr. 6.— = Dan Kr. 8.25 = Norv. 8.25 = 13 respons-cupones international."
           }
         ]
       },
       {
         "id": "art-13",
         "view": 13,
-        "title": "Págine 29",
+        "title": "Cronica",
         "authors": [],
-        "ocr": true,
+        "ocr": false,
         "blocks": [
-          {
-            "view": 13,
-            "text": "CRONICA",
-            "runs": [
-              "",
-              "CRONICA",
-              ""
-            ]
-          },
           {
             "view": 13,
             "text": "Brasilia. — Li nró 33, januar 1955, del Bulletin del Brasilian Association del Presse contene un detalliat articul pri Interlingue con un long prov-textu. Li aparition de nor propaganda in un tam important organ professional es specialmen valorosi."
           },
           {
             "view": 13,
-            "text": "— Prof. Rudolf Bölting (Av. Pres. Vargas 595, Rio de Janeiro) ha publicat un brochura in Interlingue titulat Li tot Interlingue in du unic leciones por Sud-America, Portugal e Hispania, 32 págines mimeografat. It contene:"
+            "text": "— Prof. Rudolf Bölting (Av. Pres. Vargas 595, Rio de Janeiro) ha publicat un brochura in Interlingue titulat Li tot Interlingue in du unic leciones por Sud-America, Portugal e Hispania, 32 págines mimeografat. It contene:",
+            "dash": true
           },
           {
             "view": 13,
@@ -11149,7 +11121,8 @@
           },
           {
             "view": 13,
-            "text": "— Sr. Serge M. Lepage, 14 rue François-Adam, Saint-Maur-des-Fossés (Seine) informa su corespondentes que il deve abandonar omni activitás til li 1-im januar 1956."
+            "text": "— Sr. Serge M. Lepage, 14 rue François-Adam, Saint-Maur-des-Fossés (Seine) informa su corespondentes que il deve abandonar omni activitás til li 1-im januar 1956.",
+            "dash": true
           },
           {
             "view": 13,
@@ -11161,20 +11134,19 @@
           },
           {
             "view": 13,
-            "text": "Japan. — Li Esperanto-revúe Oomoto raporta in su numeró de novembre-decembre 1954 pri li 2-im Asiatic congress por mundal federation, evenit"
-          }
-        ]
-      },
-      {
-        "id": "art-14",
-        "view": 14,
-        "title": "Págine 30",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
-          {
-            "view": 14,
-            "text": "del 1—14 novembre 1954 in Tokio e 4 altri cités de Japan. Li esperantistes provat far adopter de ti congress un resolution in favor de lor lingue, ma ili incontrat li oposition de quelc delegates, queles opinet que anglesi es suficent por li intercomprension, e de Prof. Masao Oonishi del Tokio Hoosei Universitá, quel expresset se desfavorabilmen pri Esperanto in comparation con Interlingue, Novial e Interlingua. Li congress poy resoluet strecar li tema ex li resolutiones «por sparniar témpor»."
+            "text": "Japan. — Li Esperanto-revúe Oomoto raporta in su numeró de novembre-decembre 1954 pri li 2-im Asiatic congress por mundal federation, evenit del 1—14 novembre 1954 in Tokio e 4 altri cités de Japan. Li esperantistes provat far adopter de ti congress un resolution in favor de lor lingue, ma ili incontrat li oposition de quelc delegates, queles opinet que anglesi es suficent por li intercomprension, e de Prof. Masao Oonishi del Tokio Hoosei Universitá, quel expresset se desfavorabilmen pri Esperanto in comparation con Interlingue, Novial e Interlingua. Li congress poy resoluet strecar li tema ex li resolutiones «por sparniar témpor».",
+            "segments": [
+              {
+                "view": 13,
+                "text": "Japan. — Li Esperanto-revúe Oomoto raporta in su numeró de novembre-decembre 1954 pri li 2-im Asiatic congress por mundal federation, evenit"
+              },
+              {
+                "view": 14,
+                "text": "del 1—14 novembre 1954 in Tokio e 4 altri cités de Japan. Li esperantistes provat far adopter de ti congress un resolution in favor de lor lingue, ma ili incontrat li oposition de quelc delegates, queles opinet que anglesi es suficent por li intercomprension, e de Prof. Masao Oonishi del Tokio Hoosei Universitá, quel expresset se desfavorabilmen pri Esperanto in comparation con Interlingue, Novial e Interlingua. Li congress poy resoluet strecar li tema ex li resolutiones «por sparniar témpor».",
+                "anchor": "art-14",
+                "folio": "30"
+              }
+            ]
           },
           {
             "view": 14,
@@ -11182,27 +11154,33 @@
           },
           {
             "view": 14,
-            "text": "— Interlingue-Informationes, nró 8 contene articules in nederlandesi e IL. Abonnament annual (4 nrós) por extrania: 3 responscupones international."
+            "text": "— Interlingue-Informationes, nró 8 contene articules in nederlandesi e IL. Abonnament annual (4 nrós) por extrania: 3 responscupones international.",
+            "dash": true
           },
           {
             "view": 14,
-            "text": "— In li revúe Volksonderwijs (edition de 140 000 ex.) noi insertet un curt articul pri Interlingue. Sr. Wilgenhof havet un polemica con un esperantist in li organ del Algemene Nederlandse Metaal Bedrijfsbond."
+            "text": "— In li revúe Volksonderwijs (edition de 140 000 ex.) noi insertet un curt articul pri Interlingue. Sr. Wilgenhof havet un polemica con un esperantist in li organ del Algemene Nederlandse Metaal Bedrijfsbond.",
+            "dash": true
           },
           {
             "view": 14,
-            "text": "— In un medicinic revúe nederlandesi, noi leet un articul in favor de Interlingua concernant li International congress de cardiologie (1954)."
+            "text": "— In un medicinic revúe nederlandesi, noi leet un articul in favor de Interlingua concernant li International congress de cardiologie (1954).",
+            "dash": true
           },
           {
             "view": 14,
-            "text": "— Li bibliotecas del universitás de Leiden e Groningen, li biblioteca del universitá municipal de Amsterdam e li reyal biblioteca de Den Haag recivet un serie de libres in e pri Interlingue."
+            "text": "— Li bibliotecas del universitás de Leiden e Groningen, li biblioteca del universitá municipal de Amsterdam e li reyal biblioteca de Den Haag recivet un serie de libres in e pri Interlingue.",
+            "dash": true
           },
           {
             "view": 14,
-            "text": "— In divers numerós de Heroldo de Esperanto esperantistes scrit pri Interlingua e Interlingue. Lor incompetentie es tam evident, que noi renuncia a un response in nor bulletin."
+            "text": "— In divers numerós de Heroldo de Esperanto esperantistes scrit pri Interlingua e Interlingue. Lor incompetentie es tam evident, que noi renuncia a un response in nor bulletin.",
+            "dash": true
           },
           {
             "view": 14,
-            "text": "— Recentmen nor Institute posset editer du important ovrettes por li studie e aplication de Interlingue in Nederland:"
+            "text": "— Recentmen nor Institute posset editer du important ovrettes por li studie e aplication de Interlingue in Nederland:",
+            "dash": true
           },
           {
             "view": 14,
@@ -11228,40 +11206,44 @@
               "",
               "— Nov editiones:",
               ""
-            ]
+            ],
+            "dash": true
           },
           {
             "view": 14,
-            "text": "Li stock de nor disco de grammofon esset exhaustet e noi devet fabricar"
-          }
-        ]
-      },
-      {
-        "id": "art-15",
-        "view": 15,
-        "title": "Págine 31",
-        "authors": [],
-        "ocr": true,
-        "blocks": [
-          {
-            "view": 15,
-            "text": "un nov serie. Regretabilmen it custa un poc plu car quam li prim edition. Su nov precie de vendition es sv. Fr. 6.—. Noi recomenda it calidmen a nor amicos por aprender e controlar li corect pronunciation e accentuation de IL."
+            "text": "Li stock de nor disco de grammofon esset exhaustet e noi devet fabricar un nov serie. Regretabilmen it custa un poc plu car quam li prim edition. Su nov precie de vendition es sv. Fr. 6.—. Noi recomenda it calidmen a nor amicos por aprender e controlar li corect pronunciation e accentuation de IL.",
+            "segments": [
+              {
+                "view": 14,
+                "text": "Li stock de nor disco de grammofon esset exhaustet e noi devet fabricar"
+              },
+              {
+                "view": 15,
+                "text": "un nov serie. Regretabilmen it custa un poc plu car quam li prim edition. Su nov precie de vendition es sv. Fr. 6.—. Noi recomenda it calidmen a nor amicos por aprender e controlar li corect pronunciation e accentuation de IL.",
+                "anchor": "art-15",
+                "folio": "31"
+              }
+            ]
           },
           {
             "view": 15,
-            "text": "— Ye li expedition de ti numeró de Cosmoglotta anc li nov edition del german Vollständiger Lehrgang de A. Matejka va har aparit. It es printat in 10 000 exemplares e vendit al precie de sv. Fr. 3.—. Noi peti nor amicos auxiliar nos in li vendition de ti probat e modellic manuale. Por un quantitá de 3 exemplares e plu mult noi acorda special rabattes. Li interlingue-textus, contenet in ti manuale, va esser reunit in un special brochura por ofertar letura anc al non-germanes. Li precie de ti edition va esser comunicat plu tard."
+            "text": "— Ye li expedition de ti numeró de Cosmoglotta anc li nov edition del german Vollständiger Lehrgang de A. Matejka va har aparit. It es printat in 10 000 exemplares e vendit al precie de sv. Fr. 3.—. Noi peti nor amicos auxiliar nos in li vendition de ti probat e modellic manuale. Por un quantitá de 3 exemplares e plu mult noi acorda special rabattes. Li interlingue-textus, contenet in ti manuale, va esser reunit in un special brochura por ofertar letura anc al non-germanes. Li precie de ti edition va esser comunicat plu tard.",
+            "dash": true
           },
           {
             "view": 15,
-            "text": "— Ti dies anc apari li nov brochura de 16 págines «UNESCO e Mundlingue» (sv. Fr. 1.—). Chascun interlinguist deve posseder it."
+            "text": "— Ti dies anc apari li nov brochura de 16 págines «UNESCO e Mundlingue» (sv. Fr. 1.—). Chascun interlinguist deve posseder it.",
+            "dash": true
           },
           {
             "view": 15,
-            "text": "— Winterthur: Li 8 marte sr. Hamburger de St.Gallen parlat in un assemblé de Europa-Union pri li lingue international e specialmen pri IL. Li discurs esset sequet de un vivaci discussion in quel precipue Dr. Haas demonstrat con eloquentie li superioritá de IL in comparation con Esperanto. In su nró 57 del 10.3.55, Der Landbote, li maxim important jurnal de Winterthur, raportat detalliatmen e favorabilmen pri ti eveniment. Noi have li impression que li scope de ti manifestation ha esset completmen atinget."
+            "text": "— Winterthur: Li 8 marte sr. Hamburger de St.Gallen parlat in un assemblé de Europa-Union pri li lingue international e specialmen pri IL. Li discurs esset sequet de un vivaci discussion in quel precipue Dr. Haas demonstrat con eloquentie li superioritá de IL in comparation con Esperanto. In su nró 57 del 10.3.55, Der Landbote, li maxim important jurnal de Winterthur, raportat detalliatmen e favorabilmen pri ti eveniment. Noi have li impression que li scope de ti manifestation ha esset completmen atinget.",
+            "dash": true
           },
           {
             "view": 15,
-            "text": "— In li «Schweizerische Ärztezeitung» (Bulletin del sviss medicos) aparit in francesi li articul de Dr. med. Hugo Fischer ja insertet in german in li sam jurnal (du págines grand format). Ti excellent articul ha esset editet in separat folie. Nor amicos de lingue francesi posse comendar exemplares directmen al Interlingue-Centrale, St.Gallen 7, Svissia."
+            "text": "— In li «Schweizerische Ärztezeitung» (Bulletin del sviss medicos) aparit in francesi li articul de Dr. med. Hugo Fischer ja insertet in german in li sam jurnal (du págines grand format). Ti excellent articul ha esset editet in separat folie. Nor amicos de lingue francesi posse comendar exemplares directmen al Interlingue-Centrale, St.Gallen 7, Svissia.",
+            "dash": true
           },
           {
             "view": 15,
@@ -11269,38 +11251,35 @@
           },
           {
             "view": 15,
-            "text": "— Circulant lettres nró 1—7 esset inviat a pluri amicos e talmen es mantenet li contacte inter ili."
+            "text": "— Circulant lettres nró 1—7 esset inviat a pluri amicos e talmen es mantenet li contacte inter ili.",
+            "dash": true
           },
           {
             "view": 15,
-            "text": "— In li colection de traductiones de micri racontas «Letura in Interlingue» (copiat per scri-machine) ha aparit til may 1955 tri traductiones: 1) Jaroslav Hasek: Bilancie del guerral expedition del Hauptmann Alserbach. 2) Jiri Mahen: Helenka. 3) Karel Capek: Paste. Li traductiones es li ovre de Jar. Podobsky."
+            "text": "— In li colection de traductiones de micri racontas «Letura in Interlingue» (copiat per scri-machine) ha aparit til may 1955 tri traductiones: 1) Jaroslav Hasek: Bilancie del guerral expedition del Hauptmann Alserbach. 2) Jiri Mahen: Helenka. 3) Karel Capek: Paste. Li traductiones es li ovre de Jar. Podobsky.",
+            "dash": true
+          },
+          {
+            "view": 16,
+            "text": "U.S.A. — La Revuo Universala, publicat in Ido, editet de Floyd Hardin, P.O. Box 393, Denver 1 (Colorado) publicat in su numeró 5 e 6 (octobre 1954 — marto 1955) in Interlingue un long articul de sr. L.M. de Guesnet, president del Interlingue-Union, titulat «Li diferenties inter Interlingue e Interlingua». Adplu it anc publicat un important extracte in anglesi de nor doc. 165 «The psychological and sociological character of languages» de A. Z. Ramstedt. Excellent exemple de colaboration interlinguistic.",
+            "folio": "32"
           }
-        ]
+        ],
+        "folio": "29"
       },
       {
         "id": "art-16",
         "view": 16,
-        "title": "Págine 32 · Charade",
-        "authors": [],
-        "ocr": true,
+        "title": "Charade",
+        "authors": [
+          "K. Feder"
+        ],
+        "ocr": false,
         "blocks": [
-          {
-            "view": 16,
-            "text": "U.S.A. — La Revuo Universala, publicat in Ido, editet de Floyd Hardin, P.O. Box 393, Denver 1 (Colorado) publicat in su numeró 5 e 6 (octobre 1954 — marto 1955) in Interlingue un long articul de sr. L.M. de Guesnet, president del Interlingue-Union, titulat «Li diferenties inter Interlingue e Interlingua». Adplu it anc publicat un important extracte in anglesi de nor doc. 165 «The psychological and sociological character of languages» de A. Z. Ramstedt. Excellent exemple de colaboration interlinguistic."
-          },
           {
             "view": 16,
             "text": "K. Feder",
             "signature": true
-          },
-          {
-            "view": 16,
-            "text": "CHARADE",
-            "runs": [
-              "",
-              "CHARADE",
-              ""
-            ]
           },
           {
             "view": 16,
@@ -11317,16 +11296,18 @@
           {
             "view": 16,
             "text": "1. Chimic element. 2. Parte de un rote. 3. Litt grane. 4. Gastería. 5. Diábol. 6. Scientist del doctrinas deal. 7. Prefix expressent egalitá. 8. Un centene de annus. 9. Logiment militari; mesura por liquides. 10. Vase por votationes, por cindres. 11. Reptil serpentatri. 12. Elefant diluvian. 13. Feminin spirite elementari del aqua. 14. Novator de ortografie. 15. Specie de bir. 16. Foyvoratori. 17. Function matematic. 18. Alcoholic trincage."
-          },
-          {
-            "view": 16,
-            "text": "Li talpe de Boakel",
-            "runs": [
-              "",
-              "Li talpe de Boakel",
-              ""
-            ]
-          },
+          }
+        ]
+      },
+      {
+        "id": "art-16b",
+        "view": 16,
+        "title": "Li talpe de Boakel",
+        "authors": [
+          "Trad. A. Koning"
+        ],
+        "ocr": false,
+        "blocks": [
           {
             "view": 16,
             "text": "(Un narration de Nord-Brabant)",
@@ -11364,7 +11345,16 @@
             "view": 16,
             "text": "Trad. A. Koning.",
             "signature": true
-          },
+          }
+        ]
+      },
+      {
+        "id": "art-16c",
+        "view": 16,
+        "title": "Editoria e printeria",
+        "authors": [],
+        "ocr": false,
+        "blocks": [
           {
             "view": 16,
             "text": "Editoria: Interlingue-Centrale, St. Gallen 7, Svissia."
@@ -11378,370 +11368,630 @@
     ],
     "zones": [
       {
+        "article": "front",
+        "page": "p-1",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            5
+          ],
+          [
+            975,
+            5
+          ],
+          [
+            975,
+            423
+          ],
+          [
+            25,
+            423
+          ]
+        ]
+      },
+      {
         "article": "art-1",
         "page": "p-1",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            423
           ],
           [
             975,
-            20
+            423
           ],
           [
             975,
-            980
+            922
           ],
           [
             25,
-            980
+            922
           ]
         ]
       },
       {
-        "article": "art-2",
+        "article": "art-1",
         "page": "p-2",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            43
           ],
           [
             975,
-            20
+            43
           ],
           [
             975,
-            980
+            945
           ],
           [
             25,
-            980
+            945
           ]
-        ]
+        ],
+        "anchor": "art-2"
       },
       {
-        "article": "art-3",
+        "article": "art-1",
         "page": "p-3",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            56
           ],
           [
             975,
-            20
+            56
           ],
           [
             975,
-            980
+            915
           ],
           [
             25,
-            980
+            915
           ]
-        ]
+        ],
+        "anchor": "art-3"
       },
       {
-        "article": "art-4",
+        "article": "art-1",
         "page": "p-4",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            36
           ],
           [
             975,
-            20
+            36
           ],
           [
             975,
-            980
+            950
           ],
           [
             25,
-            980
+            950
+          ]
+        ],
+        "anchor": "art-4"
+      },
+      {
+        "article": "art-5",
+        "page": "p-5",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            60
+          ],
+          [
+            975,
+            60
+          ],
+          [
+            975,
+            905
+          ],
+          [
+            25,
+            905
           ]
         ]
       },
       {
         "article": "art-5",
-        "page": "p-5",
-        "status": "draft",
+        "page": "p-6",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            32
           ],
           [
             975,
-            20
+            32
           ],
           [
             975,
-            980
+            590
           ],
           [
             25,
-            980
+            590
           ]
         ]
       },
       {
         "article": "art-6",
         "page": "p-6",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            590
           ],
           [
             975,
-            20
+            590
           ],
           [
             975,
-            980
+            917
           ],
           [
             25,
-            980
+            917
+          ]
+        ]
+      },
+      {
+        "article": "art-6",
+        "page": "p-7",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            60
+          ],
+          [
+            975,
+            60
+          ],
+          [
+            975,
+            450
+          ],
+          [
+            25,
+            450
           ]
         ]
       },
       {
         "article": "art-7",
         "page": "p-7",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            450
           ],
           [
             975,
-            20
+            450
           ],
           [
             975,
-            980
+            915
           ],
           [
             25,
-            980
+            915
+          ]
+        ]
+      },
+      {
+        "article": "art-7",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            15
+          ],
+          [
+            975,
+            15
+          ],
+          [
+            975,
+            222
+          ],
+          [
+            25,
+            222
           ]
         ]
       },
       {
         "article": "art-8",
         "page": "p-8",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            222
           ],
           [
             975,
-            20
+            222
           ],
           [
             975,
-            980
+            943
           ],
           [
             25,
-            980
+            943
           ]
         ]
       },
       {
-        "article": "art-9",
+        "article": "art-8",
         "page": "p-9",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            52
           ],
           [
             975,
-            20
+            52
           ],
           [
             975,
-            980
+            915
           ],
           [
             25,
-            980
+            915
+          ]
+        ],
+        "anchor": "art-9"
+      },
+      {
+        "article": "art-8",
+        "page": "p-10",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            12
+          ],
+          [
+            975,
+            12
+          ],
+          [
+            975,
+            181
+          ],
+          [
+            25,
+            181
           ]
         ]
       },
       {
         "article": "art-10",
         "page": "p-10",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            181
           ],
           [
             975,
-            20
+            181
           ],
           [
             975,
-            980
+            610
           ],
           [
             25,
-            980
+            610
+          ]
+        ]
+      },
+      {
+        "article": "art-10b",
+        "page": "p-10",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            610
+          ],
+          [
+            975,
+            610
+          ],
+          [
+            975,
+            952
+          ],
+          [
+            25,
+            952
+          ]
+        ]
+      },
+      {
+        "article": "art-10b",
+        "page": "p-11",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            54
+          ],
+          [
+            975,
+            54
+          ],
+          [
+            975,
+            201
+          ],
+          [
+            25,
+            201
           ]
         ]
       },
       {
         "article": "art-11",
         "page": "p-11",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            201
           ],
           [
             975,
-            20
+            201
           ],
           [
             975,
-            980
+            905
           ],
           [
             25,
-            980
+            905
           ]
         ]
       },
       {
-        "article": "art-12",
+        "article": "art-11",
         "page": "p-12",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            6
           ],
           [
             975,
-            20
+            6
           ],
           [
             975,
-            980
+            852
           ],
           [
             25,
-            980
+            852
+          ]
+        ],
+        "anchor": "art-12"
+      },
+      {
+        "article": "art-12b",
+        "page": "p-12",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            852
+          ],
+          [
+            975,
+            852
+          ],
+          [
+            975,
+            958
+          ],
+          [
+            25,
+            958
           ]
         ]
       },
       {
         "article": "art-13",
         "page": "p-13",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            23
           ],
           [
             975,
-            20
+            23
           ],
           [
             975,
-            980
+            904
           ],
           [
             25,
-            980
+            904
           ]
         ]
       },
       {
-        "article": "art-14",
+        "article": "art-13",
         "page": "p-14",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            12
           ],
           [
             975,
-            20
+            12
           ],
           [
             975,
-            980
+            952
           ],
           [
             25,
-            980
+            952
           ]
-        ]
+        ],
+        "anchor": "art-14"
       },
       {
-        "article": "art-15",
+        "article": "art-13",
         "page": "p-15",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            65
           ],
           [
             975,
-            20
+            65
           ],
           [
             975,
-            980
+            901
           ],
           [
             25,
-            980
+            901
+          ]
+        ],
+        "anchor": "art-15"
+      },
+      {
+        "article": "art-13",
+        "page": "p-16",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            21
+          ],
+          [
+            975,
+            21
+          ],
+          [
+            975,
+            199
+          ],
+          [
+            25,
+            199
           ]
         ]
       },
       {
         "article": "art-16",
         "page": "p-16",
-        "status": "draft",
+        "status": "reviewed",
         "points": [
           [
             25,
-            20
+            199
           ],
           [
             975,
-            20
+            199
           ],
           [
             975,
-            980
+            521
           ],
           [
             25,
-            980
+            521
+          ]
+        ]
+      },
+      {
+        "article": "art-16b",
+        "page": "p-16",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            521
+          ],
+          [
+            975,
+            521
+          ],
+          [
+            975,
+            877
+          ],
+          [
+            25,
+            877
+          ]
+        ]
+      },
+      {
+        "article": "art-16c",
+        "page": "p-16",
+        "status": "reviewed",
+        "points": [
+          [
+            25,
+            877
+          ],
+          [
+            975,
+            877
+          ],
+          [
+            975,
+            925
+          ],
+          [
+            25,
+            925
           ]
         ]
       }

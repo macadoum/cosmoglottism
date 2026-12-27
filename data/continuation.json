@@ -83,14 +83,23 @@
     "url": "/lectura/cg185/",
     "total": 16,
     "cover": "/continuation/cg185/001-s.webp",
-    "status": "OCR reviset",
-    "hasOCR": true,
-    "notice": "Li transcription ha esset comparat con li facsimile. Li notas seque li fine del articules e indica li págine original.",
+    "status": "Transcription reviset",
+    "hasOCR": false,
+    "notice": "Li textu es ordinat secun li articules. Li numerós del págines refere al facsimile original.",
     "scan_provider": "occidental-lang",
     "scan": "https://github.com/occidental-lang/occidental-lang.github.io/blob/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf",
     "pdf": "https://raw.githubusercontent.com/occidental-lang/occidental-lang.github.io/9618fd5033e01c199459f3a1740a98522e17b0cb/resources/Cosmoglotta_1955_II.pdf",
     "transcript": null,
-    "revised": true
+    "revised": true,
+    "aliases": {
+      "art-2": "art-1",
+      "art-3": "art-1",
+      "art-4": "art-1",
+      "art-9": "art-8",
+      "art-12": "art-11",
+      "art-14": "art-13",
+      "art-15": "art-13"
+    }
   },
   {
     "id": "cg186",

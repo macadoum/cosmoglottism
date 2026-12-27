@@ -24,6 +24,18 @@
     "works": []
   },
   {
+    "slug": "dr-pierre-matthey",
+    "name": "Dr. Pierre Matthey",
+    "letter": "M",
+    "works": []
+  },
+  {
+    "slug": "hans-peter-rusch",
+    "name": "Hans Peter Rusch",
+    "letter": "R",
+    "works": []
+  },
+  {
     "slug": "rene-chabaud",
     "name": "René Chabaud",
     "letter": "C",

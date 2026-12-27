@@ -194,6 +194,67 @@ def make_blocks(rows,view,title):
         blocks.append(block)
     return blocks
 
+def assemble_articles(item,pages,outline):
+    # Parts are [view, first row, last row, top, bottom]. Rows are one-based
+    # and inclusive. Each corrected row must be used once, in print order.
+    uid=item['id']
+    source={p['view']:edits[f"{uid}-{p['view']:03}"] for p in pages}
+    pending=[(view,i) for view,rows in source.items() for i in range(1,len(rows)+1)]
+    used=[]
+    articles=[]
+    zones=[]
+    joins=set(outline['continued'])
+    for spec in outline['articles']:
+        aid,title=spec['id'],spec['title']
+        blocks=[]
+        for view,start,end,top,bottom in spec['parts']:
+            assert 0<start<=end<=len(source[view]) and 0<=top<bottom<=1000
+            used.extend((view,i) for i in range(start,end+1))
+            rows=source[view][start-1:end]
+            part=make_blocks(rows,view,'')
+            # Promote printed headings to the article heading, including the
+            # two cases where a byline precedes the title.
+            if not blocks:
+                part=[b for b in part if fold(b['text'])!=fold(title)]
+                if part[0]['text'].startswith(title+': '):
+                    part[0]['text']=part[0]['text'][len(title)+2:]
+            zone=dict(article=aid,page=f'p-{view}',status='reviewed',
+                      points=[[25,top],[975,top],[975,bottom],[25,bottom]])
+            legacy=f'art-{view}'
+            if outline['aliases'].get(legacy)==aid:
+                zone['anchor']=legacy
+                part[0]['anchor']=legacy
+            zones.append(zone)
+            if start==1:
+                if blocks:
+                    part[0]['folio']=pages[view-1]['label'].split()[-1]
+                if view in joins:
+                    joins.remove(view)
+                    left=blocks.pop()
+                    right=part.pop(0)
+                    assert left['view']==view-1 and not left.get('segments')
+                    blocks.append(dict(view=left['view'],text=left['text']+' '+right['text'],
+                                       segments=[left,right]))
+            for b in part:
+                if b.get('footnote'):
+                    b['view']=outline['notes'][str(view)]
+                if b['text'].startswith('— '):
+                    b['dash']=True
+            blocks.extend(part)
+        first,row=spec['parts'][0][:2]
+        article=dict(id=aid,view=first,title=title,authors=spec['authors'],ocr=False,blocks=blocks)
+        if row==1:
+            article['folio']=pages[first-1]['label'].split()[-1]
+        for signed in article['authors']:
+            register(signed,item,title,aid)
+        articles.append(article)
+    assert pending==used and not joins,uid
+    assert len(articles)==len({a['id'] for a in articles})
+    assert {z['anchor']:z['article'] for z in zones if 'anchor' in z}==outline['aliases']
+    item.update(aliases=outline['aliases'],hasOCR=False,status='Transcription reviset',
+                notice='Li textu es ordinat secun li articules. Li numerós del págines refere al facsimile original.')
+    return articles,zones
+
 def generate():
     data={}
     catalog=[]
@@ -207,7 +268,9 @@ def generate():
         assert hashlib.sha256(src.read_bytes()).hexdigest()==entry['sha256']
         doc=pdf.PdfDocument(src)
         total=len(doc)
-        assert uid in titles and max(titles[uid])<=total
+        plan=root/'sources/annotations'/f'{uid}_articles.json'
+        outline=read(plan) if plan.exists() else None
+        assert outline or (uid in titles and max(titles[uid])<=total)
         labels=folios(uid,total)
         if series=='G':assert total+len(gaps.get(n,[]))==16
         origin=manifest['revision']+'/'+path
@@ -248,6 +311,8 @@ def generate():
             rates[engine]+=1
             pages.append(dict(id=f'p-{j}',view=j,key=j,width=w,height=h,scan=stem+'.webp',preview=stem+'-s.webp',
                 label=label,source=item['pdf']+'#page='+str(j),method=engine))
+            if outline:
+                continue
             title,*authors=titles[uid].get(j,[''])
             aid=f'art-{j}'
             if title:
@@ -258,6 +323,8 @@ def generate():
             articles.append(dict(id=aid,view=j,title=label,authors=authors,ocr=True,blocks=blocks))
             zones.append(dict(article=aid,page=f'p-{j}',status='draft',points=[[25,20],[975,20],[975,980],[25,980]]))
         doc.close()
+        if outline:
+            articles,zones=assemble_articles(item,pages,outline)
         catalog.append(item)
         data[uid]=dict(pages=pages,articles=articles,zones=zones)
         for link,layout in [(item['path'],'bulletin'),(item['url'],'helvetia-reader')]:

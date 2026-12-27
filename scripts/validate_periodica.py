@@ -44,6 +44,21 @@ for item in issues:
     if 'license' in item:assert item['license'] in reader.xpath('//a/@href')
     assert primary.xpath('//details[@class="contents"]//a/@href')==[
         '#'+('ocr-' if a['ocr'] else '')+a['id'] for a in content[uid]['articles']]
+    if uid=='cg185':
+        assert len(meta['articles'])==14 and not item['hasOCR']
+        assert len(primary.xpath('//section[@class="review-article"]'))==14
+        assert primary.xpath('//details[@class="page-index"]//a/@href')==[f'#p-{i}' for i in range(17,33)]
+        for view in range(1,17):
+            primary.get_element_by_id('p-'+str(view+16))
+            primary.get_element_by_id('ocr-art-'+str(view))
+        for alias,article in meta['aliases'].items():
+            assert reader.get_element_by_id(alias).xpath('ancestor::section/@id')==[article]
+        for doc185 in (primary,reader):
+            assert len(doc185.xpath('//p[count(span[@data-scan-segment])=2]'))==8
+            assert doc185.xpath('//p[@role="doc-footnote"]/parent::section/@id')==['art-8','art-11']
+        for a in content[uid]['articles']:
+            section=reader.get_element_by_id(a['id'])
+            assert [text(p) for p in section.xpath('./p | ./h3')]==[b['text'] for b in a['blocks']]
     for page in meta['pages']:
         assert page['scan'] not in seen,page
         seen.add(page['scan'])
@@ -74,8 +89,10 @@ for item in issues:
         source=reader.get_element_by_id(ref)
         for node in [section,source]:
             assert text(node[0])==a['title'],(uid,ref)
-            assert [text(p) for p in node.xpath('./p[@data-view]')]==[b['text'] for b in a['blocks']],(uid,ref)
-        for block in [a,*a['blocks']]:
+            parts=[s for b in a['blocks'] for s in b.get('segments',[b])]
+            nodes=node.xpath('./p[@data-view] | ./h3[@data-view] | ./p/span[@data-scan-segment]')
+            assert [(int(p.get('data-view')),text(p)) for p in nodes]==[(b['view'],b['text']) for b in parts],(uid,ref)
+        for block in [a,*parts]:
             assert ref+'/p-'+str(block['view']) in targets,(uid,ref)
 assert len(seen)==296+490 and len([p for p in seen if p.startswith('/continuation/')])==490
 assert len(list((site/'continuation').glob('*/*.webp')))==980
