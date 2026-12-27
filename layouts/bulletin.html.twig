@@ -15,9 +15,10 @@
     <div class="issue-deck">
       {% if libre %}
       <a href="/biblioteca/#{{ issue.theme }}">{{ issue.topic }}</a>
-      <a href="{{ issue.pdf }}">PDF original</a>{% if site.data.ne_alinome[issue.id] is defined %}
-      <a href="{{ site.data.ne_alinome[issue.id].archive }}">Ne Alinome · EPUB, PDF e AZW3 (ZIP) ↗</a>{% endif %}
-      {% if issue.parallel|default %}<a href="{{ issue.parallel }}">Textu bilingue</a>{% endif %}
+      <a href="{{ issue.pdf }}">PDF original</a>
+      {% if site.data.ne_alinome[issue.id] is defined %}
+      <a href="{{ site.data.ne_alinome[issue.id].archive }}">Ne Alinome · EPUB, PDF e AZW3 (ZIP) ↗</a>
+      {% endif %}{% if issue.parallel|default %}<a href="{{ issue.parallel }}">Textu bilingue</a>{% endif %}
       {% if issue.other|default %}<a href="{{ issue.other }}">Altri edition</a>{% endif %}
       {% else %}
       <a href="{{ issue.home|default('/helvetia/') }}#annu-{{ issue.year }}">{{ issue.collection|default('Helvetia') }} · {{ issue.year }}</a>
