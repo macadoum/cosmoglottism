@@ -93,6 +93,9 @@ def extract(stage, ref, files, catalog, test):
                         require(item.name.endswith(('.md','.json','.twig','.js','.mjs','.yml','.txt','.css')), item.name)
                     item.mtime = STAMP
                     archive.extract(item, stage, filter='data')
+        # tarfile stops at the first end marker. Drain the remaining padding
+        # before wait() so git cannot block writing to a small Windows pipe.
+        proc.stdout.read()
         require(proc.wait() == 0, 'Extraction Git impossible')
     if ref == BASE:
         for path in BUILD:
