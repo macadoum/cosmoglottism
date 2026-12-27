@@ -160,3 +160,9 @@ Les 32 PDF proviennent du [dépôt occidental-lang](https://github.com/occidenta
 ## Libres e documentes
 
 Le [manifeste](sources/biblioteca.json) relie chacun des 110 fichiers du [répertoire resources](https://github.com/occidental-lang/occidental-lang.github.io/tree/9618fd5033e01c199459f3a1740a98522e17b0cb/resources) à sa destination. Les 69 nouveaux fac-similés gardent les crédits et liens vers les PDF originaux. Les [notes](sources/annotations/biblioteca.md) précisent les limites de l’OCR et l’origine des notices.
+
+### Éditions numériques Ne Alinome
+
+Les [six livres de Marcos Cruz](http://ne.alinome.net/ie.descarga.html) sont référencés dans [le catalogue des téléchargements](data/ne_alinome.json). Une seule archive ZIP par titre, celle de la dernière édition proposée, réunit les formats EPUB, PDF et AZW3. Les empreintes SHA-256 portent sur les ZIP originaux. Les liens mènent à l’éditeur, aucune licence de redistribution générale n’étant indiquée dans les archives.
+
+Les quatre titres déjà représentés gardent leur fac-similé et leur texte. Krasina et Grammatica de Interlingue in Interlingue ont des notices numériques sans OCR local. Pour cette grammaire de Fritz Haas, la page indique 0.1.0+20240610 mais le lien, le répertoire du ZIP et la date de l’EPUB concordent sur 0.1.0+20210424. Le nom de fichier correspondant à 2024 renvoie à une page d’erreur.

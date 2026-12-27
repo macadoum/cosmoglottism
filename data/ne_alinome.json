@@ -1,0 +1,74 @@
+{
+  "lib-curt-grammatica-de-interlingue": {
+    "id": "lib-curt-grammatica-de-interlingue",
+    "title": "Curt grammatica de Interlingue/Occidental",
+    "period": "Interlingue-Institute · circa 1952",
+    "theme": "V",
+    "standalone": false,
+    "source": "http://ne.alinome.net/ie.descarga.html#curt_grammatica_de_interlingue-occidental",
+    "version": "0.1.1+20251106",
+    "archive": "http://ne.alinome.net/files/curt_grammatica_de_interlingue-occidental_v0.1.1+20251106.zip",
+    "size": "3,05",
+    "sha256": "e1ff4681be4e990a080d5197968a810e5a07a7f73e61d42366c984bcf6613b34"
+  },
+  "lib-fraseologie": {
+    "id": "lib-fraseologie",
+    "title": "Fraseologie de Occidental",
+    "period": "Jan A. Kajš · 1948",
+    "theme": "V",
+    "standalone": false,
+    "source": "http://ne.alinome.net/ie.descarga.html#fraseologie_de_occidental",
+    "version": "0.1.0+20241016",
+    "archive": "http://ne.alinome.net/files/fraseologie_de_occidental_v0.1.0+20241016.zip",
+    "size": "1,34",
+    "sha256": "3ff06e59eeb0c7543737027c3a5aa95d9c6cd0367e6843a7bfdf0d1f229d06f8"
+  },
+  "ne-grammatica": {
+    "id": "ne-grammatica",
+    "title": "Grammatica de Interlingue in Interlingue",
+    "period": "Dr. Fritz Haas · 1956",
+    "theme": "V",
+    "standalone": true,
+    "source": "http://ne.alinome.net/ie.descarga.html#grammatica_de_interlingue_in_interlingue",
+    "version": "0.1.0+20210424",
+    "archive": "http://ne.alinome.net/files/grammatica_de_interlingue_in_interlingue_v0.1.0+20210424.zip",
+    "size": "1,60",
+    "sha256": "ea0b04fe8e0ba62ca5fe343206cc5c67c6755be76e19df6bdf486346ae2a0e71"
+  },
+  "lib-occidentalcoursein10lessons-englishtranslation": {
+    "id": "lib-occidentalcoursein10lessons-englishtranslation",
+    "title": "Interlingue Course in 10 Lessons",
+    "period": "A. Z. Ramstedt · Traduction anglés de Dave MacLeod",
+    "theme": "A",
+    "standalone": false,
+    "source": "http://ne.alinome.net/ie.descarga.html#interlingue_course_in_10_lessons",
+    "version": "0.3.0+20201119",
+    "archive": "http://ne.alinome.net/files/interlingue_course_in_10_lessons_v0.3.0+20201119.zip",
+    "size": "1,85",
+    "sha256": "e9a960ab31f3ae21d9dca5d23418fe40545229a1797cf64282b0669d811d5e2e"
+  },
+  "ne-krasina": {
+    "id": "ne-krasina",
+    "title": "Krasina",
+    "period": "Jan A. Kajš · 1938",
+    "theme": "R",
+    "standalone": true,
+    "source": "http://ne.alinome.net/ie.descarga.html#krasina",
+    "version": "0.2.0+20201109",
+    "archive": "http://ne.alinome.net/files/krasina_v0.2.0+20201109.zip",
+    "size": "2,88",
+    "sha256": "ed65bc8f120f7035707ecdf5dcd21adf1f86a2ad4006b3a813d2356a53d82ded"
+  },
+  "lib-li-defectes-inacceptabil-de-interlingua-de-gode": {
+    "id": "lib-li-defectes-inacceptabil-de-interlingua-de-gode",
+    "title": "Li defectes ínacceptabil de Interlingua Gode",
+    "period": "Dr. Fritz Haas · 1957",
+    "theme": "L",
+    "standalone": false,
+    "source": "http://ne.alinome.net/ie.descarga.html#li_defectes_inacceptabil_de_interlingua_gode",
+    "version": "0.1.1+20220109",
+    "archive": "http://ne.alinome.net/files/li_defectes_inacceptabil_de_interlingua_gode_v0.1.1+20220109.zip",
+    "size": "4,96",
+    "sha256": "adba8efae251cad3108a200df7dba8a70296739d09baa3b9daa1da2391aa5ce7"
+  }
+}

@@ -18,6 +18,18 @@ assert len(manifest)==110
 assert all((site/m['reader'].strip('/')/'index.html').is_file() for m in manifest.values())
 assert len(books)==len(content)==len(index)==69
 assert set(library.xpath('//li/@data-book'))==set(content)==set(index)
+digital=data(root/'data/ne_alinome.json')
+assert len(digital)==6
+assert set(library.xpath('//li/@data-digital'))=={key for key,book in digital.items() if book['standalone']}
+assert len(library.xpath('//li[@data-ebook-meta]'))==6
+for key,entry in digital.items():
+    cards=library.xpath('//li[@data-digital=$key or @data-book=$key]',key=key)
+    assert len(cards)==1 and entry['title'] in cards[0].get('data-ebook-meta')
+    assert cards[0].xpath('.//a[contains(@href,".zip")]/@href')==[entry['archive']]
+    assert entry['archive'].endswith('_v'+entry['version']+'.zip')
+    if not entry['standalone']:
+        original=next(b for b in books if b['id']==key)
+        assert entry['archive'] in doc(site/original['path'].strip('/')).xpath('//a/@href')
 assert len(library.xpath('//section[@id="revues"]//li'))==37
 assert len(library.xpath('//section[@id="revues"]//a[contains(@href,"raw.githubusercontent.com")]'))==40
 assert len(set(i['theme'] for i in books))==7

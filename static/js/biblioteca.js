@@ -3,10 +3,11 @@ import {phrase, matchPattern} from './matches.js';
 const form = document.querySelector('.shelf-head form');
 const status = document.getElementById('lib-status');
 const clear = document.getElementById('clear');
-const cards = [...document.querySelectorAll('[data-book]')];
+const cards = [...document.querySelectorAll('[data-book], [data-digital]')];
 const topics = [...document.querySelectorAll('.shelves section:not(#revues)')];
 let index;
 form.hidden = false;
+document.getElementById('digital-filter').hidden = false;
 form.elements.q.value = new URLSearchParams(location.search).get('q')?.slice(0,160) || '';
 
 async function search() {
@@ -26,7 +27,7 @@ async function search() {
   let total = 0;
   let found = 0;
   for (const card of cards) {
-    const name = card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent;
+    const name = card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent + ' ' + (card.dataset.ebookMeta || '');
     const metadata = name.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[’‘ʼ]/g,"'").replace(/[‐‑–]/g,'-');
     const hits = [];
     let occurrence = 0;

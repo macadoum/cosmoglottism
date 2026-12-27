@@ -151,7 +151,7 @@ Le contrôle interactif `node scripts/test_continuation.mjs` utilise le serveur 
 
 ## Libres e documentes
 
-La [bibliothèque](https://cosmoglottism.netlify.app/biblioteca/) regroupe 69 ouvrages, brochures, lettres et documents autour de sept thèmes. Les 37 numéros de revues sont reliés aux éditions existantes. La recherche d’un mot ou d’une phrase interroge le texte et les notices. La recherche dans les périodiques reste distincte.
+La [bibliothèque](https://cosmoglottism.netlify.app/biblioteca/) regroupe 71 ouvrages, brochures, lettres et documents autour de sept thèmes. Les 69 fac-similés sont complétés par [six éditions numériques Ne Alinome](https://cosmoglottism.netlify.app/biblioteca/?q=Ne%20Alinome), dont deux nouveaux titres. Les liens de téléchargement sont conservés dans `data/ne_alinome.json`. Les 37 numéros de revues sont reliés aux éditions existantes. La recherche d’un mot ou d’une phrase interroge le texte et les notices. La recherche dans les périodiques reste distincte.
 
 L’installation ordinaire utilise les données et les images versionnées. Pour refaire l’import depuis les originaux, travailler à la racine du dépôt sous Windows avec les dépendances Python du projet, tesserocr 2.13 et le modèle fra de tessdata_fast. Conserver les corrections dans [les annotations](sources/annotations/biblioteca.json) et [le relevé des orientations](sources/annotations/biblioteca_rotation.json).
 
