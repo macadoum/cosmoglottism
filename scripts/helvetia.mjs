@@ -28,7 +28,7 @@ export function publishBulletins(media) {
       return {id,section:id,title,authors,ocr};
     });
     write(dir+'tabs.json',[id]);
-    write(dir+'issue.json',{...issue,pages,articles:headings,reading:issue.path,aliases:content[id].aliases});
+    write(dir+'issue.json',{...issue,pages,articles:headings,reading:issue.path,aliases:content[id].aliases ?? issue.aliases});
     write(dir+'zones.json',{zones});
     navigation.push({id,title,period,number,url,series,interactive:true});
   }

@@ -222,9 +222,9 @@ async function start() {
     $('#after').disabled = index === articles.length - 1;
     $('#byline').textContent = entry.authors.join(' · ');
     const original = source.querySelector('#' + entry.section);
-    // Keep independently addressable poems side by side when the panel has room.
+    // Keep independently addressable texts side by side when the panel has room.
     const pair = original.closest('[data-poem-pair]');
-    const fragment = (pair && body.clientWidth >= 28 * parseFloat(getComputedStyle(document.documentElement).fontSize)
+    const fragment = (pair && body.clientWidth >= (Number(pair.dataset.pairWidth) || 28) * parseFloat(getComputedStyle(document.documentElement).fontSize)
       ? pair : original).cloneNode(true);
     fragment.querySelectorAll('.page-marker').forEach(node => node.remove());
     if (entry.parts) {

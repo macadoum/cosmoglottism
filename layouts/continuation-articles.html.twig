@@ -12,11 +12,11 @@ data-view="{{ b.view }}" data-leaf="p-{{ b.view }}"{% if b.anchor|default %} id=
 <div class="transcription" {% if viewer %}data-pagefind-ignore="all"{% else %}data-pagefind-body{% endif %}>
   {% for a in bulletin.articles %}
     {% if not viewer and a.folio|default %}{{ _self.marker(a, false) }}{% endif %}
-    {% if a.pairStart|default(false) %}<div data-poem-pair style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));align-items:start;gap:1em">{% endif %}<section class="review-article" id="{{ a.id }}" aria-labelledby="{{ a.id }}-title">
+    {% if a.pairStart|default(false) %}<div data-poem-pair data-pair-width="19" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.5rem),1fr));align-items:start;gap:1em">{% endif %}<section class="review-article" id="{{ a.id }}" aria-labelledby="{{ a.id }}-title">
       <h2 id="{{ a.id }}-title" data-view="{{ a.view }}" data-leaf="p-{{ a.view }}">{{ a.title }}</h2>
       {% for b in a.blocks %}
         {% if not viewer and b.folio|default %}{{ _self.marker(b, false) }}{% endif %}
-        {%- if b.columns|default %}<div class="print-columns" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:0 1.35rem;align-items:start"><div style="min-width:0;overflow-wrap:anywhere">
+        {%- if b.columns|default %}<div class="print-columns" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,{{ issue.series == 'H' ? (b.columns == 3 ? '5.5rem' : '8.5rem') : '13rem' }}),1fr));gap:0 1.35rem;align-items:start"><div style="min-width:0;overflow-wrap:anywhere">
         {%- elseif b.nextColumn|default %}</div><div style="min-width:0;overflow-wrap:anywhere">
         {%- endif %}
         {% if b.segments|default %}
