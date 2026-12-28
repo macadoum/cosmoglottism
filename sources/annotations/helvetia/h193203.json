@@ -1,0 +1,943 @@
+{
+  "articles": [
+    {
+      "view": 1,
+      "top": 64,
+      "title": "Helvetia",
+      "id": "art-cover",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "Organ del Sviss Association por Occidental"
+        },
+        {
+          "view": 1,
+          "text": "Red. Ric Berger, prof. Morges. Adm. Fred. Lagnel, Chapelle-Vd (Svissia)."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 159,
+      "title": "Helvetia",
+      "id": "art-ocr-3",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Nr. 3/4 (46/47)"
+        },
+        {
+          "view": 3,
+          "text": "HELVETIA Marte-April 1932"
+        },
+        {
+          "view": 3,
+          "text": "Abonnament por 1932: Svissia, SFr. 2.-; Extrania: Sfr. 2.50 25."
+        },
+        {
+          "view": 3,
+          "text": "Che: Occidental-Buro, CHAPELLE (Vd). Fostchec-conto: II.1969."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 284,
+      "title": "Chronica",
+      "id": "art-h3-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Un nov ovre de sr. Creux."
+        },
+        {
+          "view": 3,
+          "text": "Nor coidealist, sr. A. Creux, prestre in Rue (Frib.), es ja conosset per plur brochures apreciat: curs de stenografie, Rythmica in Occ. etc) Hodie, noi have in manus un nov ovre de su plum: \"De Auli a Occidental\", quel constitue un valoros contribution al historie del lingue international. In it, sr. Creux exposi qualmen nascet e evoluet li idées de sr. de Wahl till li nascentie de Occ. in 19?2. Mult citationes ex morit revues interlinguistic del scole naturalistic es extremmen instructiv por li nov generation. Noi intente publicar poc a poc ti studie de sr. Creux in Helvetia, poy far un tirage supplementari quam brochur por nor editoria."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 547,
+      "title": "Concurs de logogriph cruzatori",
+      "id": "art-h3-2",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "PIRRO§§§\nLRASCALV\nIMMERSION\nCASINELLO\nLOTT§LOTT\nGUESNET§I\n§§D§§CTRO\nATTENTION",
+          "verse": true,
+          "columns": 2
+        },
+        {
+          "view": 3,
+          "text": "Li solution del logogriph, proposit in nor ultim numero, ha esset trovat in prim de sr. Dr. Nidecker de Basel, quel recive li premie (un libre del valore de dec francs). Noi da vis à vis li solution.",
+          "nextColumn": true,
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 713,
+      "title": "Du anniversaries!",
+      "id": "art-s3-727",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Ho-annu, it es exactmen 25 annus desde que Ido nascet del labores del Comité del Delegation in li College France, in 1907. Un quart de secul!"
+        },
+        {
+          "view": 3,
+          "text": "Li secund anniversarie es solmen de 10 annus, it es ti de Occidental quel apparit in un micri revuette «Kosmoglott», publicat in prim vez in februar 1922. Ti unesim numero contene un appel, publicat in Helv. Nr. 34/35, except li ultim paragraphe in quel li signatores s-res de Wahl e Linzbach, indica qualmen li Société de Nationes vell dever organisar un concurs por li selection del maxim bon lingue international. Ric. Berger."
+        },
+        {
+          "view": 4,
+          "text": "'On save que li unesim annus, Occidental esset poc egardat e mem completmen ignorat. Mem li official rapport del \"Intellectual commission\", tractant li question del adoption de un lingue international per li Societé del Nationes ne judicat Occidental digni esser examinat. In facte, ti rapport, tre complet, discusse longmen pri Esperanto, Ido, Romanal, Latino sine flexione, etc. e mentiona Occidental per su nomine sol, passante!! (On posse leer ti rapport in li \"Revue de Genève\" de mai-junio 1925)."
+        },
+        {
+          "view": 4,
+          "text": "Hodie, quant via percurret!"
+        },
+        {
+          "view": 4,
+          "text": "Un rapportero pri li lingue internetional ne plu vell dar a Occidental li ultim plazza! Li danes linguist Jespersen ja in 1928 posset declarar que \"Pos Ido apparit ne poc projectes... ma null de illi es, concernent importantie, egal a Occidental del Esthonian E. de Wahl\"."
+        },
+        {
+          "view": 4,
+          "text": "Odessa."
+        },
+        {
+          "view": 4,
+          "text": "Sr. A. Kofman, qui esset ante 40 annus li creator del movement Esperantistic in Russia, e qui nu ha adheret a Occidental composi li grand dictionarium russ-Occidental. Bon coragie!"
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "top": 520,
+      "title": "Occidental-Union",
+      "id": "art-ocr-4",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "Li centrale de Wien (Austria) communica nos que su adresse \"Mauer bei Wien\" ne plu es valid. Li sede ha esset translogiat in Wien. Su nov adresse es:"
+        },
+        {
+          "view": 4,
+          "text": "Central Officie del Occidental-Union, Ehamgasse 40, WIEN XI (Austria)"
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "top": 661,
+      "title": "Helvetia",
+      "id": "art-h4-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "\"HELVETIA\". Quelc abonnates a nor revue ne ha ancor payat lor abonnament por 1932. Noi prega les inviar strax li valore de lor abonnament o informar li administration pri li eventual tarde."
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "top": 757,
+      "title": "Cosmoglotta",
+      "id": "art-h4-2",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "\"COSMOGLOTTA\". Nr. 80. Contenete: 10 annus de Cosmoglotta. Occidental in Svedia. Li bancruptie del idées de Esperanto. Li lette de Procrustes. Li aurin dente. New-York. Discussion pri un international terminologie folkloristic."
+        },
+        {
+          "view": 4,
+          "text": "Nr. 81 (Marte-april 1932): Li linguistes e li interlinguistica. Latino sine flexione. Li principie de necessità e sufficentie. Etymologic reflectiones. Caesar ne supra grammaticos. Recreation. Chronica."
+        }
+      ]
+    },
+    {
+      "view": 5,
+      "top": 174,
+      "title": "Págine humoristic · Li unesim april in Interlinguia",
+      "id": "art-ocr-5",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "Cuestiones:",
+          "runs": true
+        },
+        {
+          "view": 5,
+          "text": "Quo va durar max long sur nor terre? Resp.: Li publication del complet grammatica de Janotta."
+        },
+        {
+          "view": 5,
+          "text": "Quo va durar max curt in contrari? Resp.: Li proxim lingue international de Antido."
+        },
+        {
+          "view": 5,
+          "text": "Un nov sport: Quelc Farisanes collectiona papiliones, altres post-marcas, ma li ultim sport \"up to date\" consiste in collectionar li systemas de lingue artificial. On signala li casu de un senior Nemo qui senti specialcelesti delicies quande il posse adjuncter un nov lingue a su collection. Li attention del scientistes es fortmen attraet per ti marotte pathologic. Un guvernament intelligent. Por honorar li autor de Occ., li guvernament de Esthonia ha decidet changear li nomine del cité Tallinn a Tal'inn. Ma sr. de Wahl, qui abomina li apostrofat litteres, ha refusat ti honore. Telegramma de Bayreuth. Un pastor german, grand statistico, ha decovrit, post 20 annus de calcules que omni capilles del autores de lingues inter-national vell far, junt, un longore equivalent al distantie del lun al stelle Sirius. Li statistico ne includet su propri capilles in li calcul pro que il perdit les per tro mult mental fatiga."
+        },
+        {
+          "view": 5,
+          "text": "Paris. Sr. Katejma senti un tant grand admiration por Occidental que il ha changeat li orthographie de su nomine a Cate ma."
+        },
+        {
+          "view": 5,
+          "text": "Sr. de Beaufront va publicar tre bentost un nov edition del ancian revue Progreso, edition ameliorat e expurgat. Omni judicas e testimonies contra li -as, -is, -os va esser felicimen eliminat. Sol li laudas in favor de ti finales va esser reprintat sur paper Japan por li edification del \"Pilani\""
+        },
+        {
+          "view": 5,
+          "text": "Bern. Por conformar su nomine al famosi principie de ne cessità e sufficentie, nor confratre René de Saussure ha decidet signar desde nu: Reneo Sausuro. Li Academie de Antido ha aprobat ti excellent decision."
+        }
+      ]
+    },
+    {
+      "view": 6,
+      "top": 54,
+      "title": "Humor",
+      "id": "art-h6-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "Li dama del postas, qui ha glutinat 500 posta-marcas durant li matin, besa su marito.",
+          "columns": 2
+        },
+        {
+          "view": 6,
+          "text": "— Pro quo tu plora? — Pro que mamma ha battet me. — E pro quo illa ha battet te? — Pro que yo plora.",
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 6,
+          "text": "— Esque ti seniores ha bon dejunat? — Tre bon. Ma it es damage que li vin ne esset tam old quam li gallinella, e li gallinella tam yun quam li vin."
+        }
+      ]
+    },
+    {
+      "view": 7,
+      "top": 171,
+      "title": "Un document historic · Li unesim apparition de Occ. in 1922",
+      "id": "art-ocr-7",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 7,
+          "text": "Un document historic: Li unesim apparition de Occ in 1922. Qualmen li autor de Occ. ha explicat por li unesim vez su regules del derivation verbal in 1922 (extr. de Kosmoglott, marte 1922)."
+        },
+        {
+          "view": 7,
+          "text": "Li differentie radical inter Occidental e omi altri sistemas consiste in li regulari. derivation del verbal substantives e adjectives per li suffixes international -ion, -iv, -or, -oti, -ura, adjuntet al perfecte del verbes latin, in quel existe plu quam 200 irregulari verbes. Ti desfacilità ha esset tro grand por omi inventores de inter-national lingues, pro to ili ha circumeat li obstacle o ili forjet ta omni ti ci maxim international paroles e compensa les per propri arbitrari formationes quam Esperanto e Ido, e ili accepte omni quam paroles international sin etymologic connexe, quam Universal e Interlingua. Solmen Rosenberger ha agresset li problema posit de me ja in 1906 (vide Progress Nr.6) e in 1909 (vide Discussiones Nr.l,2), ma tande ancor ne soluet de me. Li solution de Rosenberger con 89 exceptiones ne es acceptabil in practica. Li solution de Occidental es til nu li sol scientific e in sam témpor simplic, concludent ommi casus in un regul, guel on posse aprender a appli car in poc minutes. Ti ci regul da li possibilità derivar regularmen plu quam lOooo international paroles queles in Esperanto e Ido es horribilmen mutilat e desfigurat, o partli introductet quam paroles extran. Ples comparar li secuent paroles, esque ili ne have logic relation: komisar e komisiono, povar e posibla, negar e negativa, institucar - instituto, fa liar - infalibla, garni sar - garnituro, etc, per centes. Talmen li infinit discussiones del Academies de Esperanto e Ido, qual form on deve dar a chascun de ti miles de expulset paroles international, deveni van. Ili nasce per se self in maniere natural per regulari deri vat ion."
+        },
+        {
+          "view": 7,
+          "text": "To es unic til nu! - Regul: li suffixes -ion, -iv, -or, -ori, -ura, es adjuntet al special radica de perfect, quel es trovat per maniere secuent. On for jetta li finale del infinitiv r o er (formar, scrir, vider, tribuer, constructer, currer, misser, expedir, regular)."
+        },
+        {
+          "view": 7,
+          "text": "Si li part re- 1) vocale- on adjunte. t (format, scrit, tribut, expedit, regulat)."
+        },
+        {
+          "view": 7,
+          "text": "d o r - on substitue it per s (curr - curs, vid - vis)."
+        },
+        {
+          "view": 7,
+          "text": "stant fini per altri consonant - it resta tal (construct, miss)."
+        },
+        {
+          "view": 8,
+          "text": "Per regulari ad juntion del suffixes es derivat omi international paroles: format-ion, scrit-ura, vis-ion, pro-vis-ori, con-tribut-ion, construct-ion, construct-iv, construct-or, struct-ura, curs-ori, curs-iv. ex-cursion, miss-ion, miss-iv, expedit-ion, expedit-iv, expedit-or."
+        },
+        {
+          "view": 8,
+          "text": "Li regularità del lingues natural. - Per Occ. noi intellecte quant regularità es in nor lingues vivent e que es tutmen ne necessi \"far\" un novi lingue, quam ha credét acter Espistes, Idistes, quam omni factores de systemas, fundant sur su negativ studia de li lingues Europan. Li historie prominent acte unic del autor del Occ. ha esset aperter nos li ocules pri li grand regularità de nor lingues (secun quant lor partes ja es interational) e per har analysat nos lor paroles e grammatica in li just elementes; per ex. li reconstruction del infinitiv, de qui on solmen forlassa -r por reciver de ti ci radic regularimen omi derivates in form absolut natural international, solmen ja es merite inmortal. Ing. Pigal, Oct. 1922."
+        },
+        {
+          "view": 8,
+          "text": "Li grand principie de Occidental.- Occidental adopte solmen li paroles international. Li radicas e li affixes es selectet secun li principie del maximum de interationalità. Pro to, Occ. have un aspect completmen natural e es inmediatmen comprensibil al majorité del civilisat popules del tot munde."
+        },
+        {
+          "view": 8,
+          "text": "In Esperanto, circa li demi del affixes es inventet o presc irreconossibil. Ex.:"
+        },
+        {
+          "view": 8,
+          "text": "-eg, -ej, -em, -er, -estr, -ig, -il, -ind, -uj, -ul. Pro quo crear derivat paroles presc incomprensibil quande it existe un tel amasse de international paroles? To es imposir un inutil labor al adeptes e finalmen descoragear les."
+        },
+        {
+          "view": 8,
+          "text": "Li precision de Occidenta. Persones intoxicat del artificialità e del super-logicità de Ido ha pretendet que Occ. es tro inprecis!"
+        },
+        {
+          "view": 8,
+          "text": "Nu, li lingue frances es conosset quam un del maxim precis lingues. E Occ. in presc ommi casus es plu precis quam frances o almen egal a it.!"
+        }
+      ]
+    },
+    {
+      "view": 9,
+      "top": 171,
+      "title": "Li Uniti Langue",
+      "id": "art-ocr-9",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 9,
+          "text": "Nor unesim articul, apparit in \"Helvetia\" de sept.—oct. 1931, (Doc. nr. 57) suggestet al autores de Uniti Langue un response quel noi publica e discusse in secuent (except li minim important passagies)"
+        },
+        {
+          "view": 9,
+          "text": "Li pur (!) romanic lingue Occidental!"
+        },
+        {
+          "view": 9,
+          "text": "Por posser comprender completmen li principies de UL (Uniti langue) e evitar qualcunc pre judicas, noi studiat attentivmen omni documentes publicat til nu del autores e questionat les per scrit pri plur detailes; de to veni li retard del present rectification. Sr. Riedel e Scheffers scri nos: \"Nos es convinced, dat de monde langue muss es Germanic-Romanic \"and no nur pur Romanic like Occidental. U.L. repose op de langues of de \"Westeuropeic civilisation. Of dis de Rom. langues do total 39,5 %, de \"Germ. 60,5 %, wen on muss count E. as a Germ. langue. Wen on muss count \"it as a Rom. langue de number of de Rom. langues do monte to 78,3 %."
+        },
+        {
+          "view": 9,
+          "text": "\"\"Hand\" in U.L. have an internationaliti of 60,5 % compared mit 39,5 % \"of de Rom. worde (F.main)\"."
+        },
+        {
+          "view": 9,
+          "text": "It es absolut fals que Occ. es pur romanic. Contra ti superficial affirmation ha protestat mult vezes li ductores de nor movement. Occ. es basat unicmen sur li principie del maximum de internationalità e it ne es li culp del lingue si li elementes romanic es preponderant. In li Nr. de dec. de \"Helvetia\" noi publicat li ultim statistica del lingues europan (doc. 62) secun quel li importantie del lingues romanic ha enormmen crescet durant li ultim 20 annus. Li statistica furnit de sr. Scheffers e Riedel sembla esser jolimen old, do ne plu just. Anc lor maniere contar li internationalità de un parol, por exemple Hand, es vermen astonant: Manu es ne solmen romanic, ma conosset anc de angles per manual (adj. e subst.), manufacture, manuscript (adj. e subst.) anc conosset in german per Manual e Manuscript. In ultra, it existe un expression latin universalmen usat: Manu militari. Per un parol manu, on attina do omnes, german e romanic popules; per Hand solmen li germanes e angleses. U es do li ver internationalità? Noi lassa nor letores judicar."
+        },
+        {
+          "view": 9,
+          "text": "S-res Scheffers e Riedel predica a convertetes!"
+        },
+        {
+          "view": 9,
+          "text": "Quande nor coidealistes asserte que li lingue international ne deve"
+        },
+        {
+          "view": 10,
+          "text": "esser solmen pur romanic, illi defende un affere ja de long agnoscet! In Occ. es adoptet un grand numere de germanic derivates, malgré li assertion de ti seniores. Noi posse ci tar mem mani pagines del Radicarium de E. de Wahl, queles have li demi de lor paroles provenient de german. Chascun vez quande li internationalità exige it, Occ. adopte li radica anglo-germanic. Nam Occ., quam U.L., es basat sur li principie del maximum de internationalità."
+        },
+        {
+          "view": 10,
+          "text": "Fro quo U.L. ne obtene sempre li sam parol quam Occ."
+        },
+        {
+          "view": 10,
+          "text": "On ha constatat it: simplicmen pro que S-res Scheffers-Riedel conta li internationalità tro superficialmen. Li erra de lor methode ha esset monstrat ja ante 30 annus del historianes del lingue international. Dr. Couturat, in su famosi \"Histoire de la Langue universelle\" scri in pagine 347: \"Li paroles jar e ship es sin dubita, tam international, si ne plu mult, quam li paroles latin annus e navis, pro que illi es commun a angles e a german. Ma on ne deve considerar chascun parol apart, on deve considerar un tot familie de paroles (to es li totalité del paroles quel deriva o posse derivar de un sam radica) e adopter, por chascun familie, li radica maxim international. Secunypunctu de vise, annus e navis es plu international quam jar e ship, nam li Angleses e Germanes conosse derivates de illi (annalen, annual; naval, navigation) durant que li romanic popules nequant conosse jar e ship, ne mem per lor derivates\"."
+        },
+        {
+          "view": 10,
+          "text": "Li partialità por anglo-german."
+        },
+        {
+          "view": 10,
+          "text": "Noi do rejecte li accusation que Occ. es tro partial por romanic lingues. Li paroles es adoptet in Occ. ne pro que illi es romanic, ma pro illi es international. Li internationalità es li grand regul de Occ. E si li base del lingue es precipue romanic, it ne es li culp del systema. Esque s-res Scheffers-Riedel ne conosse li conclusiones del linguistes? Li illustri scientist Meillet scri por exemple in su libre: \"Li lingues in li nov Europa\": \"Li vocabularium commun de Europa reposi completmen sur un latin fortmen hellenisat; lu germanic intra presc nequant in it. Li vocabularium del lingue international posse esser solmen greco-latin\""
+        },
+        {
+          "view": 10,
+          "text": "Si li linguistes es tant categoric, noi posse solmen subrider quande s-res Scheffers-Riedel declara que:"
+        },
+        {
+          "view": 10,
+          "text": "\"De tempe, to press a Romanic langue mit a Latin basis, es over\" !!"
+        },
+        {
+          "view": 10,
+          "text": "Germanisar ancor plu Occ. por satisfar quelc criticantes vell esser"
+        },
+        {
+          "view": 11,
+          "text": "un enorm erra quel plu tard li scientistes vell certmen reprochar con jure al systema."
+        },
+        {
+          "view": 11,
+          "text": "Li romanic aspecte de Occ. have un bon cause, to es li internationalità maximal, ma li partialità de U.L. por angles ne mem have un excusa."
+        },
+        {
+          "view": 11,
+          "text": "In li circulare Nr. 5 de U.L. pri li \"word selection\" noi trova li typic exemples secuent de selection."
+        },
+        {
+          "view": 11,
+          "text": "Angles german hispan frances italian to imitate nachahmen imitar imitar imitare to alternate alternieren alternar alterner 8 alternare"
+        },
+        {
+          "view": 11,
+          "text": "It es exter dubita que li form max international por ti du infini tives es imitar e alternar, e in facte on scri talmen in Occ. In U.L. on deve scrir to imitate e to alternate! Pos to on ne plu posse negar que U.L. es angles ante esser international."
+        },
+        {
+          "view": 11,
+          "text": "Publicante un articul in li revue \"Interlanguages\" sr. Riedel explica un regul de su lingue: \"Nordes in -ation and -ance do no have infini- \"tives in -ate wen tal infinitives do no existe in A (=angles)\"."
+        },
+        {
+          "view": 11,
+          "text": "In Occ. sempre e sempre li paroles in -ation e -antie indica que li verbe es in -ar. In U.L., por conosser li finale de ti infinitives correspondent, On deve apprender li verbes angles !! Supposi que Occ. vell instituer tal regul e prescrir que tal parol have tal form solmen si frances have it! Quel crias contra tal intolerabil partialità !!"
+        },
+        {
+          "view": 11,
+          "text": "Un nov manie: li analitism!"
+        },
+        {
+          "view": 11,
+          "text": "Sres Scheffers e Riedel scri ancor: \" U.L. es an analitic langue. Of \"analitisme\" der es in Occ. nur erst rudimentes. All worde formations in \"Occ. es pur sintetic. Also dis implice otre wordes por U.L. dan por Occ."
+        },
+        {
+          "view": 11,
+          "text": "\"Nos es much astonished, to lerne from yu, dat \"lingue\" soll es de inter- \"national worde por D. \"Sprache\". In welke langue do dis worde ocurre ?."
+        },
+        {
+          "view": 11,
+          "text": "\"Sempre es Occ. in de dilemma, to start from a false worde (a radical), to \"produce just derivates or to start from a just worde and to produce false \"derivates. U.L. did rejecte dis disastros principie of derivation. Yu erre, \"if yu pretende, dat U.L. derive wordes like \"languist, languistic, etc.\""
+        },
+        {
+          "view": 11,
+          "text": "Li autores de Ido emat cavalcar sur li \"logica\"; tis de U.L., in lor"
+        },
+        {
+          "view": 12,
+          "text": "torn, ascende sur un al tri cavalle: li analitism. It es exact que li modern lingue tende generalmen vers analitism; ma far de ti tendentie un absolut principie vell esser un nov manie quel vell provocer reaction plu o minu bentost, sam quam contra li \"logica\" de Ido. Quande li modern lingues crea nov paroles illi composi les ancor per li old medie del derivation, tant desestimat de s-res Scheffers e Riedel, e ne per analitism! Por exemple, besonante un nov parol por li \"mann ductent un aeroplan\", on ne creat analiticmen alquo quam \"aeroplan-mann\", \"avion-mann\", ma per derivation secun li methode de Occ.: avia-t-or. To monstra que li analitism ne es un principie a cavalcar ciecmen!"
+        },
+        {
+          "view": 12,
+          "text": "In omni casus, noi deve protestar contra li affirmation que \"omni formationes in Occ. es pur sintetic\", contra que \"U.L. es analitic lingue\". To es fals. Noi ne posse comprender qualmen nor criticantes posse presentar li question in un ton tam tranchant. Si on traducte li supra textu de U.L. a Occ.; on va obtener exactmen li sam numere de paroles, except que li infinitives de Occ. have un parol contra que in U.L., illi es ex-presset per du (to ; lerne = aprender). Exter ti casu, li paroles in li du lingues corresponde exactmen, e li differentie establisset de s-res Scheffers-Riedel es sin fundament."
+        },
+        {
+          "view": 12,
+          "text": "Per quo U.L. differe de Occidental?"
+        },
+        {
+          "view": 12,
+          "text": "Seriosmen on do ne plu posse pretender que li differentie inter li du lingues es caracterisat per syntetism e analitism. No! It es al tri cos plu important. Regretabilmen S-res Scheffers e Riedel ne explica lor principies tre explicitmen in lor. printates. Pro to noi supposit in nor unesim articul que langue in U.L. vell dar languist.e languistic. Pos correspondentie con ti autores, noi aconosset ti principie fundamental: Durant que in Occ. li derivates international es derivat regularmen de un radica, in Uniti langue, chascun parol, chascun derivate international es adopte quam parol apart sin relation con li radica existent in li lingue."
+        },
+        {
+          "view": 12,
+          "text": "Quande in Occ., vu conosse li radica del tot familie, por exemple lingue, vu save immediatmen que li altri paroles es regularmen lingu-ist, lingu-ist-ica, inter-lingu-ist, etc. In U.L. vu es obligat consultar li dictionarium por chascun parol apart, nam on di langue, ma linguist, linguistic, etc."
+        },
+        {
+          "view": 12,
+          "text": "In Occ., on besona aprender solmen un radica por saver usar li tot"
+        },
+        {
+          "view": 13,
+          "text": "familie sin li socurs del dictionarium. To constitue un enorm facilità por li usatores. Ma... essential novità de U.L. es que it ne have dervation quam li al tri lingues international e quam li lingues national. Chascun parol es selectet secun li principie del internationalità, chascun por se self e sin egard al al tri paroles del sam femilie."
+        },
+        {
+          "view": 13,
+          "text": "Zamenhof racontat un die qualmen il decovrit li geniosi principie del suffixes: Surprisat del simili tà del reclam-tabules, queles il leet in li strad: vejcarskaia (restaureria); konditorskaja (confiteria): skaja = suffixe de loc...."
+        },
+        {
+          "view": 13,
+          "text": "To esset por il, yun scolero, un tracte luminosi. It hat comprendet li potentie del suffixes: \"Yo sentit subitmen, il scrit, li terre sub mi pedes. Un radie de lumine cadet sur li enorm dictionariums, yo videt les reducter se avan mi ocules\"."
+        },
+        {
+          "view": 13,
+          "text": "Ma s-res Scheffers e Riedel videt ni restaureria, ni confiteria in lor yuness. Null profetic vision aprendet les li potentie del suffixes queles appare les quam un damnat invention con \"disastros\" effectes in li cerebre del mundo-linguistes."
+        },
+        {
+          "view": 13,
+          "text": "In ti expulsion general del affixes, U.L. tamen fa (on ne save pro quo!) solmen tri exceptiones. Per favore special, it conserva solmen li suffixes -te (numeres ordinal), -er (actores) e -eri (loc)."
+        },
+        {
+          "view": 13,
+          "text": "On ne explica nos qualmen li derivation es \"disastros\" per li al tri suffixes ma nequant per ti tri felici immaculabiles!"
+        },
+        {
+          "view": 13,
+          "text": "Un avantage anihilat!"
+        },
+        {
+          "view": 13,
+          "text": "Naturalmen on questiona se: proquo alcun interlinguistes opposi se al adoption de un radica unic por un tot familie de parol. Esque it existe un impediment al adoption de ti unic radica?"
+        },
+        {
+          "view": 13,
+          "text": "Ti impediment es explicat nos per li exemple del familie del parol lingue. S-res Scheffers-Riedel estima que li form \"lingue\" deve esser rejectet pro que li internationalità de F. langue e E. language es un poc plu fort quam I lingua, H. lengua, Port. lingua."
+        },
+        {
+          "view": 13,
+          "text": "E nu, li question es: esque, pro li differentie de un littere it vale li pena destructer li coherentie de un tot familie de paroles? Noi res-"
+        },
+        {
+          "view": 14,
+          "text": "ponde: no e no!"
+        },
+        {
+          "view": 14,
+          "text": "Li principie del internationalità maximal have quam scope facilisar li aperception del lingue auxiliari. To es su grand avantage. Ma li avantage adopter langue in vice de lingue es presc null por li plu grand comprension del systema. Yo ha presentat a mult infantes de lingue frances li parol lingue questionante les quo ti parol significat: omnes respondet me que it significat li frances parol langue! Li avantage de langue super lingue es do null, mem por li franceses self! In revancha li desavantage de ti dissociation de families es enorm, nam, quam noi dit in supra, li usator deve controlar por chascun derivate quel es li parol adoptet! In Occ. per lingue; null hesitation eveni, on save strax que li derivates es regularmen lingu-ist, -ist-ic, -ist-ica, inter-lingu-ist, etc. In curt, it suffice conosser, in Occ., un parol por saver strax li altres del sam familie. To es un enorm avantage por li memorie del usator, avantage anihilat in Uniti Langue!"
+        },
+        {
+          "view": 14,
+          "text": "Li objection de S-res Scheffers-Riedel contra li form lingue ne have valore; illi di: \"in quel lingue ti parol existe\"? Nu! seniores, noi retorna li question e noi di: \"in quel lingue on pronuncia langue quam U.L. prescri it?? Li franceses pronuncia lang (an nasal), li angleses di: lännguidge. Do li parol parlat in U.L. ne existe in un sol lingue! Si s-res Scheffers-Riedel vole usar tal argumentes, it es nos facil monstrar quant debil es lor objectiones!"
+        },
+        {
+          "view": 14,
+          "text": "Sempre li dictionarium in manus."
+        },
+        {
+          "view": 14,
+          "text": "Li exemple de lingue es un exemple inter 10 000 paroles! Omni paroles de U.L. trova se in li sam casu. Quande yo vide in Occ. li paroles dentist, oculi st, expectorar, etc., etc., yo save immediatmen que li altri paroles posse esser solmen dent, ocul, pector, pectoral, etc., etc. In U.L., yo nequant save esque it es toot o zan o tane, etc., yo ne save esque li duesim es eye o aug, yo ne save esque li triesim es brust o bret o bred, etc. Por chascun parol yo deve consul tar li dictionarium nam it existe null medie mnemonic auxiliar mi memorie."
+        },
+        {
+          "view": 14,
+          "text": "Un fals nomine"
+        },
+        {
+          "view": 14,
+          "text": "Pro que U.L. rejecte qualcunc autonomie e adopte li paroles international per inertie evitante con cuida serchar li uni tà del vocabularium europan, it sembla nos que su nomine ne corresponde a su principie. In"
+        },
+        {
+          "view": 15,
+          "text": "Doc. Nr. 57 (II) d realità, it ne deve nominar se Uniti Langue, ma forsan: Unitiless Lingie o Mosaic Lingue, nam pri \"Unità\" it possede ni un atom."
+        },
+        {
+          "view": 15,
+          "text": "Pro quo U.L. rejecte li regulari derivation:"
+        },
+        {
+          "view": 15,
+          "text": "Per li supra citation ex lor lettre, noi aconosse pro quo s-res Scheffers-Riedel rejecte li derivation: \"Sempre es Occ. in li dilemma, o departer de un just parol (o radical) e producter fals derivates o departer de fals parol e producter just derivates.\" Ti parol: sempre es un poema! Por saver u s-res Scheffers-Riedel videt in Occ. sempre (!) fals derivates o fals radicas, noi demandat citationes. Vermen li pruvas citat esset risibilmen poc numerosi. On respóndet nos por exemple: \"U.L. tende in it wor- \"des a mesure of naturaliti, welk es forain even to Occ. It resigne byna \"comolete to an autonome derivation, welk in Occ. produce impossible wor- \"des like \"developation, parolation, antiquaila, partialità, anglatri, \"talmen, vermen, armut, sablut, esque\" etc. aparte from antiquated L. wor- \"des like \"quam, tamen\" etc., etc."
+        },
+        {
+          "view": 15,
+          "text": "Nu! parolation ne existe in Occ., nam li verb parolar es inconosset in it! Anticaila es li italian anticaglia e frances anticaille. Secun nor criticantes, to es un \"impossibil parol\"!! Partialità es li italian partialità, hispan (im)parcialidad, frances partialit. Ma secun s-res S.-R., to es ancor un\"impossibil parol\"!!!"
+        },
+        {
+          "view": 15,
+          "text": "Si nor coidealistes have solmen tal argumentes a presentar nos, noi estima inutil continuar li discussion!"
+        },
+        {
+          "view": 15,
+          "text": "Li response de E. de Wahl."
+        },
+        {
+          "view": 15,
+          "text": "Ante ne long sr. Riedel publicat in \"Interlanguages\" un articul citant un tot serie de pretendet fals derivates in Occ. Li autor de Occ. tande monstrat sin pena que li presc totalità del paroles citat trova se in li grand europan lingues, e que li criticas de sr. R. indige seriosità. Concernent li quelc rari paroles justificat (quam: developation, armut, talmen), sr. de Wahl remarca justmen: \"Li criticat paroles es totalmen correspondent al styl del lingue e metodes e derivation de Occ. e su principie de autonomie. Chascun vivent lingue have su propri intern styl & quel it adapta omni paroles. Pro to in chascun lingue on trova novi for-"
+        },
+        {
+          "view": 16,
+          "text": "mationes, quel es unic in ti lingue, durant que in li parent lingues es usat altri derivationes, p.ex.I. cupidigia, Prov. manal (cupidità, manual) etc. E esque angles backwardation, firmmess ne es plu irreal e fals derivat quam parlation e developation. Occ. es un homogen architectural construction con propri styl. Uniti langue es un mosaica de max divers sovente mem amputat paroles. Ples comparar D welke (welche ne welken, do inreconossibil) F langue (solmen orthografic) D lerne, D one (ohne, do nereconossibil) D wiss, obshon (obschon...)... Un lingue quel vole viver, deve esser organicmen autonom in su crescentie. Un anorganic mosaica ex heterogen elementes sin possibilità crear li necessi paroles por nov conceptiones es steril e predestinat a stagnation e morte. To on sempre ancor sembla ne comprender, malgré li sol du successos inter centenes, Volapuk e Esperato, queles just possedet ti necessi qualitas\"."
+        },
+        {
+          "view": 16,
+          "text": "Li \"shocking wordes\""
+        },
+        {
+          "view": 16,
+          "text": "On vide do que li sol argument valid de s-res S.-R contra un qualcunc derivation in li lingue international es que per it on obtene quelc vez \"shoking wordes\" quam developation, etc. Contra ti \"disastros effect\" del derivation, nor criticantes proposi un al tri metode, li paroles accuplat, por exemple: de parle lust (Occ. = li joya parlar); parle fertig (Occ.= pret a parlar); de maid freund (Occ.= amic-a), etc. Ún proverbie populari asserte que: concernent gustes e colores on ne deve disputar!"
+        },
+        {
+          "view": 16,
+          "text": "Qualmen li gust delicat del autores de U.L. posse abominar \"shocking\" paroles quam developation e parlation, e, in sam tempore for jar expressiones quam: parle faul, de parle lust, etc, to es un phenomen quel noi renuncia explicar!"
+        },
+        {
+          "view": 16,
+          "text": "Por finir lor lettre, S-res S.R. responde ancor a un de nor criticas contenet in nor unesim articul: \"Nos do no have twe wordes por\"esser\". Ma \"nos make a diference inter ex. D das Haus ist gebaut and das Haus wird ge- \"baut and did express it before ca. twe yars per \"de house es constructed\""
+        },
+        {
+          "view": 16,
+          "text": "\"and de \"house est constructe\". At presente nos say \"de house es constructed\""
+        },
+        {
+          "view": 16,
+          "text": "\"and \"de house se constructe\". Ka Occ. also express dis importante distinc- \"tion? \". Perfectmen, Occ. expresse ti important distinction e posse anc dir sive: li dom es constructet\", e \"li dom se constructe\" quam U.L."
+        },
+        {
+          "view": 16,
+          "text": "Conclusiones: Li complet exploration del problema convictet nos que si U.L. have un sympatic aspect, li systema have null regularità, que it applica tro superficialmen li principie del maximal internationalità; que li criticas contra Occ. es injust, pro que S-res S.-R..silentia pri li circa 10000 derivates international format regularmen per li admirabil simplic regules de E. de Wahl."
+        },
+        {
+          "view": 16,
+          "text": "Ric Berger",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "view": 17,
+      "top": 172,
+      "title": "Nov paroles in Occidental",
+      "id": "art-ocr-17",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 17,
+          "text": "Li persones quel studia Occ. e consulta li divers manuales e dictionariums va forsan constatar quelc micri, tre micri differenties, pri queles illi deve reciver explicationes."
+        },
+        {
+          "view": 17,
+          "text": "Quande sr. E. de Wahl publicat su lingue Occidental, il ne pretendet presentar alquo ja perfect e intangibil. In contrari, il dat a su unesim vocabularium li epitet de \"directiv\" e ne ti de \"obligativ\". Li dictionarium \"German-Occ., li unesim dictionarium complet indicat sovent plur formes in Occ., in li prevision que li Occ. Academie e li Comité explorativ de lingue international (CELIA) mey decider pos discussion. Durant li secuent annus ti du corporationes mettet se in labor, per quel mult detailes del lingue devenit fixat. To explica que li ultim publicationes presenta nov formes. Li brochur \"Leitfaden der Weltsprache Occidental\", just apparit (in 1932) e \" approbat del Occ. academie\", inregistra por exemple que: elor e tande ne have li sam signification; tande es li correlative de guande; alor significa:\"ye li tempore de\", do es usat quam preposition, contra que tande es solmen adverbie."
+        },
+        {
+          "view": 17,
+          "text": "caupar es admisset in experimentation apu comprar, quel have li desavantage esser tro proxim a comparar. Li futur va monstrar quel parol es apt. fro (del angles form) es anc admisset por indicar li \"movement de, ex\"; it posse do esser usat in vice del preposition de por indicar li movement. if, indicat in li unesim publicationes in Occ. esset desde long ne plu usat. Li usantie preferet es-que por li du interrogationes, direct e indirect. Nu, if es considerat quam morit."
+        },
+        {
+          "view": 17,
+          "text": "ili e illi esset til nu egalmen usat. Li duesim sembla esser plu fort, sin dubita pro analogie con illa. On mey do usar solmen illi in future. pertu deve esser scrit desde nu partu quel es plu natural (F. partout) sens e sensu esset sovent confuset. Li \"Leitfaden\" precise que sens = signification, e que sensu designa li facultate corporal, de quel es derivat sensu-al, e sensu-al-ità."
+        },
+        {
+          "view": 17,
+          "text": "spirit es preciset per su derivate spirit-ism e spiritu per su derivate spiritu-al, opposit a materi-al. Li fscultate amusar posse esser expresset per li parol esprit, quel da li adjective esprit-osi."
+        },
+        {
+          "view": 18,
+          "text": "vez quel noi sovente videt scrit vece, resta con su ancian orthographie plu sympatic e plu natural!"
+        },
+        {
+          "view": 18,
+          "text": "vi es un nov parol de quel li adoption es tre felici. Yen heredat del Esperanto jen e de Ido yen pro li demonstrative german jene, jener, etc. provocat soventi criticas. On volet remplazzar it per ecce (vide \"Helvetia\" de mai-junio 1929); ma sempre sr. de Wahl monstrat que ti form ecce es mort-latin e que li grand lingues have presc omni un parol derivat del verb vider. Li parol italian ecco conflicte con echo ja in Occ. Pro to, sr. de W. proposit vi (F. voici, D. sieh da!)"
+        },
+        {
+          "view": 18,
+          "text": "incre es adoptet in vice de tint. Li derivate incriere es ya plu natural quam tintiere!"
+        },
+        {
+          "view": 18,
+          "text": "quancam, quel es solmen latin (e ti lingue scri it guanquam es remplazzat de malgré que o anc de benque. Ti change ha esset motivat detailatmen in li circulares de CELIA."
+        },
+        {
+          "view": 18,
+          "text": "Durant 1931, pos long discussiones quel es durat pluri annus, on admisset in Occ. un transcription del sones molliat sin apostrofes. Atin'er, distin'er, extin'er, etc. posse esser scrit nu attinar, distincter, ex-tincter, etc. Noi fa memorar que li complet list de ti paroles con li nov orthografie ha esset publicat in\"Cosmoglotta\"nr. 73, noi invia nor letores retro a ti numero."
+        },
+        {
+          "view": 18,
+          "text": "Foliettante li vocabularium contenet in \"Leitfaden\", li letore va constatar li perfect correctità de paroles tro poc usat in Occ., o forsan tro poc conosset, por exemple:"
+        },
+        {
+          "view": 18,
+          "text": "artise (D. Handwerk, F. métier) de quel on deriva artisane; burl-ar (D. Schabernack treiben, F. faire des niches) quel da li adjective burl- -esc; carer (D. entbehren, F. se passer de); dilater (D. verzögern, F. retarder, différer) quel on retrova in frances per li derivate: dilat-ori = F. dilatoire; imboscar (D. in den Hinterhalt legen, F. embusquer); morar (D. Stunden, F. accorder un délai) permisse formar moratorium (F. moratoire); pretti (D. nett, hübsch, F. propret, joli) es un \"pretti\" adjective venient de angles. Save vu que li parol trantran (D. Schlendrian) es perfectmen Occ.? In frances on parla sovente pri li \"train-train de la vie\" parol fals, nam on deve dir li \"trantran\". Talmen Occ. va obligar li franceses bon parlar lor lingue! Finalmen li ancian parol vin'e es remplazzat de vin-iera (D. Weinberg) quande it indica li agre e de vin-iero quande it acte se pri li plant self (D. Weinstock)."
+        }
+      ]
+    },
+    {
+      "view": 19,
+      "top": 163,
+      "title": "Li suffixes de action in Occidental",
+      "id": "art-ocr-19",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 19,
+          "text": "In un antean articul \" li lingue international e li logica\" (doc. 32) noi ja monstrat que li practica fortia conceder al suffixes un elasticità e que it es van sempre voler parlar logicmen. Noi pruvat que mem Ido, quel heve li pretension esser basat sur li \"unisensitá\", li suffixes es anc usat in translatet sens, malgré omni prescritiones del theoreticos: de Ido!"
+        },
+        {
+          "view": 19,
+          "text": "In ultim tempore, noi ancor recivet un lettre de un Idist quel es fortmen interessat per Occ. ma quel tamen es trublat per un question a quel il prega nos responder. Il questiona: \" Pro quo Occ. have quar suffixes de action -ion, -ada, -ment, -agie, qualmen deve acter li usator? Esque il deve consul tar chascun vez li dictionarium o esque il posse usar indifferentmen tel o tel suffixe ?\""
+        },
+        {
+          "view": 19,
+          "text": "In practica noi til nu nequande constatat un embarass in li usation de tal suffixes pro que illi es omni international e que li derivation es ja conosset. do on prende li just suffixe quasi instinctivmen. Si li practica pruva que li embarasse supposit ne existe, to es sufficent; tamen del visepunctu theoretic, noi posse responder al idistes que:"
+        },
+        {
+          "view": 19,
+          "text": "-ion es li suffixe principal de action e corresponde a -o in Ido pos un radica verbal."
+        },
+        {
+          "view": 19,
+          "text": "-ada es exactmen li suffixe idic -ado con sam signification, do ne posse esser argumentat contra Occ."
+        },
+        {
+          "view": 19,
+          "text": "-ment indica precipue \"quo servi a\". It ne existe adver in Ido, ma si on examina in ti lingue li mult paroles adoptet con du radicas different, on deve concluder que -ment existe in statu latent in Ido. Vide li paroles dic: abutar, abutmento; detachar, detachmento; fondar, fundamento; suplear, suplemento; experiencar, experimento; fondar, fundamento; kompletar, complemento; ligar, ligamento; mediko, medicamento; ornar, ornamento; sakra, sakramento."
+        },
+        {
+          "view": 19,
+          "text": "It es sin dubita que li duesim parol deve esser derivat del unesim, quam fa Occ. To economisa mult nov radicas, quel on deve adopter apu unesimes. To pruva anc que -ment ne es essentialmen un suffixe de action e que si it lude exceptionalmen ti rol, to es per translation de sens. Noi pruvat que ti translation es anc practicat in Ido. Ergo!"
+        },
+        {
+          "view": 20,
+          "text": "Li quaresim suffixe citat -age es tant international que it es desfacil eliminar it de un lingue international. E. de Wahl ha preciset su signification per \"indicant un actività industrial e commercial\", ma it es ver que it have sovent li function de indicar un simplic action, quam -ion."
+        },
+        {
+          "view": 20,
+          "text": "Li Idistes va dir me: ma to es intolerabil in un lingue international in quel chascun suffixe deve haver un function bon definit; ergo Occ. posse usar du suffixes por li sam idé! Execrabil, stupid!"
+        },
+        {
+          "view": 20,
+          "text": "Esque vu es certi, seniores, que anc Ido ne usa tal libertà, malgré vor bell theories? Yo aperte li \"detaloza gramatiko di Ido\" e constata que li suffixe -io indica li landes e regiones (Ex.: baron-io, komt-io, etc) e yo vide poy que on scri malgré to German-ia, Suis-ia, etc.; esque tisci ne es landes ?? Do Ido have anc du suffixes por li sam idé!! Remarca que in Occ. existe un sol suffixe: baron-ia, German-ia, etc."
+        },
+        {
+          "view": 20,
+          "text": "On va responder me que ti finale -ia por li landes es tant international que on posse usar les sin inconvenientes quam dublet de -io. Nu! noi posse dir lu sam por -age. Paroles quam pass-age, peregrin-age, arbitr-àge es tro international, on posse usar les apu pass-ation, peregrin-ation, etc., quel es anc recti format, do admissibil, ma minu sympathic."
+        },
+        {
+          "view": 20,
+          "text": "Li sam rasonament ha anc esset fat del Idistes quande illi adoptet por por exemples li prefixes anti- apu kontre, auto apu ipse, bi apu du, pre apu ante, equi apu egal, mono apu un, quadri apu guar, etc. E por omni ti prefixes, adoptet malgré e contra li principie de \"unsenseso\", li Idistes dat li explication que composit paroles con anti, bi, pre, etc. es postulat del internationalità. Pro quo ti rasonament ne posse esser fat con -age in Occ.? Anc li derivates per -age, -ment es tre international. Ci es constatabil li old antagonism inter li internationalità e li simplicità logic. Anc, quam Occ., Ido sovente prefere li internationalità, do li argument del simplicità ne deve esser usat del Idistes contra Occ."
+        },
+        {
+          "view": 20,
+          "text": "Ric..",
+          "runs": true
+        }
+      ]
+    },
+    {
+      "view": 21,
+      "top": 166,
+      "title": "Li infelici nomine de Ido",
+      "id": "art-ocr-21",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 21,
+          "text": "Quande, in 1928-1929, un parte del sviss Idistes adheret a Occ., li altri mult despitat pro ti decision. Illi argumentat talmen:"
+        },
+        {
+          "view": 21,
+          "text": "\"It es ver que Ido besona ameliorationes queles deve esser fat plu o minu tard. ma to ne es un rason por abandonar Ido; nam ti nomine es ja conosset partu e ne Occidental. Pro li propaganda, it es plu bon conservar ti nomine de Ido e transformar li lingue mem completmen si it es necessi. Quelc Idistes proposit mem adopter li tot systema de Occ., con li condition que li nomine de Ido mey restar por li nov lingue\"."
+        },
+        {
+          "view": 21,
+          "text": "A ti argumentation noi respondet (vide nor Rapport à la Romanda Ido- Societo, in 1928) que ti attachament sentimental a un nomine es respectabil ma que, por li propaganda, li rason invocat es un grand erra. Noi monstrat que ti nomine es regretabil por du rasones: it sempre suggeste che li publicum un calembur regretabil pro su quasi simili tà con idio(t) Dec annus de propaganda por Ido ha sufficentmen convictet nos que to consti tue un inconvenientie mult plu grav quam on crede, nam omnes es sempre sensibil al mocada."
+        },
+        {
+          "view": 21,
+          "text": "Duesim rason: In scritura, Ido simila li numero 100. To li Idistes ne posse negar pro que li ancian comité del Sviss Ido Societé recommendat a su membres sempre scrir Ido per minuscules por evitar un confusion con ti Nr. l0o. Ma si ti consilie posse esser dat confidentialmen al adeptes, vermen on ne posse explicar it al neutral printerias o jurnales. Do it constitue solmen un palliative sin effecte."
+        },
+        {
+          "view": 21,
+          "text": "Quande noi exposit ti du argumentes al Idistes, noi adjunctet: Pro que li lingue deve esser ameliorat, su base esperantic abandonat, pro que it es anc urgent changear su nomine, esque it ne es plu simplic renunciar al tot Ido e acceptar li base de Occidental, plu proxim a nor ideale ??"
+        },
+        {
+          "view": 21,
+          "text": "¡Quar annus ha passat. Li nomine de Ido ha esset conservat \"por ne trublar li publicum\". Li Idistes preferet iniciar mult discussiones pri li ameliorationes a far in li lingue. Li argumentes contra li nomine ne tuchat les!"
+        },
+        {
+          "view": 21,
+          "text": "Hodie, noi recive de Stockholm un novelle apen credibil: un grand societé actionari ha fat patentar e lansa in li commercie international un"
+        },
+        {
+          "view": 22,
+          "text": "sede por water-closet (N-C) sub li nomine de IDO-stolen (Ido-stules)!"
+        },
+        {
+          "view": 22,
+          "text": "grand annuncie con dessin es publicat in li jurales sved con ti explication: \"Li IDO-stul es provat e aprobat del sved municipal-tecnic federation e de altri autoritas\". Evidentmen li similità de IDO con li signe de W-C semblat a ti societé un bon medie de reclama a exploter."
+        },
+        {
+          "view": 22,
+          "text": "Quande li\"IDO-stolen\" va esser conosset in li publicum, esque li Idistes va haver ancor li coragie propagar lor lingue con su primitiv nomine sin timer que li publicum va rider e jocar ??"
+        },
+        {
+          "view": 22,
+          "text": "In 1908-1909, quande li unesim adeptes del lingue del delegation volet un nomine, on proposit les circa 50 nomines de queles li list esset publicat in \"Progreso\". Per quel divagation on selectet precismen li minim interessant, to nequi posse explicar."
+        },
+        {
+          "view": 22,
+          "text": "In su libre \"An international language\" prof. Jespersen di que\"the new language was baptized with the stupid name of Ido\"."
+        },
+        {
+          "view": 22,
+          "text": "Tande, Sr. Jespersen esset un del ductores maxim influent in li \"Idistaro\". Noi do ne comprende qualmen il lassat far ti \"stupidita\" sin protestar. Preventer un male es plu bon quam curar it."
+        },
+        {
+          "view": 22,
+          "text": "On save que, hodie, un grand parte del Idistes desira un radical reform de lor lingue; illi vole chassar ex it omni \"heredage\" de Esperanto."
+        },
+        {
+          "view": 22,
+          "text": "Si illi successa (e to es tre possibil) li nomine de Ido ne plu va haver un sens. In facte Ido es un parol Esperanto significant li descendent. E li descendent de quo? De Esperanto naturalmen. It esset li intention de sr. de Beaufront indicar li origine de Ido per ti nomine."
+        },
+        {
+          "view": 22,
+          "text": "Ma si on purga li lingue de omni esperantismes, su nomine neplu va haver alcun signification."
+        },
+        {
+          "view": 22,
+          "text": "R. Bg.",
+          "runs": true
+        }
+      ]
+    },
+    {
+      "view": 23,
+      "top": 183,
+      "title": "Li casu de Seniora Luneau",
+      "id": "art-ocr-23",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 23,
+          "text": "Introduction.- Li autor de ti raconta, Guy de Maupassant, es un del max famosi scritores frances. Con Zola, illi es li chef del scole naturalistic in li litteratura in Francia. In ti raconta, extraet del libre \" Contes de Normandie \", Maupassant descri crudmen li avidità del ruranes queles ne es genat per blamabil medies quande illi posse ganar moné."
+        },
+        {
+          "view": 23,
+          "text": "Li pace-judico, gross, con un ocul cludet e li al tri apen aper t, escuta li plendientes con un visage incontent."
+        },
+        {
+          "view": 23,
+          "text": "Il ha just arrangeat li affere de Sr. Joly contra Sr. Petitpas, pri li borne de un agre, quel, on pretende, ha esset deplazzat per inattention del carrettero de Sr. Petitpas, plugante."
+        },
+        {
+          "view": 23,
+          "text": "Il voca li affere de Hippolyte Lacour, sacris tan e quincailero, contra Sra. Celesta-Cesarina Luneau, vidua de Anthime Isidore."
+        },
+        {
+          "view": 23,
+          "text": "Hippolyte Lacour have quarant -quin annus; grand, magri, con long capilles e rasat quam un hom de ecclesia, il parla per voce lent, trenant e cantant."
+        },
+        {
+          "view": 23,
+          "text": "Sra. Luneau sembla haver quarant annus. Carpentat quam un luctero, illa infla partu su rob strett e collant. Su hanches enorm porta ad-avan un pectore debordant e ad-retro omoplates grassut quam sinus. Su coll larg subtene un cap con sali ant tra tes, e de su voce bass surti notes, quel fa vibrar li vitres e li tympanes. Gravid, illa presenta ad avan uni ventre enorm quam un monte."
+        },
+        {
+          "view": 23,
+          "text": "Li testimones por descharge attende lor torn."
+        },
+        {
+          "view": 23,
+          "text": "Sr. pace-judico attaca li question:"
+        },
+        {
+          "view": 23,
+          "text": "-- Hippolyte Lacour, ples exposir vor reclamation."
+        },
+        {
+          "view": 23,
+          "text": "Li plendiente parla."
+        },
+        {
+          "view": 23,
+          "text": "-- Vi, sr. pace-judico. Circa ante non mensus, Sra. Luneau ha venit trovar me, durant un vesper, post que yo hat sonat li Angelus e illa exposit me su situation concernent su sterilità. .."
+        },
+        {
+          "view": 23,
+          "text": "Li pace-judico. - Ples esser plu explicit, yo prega vos."
+        },
+        {
+          "view": 24,
+          "text": "Hippolyte- Yo acclara me, senior judiro. Yes, illa volet un infant e illa demandat me mi participation. Yo fat null desfacilità e illa promesset me 100 francs. Li cos concedet e regulat, illa refuaa hodie su promesse. Yo reclama it avan vos, s'nior pace-judico."
+        },
+        {
+          "view": 24,
+          "text": "Li pace-judico.- Yo nequande comprende vos. Vu di que illa ill it volet un infant? Qualmen? Quel lovar me. specie de infant? un infant por im li munti da del er. adopter it?"
+        },
+        {
+          "view": 24,
+          "text": "Hippolyte.- No, Sr. judico, un desia….. nov"
+        },
+        {
+          "view": 24,
+          "text": "Li pace-judico. Quo vu vole dir per ti paroles: \"Un nov\"?"
+        },
+        {
+          "view": 24,
+          "text": "Hippolyte .- Yo vole dir un infant a nascer, quel noi vell haver junt, quam si noi vell esser marito e mari ta."
+        },
+        {
+          "view": 24,
+          "text": "Li pace-judico. - Vu surprisa me multissim. Por quel scope illa posset far vos ti proposition anormal?"
+        },
+        {
+          "view": 24,
+          "text": "Hippolyte.- Sr.-judico, li scope ne apparet me in unesim e yo esset un poc astonat. Pro que yo ne fa alquo sin rendir me cont pri omnicos; yo volet penetrar in su rasones, e illa enumerat les a me."
+        },
+        {
+          "view": 24,
+          "text": "Su sposo, Anthime Isidore, quel vu ha conosset quam vos e me, hat morit in li antean semane, con su tot possedage retornant a su familie. Do, li cos contrariant la, pro li moné, illa eat trovar un legislator quel informat la pri li casu de un nascentie in li deci mensus. Yo vole dir que si illa accuchat in li deci mensus post li extinction de mor it Anthime Isidore, li producte esset considerat quam legitim, e jurisat al heredage."
+        },
+        {
+          "view": 24,
+          "text": "Illa resoluet s trax obtener li avantages e venit trovar me"
+        },
+        {
+          "view": 25,
+          "text": "in li surtida del ecclesie, quam jo di it vos, nam yo es patre legi-47 tim de ott infantes, omnes vivibil, de qui mi unesim es spicero in Caen, departament de Calvados, e unit in legitim maritagie a Victoire- Elisabeth Rabou..."
+        },
+        {
+          "view": 25,
+          "text": "Li pace-judico.- Ti detailes es inutil. Ples revenir al facte."
+        },
+        {
+          "view": 25,
+          "text": "Hyppolite.-Yo intra in it, Sr."
+        },
+        {
+          "view": 25,
+          "text": "judico. Do, illa dit me: \"Si tu successa, yo va donar te Fr.100.- strax quande yo ….Yo ne obtenet um radis."
+        },
+        {
+          "view": 25,
+          "text": "va har fat constatar mi gravidità de un medico\"."
+        },
+        {
+          "view": 25,
+          "text": "E yo mettet me in statu, Sr. judico, posser satisfar la. Post six semanes o du mensus, in fac te, yo esset informat con satisfaction pri li success. Ma quande yo demandat li 100 francs, illa refusat les a me. Yo reclamat les denov plur vezes sin obtener un radis. Illa nominat me pirato, inpossent, de quel li pruva del contrarie es regardar la."
+        },
+        {
+          "view": 25,
+          "text": "Li pace-judico- Quo vu have a dir, femina Luneau?"
+        },
+        {
+          "view": 25,
+          "text": "Sr a. Luneau. Yo di, Sr. pace-judico, que ti mann es un pirato, un corsaro."
+        },
+        {
+          "view": 25,
+          "text": "Li pace-judico. Quel pruva vu apporta por appoyar ti assertion? Sra. Luneau.(rubi, suffocant, balbutiant).- Quel pruva? quel pruva? Li pruva que li infant ne es li sui. No, ne li sui, sr. judico, yo jura it sur li cap de mi mor it sposo, ne li sui."
+        },
+        {
+          "view": 25,
+          "text": "Li pace-judico.- Ma, a qui appartene do, in ti casu?"
+        },
+        {
+          "view": 25,
+          "text": "Sra. Luneau.- (balbutiant de coler)- Esque yo save, yo, esque yo save?"
+        },
+        {
+          "view": 26,
+          "text": "A omnes, nu. Vi, mi testimones, sr. judico; vi omnes. Illi es six. Trae de illi declarationes. Illi va responder."
+        },
+        {
+          "view": 26,
+          "text": "Li pace-judico.- Ples calmar vos, Sr a. Luneau, ples calmar vos e responde qui etmen. Quel rasones vu have por dubitar que ti mann es li patre del infant quel vu porta?"
+        },
+        {
+          "view": 26,
+          "text": "Sra. Luneau.- Quel rasones? Yo have cent, du cent, quincent, dec mil, un milion'e plu. Nam post har fat li proposition quel vu save, yo acenosset que il esset \"dupat sposo \", sr. judico, e que su infantes ne esset de il, ne de il, ne un sol."
+        },
+        {
+          "view": 26,
+          "text": "Hippolyte Lacourz- ( con clamie)- To es mentiarderies."
+        },
+        {
+          "view": 26,
+          "text": "Sra. Luneau (exasperat)- Mentiarderies, mentiarderies! Esque on posse dir! Li pruva es que su sposa incontrat se con li tot village, yo di it vos, con li tot village. Nu, vi mi testimones, s'nior pace-judico. Trae de illi lor declarationes."
+        },
+        {
+          "view": 26,
+          "text": "Hippolyte Lacour ( frigidmen) - To es mentiarderies."
+        },
+        {
+          "view": 26,
+          "text": "Sra. Luneau.- Tu audacia asserter! E li rubi infantes, esque tu ha fat les, lis rubi?"
+        },
+        {
+          "view": 26,
+          "text": "Li pace-judico.- Null personnalità, yo prega vos, o yo va esser fortiat represser severmen."
+        },
+        {
+          "view": 26,
+          "text": "Sra. Luneau.- Do, li dubitantie hant venit me pri su capabilità, yo dit me que du precautiones vale plu bon quam un sol e yo racontat mi affere a Césaire Lepic, quel es ci, mi testimon; e il dit me: \" A vor disponentie\", e il dat me su auxilie por li casu u Hippolyte ne vell successar. Ma quande to devenit conosset al al tri testimones, tis ci esset plu quam cent si yo vell har desirat it, sr. judico."
+        },
+        {
+          "view": 26,
+          "text": "Li max grand quel vu vide ci, li nominat Lucas Chandelier, alors affirmat me que yo esset in erra donante li 100 frs. a Hippolyte Lacour, pro que il ne hat fat plu mult quam li altres, quel es demandat nequo."
+        },
+        {
+          "view": 26,
+          "text": "Hippolyte.- Tu ne devet promesser me ti 100.frs. Yo ha contat (A secuer in li proxim numero de HELVETIA)"
+        }
+      ]
+    }
+  ]
+}

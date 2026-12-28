@@ -39,7 +39,7 @@ try {
   await page.click('.reading-bar a:nth-child(2)');
   await page.waitForSelector('.reading-bar');
   assert.equal(await page.getAttribute('html','data-theme'),theme);
-  assert.match(await page.textContent('#ocr-art-ocr-3'),/Post un existentie/);
+  assert.match(await page.textContent('#art-ocr-3'),/Post un existentie/);
   await fit('continuous');
   await page.goto('/helvetia/');
   await page.fill('input[name=q]','reminiscenties');
@@ -58,7 +58,7 @@ try {
   await page.click('#issues');
   await page.waitForSelector('#choices a[href^="/lectura/h"]');
   assert.equal(await page.locator('#choices a[href^="/lectura/h"]').count(),34);
-  await page.goto('/sercha/?q=carriera+independent&serie=H&textu=ocr');
+  await page.goto('/sercha/?q=carriera+independent&serie=H');
   await page.waitForSelector('.search-facsimile[href="/lectura/h193311/#art-ocr-3/p-3"]');
   await page.locator('#search-results li:has(a[href*="h193311"]) a:has(mark)').first().click();
   await page.waitForSelector('#occurrence-trovat');

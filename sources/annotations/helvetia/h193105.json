@@ -1,0 +1,841 @@
+{
+  "articles": [
+    {
+      "view": 1,
+      "top": 64,
+      "title": "Helvetia",
+      "id": "art-cover",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "Organ del Sviss Association por Occidental"
+        },
+        {
+          "view": 1,
+          "text": "Red. Ric Berger, prof. Morges. Adm. F. Lagnel, Chapelle-Vaud. Svissia."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 154,
+      "title": "Helvetia",
+      "id": "art-ocr-3",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Nr. 5/6 (36/37)"
+        },
+        {
+          "view": 3,
+          "text": "HELVETIA Mai-Junio 1931"
+        },
+        {
+          "view": 3,
+          "text": "Abonnament por 1931: Svissia, SFr. 2.-; Extrania: Fr. 2.50. 44 Che: Occidental-Buro, CHAPELLE (Vd). Postchec-conto: II.1969."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 274,
+      "title": "Chronica",
+      "id": "art-h3-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Sr. Dr. Gustav GRoSSMANN por Occidental."
+        },
+        {
+          "view": 3,
+          "text": "Dr. G. Grossmann nomina-se un specialist in labor-metodes, to es: su profession consiste in trovar li max bon via ad un scop fixat. It caracterisa su pensation e sentiment social que il ne reservat su metode de cert sucess quam secrete por se o por un micri circul, ma que il ha dat it a omnis qui demanda e besona un tal via."
+        },
+        {
+          "view": 3,
+          "text": "Qualmen li success sempre es obtenibil e fortiabil, pri to noi es instructet per su libre \"Rational isar se. self\"(Sich selbst rationalisieren). In li capitul pri li\"scientific laboration rational\" li autor parla anc pri li problema mundlingual, li solution dequel il postula quam urgent necessità e ovre digni del societé de nationes."
+        },
+        {
+          "view": 3,
+          "text": "In li fine del curt historic resumation il di: \"Hodie Occidental sembla esser li max bon de omni mundlingues conosset. It es inmediatmen comprendet de persones lingualmen erudit\". Poy secue un indication pri Odw e in fine del libre es insertet un anuncia de un demi-pagine pri O d W."
+        },
+        {
+          "view": 3,
+          "text": "Si un mann del vast regarda e rich practic experientie quam Dr.Gr. approba Occ., to es por nos un nov testimonie benvenit de rectità de nor propri conviction."
+        },
+        {
+          "view": 3,
+          "text": "Nor deve es cuidar que ti testimonie deveni public in li max vast circules; samtemporli per to noi fa anc un grand servicie a omni nor amicos e conossetes, per directer lor attention a ti excellent libre. (\"Sich selbst rationalisieren\" von Dr. G. Grossmann, Verlag f. Wirtschaft und Verkehr, Stuttgart u. Wien)."
+        },
+        {
+          "view": 3,
+          "text": "Li valore del consilies e incitationes dat de Dr. Grossmann es ja demonstrat per que 6 editiones devenit necessi durant du annus e que pluri de su disciples posset augmentar lor revenues ye 400—700 percent."
+        },
+        {
+          "view": 3,
+          "text": "Ma ante omni altris noi self deve leer ti magic libre por conosser li optim via del introduction de Occidental. Wilhelm Blaschke (Traunegg)"
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "top": 106,
+      "title": "Tra li pressa",
+      "id": "art-ocr-4",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "Li revue Interlanguages de Paris ha citat sympaticmen nor articul \"Les arguments des Espérantistes contre l'Occidental\" apparit in nor ultim numero, resúmante li cardinal argumentes. Noi mersia nor confrate por su liberalitá e regreta solmen li lingue ancor tro artificial guel il usa. Pro quo deformar li paroles international per un ortografie \"à la Ido-Novial\"? Li sam revue reproductet nor articul \"Li criticas de sr. de Saussure contra Occidental e publicat in Occidental un tre interessant articul de nor coidealist sr. Jean Chanaud de Genève."
+        },
+        {
+          "view": 4,
+          "text": "FRANCIA. Nor amicos de Francia just recivet li adhesion del secretario del Société Idiste Française, sr. Depin (de quel noi publica apart su lettre de demission) e de un al tri idist, Sr. Bonnenfant, ingeniero in Lyon. It es interessant constatar que li frances Occidentalistes es nu plu numerosi quam li Idistes quancam li. Occidental Societé de Francia esset fundat solmen ante 2 annus."
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "top": 471,
+      "title": "Radiofonie · Un description del station radiofonic de Sottens",
+      "id": "art-h4-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "Li station de Sottens deve in prim assecurar un bon reception in li tot Romand Svissia con receptores simplic e de precies modic. On besonat. do emettor capabil furnir energie sat considerabil installat in un central punctu con access-vias facil e situat ye proximità de un linea electric."
+        },
+        {
+          "view": 4,
+          "text": "Li Direction general del telegrafes selectet li plato situat super li village de Sottens e fat installar tà un station de emission de 25 Kw. in li antenne, constructet per li \"Standard Telephones and Cable Ltd\"."
+        },
+        {
+          "view": 4,
+          "text": "Li antenne es suportat per du turre metallic alt de 125 metres e distant de 200 metres. It es isolat del suol per special isolatorezin porcelane. Li pylones es pictet in colores rubi e blanc e va esser clarat durant li vesper por permisser al aviatores percepter les facilmen."
+        },
+        {
+          "view": 4,
+          "text": "Li antenne composi se de un descense in cage format de cinq files separat chascun 3 m. per cupre-circules. Li alte termine sefforizontal parte de 5 m. Li antenne es mantenet inter li du pylones per un cable portatori isolat in pluri locs quel volva se sur un vind permissente li facil manovre del tote in casu de reparation."
+        },
+        {
+          "view": 4,
+          "text": "Li prense de terre es constituet per un rete de cupre-files de 3 mm. interrat til 40 cm. in li suol. Ti rete extende se sur un grand superficie;"
+        },
+        {
+          "view": 5,
+          "text": "li files es distant de 2 m. e lor longore total attina circa 17 km. 57."
+        },
+        {
+          "view": 5,
+          "text": "Li edificie es situat in medie del turres metallic, un poc exter de lor axe. It es tot in ferrat beton e includet, si on posse dir talmen, in un cage metallic. In facte, li tegment es tot in cupre e numeros files de ti sam metal junte it al prense de terre. Ti disposition es necessi por technical rasones."
+        },
+        {
+          "view": 5,
+          "text": "Li tegment in cupre have ancor un altri scope, ti de recolleer li pluvie-aqua, de quel noi va vider plu lontan li utilisation....."
+        },
+        {
+          "view": 5,
+          "text": ".... Li locales es calentat electricmen e on trova li tot modern comfort: cocine-apparat electric, current aqua, calid e frigid, etc. Por assecurar grand securità de functionada li electric energie es ad-ductet per du lineas different, li un provenient del centrale electric del Jogne e li altri de ti de Montbovon. Un cabine de cuplage, plazzat ye li extremi tà del terren, e munit de dispositives de protection, permisse li branchament del un o del altri linea. Du cables subterran ad-ducte li currente de alt tension al transformatores situat in li sub-suol del edificie. Ti transformatores (350 Kwa) es in numere de du, un sol essent in servicie, li al tri in reserve. De tà, li currente bass tension (380 V.) es adductet per cable a tabelle de distribution."
+        },
+        {
+          "view": 5,
+          "text": "Li tubes correctori e emettor de grand potentie es afrigidat per circulation de aqua; li aqua utilisat devent esser extremmen pur, on usa aqua de pluvie. Li tegment, noi videt to, ha esset specialmen contructet por recolleer li aqua quel es ductet in li reservuores in lad galvanisat. Foy li aqua es pompat, circula in li tubes e retroveni al reservuores pos har traversat li radiatores fortmen ventilat. Pompes e ventilatores es duplic por assecurar un grand securità...."
+        },
+        {
+          "view": 5,
+          "text": "..... Li tot installation es providet per dispositives de securità quel impedi li metti- yverdon da in marche si li circulation de aqua ne"
+        },
+        {
+          "view": 5,
+          "text": "BERN",
+          "runs": true
+        },
+        {
+          "view": 5,
+          "text": "functiona o si li portas quel accede al locos OCHAPELLE dangeros es apertet. De al tri part, un syste- °SOTTENS ma de bolt-cludage electric impedi li possi-"
+        },
+        {
+          "view": 5,
+          "text": "LALISANNE",
+          "runs": true
+        },
+        {
+          "view": 5,
+          "text": "bilità de fals manovres."
+        },
+        {
+          "view": 5,
+          "text": "Li station es juntet per lineas telefonic"
+        },
+        {
+          "view": 6,
+          "text": "specialmen studiat con li centrales telefonic de Lausanne e de Berne queles establisse li communicationes con li divers studios de Svissia."
+        },
+        {
+          "view": 6,
+          "text": "R. Piece."
+        },
+        {
+          "view": 6,
+          "text": "(Trad. F.L.)",
+          "signature": true
+        },
+        {
+          "view": 6,
+          "text": "(Ti articul apparit in li jurnal \"LE RADIO\", No 420, scrit per li chef del station, Sr. R. Piece). Noi rememora que li onde-longore es 403 m (743 kc.) e li potentie 25 kw."
+        }
+      ]
+    },
+    {
+      "view": 6,
+      "top": 278,
+      "title": "Anuncia",
+      "id": "art-ocr-6",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "ANUNCIA: Yun Francesa, 18 annus, bon educat, desira ear in german familie durant li vacanties (julio, august, septembre) por perfectionar se in lingue german. Vell dar anc frances leciones in exchange. Preferabilmen, in catholic familie. Ples far propositiones a G. Bohin, ?, Place de Bordeaux, STRASBOURG (Bas-Rhin) Francia."
+        }
+      ]
+    },
+    {
+      "view": 6,
+      "top": 428,
+      "title": "«Haver fen in su bottes»",
+      "id": "art-h6-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "In lingue frances on sovent audi ti expression \"avoir du foin dans ses bottes\". Ci es li explication de it:"
+        },
+        {
+          "view": 6,
+          "text": "Existet un epoca quande li longore del sapate esset li mesura del distintion. Plu li range quel on occupat esset alt, plu li sapates esset long; ma pro que li ped ne posset plenar les, on garnit li vacuitàs per fen. Ergo, tis qui havet fen in lor bottes havet les maxim long e esset li maxim rich e potent. On dit antey: \"Il ha mettet fen in su bottes\", quo significat: \" il ha inrichat se\"."
+        }
+      ]
+    },
+    {
+      "view": 6,
+      "top": 640,
+      "title": "Li curios etymologie",
+      "id": "art-h6-2",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "Li curios etymologie."
+        },
+        {
+          "view": 6,
+          "text": "Li \"Porter* es un specie de angles bir quel on fabrica per grillat hordeo. Yen li origine de ti parol:"
+        },
+        {
+          "view": 6,
+          "text": "Un incendie hat destructet un bir-fabrica, e inter li fragmentes trovat se un grand quanti tà de hordeo rostat del foy. Li mastre del establissement donat ti hordeo a su ovreros, a su porteros, qui fat de it un bir in quel on trovat un superior qualità. Bentost on commensat fabricar pertu bir ex grillat hordeo, e in memorie de ti descovrition, on donat le li nomine de porter, parol angles quel have li sam sens quam portero. z-are)"
+        }
+      ]
+    },
+    {
+      "view": 6,
+      "top": 840,
+      "title": "Sententies",
+      "id": "art-h6-3",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "SENTENTIES. Ti qui nequande suffret vulneres ride pri cicatres (Shakespe- On presc ne trova ingrates tam long quam on es in statu far li bene (La Rochefoucault)"
+        },
+        {
+          "view": 6,
+          "text": "On adora preferabilmen li sole levant quam li sole descendent."
+        }
+      ]
+    },
+    {
+      "view": 7,
+      "top": 160,
+      "title": "Lettre de démission",
+      "id": "art-ocr-7",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 7,
+          "text": "Amiens, le l-er mai 1931.",
+          "runs": true
+        },
+        {
+          "view": 7,
+          "text": "Messieurs le Chanoine Bogard, Labedan, Matejka, Mauney et Waterkotte, Membres du Comité de la Société Idiste Française, J'ai l'honneur de vous remettre ma démission de Secrétaire et de membre de la Société Idiste Française ainsi que de toutes les organisations idistes dont je fais partie."
+        },
+        {
+          "view": 7,
+          "text": "Ce n'est pas sans étonnement que certains d'entre vous apprendront cette décision, irrévocable d'ailleurs, et je vous dois communication des motifs qui l'ont déterminée."
+        },
+        {
+          "view": 7,
+          "text": "Vous rappelez sans doute que j'ai pris depuis quelques années une part active en ce qui concerne la propagande en faveur de l'Ido. Et pour cette raison vous m'avez chargé de prendre la direction de la réorganisation de la Société Française qui, selon le mot de l'un de vous, n'existait plus que sur le papier. Les résuitats témoignent qu'il n'y a.absolument aucun espoir à conserver à ce sujet. Sur 150 circulaires envoyées, je n'ai recueilli que 19 adhésions à la S.I.F. Je vous signale, à toutes fins utiles, que j'ai versé aux archives des lettres très édifiantes sur l'impossibilité d'obtenir un accord entre les idistes."
+        },
+        {
+          "view": 7,
+          "text": "Examinons la situation intérieure. L'ancienne académie, ou tout au moins ceux de ses membres qui n'cnt pas adhéré à la réorgamisation de l'U.L.I., continue à agir comme si elle était toujours en exercice. Elle examine des propositions, adopte des racines nouvelles et est reconnue par un nombre assez important de membres de la Propag-Idista Liguro, dits Pilani, qui s'engagent sur l'honneur à ne parler et écrire que l'Ido ainsi établi. Pendant ce temps la nouvelle académie, qui semblait en létargie, vient seulement de donner la preuve de son existence. Avec terreur je me demande quel Ido il faudrait parler pour se comprendre entre idistes si elles adoptaient toutes deux des racines différentes pour une même expression. Et la situation de l'Ido au point de vue international, me direz-vous? Simplement lamentable! Un hollandais m'écrivait dernièrement: \"Je ne connais plus que X., Y., et moi qui adhérons à l'Ido\". Un suédois m'écrit: \"En 1922 j'ai pris part à un cours d'Ido et j'ai correspondu alors avec assiduité au moyen de cette langue. Durant l'hiver 1926- 1927 j'ai dirigé un cours public à Uppsala. Durant ces dernières années,"
+        },
+        {
+          "view": 8,
+          "text": "j'ai appris l'Occidental et suis devenu de plus en plus un fervent adhérent de ce système que je trouve plus flexible et plus expressif\"...."
+        },
+        {
+          "view": 8,
+          "text": "... L'Ido n'est pas encore mort, mais il agonise. Les idistes l'ont rendu bien malade, mais on peut dire qu'ils ne sont pas les seuls responsables. Tant que l'Ido n'avait à concurréncer que l'Espéranto, il avait toutes les chances d'emporter la palme, dans un temps plus ou moins long bien entendu. Mais l'Occidental est apparu et c'est maintenant à lui qu'appartient l'avenir. Cette lettre n'a pas pour but de discuter avec vóus les mérites linguistiques de cette dernière langue, mais je vous défie de l'étudier sérieusement sans l'adopter. La première fois que j'en ai fait une étude approfondie, j'ai été fortement ébranlé et, comme un noyé s'accroche à une épave, j'ai voulu rester fidèle à l'Ido. Tout dernièrement j'ai repris à nouveau le \"Cours Complet.d'Occidental\" de Berger, j'ai lu et relu de nombreux numéros de \"Cosmoglotta\" et d'\"Helvetia\". Je ne puis que me rallier entièrement à l'Occidental. Puisqu'il y a maintenant deux Ido. dont l'un va par ses réformes nettement rejoindre l'Occidental, je n'ai plus sucun scrupule à faire le pas qui me séparait d'idistes fervents qui nous ont quittés avant moi et qui représentent 90 % des adeptes de lOccidental."
+        },
+        {
+          "view": 8,
+          "text": "Bien que n'étant plus en votre compagnie nous continuerons cependant à travailler pour un même idéal: la langue auxiliaire. Ce n'est pas sans émotion que je me rappelle les liens d'amitié qui m'unissaient à vous. J'espère que vous voudrez bien me conserver votre estime comme vous pouvez être assurés. d'avoir toujours la mienne."
+        },
+        {
+          "view": 8,
+          "text": "Dès que vous m'aurez fait connaitre celui d'entre vous que vous avez choisi pour me succéder, je lui enverrai les documents et le montant de l'encaisse."
+        },
+        {
+          "view": 8,
+          "text": "Veuillez agréer, Chers coidéalistes, l'expression de mes meilleurs sentiments."
+        },
+        {
+          "view": 8,
+          "text": "René Depin (Amiens), Secrétaire de la Société Idiste Française."
+        }
+      ]
+    },
+    {
+      "view": 9,
+      "top": 166,
+      "title": "Pourquoi une langue auxiliaire?",
+      "id": "art-ocr-9",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 9,
+          "text": "(article paru dans la \"Chronique artistique\"(Paris), 3 mai 1930)"
+        },
+        {
+          "view": 9,
+          "text": "Nous lisons dans notre confrère Gringoire, ce propos de M. André Tardieu: \"Le maréchal French disait qu'il y a trois sortes d'interprètes pour assurer la liaison franco-anglaise: celui qui sait l'anglais et ne sait pas le français, celui qui sait le français et ne sait pas l'anglais, et enfin celui qui ne sait ni l'anglais, ni le français\"."
+        },
+        {
+          "view": 9,
+          "text": "Nous ne voudrions pas que nos lecteurs-interprètes s'offensent de cette boutade, mais ils savent combien il est difficile d'obtenir des traductions impeccables. On à souvent dit que les oeuvres d'un des maîtres de la littérature russe avaient été rendues très imparfaitement en français, un des traducteurs étant très insuffisant en français et l'autre en russe."
+        },
+        {
+          "view": 9,
+          "text": "Il est relativement facile après un certain temps d'études, de parler une langue étrangère, mais la parler correctement et avec précision est autre chose, et il faut braver le ridicule pour se hasarder à parler en public une langue étrangère."
+        },
+        {
+          "view": 9,
+          "text": "Avant la guerre, il y avait un éminent sociologue, M. Nowicow, qui. connaissait admirablement le français, écrivait dans de nombreuses revues et qui, dans un plaidoyer en faveur de notre langue, vantait sa précision, sa clarté, sa logique et ... sa facilité. Or, à quelque temps de là, nous relevons que cet érudit, qui était vraiment un \"as\" en français, avait employé le mot adhésion au lieu d'adhérence en parlant de roues de locomotive."
+        },
+        {
+          "view": 9,
+          "text": "C'est pourquoi nous préconisons l'emploi: d'une langue auxiliaire internationale. -- Alors, nous dira-t-on, il faudra apprendre encore une langue; où sera l'avantage ?\"."
+        },
+        {
+          "view": 9,
+          "text": "Mais cette langue nouvelle n'est.pas, en réalité, nouvelle puisqu'elle se compose presqu'entièrement de mots que tout homme instruit connaît déjà; que sa grammaire n'est qu'une simplification des grammaires connues, dont les règles peuvent être apprises en l'espace d'une heure; si donc un homme instruit peut apprendre la langue entière en un temps ex-traordinairemnt court, ne serait-ce pas pour lui un avantage de l'acquérir? Naturellement, pour connaître la littérature d'un peuple, sa"
+        },
+        {
+          "view": 10,
+          "text": "manière intime de sentir, on ne peut se contenter de traductions; il faut étudier sa langue et l'entendre parler dans le pays neme. Mais combien d'hommes apprennent une langue vivante uniquement pour en connaître la littérature? D'ailleurs ces études de langues ne sont pas supprimées par l'existence d'une langue auxiliaire, pas plus que l'invention de l'automobilen'empêche quelqu'un d'acheter un cheval de selle ou de trait. Les philologues et les linguistes ne doivent donc pas se poser en ennemis de cette entreprise, car leur domaine n'est nullement restreint par là. Au contraire, la création d'une langue artificielle a suscité tant de questions intéressantes sur la construction des langues et tant de vues profondes sur l'essence du langage, elle a intéressé tant de monde aux études philologiques, qu'elle ne peut qu'être utile à cette belle science."
+        },
+        {
+          "view": 10,
+          "text": "Il est un fait que des langues auxiliaires fonctionnent: l'oeuvre du Dr Zamenhof, géniale dans son principe, mais imparfaite et insuffisante dans son exécution, l'Espéranto, l'a démontré- Si l'Espéranto n'a pas réussi davantage, c'est parce qu'il s'est figé dans sa forme primitive, tout comme si nous nous étions tenus au premier aéroplane des Wright."
+        },
+        {
+          "view": 10,
+          "text": "A côté de l'Espéranto, nous voyons se répandre une langue beaucoup plus perfectionnée, l'Occidental. Pendant de nombreuses années, on a été obsédé par l'idée de créer une langue, de l'inventer, et c'est ce qui a produit une nuée de projets. Il semblait inconcevable qu'on pût réunir dans une même langue la régularité de formation des mots et le maximum d'internationalité, autrement dit l'itilisation, sous leur forme connue, des mots internationaux. C'est ce qui fait que l'espéranto paraît si artificiel et déforme le vocabulaire européen. Le créateur de l'Occidental, le prof. esthonien de Wahl, après quarante ans d'études, a réussi ce tour de force: concilier la régularité et l'internationalité. Au contraire de l/Espéranto et de ses succédanés, l'Occidental forme régulièrement les mots sous leur aspect international conmu, c'est ce qui le rend si facile. M. de Wahl est arrivé à un résultat extraordinaire gui a complètement révolutionné la science de la langue auxiliaire.\""
+        },
+        {
+          "view": 10,
+          "text": "L'Occidental est tout autre chose qu'un simple projet comme veulent le faire croire les espérantistes, qui se figurent avoir le monopole de la langue auxiliaire. L'Occidental a un champ d'action immense, car il est compris immédiatement par toute personne d'instruction moyenne."
+        },
+        {
+          "view": 10,
+          "text": "I.M. de Guesnet."
+        }
+      ]
+    },
+    {
+      "view": 11,
+      "top": 167,
+      "title": "Quelc radicas de Occidental explicat",
+      "id": "art-ocr-11",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 11,
+          "text": "A. Li preposition latin ad ha passat in li romanic lingues sub li form a. Necù it ha devenit al quam in Esp-o. Ti form es realmen li contration del proposition ad o a con li articul. Do, quande on di al, on expresse in parol a(d) la, e quande on di in Esp-o al la, to quo significa quasi ad la la. (Couturat)"
+        },
+        {
+          "view": 11,
+          "text": "Aboyar: On ne comprende pro quo Esp-o deforma li paroles F aboyer, I ablajare in ... boji? In ultra, quande on sercha li form medial de D Boje, E buoy, I boa, R buy, S boya, on trova necessarmen bove radical tot international e mem R. Es do plu bon prender bove por li sens de F bouée e redar a aboyar su form natural. (Couturat)"
+        },
+        {
+          "view": 11,
+          "text": "Ale: L'Esp-o flugilo es insufficent. Qualmen ad junter un ale a su castel, con li parol flugilo? E li ales de un moline, de un chapel?"
+        },
+        {
+          "view": 11,
+          "text": "(Couturat)"
+        },
+        {
+          "view": 11,
+          "text": "Aprender: Li radica romanic es plu bon pro li derivates. Aprension, aprens-ibil, sprens-iv es comprensibil a omni anglese o.romane; lernado lernisto a null hom. Ultra to aprender e comprender sta in connexe con prender e anc pro to es preferibil a lernar. Li radica del idé prender es anc li funde del paroles german be-greifen e slav po-n-imat. (Wahl)"
+        },
+        {
+          "view": 11,
+          "text": "Cader. E to fall, D. fallen, Sv falla, F tomber, choir, S. caer, I cadere, P. cahir, R padat, Esp-o fali. Ye unesim regarde it posse semblar que fall-er o fall-ar have li max grand internationalità. Ma in altri latere, noi have paroles totalmen international, regularmen derivat de cader: decadentie, cadentie, casu, paroles havent internationalità til R. e Sv. Do on vide que si on ne vole introducter du o tri radicas on deve prender cader e ne fallar. (Wahl)"
+        },
+        {
+          "view": 11,
+          "text": "Cerebre es plu international quam Esp-o cerbo pro li adjectiv cerebral. (In Esp-o = cerba)"
+        },
+        {
+          "view": 11,
+          "text": "Ciec. ADSv blind, I Cieco, S ciego, P cego, F aveugle (cécité), R slepoi (Esp-o: blinda). It sembla vermen que blind es li max bon solution! Ma nu, vide li derivation: blindar: E to blind, D blenden, Sv forblinda, blinda, SP cegar, I accecare. Ma ja in Sv. noi remarca du divers paroles, e in D, blenden anc have du absolut divers senses. Li unesim es:"
+        },
+        {
+          "view": 12,
+          "text": "far nevident, e li altri: far invisibil. On blinda un laterne, cn blinda un cannon e noi have li parol complet international til R: blindage. Pro to sembla me que li radica blind deve esser conservat por ti sense complet international. Por F aveugle, on deve prender cec o ciec. (Wahl)"
+        },
+        {
+          "view": 12,
+          "text": "Circum es li pur form latin vivent in li paroles international: circumjacent, circumnavigation, contra que Esp-o Cirkau ne have apoye."
+        },
+        {
+          "view": 12,
+          "text": "Clocca: In\"Progreso\" No 21, sr. Strauss e Hugon monstra que un parol special es necessi por traducter E o'clock. Quo significa por ex. \"yo arrivat ante 2 hores\"? Esque: F \"il y & deux heures\" o \"avant deux heures\". In\"Progreso\" 25, sr. Hugon proposi por ti sens klok trahet ne solmen de E ma anc de dan klokken e del sved klokan. In Occ. on scri clocce, por harmonisar it con li aspect romanic del lingue."
+        },
+        {
+          "view": 12,
+          "text": "Cocinar. Esp-o kuiri es solmen F e in plu copiat sur li infinitivef; talmen li radica include falsmen li r del infinitive frances e transporta it in omni tempores del verbe."
+        },
+        {
+          "view": 12,
+          "text": "Comprar atina I, Port, S per comprar e L per comparar, contra que Esp-o acheti es solmen F. (de Beaufront)"
+        },
+        {
+          "view": 12,
+          "text": "Conosser. Li radica Esp-o koni es necessi por traducter F cône, E cone, IS cono. Por F connaitre, li ver radica es conosser quel permisse derivar conossent, conossentie. On ha proposit L cognoscer, ma sr. de Wahl fa remarcar que it ne plu existe paroles international con radica cognosc. In contrari, it existe un parol international conossement quel on posse derivar regularmen de conosser."
+        },
+        {
+          "view": 12,
+          "text": "Custar es almen tam international quem Esp-o kosti (nam li son u trova se in F e S) e permisse prender li radica cost por li sens de F côte. Si E have rib (Esp-o ribo), it anc have costal, e, to determina li maxim grand internationalità de cost. (Couturat)"
+        },
+        {
+          "view": 12,
+          "text": "Deo. L'Esp-o Dio existe solmen in I. Pro li paroles international de-isme, deify, déifier, li form deo es a preferer. Talmen li radica die es liber por li durada de 24 hores. (Couturat)"
+        },
+        {
+          "view": 12,
+          "text": "e es tre international contra que Esp-o kai atina solmen tis qui save grec. Li parol kaj duplica presc li numere del k e i ja tro numerosi in Esp-o. Sr. Couturat fat remarcar que li traduction del Bible in Esp-o havet almen un avantagie, to esset monstrar clarmen quant li usation de kai es intolerabil."
+        },
+        {
+          "view": 13,
+          "text": "ES-QUE. Esp-o cu es un parol inventet e incomprensi- Doc.51, 2.fol. bil. Es-que es almen F e suggeste li interrogation al romanic popules per li du paroles que, es in li form interrogativ."
+        },
+        {
+          "view": 13,
+          "text": "ESSER. Esp-o esti ne es bon. Li littere t, tutmen ne appartene al radica, ma es simplicmen li signe del triesim personne. Secun li linguistes, (vide: A. Meillet, Introduction al studie comparat del lingues indo-europan) li ver radica del verbe es es. Li t es contrari al etymologie e choca tam plu li philologos que in Eso-o, on ad junte ancor un altri verbal finale: -as,-is,-os, quel duplica li desinentie. Li adoption de es have li avantagie liberar li radica est por un al tri signification ti de D ost, E east, F est, quel omni geografic cartes indica per li littere E."
+        },
+        {
+          "view": 13,
+          "text": "(Couturat)"
+        },
+        {
+          "view": 13,
+          "text": "Ex, parole tot international, contra que Espo el es solmen un special form de ex quande ti-ci precede un l (exemple: ellaborar)"
+        },
+        {
+          "view": 13,
+          "text": "IMAGINAR. Pro quo Esp-o adopte imagi, quande omni lingues neo-latin e angles imposa imaginar? Esque pro li signe del feminin in? Ma li masculin ne posse exister! (de Beaufront)"
+        },
+        {
+          "view": 13,
+          "text": "IMAGE. Radica tre international contra que Esp-o bildo atina solmen german."
+        },
+        {
+          "view": 13,
+          "text": "(de Beaufront)"
+        },
+        {
+          "view": 13,
+          "text": "IN. L'Esp-o en corresponde a D in, E in, F en, I in, S en. In atina do plu mult homes quam en. In plu li form international del verbes composit con ti preposition ne monstra en, ma in; mem li lingues qui have li preposition en changea it a in in li composites. Ex.: inciser (EFIS), influer (EFIS). (Dr Kielhauser in \"Progreso\"Nr 21)"
+        },
+        {
+          "view": 13,
+          "text": "INDICAR. Esp-o have solmen un radica, montri por li du notiones de indicar e monstrar. Li cart de invitation a un congress espistic havet ti mention \"montru la sekson\"! To pruva que indicar es absolut necessi."
+        },
+        {
+          "view": 13,
+          "text": "(Couturat)"
+        },
+        {
+          "view": 13,
+          "text": "INFANT. Pro quo Esp-o have infeno in vice de infanto, quel es li ver radica, quam pruva it li derivates F enfantin, infantile, enfantillage?"
+        },
+        {
+          "view": 13,
+          "text": "INFERNE. I inferno, S infierno e F infern-al imposa infern e ne li parol Espo infer quel in ultra es necessi por traducter D inferieren, E to infer, F inférer, I inferire, S inferir. (Couturat)"
+        },
+        {
+          "view": 14,
+          "text": "JARDIN. D Garten, E garden, Sv gard, F jardin, S jardin, P jardim, I giardino, R sad. On vide que li germanic have gard(en) e li romanic jardin quam form medial, it es presc egal quel parole on vell prender, si on ne regarda li derivates, ma noi trova un parol jardiniere quel have internationalità total DEFIRsP. Do it es plu rasonabil prender jardin."
+        },
+        {
+          "view": 14,
+          "text": "(Wehl)"
+        },
+        {
+          "view": 14,
+          "text": "LABIE es plu international quam Esp-o lipo pro li adjective labial, (Dr Casarès)"
+        },
+        {
+          "view": 14,
+          "text": "quel es DEFIS."
+        },
+        {
+          "view": 14,
+          "text": "LACERAR. Esp-o shiri es un alteration de F déchirer. Lacerar atina omni lingues neo-latin, E e L, inclus F per lacérer. (de Beaufront)"
+        },
+        {
+          "view": 14,
+          "text": "LACRIME, proposit de Jan Kajs in Progreso Nr 22. Espo larmo es solmen F, contra que lacrim es tre international e atina anc F per lacrimal."
+        },
+        {
+          "view": 14,
+          "text": "LEER.Pro quo ne lect-er? Pro que li radica lect have un al tri sens, quel apare in li composites colecter, electer, selecter. Ultre to, noi besona far differentie inter letor (E reader, D Leser) e lector (gradu academic), inter letion e lection (F conférence)..Leer es do natural per (E. de Wahl) S leer, P ler, F lire."
+        },
+        {
+          "view": 14,
+          "text": "LEY. Pro quo ne leg? Pro que it existe mult paroles derivat del radica leg, queles have tut al tri sensu, precipue li verb legar (F l. léguer par testement, 2. charger) 1. legator, legat, 2. legation, delegar, delegat, delegation, relegar. It existe ancor legende, legion queles have tut al tri sensu. Li form ley es plu modern: F loi, A law, S ley, P lei."
+        },
+        {
+          "view": 14,
+          "text": "(E. de Wahl)"
+        },
+        {
+          "view": 14,
+          "text": "LI. Esp-o la es risibil avan masculin nomines. In 1926, on ha proposit remplazzar li per el usat in hispan por masculines, ma ante vocales anc por feminines. Sr Pigal (Wien) remarca: \"Li es plu bell e plu practic. Li max mult paroles comensa per consonantes e fini per vocales. Do el effectua mult hiates e accumalationes de consonantes. El matre es tam repugnant quam Esp-o la patro o Ido la matro. In ultra, li (usat in antean frances) es regularmen modificabil por indicar li sexus in form concis: lo canguru, la canguru. Anc li facultativ plurale deriva se tre simplic: lis Goethe, lis X, lis Y. \"L\" sol on ne deve usar pro possibil confusion con 1 = un. \""
+        },
+        {
+          "view": 14,
+          "text": "(a secuer sur folie 3 del doc. 51.)"
+        },
+        {
+          "view": 15,
+          "text": "LINGUE. Pro quo Espo deforma ti parol in lingvo, secun Doc. 51, 3.folie li russ maniere? Esque lingue ne es plu facil e plu proxim al international paroles: langage, langua, lingua, linguiste, linguistic, etc(Couturat) MA. Li parol Espo sed veni de latin. It neplu existe in alcun lingue vivent e contene li son d quel mult nationes ne posse pronunciar correctmen in li fine del paroles. Li russes, germanes, daneses di invariabilmen set in vice de sed. Un al tri rason por suppresser ti parol es que it ex-iste un form presc international, to es ma (I. ma, S. mas, F. mais). Ma anc fa memorar li hollandes maar, li scandinav men e li finlandes mutta ( 0. Jespersen )"
+        },
+        {
+          "view": 15,
+          "text": "MAxIM. Li parol Espo ple es solmen li superlative frances deformat e irreconossibil. Pro li international parol maximum, it es plu bon prender maxim o max. On posse hesitar inter ti du paroles: max es plu curt ma maxim posse dar regularmen maxim-um (suffixe -um) e es parallel s minim, quel da minim-um. Li practica va decider inter ti du formes max e maxim."
+        },
+        {
+          "view": 15,
+          "text": "MISSER. E. to send, D. senden, schicken, Sv. skicka, F. envoyer, SP enviar, I. inviare, spedire, R. posylat'. It vell semblar que li parol composit in-vi-ar o expedir vell esser bon e sufficent, ma si noi torna al radica miss, noi trova li international paroles missiv, mission, missionari suggestent un verb misser. Si on trova li sense de ti paroles tro lontan por li max multi, on posse contentar se per inviar e expedir; sendar (Espo: sendi) es secun mi opinion superflui. Haver quam angles sempre duplicates de radicas german e roman, yo trova inpractic por un L.I. (E. de Wahl)."
+        },
+        {
+          "view": 15,
+          "text": "NAM. Li son del Espo Car suggeste ne li frances conjunction car, ma li idé de F. char, por quel it anc servi; ti ultim usation suffice condemnar it. In plu, car es necessi por li adjective quel da car-issim, carità. Por li conjunction, pro que nequo al tri plu bon es.trovabil, on posse prender li latin nam."
+        },
+        {
+          "view": 15,
+          "text": "NATION, in vice de Espo nacio. Un del maxim grav reproches, quel li linguistes fat a Espo es su accentuation su i secuet de un vocale (vide Bruggman e Leskien, Kritik der künstlichen Sprachen). Espo have li tendentie multiplicar li paroles finient per -acio e -icio e tamen ti formes es duplicmen fals: ili es contrari in sam tempore al etymologie e al accen-"
+        },
+        {
+          "view": 16,
+          "text": "tuation natural. Nequi posse alegar que ili es conform al nominative latin, natio, ratio, opinio, nam li minim philolog save que li radica del nomines latin ne es trovabil in li nominative (u it es sovent abreviat e mutilat) ma in li accusative: nationem, rationem, opinionem. On mey examinar solmen li derivates, quel on trova in abundantie in nor lingues, national, rational, etc."
+        },
+        {
+          "view": 16,
+          "text": "Li formes espistic es anc contrari al accentuation natural, nam, in latin, li accentu cade sur li syllabe on e ne sur i. Precis pro to, ti syllabe persiste tra omni modificationes fonetic til nor lingues modern, ne solmen roman, ma anc germanic. In Espo, in vice de conservar li accentuation in su plazza natural, li acurtation del radica transporta it sur i, to es sur li litere minim accentuat in li lingues natural e sur quel li voce glissa. Secun un ley natural tre conosset del linguistica li i secuet de un vocale tende devenir un simplic consonante (Espo: j ) e in consecuentie a ne plu restar accentuat. Altrimen dit: nacio va devenir irresistibilmen nacio (pr. nacyo)."
+        },
+        {
+          "view": 16,
+          "text": ": Ti mutilation systematic del radicas in Espo es un simplic russism, nam li Russes abrevia li radicas de ti specie: naciya, obligacva, etc., ma in sam tempore, ili plazza li accentu sur li.anterior a e ne sur li i, quel deveni, secun li ley fonetic, simplic consonante."
+        },
+        {
+          "view": 16,
+          "text": "In fin, Espo es nu obligat adopter, quam nov radicas independent, li derivates self, quel li mal selection del radicas interdicte formar regularmen: Espo have do racionalismo apu racio, kriminala apu krimo, mate- (L. Couturat) ri ala apu materio."
+        },
+        {
+          "view": 16,
+          "text": "It es tre probabil que Zamenhof acurtat li ver radica nation a nacio pro su accusative quel obligat usar nacionon, racionon, etc., mult tro pesant. Ma, suppressente ti inutil accusative, on posse quam in Occ. usar li ver radica nation, quel permisse formar regularmen nation-al, national-ism, inter-nation-al, etc."
+        },
+        {
+          "view": 16,
+          "text": "Sr. de Saussure, li autor de Nov-Espo, pretende que li form Espo nacio es plu bon pro li parol composit naci-lingvo. (Si to es ver, li parol na-lingvo vell esser ancor plu bon nam it es plu curt !!)"
+        },
+        {
+          "view": 16,
+          "text": "Ti argument esset ti del volapukistes quel acurtat omni radicas! (Ex.: world a vol, e speak a spuk). Acurtar un radica es un mal metod nu abandonat de presc omni lingues international pro que, per it, li paroles es"
+        },
+        {
+          "view": 17,
+          "text": "mimu comprensibil. It existe null avantagie aqurtar Doc. 51, 4. folie paroles international si on es comprendet minu rapidmen. E to es li casu si on di naci-lingvo in vice de national lingue."
+        },
+        {
+          "view": 17,
+          "text": "NU. On ha proposit distinguer, quam fa Esperanto, inter nu (F. eh bien) e nun (F. maintenant), ma to ne es necessi. In lingue D ne eveni miscomprenses. E til nu on ne ha constatat que li textu de Occ. deveni minu clar pro to."
+        },
+        {
+          "view": 17,
+          "text": "(B. de Wahl)"
+        },
+        {
+          "view": 17,
+          "text": "OINI. Espo ciu es un pur volapukisme, durant que omni es universalmen co-nosset per li derivates latin quam omnipotent (FISPED) omnivore e omnibus (L.Couturat)"
+        },
+        {
+          "view": 17,
+          "text": "ORFAN. Espo adoptet orfo in vice de orfano (radica GLEIS) sin dubita por evitar confusion con li suffixe -an. Ma pro quo alor it adopte infano in vice de infanto plu natural?"
+        },
+        {
+          "view": 17,
+          "text": "( L. Couturat)."
+        },
+        {
+          "view": 17,
+          "text": "PELLE. Espo hauto es solmen german. Pelle es FISPL per pellicul, pelliss. FIcTER. Por ti idé, Espo ha simplicmen prendet li nomine frances peintre por su verb pentri. Ma peindre veni del latin pictor (I pit tore) quel contene li ver radica del verb, to es pict. Ti radica retrova se in li derivates E. picture, F. pittoresque, I pittore, pittura, S. pintura. In null loc appari li r quel Espo mette in su radica. Ples remarcar que per li suffixe -ura, on retrova justmen li parol international pictura (E. picture)."
+        },
+        {
+          "view": 17,
+          "text": "(L.Couturat)"
+        },
+        {
+          "view": 17,
+          "text": "PISC. D. Fisch, E. fish, I. pesce, P. peixe, pescado, S. pez, pescado, F. poisson, R. ryba. Li parol fish o mem plu bon fisk o fisc sembla esser li max bon solution, ma li international fiscal rejetta li ultim solution, e fish collide con F fiche havent internationalità til R."
+        },
+        {
+          "view": 17,
+          "text": "Si noi prende li derivates, noi trova li verb D. fischen, A. to fish, Sv. fiska, SPI. pescar(e), F. pêcher. Li metod derivar li verb directmen del animal es completmen international. Esperanto di fiskapti, ma on posse piscar sin capter piscos! Ido trova necessi introducter un novi radica pesk. Yo trova que li form medial inter fi sh, fisc, e pesc es oisc e da bon derivates immediatmen comprensibil piscar, piscator, piscada, queles es plu sympatic quam fishar, fishator, fishada, o peskisto de Ido. (E. de Wahi)."
+        },
+        {
+          "view": 18,
+          "text": "PLIC. Li parol plic e li derivate plicar (F. plier) es plu justificat e preciosi por li studiantes, quam li Espo fald ne havent relationes ni derivates conosset contra que plic da regularmen: multi-plic-ation, complic-ation, ex-plic-ar, in-plic-ar, du-plic-ità, tri-plic. (E. de Wahl) POSSER permisse derivar regularmen poss-ibil, poss-ibil-ità, in-poss-ibil. On posse hesitar inter li du formes poss-er e pot-er (quel anc da regularmen poss-ibil per li regul del perfect). Ma poter da li participie potent quel vell haver du significationes: F. pouvant e puissant, D. konend e mächtig. Adoptente li form posser, on posse distinguer inter possent e potent (ti ultim da pot-ent-ie, potent-i-al, etc.)"
+        },
+        {
+          "view": 18,
+          "text": "PUER. Espo knabo es solmen D. e contene un desfacilità fonetic kn. Puer atina EFIS per li adjective pueril."
+        },
+        {
+          "view": 18,
+          "text": "RUBI. (Espo ruga). Rubi es plu international pro rubin, rubidium, E. to (E. de Wahl) rubify, botanic.rubiascea."
+        },
+        {
+          "view": 18,
+          "text": "SALVAR. Espo savi es solmen E. e mem E. have salvage, salvation. Li adoption de salv permisse say por li sensu de F. savoir. (L. de Beaufront)"
+        },
+        {
+          "view": 18,
+          "text": "SCOPE. Espo celo es un deformation del Pol. celowac e de D. zielen. Scope, L. Couturat. quel es italian, es plu natural."
+        },
+        {
+          "view": 18,
+          "text": "SEGUN. Espo laŭ es purmen artificial e incomprensibil a omes. In comensa, Occ. hat adoptet segun quam Ido, ma in 1926 on preferet li form secun pos li objectiones secuent de Figal e Houdek: segun es solmen hispan e ne adapta se al style de Occ. quel have secuida, secur, secund, ma ne seguida, segur, etc. Secun vell derivar se de L. secundum simil quam suffix -men de -mente."
+        },
+        {
+          "view": 18,
+          "text": "SEMBLAR. Espo saini atina solmen li germanes e ancor mal pro que it es scrit schein in lor lingue. Semblar es F e atina E per semblance, un poc per seem e I. per sembrare, sembiante. (L. de Beaufront) SICC remplazza Espo seka. Li radica sec es necessi por li sensu de L. seccare, quel ha dat in li plupart del lingues secante e al tri derivates quam di s-secar. Pro to Occ. usa, por li idé de F. sec, li radica sicc (L. siccus) quel permisse derivar sicc-ità, sicc-ation plu natural quam secc-ità, etc."
+        },
+        {
+          "view": 18,
+          "text": "SPARRo. Espo pasero. Comp. E. sparrow, Sv. sparo, D. sperling. Pasero es misguidant pro que in F. it indica un numerosi familie de divers avieb"
+        },
+        {
+          "view": 18,
+          "text": "SUDAR. Espo Sviti atina solmen li germanes alor que sudar de quel on deriva ex-sudation, sud-ore, atina omni neo-latin e mem Angleses per sudori fic, etc."
+        }
+      ]
+    },
+    {
+      "view": 19,
+      "top": 195,
+      "title": "Perdit in li forestes de Canada",
+      "id": "art-ocr-19",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 19,
+          "text": "(Ti tragic raconta es extraet del libre de Ch. Rowcrofft \"Aventures de un Emigrant\" publicat unesimli in angles ante circa 50 annus. Li autor explica qualmen, traversante un spess foreste de Canada, il abandonat su cavalle e errat til vesper sin posser retrovar li via quel devet ducter le al hem de su amicos)."
+        },
+        {
+          "view": 19,
+          "text": "Li absolut silentie reyent in ti immens foreste atristat me profundimen e afrigidat mi cordie. On audit ni li belament del agnas, ni li cant del avies, ni alcun bruida de vive: omnicos esset tranquill, inmobil, sin hala, sin vive, e li levi strate de nive jacent sur li suol similat quasi un immens cadavre-toal."
+        },
+        {
+          "view": 19,
+          "text": "Li jorn hat devenit sempre plu obscur, quancam, secun mi tasca-horloge, it esset solmen quar cloccas. Cert it devet exister alcu sat lumine in li ciel por indicar me li west. Li arbores inter quel yo stat esset tam densi que yo ne posset vider quelcunc angul del horizont; yo tornat me vers omni lateres, ma it esset impossibil dir u esset li direction del sole. Tamen yo credet vider un plu grand clartà vers un cert latere e yo directet me resolutmen vers ti direction."
+        },
+        {
+          "view": 19,
+          "text": "Yo hat fat apen quelc passus, quande yo havet li felicità vider un person vestit per ti grossier stoff in usagie in Canada e apoyat contra un arbore ye un micri distantie avan me. Yo hat do trovat un colon qui vell dir me vers quel direction yo devet vader."
+        },
+        {
+          "view": 19,
+          "text": "Yo criat le per mi tot forties por informar le pri mi presentie, a fin que mi aproximation inexpectat mey causar le null timore. Ye li son de mi voce, li individue tornat su cap vers me: yo trovat que il portat un strangi chapell, ma yo continuat avansar, e bentost yo aconosset que to, quo yo hat credet esser un canadan colon, esset un gigantesc urs quel, lassante se cader sur su anterior pattes, examinat me con attention, quam por questionar me esque yo desirat far plu ampli conossentie con it.."
+        },
+        {
+          "view": 20,
+          "text": "Yo confesse que yo havet nequel desir conosser it plu",
+          "runs": true
+        },
+        {
+          "view": 20,
+          "text": "intimmen; yo haltat. Noi restat ta durant plur minutes inspectente nos unaltru; li urs, quam un bestie bon educat, credet necessi aproximar se a me, probabilmen por presentar me li pais. Yo memorat que, secun declarationes sovent audit, li urses es completmen innociv si les tranquil; yo directet me do a-dextre sin semblar occupar me pri li urs."
+        },
+        {
+          "view": 20,
+          "text": "Quande yo hat alontanat me de quelc passus, yo marchat plu rapid por augmentar tam mult quam possibil li distantie quel separat me del bestie, ma tornante li cap por conosser su position, yo esset terret vider que il secuet me! Pro que yo ne mult fidet ye li justesse de mi tira, specialmen in long distantie, e que it repugnat me combatter contra ti indigen, yo estimat plu prudent fuir maxim rapid possibil. Yo esset surprisat vider con quel rapidità yo posset currer: tamen li urs curret ancor plu rapid."
+        },
+        {
+          "view": 20,
+          "text": "Yo esset fortiat haltar un moment por respirar, e yo videt ti maledit bestie arrivar sur me con un rapidità quel pruvat me que yo havet null chance ganar li premie del currida. Do yo ne plu havet al tri cos a far quam usar mi carabine. Infelicimen, it ne esset charjat."
+        },
+        {
+          "view": 20,
+          "text": "Li animale apertet su fauc quande it aproximat se, sive per antecipation sive per habitu; li vide de su dentes acut e albi causat me tant timore que yo perdit presc omni paratità de spiritu e yo esset presc lassant me vorar sin resistentie!"
+        },
+        {
+          "view": 20,
+          "text": "Levante al ciel mi ocules, plen de desespera, yo videt super mi cap un branche quel yo posset just attinar. Yo passat rapidmen mi carabine in bandoliere, e yo elevat me in li arbore per li auxilie del branche, precismen in li moment quande li urs arrivat in li sam loc."
+        },
+        {
+          "view": 20,
+          "text": "Ti vilan bestie elevat su musel vers me, regardante me quasi por dir: Yo tene te; poy, erectente se sur su posterior gambes, il provat capter me per su grapes. Il attinat just infra li branche, e si it vel har saltat un poc it vell har inevitabilmen captet me; ma ti acte de gymnastica ne existent in su habitus, yo escapat por ti vez; yo hastat ascender plu"
+        },
+        {
+          "view": 21,
+          "text": "alt, nam yo ne credet me in securità. Ho, vé! yo bentost perceptet que li urs grimpat tam bon quam yo."
+        },
+        {
+          "view": 21,
+          "text": "It aproximat se al ped del arbor e commenceat grimpar tot tranquilmen, quasi si it havet null rason por hastar. Yo inspectet su ascension con grand inquietità, e plu il grimpat e plu yo ascendet vers li sommit del arbor. Yo audit le far un micri gruniment quel semblat dir:\"Ascende, ascende ancor, ma to va servir a necos.\""
+        },
+        {
+          "view": 21,
+          "text": "Yo commenceat, in facte, timer seriosmen cader in su pattes; pos li sommit del arbor it restat null cos a far quam saltar al suol e probabilmen rupter mi cap. Finalmen yo havet li idée glissar me sur un branche lateral til li extremità. Yo serchat do per.ocules a quel latere yo devet descender quande yo videt un specie de caban distant de circa cent passus de mi arbor. Null tempore esset perdibil; yo ludet mi vive. Yo descendet un branche o du por attinar ti qui semblat maxim favorabil a mi retraida, e talmen yo aproximat me al urs quel pro mi avans, hal tat e apertet su fauc quam por monstrar me quel specie de reception it pre-parat me. Yo havet ni li tempore ni li desir mersiar it por su malhonest intentiones, yo continuat descender sur un branche extendent se sat long; yo glissat me tam lontan quam li branche posset portar me. Tornante mi cap denove vers li urs, yo videt le metter un patte sur li sam branche."
+        },
+        {
+          "view": 21,
+          "text": "Mersi al flexibilità de ti branche, yo successat arrivar dulcimen sur li suol. Tam bentost quam yo esset sur mi pedes, yo curret per omni mi forties vers li caban quel yo hat videt .."
+        },
+        {
+          "view": 21,
+          "text": "Un sentiment de curiosità quel yo né posset superar fat me haltar in demi-via por regardar to quo li urs volet far. Il emisset in li sam tempore un gruniment de coler quel esset repetit per omni echos del forest, e yo videt it descender retro-marchante, con li intention evident persecuer me."
+        },
+        {
+          "view": 21,
+          "text": "Li caban ne semblat capabil protecter me long contra li efforties de mi inamic; tamen yo hastat metter it in statu de defense."
+        },
+        {
+          "view": 21,
+          "text": "Mi une sim cuida esset cluder li porta, quel esset composit de spess plancs; gross strapes servit quam gondes, un fort lignin palissette viceat li clud-bolt. Yo timet tamen que to ne vell esser sufficent e yo serchat li medies cluder ti porta plu solidmen. Ma yo esset in li complet"
+        },
+        {
+          "view": 22,
+          "text": "obscurità, it venit de exter solmen un micri apertura fat in li tegment probabilmen por servir quam camin. Ti apertura esset por me un nov danger, nam possibilmen mi urs, fatigat frappar al porta, vell imaginar introducter se tra li tegment."
+        },
+        {
+          "view": 22,
+          "text": "Durant que yo pensat a omni ti eventualitàs, yo audit scrapar e spirar in exter. Yo strax divinat quo to posset esser."
+        },
+        {
+          "view": 22,
+          "text": "Contra li porta, quel li urs hat aconosset li maxim debil parte del caban, it grattat vigorosmen."
+        },
+        {
+          "view": 22,
+          "text": "It hat levat se sur su posterior pattes, e it sucusset li plancs con fortie, hant decidet aperter se un passagie. Yo appoyat mi dorse contra li porta e yo plantat mi pedes contra li suol durant que yo charjat mi carabine por usar it in li ultim moment."
+        },
+        {
+          "view": 22,
+          "text": "Mi urs bentost cessat su efforties contra li porta e commenceat examinar li defenses de mi forf tification. Secun quant yo posset judicar per li bruida fat, it sucusset chascun pazze li un pos li 8' al tri; quasi un cat furetant circum un captuore in quel un mus ha lassat se capter. It soflat, it grattat e grunit de tempore a tempore quam si it havet impatientie esser consignat tam long detra li porta."
+        },
+        {
+          "view": 22,
+          "text": "Irritat del obstacules, li urs, devenit realmen furios, rugit tam fort que li fragil edificie tremet.. Ye mi grand terrore, un duesim rugiment respondet le de un micri distantie. Mi urs rugit denove, on respondet it ancor; ti du voces continuat ti specie de conversation durant circa un minute, pos quo li explicationes cambiat. hant esset trovat probabilmen satisfant, ili ambi tacet."
+        },
+        {
+          "view": 22,
+          "text": "Yo audit bentost li urs numero 2 aproximar se a mi caban; esque it esset un amic quel li unesim hat invitat por supé, yo ne save! In omni casu, ili comprendet unaltru perfectmen e actet in consecuentie. Ili fat junt un combinat attaca contra mi porta e yo besonat mi tot vigore por impedir les precipitar se ad interior. Ma yo sentit que li lucte ne posset durar long, nam mi forties esset exhaustet."
+        },
+        {
+          "view": 23,
+          "text": "Li du urses commenceat grunir e rugir horribilmen; ti menacies forprendet presc mi tot possentie resister. Yo considerat me quam caput, quande un sicc bruida resonat ye quelc passus del caban; null erra: to esset un detonation de carabine e un insonor gruniment, tre different del unesimes, annunciat me que un del besties esset vulnerat. Un duesim detonation fat me supposir que li duesim urs esset anc vulnerat."
+        },
+        {
+          "view": 23,
+          "text": "Evenit poy un brui de marchada, poy ancor un tira de fusil, poy yo audit parlar in un inconosset lingue. Yo comprendet necos, ma it semblat me que chasseros gratulat se unaltru pri lor success."
+        },
+        {
+          "view": 23,
+          "text": "Bentost on frappat a mi porta per li clobb de un fusil: yo finalmen apertet: tri indigenes stat avan me con li du urses jacent morit."
+        }
+      ]
+    },
+    {
+      "view": 23,
+      "top": 487,
+      "title": "Li tenor Caruso",
+      "id": "art-ocr-23",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 23,
+          "text": "Poc cantores ha conquestat un celebrità simil a ti del italian tenor Caruso. Quande il morit, li cité de Napoli fat le funerale sumptuosi e significativ. Li reyessa de Anglia e li New-Yorkanes florat li carre quel transportat su corpore durant que un avion supervolat le. Portas e fenestres - covricules esset cludet, e li elogie del morto esset fat de un eminent official functionario, ye li nomine del rey de Italia."
+        },
+        {
+          "view": 23,
+          "text": "To esset vermen mult por un vocal cord felicimen tendet. Nam li genie de ti celebri cantator jacet in su gurgul. Si li nature vell har volet que li exception mey esser 15 centimetres plu alt, e que in vice de haver un precios guttur, Caruso vell har havet un cerebre exceptional; il vell har havet minu flores sur su tomb. Dante, in facte, morit plu humilmen."
+        },
+        {
+          "view": 23,
+          "text": "In li theatre Sarah-Bernhardt in Paris, Caruso debutat. Su plumpità e timidità esset presc risibil. Il intrat sur li scene in vestiment de soaré, plicabil chapel sur su cap, mantel sub su brass, un vergette in su manu. Tre embarrassat de ti accessories, il jettat in hasta li mantel sur un foteul, li chapel sur li piano, li vergette in un angul; poy, contante quar passus vers li publicum, il stoppat bruscmen, mettet emfa-"
+        },
+        {
+          "view": 24,
+          "text": "ticmen su manu sur li cordie e lansat li notes de su rol. Li auditores eclatat de ride. Ma pos li unesim notes tam vigoros, tam pur, tam incomparabilmen facil, li charme actet e alor on obliviat li grotesc aspecte de ti gross hom pro li sol musica."
+        }
+      ]
+    },
+    {
+      "view": 24,
+      "top": 224,
+      "title": "A Sr. Hans Hoerbiger",
+      "id": "art-ocr-24",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 24,
+          "text": "Por su 70-im anniversarie natal\nLi nive de mult annus ablancat\n    Vor venerandi cap.\nLi dur labor, li studies long marcat\n    Vor fronte bell e larg.\n\nMa productet li GLACIAL COSMOGONIE\n    Un spiritu valent\nE l’OCCIDENTAL MOVEMENT d’un cordie\n    Jun e sempre vivent.\n\nFluet unquande — por currer ancor.\n    In ti festività,\nPles acceptar nor laudes plen d’amor\n    E nor mersiosità.\n\nOh mey li DEO bon vos benedir,\n    In perfect sanità\nVos conservar — e far vos pervenir\n    Al centesim età.\n\nRue, li 28 novembre 1930. A. Creux.",
+          "verse": true,
+          "columns": 2
+        },
+        {
+          "view": 24,
+          "text": "Humoristica · Recomendation superflui!!",
+          "runs": true,
+          "nextColumn": true
+        },
+        {
+          "view": 24,
+          "text": "Li hosped al gast (li ci ha just furtet argentin coclares durant un diné). — Yo vole esperar, car conto, que vu ne departe sin forportar con vos un agreabil souvenir!",
+          "endColumns": true
+        }
+      ]
+    }
+  ]
+}

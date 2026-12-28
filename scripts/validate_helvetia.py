@@ -51,8 +51,10 @@ for item in issues:
         source=reader.get_element_by_id(ref)
         for node in [section,source]:
             assert text(node[0])==a['title'],(uid,ref)
-            assert [text(p) for p in node.xpath('./p[@data-view]')]==[b['text'] for b in a['blocks']],(uid,ref)
+            for marker in node.xpath('.//sup[@data-edition]'):
+                marker.drop_tree()
+            assert [text(p) for p in node.xpath('.//p[@data-view or span[@data-scan-segment]]|.//h3[@data-view]')]==[' '.join(b['text'].split()) for b in a['blocks']],(uid,ref)
         for block in [a,*a['blocks']]:
             assert ref+'/p-'+str(block['view']) in targets,(uid,ref)
 assert len(seen)==883
-print(len(seen),'views,',articles-ocr,'PBworks sections,',ocr,'OCR sections,',zones,'zones')
+print(len(seen),'views,',articles-ocr,'edited sections,',ocr,'OCR sections,',zones,'zones')

@@ -16,9 +16,10 @@
     "scan": "https://data.onb.ac.at/rep/10265CB9",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10265CB9",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192812",
@@ -37,9 +38,10 @@
     "scan": "https://data.onb.ac.at/rep/10265CB9",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/10265CB9",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "PBworks + OCR",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192902",
@@ -58,9 +60,10 @@
     "scan": "https://data.onb.ac.at/rep/1317162A",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1317162A",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "PBworks + OCR",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192905",
@@ -79,9 +82,10 @@
     "scan": "https://data.onb.ac.at/rep/1317162B",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1317162B",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192906",
@@ -100,9 +104,10 @@
     "scan": "https://data.onb.ac.at/rep/1317162B",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1317162B",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192907",
@@ -121,9 +126,10 @@
     "scan": "https://data.onb.ac.at/rep/1317162C",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1317162C",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192908",
@@ -142,9 +148,10 @@
     "scan": "https://data.onb.ac.at/rep/1317162D",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1317162D",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "PBworks + OCR",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192909",
@@ -163,9 +170,10 @@
     "scan": "https://data.onb.ac.at/rep/1317162E",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1317162E",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "PBworks + OCR",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192911",
@@ -184,9 +192,10 @@
     "scan": "https://data.onb.ac.at/rep/1317162F",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1317162F",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "PBworks + OCR",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h192912",
@@ -205,9 +214,10 @@
     "scan": "https://data.onb.ac.at/rep/13171630",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13171630",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193001",
@@ -226,9 +236,10 @@
     "scan": "https://data.onb.ac.at/rep/1316E658",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316E658",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193003",
@@ -247,9 +258,10 @@
     "scan": "https://data.onb.ac.at/rep/1316E659",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316E659",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193005",
@@ -268,9 +280,10 @@
     "scan": "https://data.onb.ac.at/rep/1316E65A",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316E65A",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ.",
-    "status": "PBworks",
-    "hasOCR": false
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193007",
@@ -289,9 +302,10 @@
     "scan": "https://data.onb.ac.at/rep/1316E65B",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316E65B",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile. Li transcription de PBworks fini sur págine 76.",
-    "status": "PBworks + OCR",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile. Li transcription de PBworks fini sur págine 76.",
+    "status": "PBworks + OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193009",
@@ -310,9 +324,10 @@
     "scan": "https://data.onb.ac.at/rep/1316E65C",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316E65C",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193011",
@@ -331,9 +346,10 @@
     "scan": "https://data.onb.ac.at/rep/1316E65D",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316E65D",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193101",
@@ -352,9 +368,10 @@
     "scan": "https://data.onb.ac.at/rep/13187A01",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13187A01",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193103",
@@ -373,9 +390,10 @@
     "scan": "https://data.onb.ac.at/rep/13187A02",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13187A02",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193105",
@@ -394,9 +412,10 @@
     "scan": "https://data.onb.ac.at/rep/13187A03",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13187A03",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193107",
@@ -415,9 +434,10 @@
     "scan": "https://data.onb.ac.at/rep/13187A04",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13187A04",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193109",
@@ -436,9 +456,10 @@
     "scan": "https://data.onb.ac.at/rep/13187A05",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13187A05",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193111",
@@ -457,9 +478,10 @@
     "scan": "https://data.onb.ac.at/rep/13187A06",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13187A06",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193201",
@@ -478,9 +500,10 @@
     "scan": "https://data.onb.ac.at/rep/13183C8D",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13183C8D",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193203",
@@ -499,9 +522,10 @@
     "scan": "https://data.onb.ac.at/rep/13183C8E",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13183C8E",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193205",
@@ -520,9 +544,10 @@
     "scan": "https://data.onb.ac.at/rep/13183C8F",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13183C8F",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193207",
@@ -541,9 +566,10 @@
     "scan": "https://data.onb.ac.at/rep/13183C90",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13183C90",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193209",
@@ -562,9 +588,10 @@
     "scan": "https://data.onb.ac.at/rep/13183C91",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13183C91",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193211",
@@ -583,9 +610,10 @@
     "scan": "https://data.onb.ac.at/rep/13183C92",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/13183C92",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile. Li date in li cap (image 3) es 1933. Li catalog del ÖNB indica 1932.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile. Li date in li cap (image 3) es 1933. Li catalog del ÖNB indica 1932.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193301",
@@ -604,9 +632,10 @@
     "scan": "https://data.onb.ac.at/rep/1316B916",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316B916",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193303",
@@ -625,9 +654,10 @@
     "scan": "https://data.onb.ac.at/rep/1316B917",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316B917",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193305",
@@ -646,9 +676,10 @@
     "scan": "https://data.onb.ac.at/rep/1316B918",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316B918",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193307",
@@ -667,9 +698,10 @@
     "scan": "https://data.onb.ac.at/rep/1316B919",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316B919",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193309",
@@ -688,9 +720,10 @@
     "scan": "https://data.onb.ac.at/rep/1316B91A",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316B91A",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   },
   {
     "id": "h193311",
@@ -709,8 +742,9 @@
     "scan": "https://data.onb.ac.at/rep/1316B91B",
     "iiif": "https://api.onb.ac.at/iiif/presentation/v3/manifest/1316B91B",
     "scan_provider": "Österreichische Nationalbibliothek",
-    "notice": "Li zones es aproximativ. Li textu per OCR es provisori. Ples verificar it in li facsimile.",
-    "status": "OCR provisori",
-    "hasOCR": true
+    "notice": "OCR reviset. Li zones es aproximativ. Ples comparar li textu con li facsimile.",
+    "status": "OCR reviset",
+    "hasOCR": false,
+    "revised": true
   }
 ]

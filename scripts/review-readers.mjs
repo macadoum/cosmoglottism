@@ -69,6 +69,24 @@ function boundaries(base,id,doc,map) {
 
 export function reviewReaders(base) {
   if (!existsSync(join(base,'catalog.json'))) return;
+  // Issue 38 interleaves Occidental and Esperanto except for the final
+  // paragraphs and signatures. Keep the source DOM and reading order intact.
+  const parallel38 = `<style id="a38-parallel">
+#art-6:has(> .parallel-text){container-type:inline-size}
+#art-6>.parallel-text{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense;align-items:start;gap:.8em 1em;overflow-wrap:anywhere}
+#art-6>.parallel-text>hr{display:none}
+#art-6>.parallel-text>.page-marker{grid-column:1/-1;margin:0}
+#art-6>.parallel-text>p{grid-column:1;margin:0!important;text-align:start;padding:0;text-indent:0}
+#art-6>.parallel-text>p[lang=eo]{grid-column:2;padding-inline-start:.75em;border-inline-start:1px solid currentColor}
+@container(max-width:16rem){#art-6>.parallel-text{display:block}#art-6>.parallel-text>p{margin-block-end:.8em!important}}
+</style>`;
+  for (const path of ['a38/index.html','../numeros/a/1927/038/index.html']) {
+    const file = join(base,path);
+    if (!existsSync(file)) continue;
+    const source = readFileSync(file,'utf8');
+    if (!source.includes('class="parallel-text"')) throw Error('Check parallel text in '+path);
+    if (!source.includes('id="a38-parallel"')) writeFileSync(file,source.replace('</head>',parallel38+'</head>'));
+  }
   // The facsimile and continuous reading must use exactly the same text.
   for (const [id, edition] of Object.entries(read('data/kosmoglott.json'))) {
     const file = join(base,id,'issue.json');

@@ -1,9 +1,9 @@
 {# A complete article may start or end partway through a scan. #}
 {% macro marker(block, inline) %}
   {%- if inline -%}
-    <sup id="p-{{ block.folio }}" data-edition data-pagefind-ignore="all"><a id="ocr-art-{{ block.view }}" href="#p-{{ block.folio }}" aria-label="Págine {{ block.folio }}">{{ block.folio }}</a></sup>
+    <sup id="p-{{ block.folio }}" data-edition data-pagefind-ignore="all"><a id="ocr-art-{{ block.legacyPrefix|default('') }}{{ block.view }}" href="#p-{{ block.folio }}" aria-label="Págine {{ block.folio }}">{{ block.folio }}</a></sup>
   {%- else -%}
-    <div class="page-marker" id="p-{{ block.folio }}" data-edition data-pagefind-ignore="all"><a id="ocr-art-{{ block.view }}" href="#p-{{ block.folio }}">p. {{ block.folio }}</a></div>
+    <div class="page-marker" id="p-{{ block.folio }}" data-edition data-pagefind-ignore="all"><a id="ocr-art-{{ block.legacyPrefix|default('') }}{{ block.view }}" href="#p-{{ block.folio }}">p. {{ block.folio }}</a></div>
   {%- endif -%}
 {% endmacro %}
 {% macro position(b) -%}
@@ -12,7 +12,7 @@ data-view="{{ b.view }}" data-leaf="p-{{ b.view }}"{% if b.anchor|default %} id=
 <div class="transcription" {% if viewer %}data-pagefind-ignore="all"{% else %}data-pagefind-body{% endif %}>
   {% for a in bulletin.articles %}
     {% if not viewer and a.folio|default %}{{ _self.marker(a, false) }}{% endif %}
-    <section class="review-article" id="{{ a.id }}" aria-labelledby="{{ a.id }}-title">
+    {% if a.pairStart|default(false) %}<div data-poem-pair style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));align-items:start;gap:1em">{% endif %}<section class="review-article" id="{{ a.id }}" aria-labelledby="{{ a.id }}-title">
       <h2 id="{{ a.id }}-title" data-view="{{ a.view }}" data-leaf="p-{{ a.view }}">{{ a.title }}</h2>
       {% for b in a.blocks %}
         {% if not viewer and b.folio|default %}{{ _self.marker(b, false) }}{% endif %}
@@ -48,6 +48,6 @@ data-view="{{ b.view }}" data-leaf="p-{{ b.view }}"{% if b.anchor|default %} id=
           <p {{ _self.position(b) }}{% if b.dash|default %} class="dash-line"{% endif %}>{{ b.text }}</p>
         {% endif %}{% if b.endColumns|default %}</div></div>{% endif %}
       {% endfor %}
-    </section>
+    </section>{{ a.pairEnd|default(false) ? '</div>'|raw : '' }}
   {% endfor %}
 </div>

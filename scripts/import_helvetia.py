@@ -250,6 +250,9 @@ def generate():
             f.parent.mkdir(exist_ok=True,parents=True)
             f.write_text(f'---\ntitle: "{title} · {period}"\nlayout: {layout}\nissue_id: {uid}\nseries_code: H\nnumber: "{number}"\nperiod: "{period}"\n---\n',encoding='utf8',newline='\n')
         print(uid,number,len(pages),len(articles),status,[a['view'] for a in articles if a['ocr']] if url else '')
+    from review_helvetia import revise
+    for record in records:
+        revise(record,bulletins[record['id']])
     put(ROOT/'data/helvetia.json',records)
     put(ROOT/'data/bulletins.json',bulletins)
     put(ROOT/'data/helvetia_works.json',works)

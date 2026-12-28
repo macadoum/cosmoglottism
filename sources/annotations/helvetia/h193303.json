@@ -1,0 +1,922 @@
+{
+  "articles": [
+    {
+      "view": 1,
+      "top": 64,
+      "title": "Helvetia",
+      "id": "art-cover",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "Organ del Sviss Association por Occidental"
+        },
+        {
+          "view": 1,
+          "text": "Red. Ric Berger, prof. Morges. Adm. Fred. Lagnel, Chapelle-Vd (Svissia)."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 156,
+      "title": "Helvetia",
+      "id": "art-ocr-3",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Nr. 2/3 (58/59)"
+        },
+        {
+          "view": 3,
+          "text": "HELVETIA Marte-April 1933."
+        },
+        {
+          "view": 3,
+          "text": "Abonnament por 1933: SFr. 2.--, por Svissia e Extrania."
+        },
+        {
+          "view": 3,
+          "text": "Che: Occidental-Buro, CHAPELLE (Vaud), Postchec-conto II.1969."
+        },
+        {
+          "view": 3,
+          "text": "On posse anc abonnar al secuent adresses:"
+        },
+        {
+          "view": 3,
+          "text": "ANGLIA: British Occidental Centre, 40 St. Andrew St., LONDON S.W. 8;"
+        },
+        {
+          "view": 3,
+          "text": "AUSTRIA: Occidental-Union, Ehamgasse 40, WIEN XI (Pch. Wien B-84 868);"
+        },
+        {
+          "view": 3,
+          "text": "CATALANIA: Carlos Varela, Macia 5, FIGUERAS (Gerona), Hispania;"
+        },
+        {
+          "view": 3,
+          "text": "DANIA: Jan Casse, Willemoesgade 23, KÖBENHAVN;"
+        },
+        {
+          "view": 3,
+          "text": "FRANCIA: L.M. de Guesnet, 83 Rochechouart, PARIS IX (Pch. Paris 26 437);"
+        },
+        {
+          "view": 3,
+          "text": "GERMANIA: v. Mildebrath, Siedlung, BERLIN-BERNAU (Pch. Berlin 69 676);"
+        },
+        {
+          "view": 3,
+          "text": "HISPANIA: Alberto Cebreiros, Taladriz 5, VALLADOLID;"
+        },
+        {
+          "view": 3,
+          "text": "SVEDIA: Cosmoglotta, Box 171, Stockholm (Pch Stockholm 53 858)."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 491,
+      "title": "Chronica",
+      "id": "art-h3-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Li revue \"Le Nouvel Essor\" de Genève, in su numero del 18 februar 1933 publicat un articul pri Occidental, annunciante li curses per lettres-leciones organisat del SAPO, con li adresse del Occidental-Buro de CHAPELLE."
+        },
+        {
+          "view": 3,
+          "text": "-- In su commentaries tre sympatic a nor lingue, li redactor regreta solmen que Occidental inclina tro fort al latin quam Esperanto e Ido. Noi va reprender ti objection in un ulterior \"Document\" por explicar que it ne es nor culp si li international paroles es principalmen latin. Noi ne posse diminuer li internationalità (do li comprension) del lingue pro qualcunc motiv."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 729,
+      "title": "Circulare del 15 april 1933 al membres del SAPO",
+      "id": "art-h3-2",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Renovation del Comité del SAPO",
+          "runs": true
+        },
+        {
+          "view": 3,
+          "text": "Pro li circumstancies economic actual, noi deve renovar li comité central per vota scrit, corformimen al statutes. Onni membres del SAPO, queles ha payat lor cotisation de 1933, es pregat plenar li infra bulletin, decupar it o recopiar it sur cart postal, e inviar it ante li 15 mai 1933 a sr. R. Berger, prof., in Morges."
+        },
+        {
+          "view": 3,
+          "text": "Demission del president"
+        },
+        {
+          "view": 3,
+          "text": "Per ti circulare, yo prega vos acceptar mi demission del presidentie"
+        },
+        {
+          "view": 4,
+          "text": "del SAPO e proposi vos electer sr. Dr. Phil. Heinrich Nidecker, de Basel, (adresse: Postfach 193, BASEL 1). Yo ne besona presentar vos sr. Nidecker e parlar pri su devotion & nor movement. Nequande noi demandat a sr. Nidecker un servicie por Occidental sin que immediatmen e con maxim grand joya il ha fat it. On save que sr. Nidecker esset ante su adhesion a Occidental president del SUISA IDO-SOCIETO. E ne solmen noi, in 4 annus, sovent appreciat su grand capacità de labor ma anc su competentie e su largore de vise. Noi ne dubita que nor membres va appoyar mi proposition de electer le."
+        },
+        {
+          "view": 4,
+          "text": "Por continuar li propaganda, it es absolut necessi que sr. Lagnel mey benevoler continuar li secretariatu e li edition del documentes e de"
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "top": 345,
+      "title": "Helvetia",
+      "id": "art-ocr-4",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "HELVETIA. Por remplazzar li membre demissionari del comité, yo proposi vos sr. Ad. Moeckli, commerciant in Zürich-Wipkingen (Theresienstr. ll) quel es un tre activ propagator. Noi besona ante omnicos activ mannes por vulgarisar nor movement, e precipue in li german Svissia. It es absolut necessi haver un comiteano in li maxim grand cité de Svissia, it es Zürich."
+        },
+        {
+          "view": 4,
+          "text": "Mi demission ne significa que yo desinteressa me de Occidental. In contrari, yo va continuar redacter HELVETIA e cuidar li propaganda por nor amat affere e plu vigorosimen quam jamà. Ma yo crede necessi que altres guverna anc li nave in lor torn por acustomar se."
+        },
+        {
+          "view": 4,
+          "text": "Naturalmen, si alcun membres have altri nomines a proposir, illi deve votar por tis quel illi prefere. Li resultate del votation va esser"
+        },
+        {
+          "view": 4,
+          "text": "Ric Berger.",
+          "signature": true
+        },
+        {
+          "view": 4,
+          "text": "communicat per circulare."
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "top": 626,
+      "title": "Bulletin de vota",
+      "id": "art-h4-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "(a inviar a sr. R. Berger, prof., Morges, ante li 15 mai)."
+        },
+        {
+          "view": 4,
+          "text": "Yo vota por (sublinear li nomines o strecar e adjunter al tri nomines): President: Dr. phil. H. Nidecker, BASEL, Postfach 193."
+        },
+        {
+          "view": 4,
+          "text": "Vice-president: A. Creux, prestre, RUE (Frib.)"
+        },
+        {
+          "view": 4,
+          "text": "Secretario-cassero: Fred Lagnel, CHAPELLE (Va)"
+        },
+        {
+          "view": 4,
+          "text": "-ad junct: Ed. Mayor, chef de bureau, Av. de Beaulieu, LAUSANNE Membres: Dr. Aschwanden, med. dentiste, BADEN"
+        },
+        {
+          "view": 4,
+          "text": "Ad. Moeckli, commerciant, Theresienstr. 11, ZüRIcH Representant romanchi: Major H. Tanner, 41 Mattenhofstr., BERN ticinesi: Joseph Ritter, CHIASSO"
+        },
+        {
+          "view": 4,
+          "text": "Altri nomines proposit del votator:"
+        }
+      ]
+    },
+    {
+      "view": 5,
+      "top": 147,
+      "title": "La base de la langue internationale Occidental",
+      "id": "art-ocr-5",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "On a fait quelquefois lbobjection suivante:"
+        },
+        {
+          "view": 5,
+          "text": "\" L'Occidental est très facile à comprendre, pour nous Français, mais en est-il de même pour les autres peuples, pour las Anglais, pour les Allemands, pour les Russes, etc. ?\""
+        },
+        {
+          "view": 5,
+          "text": "Nous répondrons d'abord que la langue internationale (L.I.) n'est pas faite pour des illettrés, mais pour les personnes d'instruction moyenne ayant des relations internationales, nous ne nous occuperons donc pas du moujik, du paysan hongrois, allemand ou polonais, qui n'ont aucun besoin de relations internationales."
+        },
+        {
+          "view": 5,
+          "text": "Ceci posé, nous allons voir quelle est la véritable base de L.I. Elle sera vraiment internationale et non un mélange hybride de mots appartenant à diverses langues."
+        },
+        {
+          "view": 5,
+          "text": "Ce qui est international, clest ce que toute personne américano-européenne emploie pour exprimer des objets ou des idées relatives à un genre de pensée ou d'activité. Tout musicien sait ce que signifie \"adagio\", tout médecin \"diphtérie\", tout physicien \"énergie\" ou \"masse\", tout marin \"mast\" ou \"stropp\", tout commerçant \"conto, chec, agent, procent, discont, dividende\", etc."
+        },
+        {
+          "view": 5,
+          "text": "Le profane d'ailleurs apprend tous les jours des mots inter-nationaux nouveaux, par ex: automobil, radio, aviator, pneumatic, aeroplan, telefon, etc., qui étaient inconnus il y a cinquante ans."
+        },
+        {
+          "view": 5,
+          "text": "Pour faire une langue internationale, il nous faut donc utiliser ces mots déjà internationaux. Nous faisons une L.I. non pour faire plaisir à telle ou telle nation, mais pour nous faire comprendre dans les relations internationales en science, politique, sport, commerce, trafic, poste, télégraphe, etc., et dans les mouvements humanitaires: pacifisme, abstinence, réforme sexuelle, eugénisme, socialisme, théosophie et en général tous mouvements religieux, philosophiques ou sociologiques. En un mot dans tout rayon qui dépasse notre milieu purement national ou régional."
+        },
+        {
+          "view": 6,
+          "text": "Or il existe une nomenclature internationale de tous ces mouvements d'intérêt international."
+        },
+        {
+          "view": 6,
+          "text": "Il est certain que, dans leur majorité écrasante, ils sont d'origine latine, par suite de l'influence Exercée par l'Empire romain et l'Eglise catholique sur la formation européenne actuelle. Et nous remarquons ainsi que dans les langues anglo-germaniques nous trouvons régulièrement le mot d'origine latine à côté du mot d'origne saxonne, par exemple en anglais: moon - lunar, sun - solar, woman - female, dog- canine. En allemand : Wald - Forst, Zahn - Dentist. Volk - populär, Vorsitzender - Präsident, amtlich - offiziel, Frieden - Pazifismus, Taste - Klavier., etc, etc., En russe, même le pourcentage des mots étrangers et des éléments de mots est très grand, par ex.: Konfidentialno, revolutionnyi, formatia, Korporativny, Kooperativ, aviaot, sanitar, doktor, propaganda, Kontributia, Kompressor, etc."
+        },
+        {
+          "view": 6,
+          "text": "Il est même intéressant de remarquer que dans l'anglais moderne les éléments latins sont si nombreux qu'on pourrait facilement écrire des centaines de pages consécutives dans lesquelles la proportion des mots purement indigènes, d'origine saxonne (à l'exclusion des particules, pronoms et verbes auxiliaires) ne dépasserait pas 5%."
+        },
+        {
+          "view": 6,
+          "text": "Le style de la L.I. sera une conséquence de ses éléments, ce sera une langue ayant beaucoup de ressemblance avec les langues romanes, mais son esprit ne sera pas purement roman, il sera beau - coup plus Européen, c'est-à-dire plus anglo-germano-slave par suite des qualités psychologiques de ses usagers, et c'est ce qui fait que la grammaire et la syntaxe de l'Occidental ne sont nullement romanes."
+        },
+        {
+          "view": 6,
+          "text": "Cependant il faudra tenir compte de l'homogénáité de la langue, c'est ainsi que le mot allemand Schraube, en français vis, (écrou), anglais: screw, ne pourra être adopté sous la forme Schraubo comme en Esperanto, mais sous la forme scandinave, scruv, qui s'adapte parfaitement au caractère de la langue."
+        },
+        {
+          "view": 6,
+          "text": "De même en Occidental on trouve beaucoup de mots anglo-germaniques, même dans des cas où l'Espéranto emploie des racines romanes. Citons par exemple: Storc(cigogne), Hann, (homme), Yelb (jaune), Svimmar (nager), Helm (casque! Fr. heaume), Svin (porc), Fox (renard)"
+        },
+        {
+          "view": 7,
+          "text": "Wach (garde), Strap (courroie), etc."
+        },
+        {
+          "view": 7,
+          "text": "Si on examine le vocabulaire européen on remarque les sources suivantes:"
+        },
+        {
+          "view": 7,
+          "text": "Le grec pour la sciente et la philosophie (théorèma, biologie, astronomie, etc.)"
+        },
+        {
+          "view": 7,
+          "text": "Le latin pour la vie organique, psychique, sociale, politique et juridique (manuscrit, cap, cordial, influentie, civil, social, republica, conductor, privat, etc.)"
+        },
+        {
+          "view": 7,
+          "text": "L'italien pour la musique et la banque (presto, andante,. maestro, tratte, bilancie, agio, bancrott )."
+        },
+        {
+          "view": 7,
+          "text": "Le français pour la vie élégante et l'armée (hôtel, menu, manchette, courtoisie, dîner, frac, robe, general, colonel, corporal, sergeant). Les langues scandinaves, le hollandais et l'anglais pour la navigation ( log, fregatte, luv, bote, mast, styr, stropp, kil, ref, top, winch, wach, foc)."
+        },
+        {
+          "view": 7,
+          "text": "L'anglais pour le sport ( champion, start, tennis, jockey, turf, set, game)."
+        },
+        {
+          "view": 7,
+          "text": "L'allemand pour la technique et l'industrie ( scruv, muff, vind, spul, falun, flint-gless, warf, staple)."
+        },
+        {
+          "view": 7,
+          "text": "Nous pouvons aussi mentionner tous les emprunts aux langues exotiques, hébreu, arabe, turc, perse, hindou, malais, chinois, japonais, mongol, etc., etc."
+        },
+        {
+          "view": 7,
+          "text": "On peut dire que déjà 38% des mots sont les mêmes dans toutes les langues civilisées. Pourquci donc y substituer des mots inventes? \" Un sympatic caracterisca de l'Occidental es to, que su vocabularium es extraet del modern lingues vivent, sin arbitrari formes, sin inventet regules. Per to, li creator de Occidental a recreat nor commun heredage perdit, e il ha dat li direction a un lingue auxiliari, bentost comprendet del homanité. \" (r Luthi. Bern)"
+        },
+        {
+          "view": 7,
+          "text": "d'après E. de Wahl."
+        }
+      ]
+    },
+    {
+      "view": 8,
+      "top": 121,
+      "title": "Lettre à «l’en dehors»",
+      "id": "art-ocr-8",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "La revue sociologique \"l'en dehors\" a publié la lettre suivante en mars"
+        },
+        {
+          "view": 8,
+          "text": "Monsieur le Rédacteur, Dans votre numéro de mi-février 1930, vous avez publié un article de M. le Dr. Kuntz-Iobinson, de Berlin, sur la langue internationale. Que M. le Dr. K.-R. estime impossible l'adoption générale d'une langue artificielle (alors que des linguistes comme Meillet et Jespersen pensent justement le contraire!), il n'y a rien là d'étonnant. Avant lui, d'autres savants réputés ont nié les chemins de fer, la télégraphie, l'aviation, etc.! Meis où le Dr. Kuntz-Robinson devient tout à fait intéressant, c'est dans sa conclusion:"
+        },
+        {
+          "view": 8,
+          "text": "\"A mon sens la langue mondiale de l'avenir sera l'anglais vour les pays du nord, l'espagnol pour les contrées méridionales...\""
+        },
+        {
+          "view": 8,
+          "text": "Voilà donc un Allemand, adversaire de toute langue artificielle (y compris sans doute l'Occidental), qui arrive à cette conclusion significative: les langues de l'avenir seront l'anglais et l'espagnol, c'est à dire les deux langues les plus occidentales. de l'Europe!"
+        },
+        {
+          "view": 8,
+          "text": "Ceci ne confirme-t-il pas d'une façon éclatante la base de la langue \"Occidental\" parce qu'enfin si, comme le prévoit le Dr. Kuntz-Robinson, l'anglais sera la langue des pays du nord et l'espagnol celle du Sud, le problème ne sera pas résolu pour cela. Il faudra une langue qui fasse le pont entre les 2 grands groupes linguistiques, et ce pont ne pourra être qu'une solution moyenne entre l'anglais et l'espagnol, un idiome composé de mots communs à ces deux langues. Et puisque ce pont est déjà construit (la langue internationale Occidental) pourquoi ne pas l'utiliser tout de"
+        },
+        {
+          "view": 8,
+          "text": "B.B.",
+          "runs": true
+        },
+        {
+          "view": 8,
+          "text": "suite?."
+        }
+      ]
+    },
+    {
+      "view": 9,
+      "top": 156,
+      "title": "Li intolerantie esperantistic",
+      "id": "art-ocr-9",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 9,
+          "text": "Li attitude del Esperantistes, vis a vis li diffusion de nor systema modern de lingue international, es tre interessant a studiar. On posse constatar in summa tri species de \"reactiones\"."
+        },
+        {
+          "view": 9,
+          "text": "l.- Un indifferentie complet por li nov systema. Generalmen ti Esperantist ne responde a nor prospecte. Il pensa que Occ. es solmen un concurrent in plu, e ne plu genant quam li centenes de al tri cadet in oblivia, contra que Esperanto sol dura. Su manca de conossenties linguistic impedi le remarcar que Occ. es li fructe del labores del scole naturalistic de lingue international, li solution ideal tant serchat por combinar li regularità con li naturalità."
+        },
+        {
+          "view": 9,
+          "text": "Solmen pos quelc annus, constatante que li nomine de Occ. reveni sempre, durant que li altri lingues desappari del horizont, li indifferent commensa astonar se: esque Occ. have do tam extraordinari qualitàs por que on tant parla pri it? Poy il finalmen examina seriosmen li systema e comprende li rason de su success...."
+        },
+        {
+          "view": 9,
+          "text": "2.- Un sympathie por Occ. have s trax un parte del Esperantistes, princi palmen tis quel es polyglott e quel posse constatar que li paroles international es adoptet integrimen in Occ., durant que in Esperanto illi es desfigurat. Tamen ti Esperantistes ne audacia sempre declarar se apertmen in favore de Occ., illi time esser considerat quam desertores, quam trahi tores de lor coidealistes. Alcunes scri nos post har declarat que Occ. es li ideal lingue international: \" ne publica mi declaration e mi nomine pro mi amicos esperantist, ma invia vor brochur de propaganda al sequent Esperantistes por converter les.\" Altres es plu coragiosi, decide subitmen passar li Rubicon, e deveni li maxim bon championes del naturalità. Illi ha trovat in Occ. li satisfaction linguistic quel Esperanto nequande donat les."
+        },
+        {
+          "view": 9,
+          "text": "3.- Un intolerantie, e mem un indignation instinctiv. Ti Esperantistes s trax invia nos grand lettres plen de objectiones linguistic e sentimental a quel es noi es accustomat... felicimen."
+        },
+        {
+          "view": 9,
+          "text": "Li objectiones linguistic contra Occ. noi ne va discusser ci,"
+        },
+        {
+          "view": 10,
+          "text": "nam noi responde les in mult al tri articules a queles noi reinvia li letore. Hodie noi vole solmen examinar li question de sentiment, quel sembla dominar completmen li majorité del Esperantistes."
+        },
+        {
+          "view": 10,
+          "text": "Esperanto ne es un lingue, ma un religion!"
+        },
+        {
+          "view": 10,
+          "text": "Noi sovent audit ti remarca che li publicum: Esperanto ne es un lingue, ma un religion. Regretabilmen noi have frequent occasiones constatar quan t ti remarca es ver. Mult Esperantistes, quel es es apert a omni nov idées in li al tri dominias, quel es es ardent defensores del tolerantie reciproc in religion, in scientie, etc., monstra instinctivmen un stretess incredibil de spiritu quande it acte se pri li lingue international. Por illi, it existe solmen un solution: Esperanto; omni al tri projectes es solmen ri si bil systemas. (ridinda j sistemoj!) Li autores, quam de Wahl, quel audaciat serchar un solution different de Espo monstra un \"fanatic egoism e lor adeptes labora solmen pro \"egoism e invidie\" (!!) Illi \"blasfema\" li sol \"original e victorios ovre\". Illi \"impedi li success de Esperanto por acquisiter moné e glorie\" (!!!) Brevimen dit, li partisanes de Occ. es un banda de nociv fanaticos que les li \"guvernamentes\" va bentost \"for tiar al silentie\" per un adoption \"official\" de Espo!"
+        },
+        {
+          "view": 10,
+          "text": "Un rubi toale!"
+        },
+        {
+          "view": 10,
+          "text": "In mult casus, Occ. effecte che li Esperantistes quam un rubi toale avan un tauro! Mem li maxim digni e tranquil de illi intra in un furore decelant un mystica vermen incomprensibil in un question linguistic e ne religios. Por ci tar un exemple: ante quelc annus, un de nor coidealistes eat distribuer folies de propaganda in un congress pedagogic."
+        },
+        {
+          "view": 10,
+          "text": "Un del letores, un instructero esperantist, leente li appel scrit in Occ.(li bon pruva que. Occ. es s trax xomprensibil del Esperantistes) subitmen furret e apostrofat nor col lego in plen publicum, lacerante li prospectes. Nor col lego respondet calmimen a ti indignato que chascun esset liber propagar quo il vole (on save que in Svissia li liber tà de opiniones es garantiat del leyes.) Post un curt conversation, li Esperantist reprendet su calmie e excusat se (!) pro su furrore, pro quel il semblat un poc hontosi. Desde ti tempore il relatet tre gentilmen con nos malgré que noi continua nor"
+        },
+        {
+          "view": 11,
+          "text": "propagande."
+        },
+        {
+          "view": 11,
+          "text": "Pro quo ti intolerantie?"
+        },
+        {
+          "view": 11,
+          "text": "Li cause de ti intolerantie ne es desfacil a trovar. In presc omni lettre noi trova li sam argument quem ti-ci quel noi cita ex un lettre de hispano:"
+        },
+        {
+          "view": 11,
+          "text": "\"Cu vu sincere pensas ke vi faciligos la solvon pri internacia lingvo per via kreajo? Plene vi eraras. Vi malhelpas la aferon, vi metas barojn sur la vojo. Mi es tas plene Konvinkita ke se Esperanto ne triumfos, multe pli mal facile estos alia kreajo.\""
+        },
+        {
+          "view": 11,
+          "text": "Li affere es do clar. Por li Esperantistes, si lor lingue ne triumfa, to es li ruin del lingue international! A un tal lettre noi responde per nor document 86 in guel noi raconta li unesim tempores de Esperanto: Quande Dr. Zamenhof publicat in 1887 su unesim grammatica, Volapük esset in plen triumfa, it havet circa un million de adeptes (mult plu quam Espo hodie!), 30 jurnales e esset agndscet officialmen in numerosi societés. Su success semblat tant assecurat que, quande li American philosophical Society proposit un conferentie por studiar li question del lingue auxiliari li London Philological Society respondet que ti conferentie esset inutil pro que Volapük hat ja soluet li problem definitivmen!! Remarca que ti declaration esset fat de un del maxim important societé de linguistes del munde! E malgré to, Dr. Zamenhof audaciat presentar un nov project sin questionar se esque su action va \"malhelpi\" li affere, Ergo, si li Esperantistes condamna nor action de hodie, illi deve condamnar in unesim.... Zamenhof, quel ha actet exactimen quam nos.... Ma in realità, on ne posse impedir un progress per argumentes sentimental. Plu bentost o plu tard, un amelioration in qualcunc dominia es acceptat. - Si, in vice de Esperanto, on proposi al munde un solution plu adquat (it es Occ.) li idé del lingue international ne va esser ruinat pro to! Ja li Volapükistes credet naivmen que si lor lingue ne posset victer, to vell esser li ruin del idé, e Zamenhof self devet combat ter ti stupid crede. Hodie it es li Esperantistes quel presenta nos ti sam argument!"
+        },
+        {
+          "view": 12,
+          "text": "Li argument del systema maxim diffuset."
+        },
+        {
+          "view": 12,
+          "text": "Un Esperantist de Parugia, Sr. Boccioli scri nos:"
+        },
+        {
+          "view": 12,
+          "text": "\"Se oni volas atingi la venkon de la popoloj kaj de la registaroj, oni ne devas batali per sistemoj ridindaj (sic!) sed diuj pioniroj de helpanta lingvo devas klopodi, por ke la sistemon (Eed. erra de accusative, on deve dir sistemo!! Li defensores del obligatori accusative ne mem save usar it!) pli disvastigita estu akceptata de la popoloj kaj de la registaroj.\""
+        },
+        {
+          "view": 12,
+          "text": "Ergo secun ti Esperantist, on deve combat ter solmen por li systema maxim diffuset til quande it va esser adoptet del governamentes! Ma pro quo Zamenhof ne combattet in 1887 por li systema maxim diffuset, it es por Volapük?? Por un spiritu amant li verità e li scientie, ti argument del maxim diffuset es sin valore! On save que durant long tempore li vapor-naves esset promoet per palettes, ma un die un ingeniero frances, Sauvage, experimentat que li naves avansa plu rapidmen per li helices fixat detra li nave. In commensa li propaganda de Sauvage esset criticat del constructores queles dit: li rotes per palettes ha pruvat lor excellentie, ma ne li helices. Sauvage persistet, Esque alqui va blamar it? Anc li problema del lingue international es un problema scientic, technic. Si alqui ha trovat un amelioration, su deve es far conosser it. Li publicum have li jure conosser e judicar li boni tà del amelioration, mem si li Esperantistes protesta."
+        },
+        {
+          "view": 12,
+          "text": "Li pseudo-competentes!"
+        },
+        {
+          "view": 12,
+          "text": "Li sam Sr. Boccioli ad junte:"
+        },
+        {
+          "view": 12,
+          "text": "\"Nune estas tro da pseudo-competentuloj, (Red: it deve esser kompetentuloj e nun) kiuj pretendas arbitre modifi, au ei detrui tion, kion kreis la menso kaj la koro de Zamenhof.\""
+        },
+        {
+          "view": 12,
+          "text": "Quo pruva a ti senior que Zamenhof es plu competent quam de Wahl? Occidental have quam precursor li Mundo-lingue de Lott, quel esset creat in sam tempore e sin alcun connexion o imitation con Esperanto, in 1887-1890. Li Esperantistes, quel ignora li historie del lingue international crede sempre que de Wahl copiat Esperanto! Ma li paroles international esset conosset de Lott e Wahl ja ante li apparition de Esperanto! Ti paroles ne appartene specialmen a Espo, ma a omni projectes basat sur li naturalità, anterior e posterior a Espo!"
+        },
+        {
+          "view": 13,
+          "text": "10.lo8 e) Pri li competentie de E. de Wahl, noi ha exposit quelc considerationes in un studie aparit (publicat quam doc.77). Probabiimen nor criticantes ignora que li sol ameliorationes fat a Esperanto desde su nescentie, in 1887, es debet a ...E. de Wahl, quel es li maxim ancian autor Esperantist ancor vivent hodie. Quo pruva, in ultra, que anc Occ. ne es creat del \"koro\" (=cordie) de su autor, tam bon quam Esperanto? Ti cultu por un mann es respectabil, sin dubita, ma it ne deve celar nos li mer i tes de al tri autores."
+        },
+        {
+          "view": 13,
+          "text": "Li egoism fana tic del partisanes de Occidental!"
+        },
+        {
+          "view": 13,
+          "text": "Un special mention deve esser dat a un lettre signat de un conosset Esperantist de Bern, Sr. Sp., president del \"Internacia Ligo de Esperantista Post kaj Telegraf-Oficistaro\". Noi hat scrit a Sr. Sp. que noi desira viver in pace con li Esperantistes e noi proposit le evitar qualcunc attaca contra li systema concurrent in li neutral pressa. A nor appel al tolerantie reciproc, Sr. Sp. respondet nos per un lettre furios ex quel noi cita:"
+        },
+        {
+          "view": 13,
+          "text": "\" Nur gusto aù fanatika egoismo de la verkinto kaj ties adeptoj, kiuj tute ne povas pruvi (Red: pardon! noi pruva it!) ian a jn pli boni gon, sed ne toleras (!) la verajn meritojn de la vera Majstro (sol Zamenhof es li ver maestro, li altri autores vale necos!) kaj êiam emas fuigi (=bosillar) kaj malhelpi la plej bonan (!), plej simplan (!), tamen plej klaran internacian ver kon kaj la progreson (!!!)\"."
+        },
+        {
+          "view": 13,
+          "text": "\" Vi ja certe scias, continua Sr. Spielmann, ki el oni nomas tiujn, ki u j prenas originalan verkon, uzas, reskribas kaj parte nur aliigas gin por publikigi gin ki el propran ver kon (!!)\"."
+        },
+        {
+          "view": 13,
+          "text": "In curt, Sr. Sp. accusa de Wahl har plagiat Esperanto!!! Noi submisse ti declaration a omni tis qui conosse li historie de Occ. e del lingues naturalistic in general. Quel paroles Occ. ha prendet che Esperanto, queles ne es postulat del internationalità? On mey examinar li question e on va trovar for san 2 paroles: yen e pri, e ancor li unesim esset tam criticat pro su defectosi internationalità que on ha remplazzat it per vi. Exter pri, (grec: peri) noi trova necos. Probabilmen, Sr. Sp. confuse Occ. con Ido, e in su furore il ha obliviat"
+        },
+        {
+          "view": 14,
+          "text": "examinar un textu Occ.!"
+        },
+        {
+          "view": 14,
+          "text": "Poy il scri ancor:"
+        },
+        {
+          "view": 14,
+          "text": "\"Estas tre maldeca laboro kaj fanatika propagando, nur pro egoismo (sic!) kaj envio al la vera (!) verkisto. La veraj mondlingvanoj (sol li Esperantistes es li ver mundolinguistes!) ne ri futas la meritojn al Zamenhof kaj ne blasfemas (!) lian sole originan kaj venkantan verkon. \""
+        },
+        {
+          "view": 14,
+          "text": "In realità noi nequant refuta li mer i tes de Zamenhof, noi admira su genie quam noi admira li genie de Stephenson, ma ti admirati on por Stephenson ne impedi que : oi prefere usar li modern locomotives, lassante ti del ingeniero angles in li museos!"
+        },
+        {
+          "view": 14,
+          "text": "Concernent li rest del accusationes de Sr. Sp., noi ne va penar responder nam to es un collection de complimentes selectet in un vocabularium quel noi ne have li custom usar. Lu maxim bon es lassar nor Esperantist calmar se til quande il va revenir a un sentiment plu just del realità e del dignità."
+        },
+        {
+          "view": 14,
+          "text": "Li victorios ovre!"
+        },
+        {
+          "view": 14,
+          "text": "Li ultim parol citat de Sr. Sp. monstra ancor li sam illu - sion: Esperanto victe!"
+        },
+        {
+          "view": 14,
+          "text": "Noi have in manu li official Rapport de 1931 del National Bibliotheca sviss de Bern, in quel li Director constata: (p. 14)\" Li publicationes in pluri lingues ha augmentat (+33) pruvante per to li success practic tre limitat obtenet per li lingues artificial pretendet international\". Ergo, in li cité self u Sr. Sp. pretende que Espo \"venkas\" un official rapport constata un desinteresse por li lingues artificial, it es Esperanto.e Ido, sol conosset til nu in Bern. Si li associationes international continua usar sempre plu li lingues national, to pruva que on deve aproximar li lingue international al lingues national. Pro to, it es indubitabil que Occidental, quel aproxima se til li extrem limit del naturalità, va successer mult plu bon quam Esperanto."
+        },
+        {
+          "view": 14,
+          "text": "Li unesim promotor de Occ., li ingeniero Pigal de Wien, ha publicat in 1930 li sequent declaration quel resumma nor punctu de vise:"
+        },
+        {
+          "view": 14,
+          "text": "\"Yo propaga Occ. pro que li majorité del serios interessates de un"
+        },
+        {
+          "view": 15,
+          "text": "lingue international refusa Esperento, quo li Esperantistes self concede. In contrari on posse ci tar li nomines de mult per sones queles, repugnat per li form de Esperanto, esset adversarios del idé de un lingue international, ma queles nu per Occ. ha devenit adherentes del idé. Li Esperantistes ne vole comprender que si lor lingue ne pro-. gresse it ne es pro que li publicum ne vide li avantages de un lingue international, to es pro que li systemas presentat til hodie choca su instinctes linguistic. E to explica pro quo li presidenta del German Section del International Liga de Feminas por pace e liber tà posset declarar:"
+        },
+        {
+          "view": 15,
+          "text": "\" Occidental es li unesim lingue international quel on posse subteer.\" Quande li Esperantistes crede que li avansa de Occ. impedi li success de lor lingue, il li prende li effect in vice del cause: Occ. avansa precisimen pro que li publicum ne vole Esperanto!"
+        },
+        {
+          "view": 15,
+          "text": "Naività del tactica!"
+        },
+        {
+          "view": 15,
+          "text": "Quande nor contraditores ha usat omni considerationes sentimental por detorngr nos de presentar al publicum un concurrent a Esperanto, illi commensa usar argumentes de quel li naività vell far rider li maxim naurastenic!"
+        },
+        {
+          "view": 15,
+          "text": "Post har discusset li prospectes in Occ. quel noi inviat le, (quo pruva que il ha tre bon comprendet omni nor textus), un hollandes fini per ti lineas :"
+        },
+        {
+          "view": 15,
+          "text": "\"Mi nun finos mian leteron, mi nur demandas al vi respondi al mi nur Esperantlingva, Nederlandlingve, Germanlingve, Anglalingve, Franclingve, Latinlingve aù Greklingve, sed ne Occidentallingve, Car ti on mi ne komprenas. (!!!)\""
+        },
+        {
+          "view": 15,
+          "text": "Por esser sincer, il vell dever dir: \"êar tion me ne volas kompreni.Ä tal argumentes, noi generalmen ne responde. On asserte con jure que ne existe plu grand sur des quam tis quel ne vole audir."
+        },
+        {
+          "view": 15,
+          "text": "Li mystica esperantistic."
+        },
+        {
+          "view": 15,
+          "text": "Sovente li neutral per sones objecte nos: ma si Occ. es plu facil"
+        },
+        {
+          "view": 16,
+          "text": "e plu conform al psychologie del popul, pro quo li Esperantistes ne adhere strax a i t? To veil esser in lor propri inter esse, nam lor labor vell esser mult plu facil \"."
+        },
+        {
+          "view": 16,
+          "text": "Ti rasonament vell esser just, si li mysticisme quasi religios ne vell obtusar li spiritu de nor collegos. To es un phenomen ne special a Esperanto ma a mult inventiones e theories. Tal casus abunda in li historie del scientie (Memora li historie del condamnation de Galilée.)"
+        },
+        {
+          "view": 16,
+          "text": "Ti attachament sentimental por un solution obsolet del problema del lingue international ne deve astonar nos, to es un instinct natural, tant natural que mem E. de Wahl esset un vece dominat per it.(!) In facte, li autor de Occ. raconta nos : (Cosmoglotta mai 1925)"
+        },
+        {
+          "view": 16,
+          "text": "\"Yo rememora, que yo fat conossentie de Volapük quande it esset in plen success. Quancam desgustat in fort gradu, yo alliat me al movement sub li hypnose: \"Volapük es li international lingue e ne existe al tri. Nu it es ja tro tard por combat ter it\". Yo ha submisset me al fate del realità. Tande occasionalmen yo recivet conossentie de Espo e li hypnose desapparit.\""
+        },
+        {
+          "view": 16,
+          "text": "Do, E. de Wahl esset anc victim del hypnose. Plu tard, mult Esperantistes va posser anc far li sam confession."
+        },
+        {
+          "view": 16,
+          "text": "Li testimonie de Zamenhof."
+        },
+        {
+          "view": 16,
+          "text": "It salta al ocules que Esperanto es mult plu facil e sympatic quam Volapük e tamen tre poc Volapükistes adheret a it. Illi preferet renunciar li idé del lingue international quam alliar se al nov lingue de Zamenhof. Li mysticisme religios (al trimen dit: li fanatism ) impedit les comprender li superiorità de Esperanto. Zamenhof attestat it quande il scrit in su revue \"La Esperantisto\" de sept. 1889:"
+        },
+        {
+          "view": 16,
+          "text": "\"La lingvo Esperanto estas al ili konata, sed tamen ili volas resti fidelaj al la Volapük gis la fino. Ili estas konvinkitaj, ke la enkonduko de nova systemo, kiel a jn bona gi estus, metos en dangero la tutan estontecon (=future) de nia ideo, kaj kun doloro en la koro (= cordie) ili r gardas êiun pason antauen de la lingvo Esperanto\"."
+        },
+        {
+          "view": 16,
+          "text": "E hodie li Esperantistes monstra exactimen li sam sentimentes a Occ.!"
+        }
+      ]
+    },
+    {
+      "view": 17,
+      "top": 176,
+      "title": "Li question del logica in li lingue international",
+      "id": "art-ocr-17",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 17,
+          "text": "Al redactor de \"Progreso\""
+        },
+        {
+          "view": 17,
+          "text": "in Paris."
+        },
+        {
+          "view": 17,
+          "text": "Proque vu cita mi opinion in li ultim numero de \"Progreso\" por initiar un articul concernent li \"logica\" in li lingue international, yo veni pregar vos publicar li secuent lineas a fin evitar omni miscomprense."
+        },
+        {
+          "view": 17,
+          "text": "Yo es extremmen felici vider que li Idistes finalmen decide examinar imparti almen li grand reprocha quel presc omni al tri inter-linguistes (Occidentalistes, Esperantistes, etc.) fa les pro li systema ultra-logic de derivation usat in Ido. Ma yo regreta que vu cita solmen un remarca contenet in li chronica de \"Helvetia\" quande yo ha just publicat, in Cosmoglotta e Helvetia de ho-annu, argumentes mult plu important."
+        },
+        {
+          "view": 17,
+          "text": "Vu explica que li testimonie de Brunot pri li grammatica del Academie francés concerne li lingues natural ma ne li lingue international quel; secun vu, besona li logica por evitar li chaos. E por appoyar vor assertion vu cita quelc derivationes illogic in Esperanto."
+        },
+        {
+          "view": 17,
+          "text": "It es exact que Couturat formulat in 1907 su conosset systema de der ivation adoptet in Ido pos correcter mult derivationes illogic in Esperanto. Ma esque vermen li systema de Couturat, basat sur li \"unsenceso\", (monosemie) garanti a li lingue contra illogismes, contra li hesitationes possibil e mem contra li \"chaos\" quam vu nomina it in Esperanto? No, no e no!"
+        },
+        {
+          "view": 17,
+          "text": "Si vu studia imparti almen li Essai sur la dérivation comparée dans les langues naturelles et artificielles, de Sr. Camille Aymonier, apparit in 1921, vu va dever agnoscer que li long series de paroles citat del pagines 87 a 122 pruva que li illogismes e li hesitationes abunda anc in Ido malgré su rigid regules de derivation. Forsan vu va responder que Aymonier es un fanatico esperantist.(quo ne impedi que su criticas posse esser exact). Nu, yo opposi vos li"
+        },
+        {
+          "view": 18,
+          "text": "declaration de un eminent Idi st, li linguist Jespersen, quel scri in su libre \"An International Language\" (1928) lu sequent conclusion:"
+        },
+        {
+          "view": 18,
+          "text": "\" In writing Ido one is constantly confronted with the problem: am I here logically justified in using the immediate formation, or should I use a suffix and which? \""
+        },
+        {
+          "view": 18,
+          "text": "E poy, Sr. Jespersen cita quelc exemples u li derivation de Ido pecca contra.... li logica."
+        },
+        {
+          "view": 18,
+          "text": "Un al tri eminent Idi st, Sr. Auerbach, exposit li sam argument in Mondo (febr. mars 1928):"
+        },
+        {
+          "view": 18,
+          "text": "\"....Esque D Resultat deve esser traductet (in Ido) per rezulto, rezultajo o rezulturo? Esque D logisch es logikala o logikoza? Esque on deve dir regulala o reguloza... Se nivar = D schneien, esque D Schnee ne vell dever esser nivajo o nivuro, nam nivo posse ya esser solmen li action ni var? Tal dubitas yo have sempre quande yo scri in Ido, e yo do audacia dir que li maxim logic lingue minim mult satisfa li postulate que idé e expression mey coincider\"."
+        },
+        {
+          "view": 18,
+          "text": "Quo concluder de to, si ne que malgré su regukes de derivation logic, Ido, quam li al tri lingues international anc presenta frequent casus de hesitationes e de illogismes. Alor, a quo servi su logica, si it ne impedi les!!"
+        },
+        {
+          "view": 18,
+          "text": "Por criticar Occidental, vu di que ti lingue \"formacas derivuri per selekto inter plura afixi samsenca \". Li bell argument!! Save vu que yo vell plenar un tot numero de \"Progreso\" solmen per citar li derivationes de Ido queles trova se in li sam casu! Li parol self derivuro, quel vu usa, ne trova se in li grand dictionarium frances-Ido, quel indica du al tri traductiones! (derivato e derivajo). Do por traducter li parol frances \"dérivé\" in Ido, on deve selecter inter 3 paroles egalmen bon!"
+        },
+        {
+          "view": 18,
+          "text": "In li pagines 264 e 265 del sam Progreso es usat li parol definuro e tamen li grand dictionarium indica solmen li parol defino e li Academie Idistic, in su circulares, usat sempre defino. Qui es rect? Couturat o vu? A quo do servi li logica si Ido varia continualmen! Noi comprende tre bon li intention de Couturat. Ti-ci credet que per un rigid systema de derivation, li lingue esset protectet contra li variationes, ma in realità, li intention de Couturat fallit:"
+        },
+        {
+          "view": 19,
+          "text": "su regules ha imprisonat li lingue sin dar a it li securità. Vole vu un al tri exemple?"
+        },
+        {
+          "view": 19,
+          "text": "In Progreso, Sr. Leau, parla nos pri li Asociuro (inter naciona) e pri li Delegitaro. Ti du paroles es derivat de asoci-ar e de deleg-ar. Explica me pro quo, per quel regul logic, asoci-ar deve dar un der i vate per -uro e ne li duesim! Pro quo on ne di asoci-itaro e deleg-uro? Si li logica deve evitar li chaos, pro quo ci it ne posse explicar ti differentie! E vu self di que si li logica forsan explica presc nequo in li vivent lingues, it explica omnicos in li lingue international!"
+        },
+        {
+          "view": 19,
+          "text": "Ne sercha un explication basat sur li logica! nam li dictionarium prescri que on deve dir in Ido Asociitaro quande it acte se pri persones! E tamen, yo sempre videt in Progreso li expression Asociuro apu Delegitaro. E ne un sol Idist ha fat remarcar til nu ti illogism. Quo concluder de to, si ne que li custome es plu potent quam li logica, mem in Ido!!"
+        },
+        {
+          "view": 19,
+          "text": "Remarca que Occidental es ci plu consequent pro que it di associa-r e associa-tion, delega-r e gelega-tion. Occidental es do in sam tempore plu natural e pku regulari, contra que in Ido li paróles asociuro e asociitaro es ambi innatural."
+        },
+        {
+          "view": 19,
+          "text": "Forsan vu va dir me que it es impossibil admisser un sol parol (Association) por li action e por li resultate. Ma yo expecta vos in ti loc!"
+        },
+        {
+          "view": 19,
+          "text": "In li \"Etude sur la dérivation dans la langue internationale\" studie sur quel li tot Ido es basat, li autor del derivation Idic, Couturat, scri :"
+        },
+        {
+          "view": 19,
+          "text": "\" Par une extension naturelle et presque inévitable,(sublineat de noi) dont nos langues donnent constamment l'exemple, le subatantif immédiatement dérivé d'un verbe signifie aussi le résultat essentiel ou immédiat de l'action, dont l'idée est souvent inséparable de celle de l'action elle-même. Exemples: dekreto (décret et action de décréter)... esprimo (expression), etc. \""
+        },
+        {
+          "view": 19,
+          "text": "Ergo, quande Occidental di expression ta u Ido postula ex-"
+        },
+        {
+          "view": 20,
+          "text": "pres-uro, it es, secun Couturat, Occidental quel es rect!"
+        },
+        {
+          "view": 20,
+          "text": "Similmen, es Occidental justificat quande it di association in vice de asoci-uro, etc. Si li defensor del logica in li lingue international permisse e mem justifica ti natural derivationes, noi ne comprende prò quo su disciples vell esser plu \"reyalisti quam li rey! introductent li logica u Couturat self rejectet it!"
+        },
+        {
+          "view": 20,
+          "text": "-E li \"unsenceso\"? vu va objecter me."
+        },
+        {
+          "view": 20,
+          "text": "Esque in Ido, quam fa remarcar Sr. Jespersen, li parol nomo ne significa in sam tempore: F.: dire le nom de quelqu'un e li parol francés self nom. Esque to es conform al \"unsenceso\"? E tamen nequande ti du-senceso causat un miscomprense pro que li contextu suffice far comprender li sens exact. Nu! it es li sam in Occidental con su dusencesi quel li Idistes tant reprocha nos sin vider que tal casus abunda anc in Ido!"
+        },
+        {
+          "view": 20,
+          "text": "E to fa me arrivar al chef-punctu de mi argumentation:"
+        },
+        {
+          "view": 20,
+          "text": "In Progreso, Sr. Bakonyi asserte que li \"logiko, qua es fundamento di Ido,....es la logiko dil sana raciono\"."
+        },
+        {
+          "view": 20,
+          "text": "No! Si vermen li logica de Ido vell esser conform al san ration del homes, on vell posser admisser it in li lingue international, nam nequo es plu eloquent quam li argumentes rational por li homes. Ma li regules de derivation de Ido es, in majorité, contrarimen a to quo li Idistes crede, ne basat sur un logica acceptat generalmen, o justificabil! Por acceptar li logica de Ido, on deve in unesim acceptar li base de Esperanto con su finales artificial obligatori a, 0, 8, etc., e noi, partisanes del lingue natural, rejecte ti base artificial, e til nu li publicum anc ne accepta voluntarimen ti artificialità. In duesim, plu quam li demi del derivationes de Ido explica se solmen si on fa intervenir un conventional regul contrari al strict logica, quam Couturat self agnoscet it."
+        },
+        {
+          "view": 20,
+          "text": "Vide li tot serie del verbes finient per -esas: Pro quo in Ido videsas por exemple significa esser videt e ne esser vident, quo vell esser plu logic nam li radica vid have un sens activ per se self, e ne passiv!"
+        },
+        {
+          "view": 20,
+          "text": "Pro quo ti signification in Ido? Simplicmen per convention"
+        },
+        {
+          "view": 21,
+          "text": "contrari al logica, o quam di Couturat exter li logica. Ma, convention contra convention, noi prefere li convention del naturalità quel have adminim li avantage esser comprendet sin regul."
+        },
+        {
+          "view": 21,
+          "text": "Duesim serie de der ivationes:"
+        },
+        {
+          "view": 21,
+          "text": "Pro quo in Ido li substantives directmen derivat de un adjective indica un hom o ente concret e ne un qualità por exemple. Couturat explica ti derivation talmen: (Detaloza gramatiko di Ido p. 196)..\"Hike aparas motivo, ne plus di logiko, ma di simpleso-...to esas nur praktikal konvenciono di \"komuna raciono\"."
+        },
+        {
+          "view": 21,
+          "text": "Bon! sempre do li convention e ne plu li logica veni explicar li regules de Ido."
+        },
+        {
+          "view": 21,
+          "text": "Triesim serie de derivates:"
+        },
+        {
+          "view": 21,
+          "text": "Logicmen, on vell dever dir in Ido ne: mea, tua, lua, ma meala, tuala, luala, etc., pro que mea significa realmen \" quel es yo\" (e ne: relativ a yo), Solmen per un conventional regul contrari al logica tal formationes explica se."
+        },
+        {
+          "view": 21,
+          "text": "Mult al tri illogismes yo posse citar, Ma to suffice por concluder: Malgré lor credentie, li Idistes usa un lingue plen de derivationes contrari al logica e tamen illi comprende se perfectimen! Nequande un miscomprense evenit malgré ti continual peccas contra li sancti logica, quo yo posse attestar, nam yo usat Ido durant 10 annus."
+        },
+        {
+          "view": 21,
+          "text": "Esque vu comprende nu pro quo, por nos, li domination del logica in li lingue international es superflui e mem nociv pro que it fortia deformar li paroles international inutilmen sin auxiliar li comprension reciproc, quel es li principal scope del lingues internafiona l. Li lingue international existe, dit E. de Wahl, ne por parlar secun regules de logica, ma por comprender unaltru."
+        },
+        {
+          "view": 21,
+          "text": "Ric. Berger.",
+          "signature": true
+        },
+        {
+          "view": 21,
+          "text": "Post-scriptum sur li secuent pagine."
+        },
+        {
+          "view": 22,
+          "text": "Li redactor de \"Progreso\" ha resummat li supra lettre sur circa un pEgine del chef-revue del Idistes. Benque li fortie de mi argumentation es mult diminue t per un re summa, yo tamen mersia sr. Mate jka pro su objectività e amabilità quel yo mult apprecia, tam plu que al tri redactores idist a quel yo inviat rectificationes mettet mi lettres in li papercorb sin mem responder."
+        },
+        {
+          "view": 22,
+          "text": "In altri ulterior articules yo va reprender li argumentes de nor collego Idist e monstrar in quo il erra in su criticas de Occidental. Hodie noi vole simplicmen far remarcar li verplexità, li strangitá in quel su long response mette nos!"
+        },
+        {
+          "view": 22,
+          "text": "Post har declarat que on deve conservar li base de Ido, sr. Matejka provosi un serie de reformas in li lingue, por exemple li suppression facultativ del \"leda e pezoza\" suffixes -ag(ar), -if, -iz, li admission del direct derivationes expreso, invento, etc., in vice de ex-pres-uro, inventuro, etc., li suppression del principal regul de Couturat pri li substantificatión del verbe, e li admission del international suffixe -a ti on, etc."
+        },
+        {
+          "view": 22,
+          "text": "Li reformas, quel li redactor de \"Progreso\" proposi por ameliorar Ido es tant important que finalmen on questiona se per quo un Ido talmen ameliorat va esser vermen different de Occidental !!!"
+        },
+        {
+          "view": 22,
+          "text": "Esque solmen li nomine Ido va restar? Probabilmen ne mem, nam quam on save, sr. Matejka proposit abandonar ti nomine quel es tre nociv por li propaganda!"
+        },
+        {
+          "view": 22,
+          "text": ". In omni casu, on deve constatar que li futur lingue de sr. Matejka va esser plu proxim a Occidental quam al primitiv Ido! Pro quo do continuar disputar e discusser? Noi prega do li reformistes de Ido benevoler presentar nos lor Reform-Ido e tande noi va posser trovar un base de accord reciproc."
+        },
+        {
+          "view": 22,
+          "text": "Li reprocha, fat de sr. Matejka a Occidental concerne in fund solmen li detaile del lingue. Li question del suffixes -esi e -an have poc importantie. On posse modificar to sin que li aspect e li structura de Occidental es changeat. Ma li reformas desirat in Ido va in contrari radicalmen changear li lingue e to es un al tri affere!!"
+        },
+        {
+          "view": 22,
+          "text": "Ric Berger.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "view": 23,
+      "top": 177,
+      "title": "Al resercha de un munde desapparit",
+      "id": "art-ocr-23",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 23,
+          "text": "Recentmen reapparit in divers nationes, ma plu quam alcù in America, l'ardent desir conosser li verità pri continentes quel es deve esser desapparit in li funde del mare in consecuentie de enorm cataclysmes ante decimilles de secules. - Nu on organisa du important speditiones, un por li resercha de un immens continente quel deve esser submerget in li Pacific e un por li resercha de un altri continent, quel deve esser submerget in l'Atlantic. Ti duesim es li famos Atlantide (Atlantis) dequel on parla in li \"Timeo\" e in li \"Crizia\" de Platone, e sive pro li notorietà de su legendes, queles es forsan realità, pro li relationes quel es tra l'Africa, l'Atlantide deve har havet con l'Europa, it es ti ci quel interesse nos majormen."
+        },
+        {
+          "view": 23,
+          "text": "Retenet ja de comensa un poetic fantasie de Platone quel tutvez tucha tant precision in particulares, a semblar plu cronica quam fantasie, in consecuentie l'idé que l'Atlantide realmen haye existet, ha mult propagat se. E pri li continent quel ante plu quam cent secules, in un epoca, vers quel nor imagination perde se quam in un infinit deserte, deve har floreat in medie del ocean Atlantic, plu vast quam l'Asia junt con li Lybia, multcos on ha scrit. Specialmen in America li studie pri ti argument esset tant cultivat que hodie existe ta un apart biblioteca furnit per quasi quinant mill tomes."
+        },
+        {
+          "view": 23,
+          "text": "L'archeologic descovritiones fat in Africa e in Mexico, relativ a tempores lontanissim, correspondente al tel es in quel l'Atlantide deve har existet, comensa a dar serios e scientific importantie al hypotese que unvez li du continentes esset conjuntet con un al tri continente, ho-tempore desappatit."
+        },
+        {
+          "view": 23,
+          "text": "E que in funde del Atlantic have l'aspect de Insules"
+        },
+        {
+          "view": 23,
+          "text": "Canarias un continent submerget dequel emerge solmen ancor li plu alt pics ye li Canarias, li Azzores e li AFRICA Bermudas esset admisset per li geologos desde li ultim scandales."
+        },
+        {
+          "view": 24,
+          "text": "Secun li geologos ti vastissim continente split trat se pro sismic successiv convulsiones. In su form plu reductet, quande it esset ja disbaccat benque ne tre distant del Africa, esset probabilmen li sede del platonic Atlantide, l'imperia del bronze, l'insul del satirnes, del rubipellates, desqueles plu antiqui dialectes del Sanscrit ha lassat tracies in li lingues african a american; brevimen, li grand continent antediluvian dequel omni primitiv religiones ha conservat un confus memorantie. De ti insul venit li unesim luce del civilità a Europa quel surtit ancor tut rigidat ex li epoca del glacial frigore."
+        },
+        {
+          "view": 24,
+          "text": "Li memorantie es particularmen notabil in li mexican mytologie e in ti del Incas sud-american. Existe poy strangissim analogies inter li ruines del max antiqui monumentes del continente descovrit de Christof Colombus - qui esset un appassionat letor de Platone - e li architectonic primitiv formes del antiqui Egyptia. Ceterli it sembla que por li construction del pyramides on ha trovat un producte dequel existe tracies solmen in America meridional."
+        },
+        {
+          "view": 24,
+          "text": "Li Sr. d'Amato, eruditissim studioso de timaterie, ha enumerat in un de su docti libres li indicies positiv quel es confirma l'admissibilità del existentie del Atlantide. Il scri que ye circum l'annu 1890 quelc angleses trovat sub li sand del Sahara un antiquissim pavat s trade ductente ex l'alt-Egyptia a Dakar, por junter probabilmen l'Atlantide. Du capes ex bronze, dequel li un trova se al British Museum, descovrit a Ifè, cité sacri de Yoruba (Sud-Nigeria) es reconosset de competentes quam restes del perdit Atlantide."
+        },
+        {
+          "view": 24,
+          "text": "In Rhodesia ha esset trbvat li restes de un acropolis e de un gigantesc disruit temple, dequel li caracteristicas ne appartene a alcun del civiltàs remoet queles on conosse. Li confront tra li alfahetic signes pictet sur silices, trovat in li grottes de Mas d'Azil (Pireneos) e tis includet in li pictografic scritura del mexican Mayas, demonstra un contact inter li du popules, anteriori de quelc millenies ye li decovrition de Colombus, quel ne es possibil sin li existentie de un immens insul in li Atlantic ocean, quel vell har servit quam ponte inter Europa e America."
+        },
+        {
+          "view": 25,
+          "text": "Existe poy al tri autentic pruvas. In 1873, Schliemann descovri./ ente li ruines de Mi cene, trovat un grand vase de bronze, in quel es-- set al tri vases de un special metall, monetes e objectes de fossilisat osses. Sur alcunes de ti objectes e sur li grand vase esset scrit in fenician hieroglyphes li secuent paroles: \" Del rey Chronos de Atlantide \"."
+        },
+        {
+          "view": 25,
+          "text": "Certmen li real tà self, si it va definitivmen esser acertat, vell har li aspecte de un formidabil reva. L'Atlantide secun quo Platone transmandat sur li fide de Solone e de alcun egyptian sacerdotes esset un terre rich de ceredieras, fores tes e de minieras. Su habitantes de rubi pelle, de micri manus, esset audaci e intelligent, devoet al Deos, experit e coragios navigatores, practicantes del agricultura, conossores del architectura, medicina e astronomie. Sur ti terre existet pluri cités, set villages fabulosi con transparent mures e aurin portes e sur larg alturas venerat temples, anc tis con mures transparent, ornat med aurin statues gigantesc."
+        },
+        {
+          "view": 25,
+          "text": "Ti popules hat attinat un civil tà tre elevat, illi havet suprem sacerdotal hierarchias, formidabil armées e un flotte potentissim. Illi conosset li distantie del sole, li longore del terrestri meridiane, li form del terre. Illi erectet gigantesc pyramides, co-vrit med aurat cement, constructet cyclopic mures, munit med bronzatura, dominat onni insules del Atlantic, expandet lor civiltà in Asia, Africa, Europe e America."
+        },
+        {
+          "view": 25,
+          "text": "Ma in un nocte un incommensurabil cataclysma, un colossal tremore de terre succusset it. Cent vulcanes eat in furibund eruptiones. Li superb continente elevat se, recadet e desapparit in li abiss 0- ceanic. De omni su terrenes solmen li sommites de quelc plu alt montes remanet emergente. E tis es nu li litt insules de ho-tempore: li Azzores, li Bermudas, li Canari as, quam on supposi."
+        },
+        {
+          "view": 25,
+          "text": "E nu on sta finalmen iniciante reserchas directet a confortar ti majestos vision. Li comte Byron Kuhn de Proroke, reputat archeolog, con l'auxilie de frances e american institutes sta organisant un expedition por li reserchas del munde perdet in l'Atlantic."
+        },
+        {
+          "view": 26,
+          "text": "Por li reserchas on va applicar special e modernissim medies, inter queles un cylindre quel posse contener du per sones e esser immerget durant 3/4 hores a un profondità de 2500 metres. Un special submarin nave, ex quel li plongeros vestit med exceptional scafandres posse sur tir, va collaborar durantque le tenebres submarin va esser illuminat con potentissim lampes projectori. Noi es ancor in l'organi sativ periode, ma omnes lassa creder al serisità e al success del int er pr ense."
+        },
+        {
+          "view": 26,
+          "text": "It es necessari rememorar que ja du al tri submerget cités ha esset retrovat: Car tagine e Tipasa. Lass nos expecter to quo va resultar de ti nov interprense, ex quel forsan li mundihistorie va reci ver un novissim luce."
+        },
+        {
+          "view": 26,
+          "text": "Segun Tribuna Illustrata, trad. ex italian de H. F. Haller, Meiringen."
+        }
+      ]
+    },
+    {
+      "view": 26,
+      "top": 536,
+      "title": "Proverbies turc",
+      "id": "art-ocr-26",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 26,
+          "text": "Escuta mil veces, parla solmen un vece."
+        },
+        {
+          "view": 26,
+          "text": "Qui vole viver in pace, deve esser surd, mut e ciec."
+        },
+        {
+          "view": 26,
+          "text": "Mil amicos vale poc; un sol inamico es mult."
+        },
+        {
+          "view": 26,
+          "text": "Un sapiont sin.action es un mube sine pluvie."
+        },
+        {
+          "view": 26,
+          "text": "Ti, qui apporta te li informationes del altres, porta al altres lis tui. Ignoranto es inamico de su self; qualmen il posse esser amico del al tres?"
+        }
+      ]
+    },
+    {
+      "view": 26,
+      "top": 793,
+      "title": "Sententies",
+      "id": "art-h26-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 26,
+          "text": "Bon education vale plu quam grand heredation."
+        },
+        {
+          "view": 26,
+          "text": "Pri imperfectiones, noi es anglés por vider tis del al tres e talpes por vider lis nor (Fr. de Sales) Quant homes vell restar muti si it vell esser interdictet les dir lu bon pri se-self e lu mal pri li altres."
+        }
+      ]
+    }
+  ]
+}

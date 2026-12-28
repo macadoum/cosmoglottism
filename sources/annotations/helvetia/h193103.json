@@ -1,0 +1,825 @@
+{
+  "articles": [
+    {
+      "view": 1,
+      "top": 64,
+      "title": "Helvetia",
+      "id": "art-cover",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "Organ del Sviss Association por Occidental"
+        },
+        {
+          "view": 1,
+          "text": "Red. Ric Berger, prof. Morges. Adm. F. Lagnel, Chapelle-Vaud. Svissia."
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "top": 36,
+      "title": "Ancienne Briqueterie de Préverenges",
+      "id": "art-h3-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Ancienne Briqueterie de Préverenges (Lino de Ric. Berger. prof.)"
+        }
+      ]
+    },
+    {
+      "view": 5,
+      "top": 156,
+      "title": "Helvetia",
+      "id": "art-ocr-5",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "Nr. 3/4 (34/35)"
+        },
+        {
+          "view": 5,
+          "text": "HELVETIA Marte-April 1931"
+        },
+        {
+          "view": 5,
+          "text": "Abonnament por 1931: Svissia, Sr. 2:-; Extrania: Fr. 2.50.. 27 Che: Occidental-Buro, CHAPELLE (Vd). Fostchec-conto: II.1969."
+        }
+      ]
+    },
+    {
+      "view": 5,
+      "top": 281,
+      "title": "Curt chronica",
+      "id": "art-h5-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "BASEL: Noi.es informat pri: li maritagie de nor coidealistes sr. Dr. Nidecker e senioretta Estermann. Con entusiasm e malt.desires de felicità, noi saluta ti unesim (?) casu de maritagie inter du Occidentalistes. Li du sposes fat lor annuncie de maritagie in Occidental."
+        },
+        {
+          "view": 5,
+          "text": "SVEDIA. De Stockholm, noi.recivet li quin unesim folies de un curs per correspondentie por Svedeses, curs redactet de sr. Dr. fil. B. Blomé. Bon printat, clarmen composit e interessant, ti curs va certmen attraer mult nov, amicos a nor amat lingue in li landes nordic. It es ancor un vez a sublinear que Occ. es appreciat precipue che li landes non romanic, contrarmen a to quo pretende nor adversarios."
+        },
+        {
+          "view": 5,
+          "text": "Li 16 januar ha esset constituet li societé Occ. Stockholm, de quel li president es ingeniero A. Lindström, li mann quel ha fat li prim emission in Ido per su privat radio-station. SMxR. Mult articules pri Occ. apparit in li sved pressa."
+        },
+        {
+          "view": 5,
+          "text": "TCHECOSLOVACIA. Sr. Ruda Kolar, ex-redactor de esperantist revue \"La internacia informato\" ha transit a Occ.. Li societé Federalia de Brno, quel esset un mundlingual neutral societé, nu propaga solmen Occidental."
+        }
+      ]
+    },
+    {
+      "view": 5,
+      "top": 726,
+      "title": "Chronica",
+      "id": "art-h5-2",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "CHRONICA RADIOFONIC (de Fred Lagnel)"
+        },
+        {
+          "view": 5,
+          "text": "**** Nor letores forsan savet que, til ho-annu, Svissia possedet 5 radiostationes (Genève, Lausanne, Bern, Zürich ; e Basel) de qui li total potentie esset de apen 5 Kilowatt. Ti emettores appartenet a local societés qui organisat chascun su propri programma."
+        },
+        {
+          "view": 5,
+          "text": "Nu, li Confederation reorganisat nor radiodiffusion contructente 2 potent radiostationes: SOTtens (25 Kw) por li Svissia de lingue frances e BEROMiNSTER (60 Kw) por li Svissia de german lingue."
+        },
+        {
+          "view": 5,
+          "text": "Local radiostationes esset previdet in Genève (1,25 Kw), Bern (0,5 Kw) e Basel (0,65 Kw) e forsan plu tard in li cantones de Sant-Gallen e Ticino."
+        },
+        {
+          "view": 6,
+          "text": "Esque vor amicos es ja abonnat a \"Afelvetia\"?"
+        },
+        {
+          "view": 6,
+          "text": "Li festa de inauguration del station de Sottens, onde-longore 403 m. (743 kc.) quel sta ye 2 km. de Chapelle, evenit li 23 april."
+        },
+        {
+          "view": 6,
+          "text": "Li programmas es preparat e emisset per li privat societés de radiodiffusion de Lausanne e Genève."
+        },
+        {
+          "view": 6,
+          "text": "Li station de Berominster apu Luzern, onde-longore 459m. (653 kc.), just comensa li provas de emission."
+        },
+        {
+          "view": 6,
+          "text": "**** Nor coidealist Ric Berger, prof, in Morges, president del SAPO, redactor de: HELVETIA, directe li \"Chronica artistic\" de Radio Suisse Romande e discurse in frances pri omni evenimentes artistic in li studio de Lausanne. Su discurses es emisset per Sottens, onde-longore 403 m.(743 kc)"
+        },
+        {
+          "view": 6,
+          "text": "Noi prega nor letores qui recive Sottens o qui va haver li bon chance escutar sr. Berger, informar nos."
+        },
+        {
+          "view": 6,
+          "text": "**** Li progresses del radio es sempre interessant. Ultimli, li 31 marte, inter Douvres e Calais on usat por un transmission bilateral ondelongore de 18 cm. (1600 milliones oscillationes per secunde!). Li grand caracteristica de ti prova es li grand simplicità del aparates e li extraordinari debil potentie utilisat: to es solmen li electric energie por far brilliar un ampulle de tasca-lampe! Per ti medies on successat communicar telefonicmen con li maxim grand facilità. On anc transmisset un image de 24 x 30 cm. in minu quam un minute."
+        },
+        {
+          "view": 6,
+          "text": "**** In li proxim numero de HELVETIA noi va dar li description del radio-"
+        },
+        {
+          "view": 6,
+          "text": "F.L.",
+          "runs": true
+        },
+        {
+          "view": 6,
+          "text": "station de Sottens."
+        }
+      ]
+    },
+    {
+      "view": 6,
+      "top": 645,
+      "title": "Nor editiones",
+      "id": "art-ocr-6",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "Noi memora a nor letores nor editiones: Afrancat"
+        },
+        {
+          "view": 6,
+          "text": "BERGER: Cours complet d'Occidental, 68 p. Fr. -.60 \" : Dictionnaire Français-Occidental, 316 p. 3.-- : Vocabulaire Occidental-Français, 40 p. -.50 \" : Historiettes in Occidental (con trad. frances) -.60 germen)\" -.60 Biddle: Curs de Occidental por Angleses -.50 Ritter:.#. \"Italianes -.30 *** : Occidental kaj Esperanto? -.30 CREUX : Stenografie Duployé por Occidental 1.-- \" : Rythmica in Occidental .60"
+        },
+        {
+          "view": 6,
+          "text": "*** : DOCUMENTES DEL SAPO -.50"
+        }
+      ]
+    },
+    {
+      "view": 7,
+      "top": 184,
+      "title": "Les arguments des Espérantistes contre l’Occidental",
+      "id": "art-ocr-7",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 7,
+          "text": "Un Espérantiste français publie les critigues suivantes sur l'Occ.:"
+        },
+        {
+          "view": 7,
+          "text": "«Tous les linguistes se sont montrés unanimes jusqu'à présent pour «déclarer que la meilleure langue internationale sera celle qui sera la «plus facile pour le plus grand nombre d'hommes. Or, M.E.de Wahl en éta- «blissant sa langue sur le principe ci-dessus...» (Voilà bien l'erreur f: ndamentale de l'Occ.: être basé sur les principes énoncés à f'unanimité par les linguistes!) \"..« s'est trouvé dans l'obligation de conserver «toutes (sic!) les difficultés des langues nationales: absence de phoné- «tisme..) (Voilà une premiěre erreur! Le phonétisme de l'Occ. se résume en quelques règles simples rigoureusement appliquées, et si, pour ne pas défigurer les mots internationaux, l'Occ. ne se conforme pas toujours au principe: une lettre, un son, l'Espo ne s'y conforme pas non plus, puisqu'il a: c = ts; g = dj; &= tch, etc.) ..Kfantaisies grammaticales et «orthographiques des langues vivantes.. (C'est encore faux! L'Occ. n'accepte aucune \"fantaisie\" des langues vivantes. Il est au contraire plus régulier que l'Espo, ainsi que nous l'avons prouvé dans notre Document del SAPo. 34.) ..K Jugez-en plutôt vous-menes, continue notre contra- «dicteur: En Espo un mot se termine-t-il par la lettre o, on sait, de suite «que c'est un substantif, par la lettre a, c'est un adjectif...»"
+        },
+        {
+          "view": 7,
+          "text": "(J'ouvre un vocabulaire Espo pour vérifier cette assertion, et j'y trouve purtant: do, qui est une conjonction, po et pro oui sont des prépositions, tro qui est un adverbe, etc. Malgré la lettre A, je trouve tra, préposition, ja, adverbe, la, article, etc. !!)"
+        },
+        {
+          "view": 7,
+          "text": "K...En Occ.. la termimaison A indique 5 espèces de mots différents: 1' «action, le lieu, le temps, le collectif, le féminin.» (Si ceci est un argument, alors on peut le retourner contre l'Egpo et déclarer:\"l'Espo est défectueux parce qu'une même lettre u par exemple peut indiquer un pronom (Ex. kiu), un impératif (venu), un numéral (unu, du)etc.)"
+        },
+        {
+          "view": 7,
+          "text": "On me répondra que cette diversité d'emploi n'a jamais causé le moindreinconvénient, que cela donneplus de variété à la langue, etc., Mais évidemment! C'estjustement ce que nous voulions vous faire dire! En Occ.,"
+        },
+        {
+          "view": 8,
+          "text": "aussi l'inconvénient n'existe pas. Au contraire, cette diversité de finales est un avantage. Tous les poètes espérantistes se plaignent de la rigidité da système qui oblige à faire toujours rimer un nom avec un non, un adjectif avec un adjectif. Rien de pareil dans une langue naturelle comme l'Occ. - K.. En Espo, tous les adverbes se terminent par E ...» (Voilà qui est faux! Et tiel, preskau, neniam, hodiau, tuj, etc., près de la moitié des adverbes usuels!!)"
+        },
+        {
+          "view": 8,
+          "text": "«... En Occ., il y a 4 terminaisons pour marquer l'adverbe ...."
+        },
+        {
+          "view": 8,
+          "text": "(On vient de voir qu'il y en a bien davantage en Espo! ce que d'ailleurs nous ne lui reprochons pas! Heureusement, car l'Espéranto serait bien monotone si tous les adverhes de termônaient par E, comme on voudrait nous le faire croire! Heureusement que les \"exceptions\" y fourmillent! ) ... En Espo, l'adjectif est toujours terminé par un A; la chose est «moins simple en Occ., puisqu'on y emploie 13 terminaisons différentes «qui sont al, an, ari, ori, at, ut, atr, es, bil, ic, in, iv....»"
+        },
+        {
+          "view": 8,
+          "text": "(Mais E.de Wahl n'a pas inventé un seul de ces suffixes. Its sont si vulgaires que toute personne parlant une langue européenne les connait déjà. Sans eux, il est impossible de former régulièrement les dérivés internationaux(qui sont presque toujours mutilés en Espéranto).Ainsi le suffixe al permet de former successivement: ation Occ.: mation, national, mation-al-ità, inter-nation-al-ist, nation-al-is- Espo: nacio, nacia naci-eco inter-naci-ist naci-igo On voit que dans l'Esperanto tous les dérivés sont mutilés faute du suffixe al. Même démonstration pour tous les autres mots internationaux ayant le suffixe -al, et même démonstration pour tous les autres suffixes. Ainsi -ari, (=conforme à ) :"
+        },
+        {
+          "view": 8,
+          "text": "Occ.: regul, regul-ari, regul-ar-ità, regul-ar-is-ation"
+        },
+        {
+          "view": 8,
+          "text": "Espo: regulo, regula, regul-eco, regul-igo"
+        },
+        {
+          "view": 8,
+          "text": "Il est vrai que l'Esperanto emploie quelques-uns de ces suffixes, par ex.: at, an, bil (sous la forme abl, in, mais leur ajoute la terminaison obligatoire a, ce qui est parfaitement inutile. Dans les langues naturelles, a sert comme en Occ., à former le féminin, les noms @e sciences et de pays; ex.: Maria, botanica, Helvetia, mais il ne joue jamais le rôle que lui assigne l'Esperanto, celui de former des adjectifs."
+        },
+        {
+          "view": 9,
+          "text": "«.. L'étude de la conjugaisin est aussi simple en Espo que compli- «quée en Occ. D'abord une seule conjugaison; tous les veebes se terminent «à l'infinitif par la lettre i. En Occ.4 terminaisons: ar, ear, er, ir.» (Assertion fausse qui prouve que l'opinant juge bien superficiellement: En Occ. la caractéristique de l'infinitif n'est pas ar, ir, uer, mats ska seulement r. Les voyelles a, i, u appartiennent au radical et non à la désieence verbale; en enlevant ce r, on obtient la racine, qui sert de présent. Par exemple:"
+        },
+        {
+          "view": 9,
+          "text": "Occ.: finir, yo fini; haver, yo have; esperar, yo espera"
+        },
+        {
+          "view": 9,
+          "text": "Espo: fini, mi fin-as; havi, mi hav-as; esperi, mi esper-as"
+        },
+        {
+          "view": 9,
+          "text": "Nous ne voyons pas en quoi l'Occ.est plus compliqué que l'Espo. Il est au contraire plus simple puisque, au présent, il se contente du radical comme l'anglais, tandis que l'Espo exige une terminaison spéciale -as, qui n'existe dans aucune langue naturelle!"
+        },
+        {
+          "view": 9,
+          "text": "..«De par sa structure, l'Occ. n est autre chose qu un véritable trom- «pe.l'oeil (!).En le lisant,..on peut le croire peut-être plus facile à «comprendre que l'Espo, mais on ne peut se rendre compte des difficultés «extrênes qu'il présente à atre parlé ou écrit convenablement»..."
+        },
+        {
+          "view": 9,
+          "text": "(Nous reconnaissons volontiers aue l'Occ.est un véritable trompe-l'oeil pour ... les Espérantistes, dont l'oeil a été longtemps déformé par la pratique de formes artificielles! Quand on s'est habitué à écrire par exemple:\"internaciaj relatoj\", on a l'oeil tout trompé de devoir se remettre aux formes naturelles:\"international relationes\"! Ca, nous le croyons sans peine. Les Esperantistes se trouvent dans la cas du musicien qui se serait habitué à jouer sur un instrument faux et à qui on présenterait tout-à-coup un instrument bien accordé. Son oeil, ou plutôt son oreille, serait trompée au premier abord."
+        },
+        {
+          "view": 9,
+          "text": "Quant à l'assertion que l'Occ.serait plus difficile à manier que 1' Espo, elle est démentie par toutes les expériences faites jusqu'ici. Dans les lettres que nous revevons en Occ., qu elles viennent de Russie, d'Amérique ou de France, nous trouvons bien moins de fautes que dans celles écrites en Espo, le temps d'étude étant le même. Un philologue sué-"
+        },
+        {
+          "view": 10,
+          "text": "dois qui connait à fond les deux langues, le Dr. von Sydow, prof. à l'Université de Lund, a déclaré dernirement: \"Li regul sol del accusative obligatori in Esperanto es probabilmen plu desfacil in su application quam li tot grammativa de Occ.\""
+        },
+        {
+          "view": 10,
+          "text": "Mais nous continuons: «.. Sa facilité de lecture même n'est qu'ap- «parente, et l'on peut quelquefois commettre des erreurs grossières de «traduction. J'ai trouvé dans un texte Occ.:\" e secuer li parlada\". Qui «donc ne comprendrait pas:\"secouer la parole\" au lieu de \"suivre la paro- «le ... - (L'exemple est trop spécial et trop rare pour permettre de déclarer que la \"facilité de lecture n'est qu'apparente\". Entre toutes les langues naturelles ou artificielles il existe certains mots présentant entre eux des coáncidences imprévues et comiques. Si je voulais me liv vrer à ce petit jeu avec l'Espéranto, je trouverais en abondance des cas comme les suivants: \"si poste malfermis\"serait compris par un Français:"
+        },
+        {
+          "view": 10,
+          "text": "\"si la poste est mal fermée\", alors que cela signifie: \"elle ouvrit ensuite\". Autre exemple:\" Ni vin jus legos\" sera probablement compris:\" Ne léguons ni vin ni jus\" alors que sa signification exacte est:\"Nous allons vous lire..\" - L'Occ. évite autant que possible ces coincidences toujours gênantes, mais dans le cas de secuer (en espéranto: sekvi), il n'est guère possible de changer la racine à cause des dérivés internationaux con-secu-tiv, per-secu-tion, per-secu-ter )."
+        },
+        {
+          "view": 10,
+          "text": "Dans d'autres lettres d'Espérantistes, nous trouvons encore les objections suivantes:"
+        },
+        {
+          "view": 10,
+          "text": "*..K.Si l'Occ. est plus facile que l'Espo pour des Européens, il est par «contre plus difficile pour les Orientaúx, par exemple pour les Japonais.»"
+        },
+        {
+          "view": 10,
+          "text": "Nous répondons qu'au contraire l'Occ.présente moins de difficultés que l'Espo, même pour les Japonais, puisque:"
+        },
+        {
+          "view": 10,
+          "text": "I/ Le Japonais moderne s'écrit avec les caractères de l'alphabet anglais, c'est-à-dire qu'il n'a aucun des signes diacritiques si abondants en Espo (accent cinconflexe sur les s, c, h, j,6).Or.l'alphabet de l'Occ. est le même que celui de l'anglais."
+        },
+        {
+          "view": 10,
+          "text": "2/ En japonais l'adjectif est indéclinable (qu'il s'agisse de qualificatifs, de possessifs, de démonstratifs), comme en anglais, en hongrois et en Occ. - Nouvelle difficulté pour le Japonais qui écrit en Espéranto,"
+        },
+        {
+          "view": 11,
+          "text": "car dans cette langue l'adjectif doit se décliner en nombre et en cas. 3/ Le japonais ne décline aucun adverbe. L'Occ. non plus. En espo, on sait que l'adverbe doit s' écrire à l'accusatif quand il indique la direction."
+        },
+        {
+          "view": 11,
+          "text": "Mais l'argument le plus fréquent que les Espistes opposent à notre action en faveur d'un système plus moderne de langue internationale est celui-ci: «Le développement de l'Espéranto a atteint aujourd hui un tel «degré que cétte langue peut être considérée aujourd hui comme une langue «vivante et tous ses succédanés sont voués d'avance à l'insuccès...» Suit en général une longle, énumération des succès de l'Espéranto...!!"
+        },
+        {
+          "view": 11,
+          "text": "Qu'est-ce que cela prouve? Le Volapük aussi a eu des succès, plus rapides et plus retentissants que' ceux de l'Espéranto: Neuf ans après sa naissence, en 1889, il comptait 283 sociétés réparties sur tout le globe 1600 diplômés, I'o0o'00o d'adeptes!, En 1889, à Paris se tint le 3e. congrès volapukiste où l'on parla: exclusivement en Volapük... et personne ne parlait de l'Espéranto.... - Et aukourd'hui, où es.t le Volapük? Trop artificiel, quoique fort bi en combiné, il a dû céder le pas à l'Espéranto. C'est la loi du progrès. L'histoire se répète aujourd hui avec 1 Occidental qui profite de 4o années de critiques et d'expériences inter-linguistiques."
+        },
+        {
+          "view": 11,
+          "text": "« Mais, me dira-t-on, il n'y a aucune raison pour que ça s'arrête là. Après l'Occ. une autre langue viendra. Attendons que l'évolution soit finie pour propager la langue qui vaincra toutes les autres» Rassurezvous, l'évolution n'est pas infinie. Du Volapük à l'Espéranto, le saut étàit énorme, de l'Eapéranto à l'Ido, il y a très peu de différence, entre I'Ido et l'Occidental, encore bien moins. A mesure que la mise au point se précise, les écarts sont de, plus en plus petits. Déjà maintenant les vocabulaires de la plupart des systèmes modernes de langue inter-nationale ne diffèrentque par de minimes détails. Ce sont des dialectes d'unc même langue. On pcut dire quc la langue internationale de l'avenir sera ou l'Occ. ou une langue qui en différera très peu."
+        },
+        {
+          "view": 11,
+          "text": "Nous ne pouvons que hausser les épaules auand des Espétantistes nous accudent d'être \"morteportontaj\" à la cause de la langue internationale"
+        },
+        {
+          "view": 12,
+          "text": "parce que nous propageons une solution plus parfaite que l'Espéranto. En 1887, quand le Dr. Zamenhof a publié son projet, le Volapük était en plein succès. Pourquoi le Dr. Z. ne s'est-il pas contenté du Volapük, comme aujourd'hui on voudrait que nous nous contentions de l'Es. péranto?... Le Dr. Zamenhof renonça-t-il à son Espéranto pour n'être pas \"morteportonta\" au Volapük trdomphant? Et la cause de la langue inter-nationale a-t-elle péri avec le Volapük?"
+        },
+        {
+          "view": 12,
+          "text": "Nous trouvons encore l'étrange opinion que voici, émise par un Espérantiste genevois: «J'aimerais faire remarquer que réellement l'Occ. (n est pas une langue internationale (!), mais une langue basée entière- «ment sur des racines latines (!!)Par conséquent, les Allemands, les An- «glais, les Slaves et tous les autres comprendront l'Occ. à peu près aussi (bien que moi le Chinois(!!!) Le vocabulaire de l'Espérento, au contrai- «re, est formé par les racines se retrouvant dans le plus grand nombre possible de langues...» Autent de mots, autant d'erreurs! Il est faux que l'Occ. soit basé entièremen t sur des racines latines. La proportion des radicaux germaniques, slaves et latins y est à peu près la même qu' en Espéranto. Si.en Occ., il y a nettement prédominanee des éléments latins, comme en Espéranto d'ailleurs, cela provient de ce que les mots internationaux sont pour la plupart d'origine latine. Nous ne pouvons rien contre ce fait historique, Toutes les fois que le principe de l'inter= nationalité l'a permis, l'Occ, a chdisi la racine germanique ou slave, même dans les cas où l'Espéranto a préféré la racine latine!"
+        },
+        {
+          "view": 12,
+          "text": "Exemples:"
+        },
+        {
+          "view": 12,
+          "text": "Occ.: gurgul, storc; svimar, svin, self, mann, moss, yelb"
+        },
+        {
+          "view": 12,
+          "text": "Espo: gorgo, ciconio, nagi, porko, mem, viro, musko, flava"
+        },
+        {
+          "view": 12,
+          "text": "Occ.: helm, segle, ost, west,, sparro, fox"
+        },
+        {
+          "view": 12,
+          "text": "Espo: kasko, velo, oriento, okcidento,. .t, pasero, vulpo."
+        },
+        {
+          "view": 12,
+          "text": "On pourrait même faire des phrases entières dans lesquelles l'occ. emploie les mots anglo-saxons, tandis que l'Esperanto préfère les correspondants romans. Exemple:"
+        },
+        {
+          "view": 12,
+          "text": "Espo: La maljuna viro restis gis du horoj sur. sia sego"
+        },
+        {
+          "view": 12,
+          "text": "Occ.: Li old mann restat til du cloccas sur su stul :"
+        },
+        {
+          "view": 12,
+          "text": ".Fr.: Le viel homme resta jusqu'à dux heures sur sa chaise."
+        },
+        {
+          "view": 13,
+          "text": "Dire que les Allemands, Anglais et 3lavps comprendront 4'occ. autant que nous le Chinois, c'est montrer une ignorance totale de la question. D'après une statistique, que chacun peut vérifier dans les dictionnaires Esperanto et Occidental, la proportion des vocables nationaux pour les deux langues est la suivante: Esperanto: Occidental:"
+        },
+        {
+          "view": 13,
+          "text": "Français"
+        },
+        {
+          "view": 13,
+          "text": "Italien 76"
+        },
+        {
+          "view": 13,
+          "text": "Espagnol 71"
+        },
+        {
+          "view": 13,
+          "text": "Anglais 71"
+        },
+        {
+          "view": 13,
+          "text": "Allemand 59 61%"
+        },
+        {
+          "view": 13,
+          "text": "Russe."
+        },
+        {
+          "view": 13,
+          "text": "48 52 % Si toutes les grandes langues de civilisation sont mieux représentées en Occ. qu en Espc, c'est que les racines et les affixes du pre-mier sont mieux choisis aue ceux du sedond; c'est qu en Occ. le principe du maximun d'internationalité est mieux appligué qu en Espéranto ¿précisément le contraire de ce que croit notre Espérantiste!) Nous allons le prouver plus loin par de nombreux exemples."
+        },
+        {
+          "view": 13,
+          "text": "Du reste la plus grande autorité linguistique de France, l. Meillet, a déclaré lui-même dans scn ouvrage bien connu\" les langues dans l'Europe nouvelle\" paru en 1918:"
+        },
+        {
+          "view": 13,
+          "text": "\"Si le principe (de la langue internationale) était correct, l'application dépassait. la force d'un homme. Européen oriental, Zamenhof a fait de regrettables concessions à l'archaisme de l'allemand et surtout des langues slaves. Le vocabulaire n'a pas tujours été choisi conformément au principe de la plus grande extension des mcts en Eur pe. Zamenhcf parait avoir fait une sorte de diplomatie en cherchant à faire des concessions à l'allemand et même au russe. Il a manifestement reculé devant la conséquence nécessaire de son principe. Le vocabulaire commun de l' Europe repose tout entier sur un latin fortement hellénisé; le germanique n y entre peesque pour rien. Le vocabulaire de la langue internationale ne peut donc être que gréco-latin ..."
+        },
+        {
+          "view": 14,
+          "text": "Un autre Espérantiste, qui est frappé par les grands avantages de l'Occ., mais ne veut pas abandonner l'Espéranto, nous écrit: \"Proposez donc à l'académie espérantiste des améliorations qui incorporeraient peu à peu dans la langue de Zamenhof les excellentes qualités de l'Occ. Cela vaudra mieux que de propager une langue concurrente.\""
+        },
+        {
+          "view": 14,
+          "text": "Si nous avi. ns le moindre espoir que l'Académie espérantiste veuille introduire la plus petite réforme, nous l'aurions déjà proposée. Il est inutile d'essayer! Les intérêts conservateurs sont trop puissants. La preuve en est que la campagne menée pas les dirigeants de l'U.E.A,, (M. le Dr. Privat en tête) pour faire changer le plus laid.des suffixes de l'E péranto, le -uj, a échoué jusqu'ici. Si, en 4o ans, des Espérantistes influents n ont pas réussi à faire éliminer l'horreur -uj, ce n' est pas des Occidentalistes qui feront modifier un circonflexe!"
+        },
+        {
+          "view": 14,
+          "text": "Ce qui, au fond, gêne le plus nos collègues Espérantistes, c'est de devoir changer de drapeau. Beaucoup d'entre eux, les plus progressistes, accepteraient de rapprendre une nouvelle langue, mais ils voudraient pour des raisons de sentiment conserver à tout prix le nom d'Esperanto afin de ne pas dérouter le public."
+        },
+        {
+          "view": 14,
+          "text": "Ce désir est fort compréhensible. Mais il ne faudrait pas s'imaginer que le mot \"Esperanto\" constitue vraiment une si belle réclame pour la langue internationale! Au contraire, pour la majorité du public, \"Espéranto\".est synonime de langue fabriquée, anti-naturelle. Il g à une masse de gens, des savants, des littérateurs et commerçants surtout, qui sont persuadés de l'énorme utilité d'une langue internationale, mais qui répugnent à employer l'Espo à cause de son aspect de langue archaique trop souvent incompréhensible. Propager le moderne Occ. sous le nom d- Espéranto serait faire preuve de bien peu de psychologie. Qu'on fasse seulement une enquête sérieuse dans toue les milieux, surtout dans les milieux cultivés!"
+        },
+        {
+          "view": 14,
+          "text": "Ric. Berger.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "view": 15,
+      "top": 191,
+      "title": "Les vrais principes de la langue internationale",
+      "id": "art-ocr-15",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 15,
+          "text": "Precis in li moment quande Occidental apparit (in 1922) li Société del Nationes decidet studiar li question del lingue international. Alor li autor de Occ., E. de Wahl, adressat. al sede. del S.D.N. in Genève li : secuent appel, ye li nomine del Société interlinguistic Kosmoglott de Reval."
+        },
+        {
+          "view": 15,
+          "text": "A la Société des Nations."
+        },
+        {
+          "view": 15,
+          "text": "Communiqué concernant la ouestion de la langue universelle."
+        },
+        {
+          "view": 15,
+          "text": "Quand il s agit de présenter un sentiment officiel sur l'introduction d'une langue internationale, il importe avant tout de bien choisir la langue, que l'on veut recommander, car il existe déjà plusieurs centaines de projets de langue, dont la plupart n'ont jamais été employées. Le Volapük, par exemple, après avoir joui d'une certaine vogue, est mort à présent. D'autres langues comme l'Espéranto, l'Ido, le Neutral, l'Universal et l'Interlingua sont répandues jusqu'à un certain point. C'est l'Espéranto qui, grâce à son ancienneté, à sa simplicité apparente et à l'immense propagande faite en sa faveur à l'aide du capital intéressé, a été le plus généralement adopté. Il existe en outre d'autres projets de langues peut-être meilleures et plus parfaites qui pour des raisons pratiques n'ont pu arriver à aucune notoriété faute de m•yens ou de réclame. Voilà pourquoi nous adressons à la Société des Nations la prière de vouloir bien prendre en considération les thèses suivantes d'après lesquelles #n devrait choisir la langue universelle."
+        },
+        {
+          "view": 15,
+          "text": "Thèse l.- il faut choisir la langue la plus parfaite en soi, et non la plus.répandue."
+        },
+        {
+          "view": 15,
+          "text": "Exposé des motifs::"
+        },
+        {
+          "view": 15,
+          "text": "La langue universellement adoptée ne pouvant être remplacée de sitôt par une autre, il va sans dite qu'on ne procédera à son choix qu'après un examen scientifique des plus objectifs et minutieúx. Le fait que l' une ou l'autre des langues ci-dessus mentionnées est la plus répandue au moment de son adoption possible, ne devrait pas déterminer le choix des"
+        },
+        {
+          "view": 16,
+          "text": "experts, le nombre des personnes qui la parlent étant relativement rest: treint. Quand il s'agit de centaines de millions d'hommes, il ne faut pas s'arrêter à des considérations de second ordre. Il faut se dire au contraire que le travail et les frais quexigerait l'institution d'une langue moins répandue mais meilleure en seraient largement compensés plus tard par les avantages qu'elle offrira."
+        },
+        {
+          "view": 16,
+          "text": "En Esperanto et en Ido, par exemple, on prononce \"ca\" comme \"tsa\". Toute l'orthographe internationale et la nomenclature chimique s'en trouvent bouleversées. Il serait préférable de renoncer à ees langues et de sacrifier également leur littérature, représentée presque uniquement par des traductions. - La langue qu il serait le plus économique et le plus pratique d'introduire sera donc celle dont la valqur intrinsèque sera la plus grande."
+        },
+        {
+          "view": 16,
+          "text": "Thèse 2. - La meilleure langue universelle est celle qui est la plus internationale, c est-à-dire celle qui parait la plus familiè. re au mondecivilisé et par conséquent est la plus facile à apprendre. Exposé des motifs:"
+        },
+        {
+          "view": 16,
+          "text": "Nous apprenons d'autant plus facilement une langue qu'elle contient plus de termes connus. Il est donc évident que toutes les expressions scientifiques internationales, qui se retrouvent dans toutes les langues civilisées, doivent figurer dans la langue internationale et en être la base même. Il ne faut pas qu'il. s' y trouve des mots monstrueux formés arbitrairement par l'inventeur d'après des règles également arbitraires: On dit par exemple en Espéranto:\"Europo, katolikismo, redaktisto, imperiestro, multobligo\", au lieu de \"Europa, catolicism, redactor, imperator, multiplication\", ou en Ido:\"Dekoruro, antipatioza, graveso\", au lieu de:"
+        },
+        {
+          "view": 16,
+          "text": "\" decoration, antipatic, Eravitation\"."
+        },
+        {
+          "view": 16,
+          "text": "L'objection qu'on ne pourrait pas admettre tous les mots latins irrégulièrement formés, ne tiènt pas debout, l.usage nous ayant rendu ces termes si familiers qu'ils ne nous paraissent plus irréguliers. D'ailleurs, on n aurait qu'à former les règles de la nouvelle langue universelle de manière que les termes connus en résultent. Ce n'est pas chose impossible, mais facile, comme on peut le voir dans les projets récents. Il ne faut pas, à la manière des bolchévistes, renverser le mouvenent de culture représenté par le vocabulaire international avec toutes ses acceptions."
+        },
+        {
+          "view": 16,
+          "text": "Kosmeglolt"
+        }
+      ]
+    },
+    {
+      "view": 17,
+      "top": 188,
+      "title": "Tren express del glacies",
+      "id": "art-ocr-17",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 17,
+          "text": "Montar in li ferrovia al pede del Monte Cervino e surtir de it pos undeci hores de percurs che li pede de li Bernina es nu un viagie tam facil, tam comfortabil e forsan ne minu rapid quam un viagie per un tren express inter du grand cités. Un ferrat bande ininterruptet uni desde ho-estive li du metropoles del sviss alt Alpes, Zermatt e St. Moritz. Bordurat per li catenes alpestri it adapta se durant plu quam 200 km a omni sinuositàs. It secue li lette de scumant torrentes, transpassa les sur audaci viaductes, serpenta tra li roccages, ù florea l'edelweiss e li roses alpin, traversa forestes de larices e abietes super queles brillia scintillant glacieres, descende in li valleys, ù medieval castel les cresta rich vinieras, remonta sub li ombrage de nucieros e castanieros til in li altores, ù reye so. li granit e li nive etern, traversa tri famos passagies descriente immens circules in li cordie mem del montanes.on ha departet in li matinal f ri score del alt altages; on arriva in li majestos hore, ù li sole dispariente tinte per purpur li grand nivòs solitudes. It es un succession impressionant de montadas e descendidas. Null ferrovia, sin dubita, percurre tant differenties d'altitá. Apen 2 hores pos har abandonat Zermatt, on trova se ja mill metres plu bass, in Viège(Visp) sur li funde in li valley del Rhone. Li reles secue it durant quelc kilometres. In Brig li montada recomensa, varie, pittoreso in un natura sempre plu savagi e idyllic. Circum lor blanc clochiero, li villages ex demes de ligne laricin, anigrat durant secules, aglomera se in prates",
+          "columns": 2
+        },
+        {
+          "view": 17,
+          "text": "montar-salire; surtir -scendere;(sortire); che li=al; nu=ora; tam-quam-cobi-come inter-fra; ne minu= non meno; band=vincolo; desde=da; ho-=quest'; bordurar=orlare; omni= ogni, tutto; secue=segue scumar=spumar; transpassar=attraversare florear-fiorire; glaciere=ghiacciaio; viniera=vigna; sub=sotto nuciero(il)noce; castaniero=castagno; til=fino nive=neve; cordie-cuore; mem-persino; departerpartire; friscore-freschezza; disparir-sparire tramontare; tinter=tinge' montada-montata, salita; descendida-discesa; sin dubita-senza dubbio; pos: dopo; on=si; ja=già; plu= più; reles=rotaie, binari( quelc=qualche; recomensaricomincia; savagi=sęlvaggio, selvatico; circum= attorno; clochiero-camp.. anileianic",
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 18,
+          "text": "semat per enorm blocs de granit; de terrasse a terrasse on monta circa 1500m til li alt cruzivia alpestri Gletsch. In li gigantesc parietes de gris roccas queles inserra li glaciere del Rhone, li rutes del Grimsel e Furka tracia lor zigzags.",
+          "columns": 2
+        },
+        {
+          "view": 18,
+          "text": "It es sur li passagie del Furka, ye 2154m d'al ti tà que li linea attine su culminant punctu. De tà it arriva in li alt valley Urseren ye li pede del Gotthard, traversa li villages Hospenthal e Andermatt, de ù it redeparte al assalte de un duesim grand pass, ti ci de beralp. Per un serie de laces it re prende li altore ascende de etage a etage su 2048m, acosta un del plu savagi montan lagos del Al pes eplongea un vez ancor in li valley. Li via ha abandonat li bassin del Rhone pro ti del Rhen. It passa proxim li fontes de ti fluvie historic. Scumant files d'aqua surtient del glaciere cade de cas cad a cascade, a bass in l'Oberland grisonès, dequel li vast monastere Disent is es li silentios capitalia. On es in plen romanch pais. Li villages con harmonios nomines succede se, bordante li yun fluviette quel deveni torrente, poy impetuós r: vere. Su serrat aquas batte li roccas sur quel es eleva se l'important castell Reichenau, al intrada in li profund valley del Rhen posterior in quel l: tren intra.li artistic ovrages queles abunda sur temerari linea, succede se particularimen numerosi On penetra in l'intralas del montes, on ressurti e: ili per galleries suspendet ye li abisses; it semb. que on changea omni instantes li direction. De nov li vegetation clara se; on intra in li region del alt alpages; poy li ultim tracies de verdura desappari un vez ancor; un litti, nigri apertura appari in li roccages: it es li tunnel del Albula, li port:"
+        },
+        {
+          "view": 18,
+          "text": "d•m-casa; til=sino a; cruzivia=crocevia; gris-grigio; quelesche, i (le)quali; rute= via; traciar=tracciare; altità-alt-ezza,-itudine; attiner-raggiungere; de tà-di là; ye li: al; ù=(dove; redeparterripartire; pass-varco, Passo; lace-laccio, voltata; plongear-tuffare, immergere; un vez=una volta; bassin=bacino; proxim=vicino.,(prossimo) fluvie=fiume; historic= ()storico; de quel-di cui; capitalia_capoluogo; pais=paese; nomine-nome yun=giovine; fluviettefium-e,-icello; intra-r,-da-entra-re, ovrag(s=opera; intralaentragna, interiore; changear=cambia clarar=chiarire; tracie traccia; desapparir=spa rire; litti=piccolo; nigri-nero;",
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 19,
+          "text": "al Engadina. Li reles descri su ultim vir-voltes sur li flanc del monte e intra in li cité alpestri St. Moritz, etageat sur su smeraldin lago quel reflecte omni glacieres in li circumité.",
+          "columns": 2
+        },
+        {
+          "view": 19,
+          "text": "Null ferrovia es plu alpestri quam ti ci, null posse dar un impression plu continui e plu emotionant del multiplic aspectes del alt montanes. Express li ferroviari tren de Zermatt a St.moritz, ne es it solmen pro li poc haltes e li brevità, ma anc pro su comfort; un vagon-restaurant circula in li du direct. inter Disentis e Reichenau, it es sur li max rident parte del traject. Omni parfums del florid montane intra tra li apertet fenestres in ci ambulant refec. toria. (Ex Revue CFF\"L'express des glaciers\"de Piei"
+        },
+        {
+          "view": 19,
+          "text": "vir-voltes=voltata;41 flanc=fianco; etagear-graduare; circumité=dintorni; halt=fermata; fra=inter; mes, (trad. H.F.Haller, Giubiasco.) e Grellet). conosser=conoscere;",
+          "nextColumn": true,
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "view": 19,
+      "top": 547,
+      "title": "Amore e dolore",
+      "id": "art-ocr-19",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 19,
+          "text": "It es un conosset fact que un poc dolore e vic lentie es agreabil a feminas, si it ne transea cert limites. Che li plu bass classes on constata li battes quam un prava de amore, e in mani locs li brutalità del mann es tot natural. It pruva li virilità quel excita li admiration e desira del femina.",
+          "columns": 2
+        },
+        {
+          "view": 19,
+          "text": "Secun Dr. Pierre Vachet, li dolore acte quam un stimulant, nam it es li max potent metode por avigilar li emotiones. Li normal tendentie es, che li mann, inflicter li dol ore e, che li femina, trovar li plesur in un dolore fysical inflictet del mann."
+        },
+        {
+          "view": 19,
+          "text": "Un tal tendentie, quel reappari plu o minu debilmen che li normal, civilisat mann, ne es un casu de degeneration, ma es li continuation de ancestral"
+        },
+        {
+          "view": 19,
+          "text": "fact=fatto; agreabil= aggradevole; transea= oltrepassare; battes busse; che=presso, da; mani=parecchie; excitare-occitare; desira-desiderio; acter-agire; nam= poiché, giacché; max= il, la più; avigilardestare, vegliare; plesur-piacere; mann=uomo; ancestral-degli antenati;",
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 20,
+          "text": "traditiones. Li desir del mann a manifestar su potentie e li tendentie del femina submetter se al dol ore es un heredage del primitiv form de matrimonie, ù li femina cedet se solmen al fortie e violentie. (ex angles trad.",
+          "columns": 2
+        },
+        {
+          "view": 20,
+          "text": "submetter=sottomettersi; heredage=eredità; .Hubbard).",
+          "nextColumn": true,
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "view": 20,
+      "top": 263,
+      "title": "Construction de un dom in 24 hores. Manutention mensual 25 francs",
+      "id": "art-ocr-20",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 20,
+          "text": "In omni landes, ù on suffre pro indigentie de habitationes, on va interessar se pri l'invention del Americano B.Fuller, qui promesse erecter un dom unifamiliari in poc hores, talmen que pos acquisition del terren on have solmen a far lu necessari por posser inlogiar li dom in li secuent die.Ti dom, nominat\"Dymaxion\", have 5 chambres queles jace 2,7 m. super li suol.Su aspect es ti de un vetrin pavillon.Li chambres es suspendet, quam ye li branches de un arbore, per cables a un fort stalin maste stante in li medie, talmen que l'infra spacie remane liber por li garages de automobil e avion.Li maste ex cav duraluminie es circum-immobilisat al suol per ferrin files. Super li chambres trova se ancor un plan subtegment dedicat al recreation.Li dom have li form de un polygon consistente ex 5 equilateral triangules, li chambres.Un motor Diesel in l'interiore genera li necessari currente por illumination, providement de aqua e precipue por l'explotation del lift.Ne existe scalieres ên li dom, talmen que it es assecurat contra li furtardes, quande li lift trova se in li superior etage.In occasion de eventual motoric disturbationes on posse moventar li lift per manual fortie.Li suol in li chambres consiste ex elastic aerocussines e li portas ex duplic strat de ballonsilk. Illi inrula se automaticmen e quande on presse sur un buton, tande l'interspacie plena se per compresset aer e li portas clude, extendente se in li cadres. Pro un rapid erection li singul partes del dom es ja fundat e sur stcck.It es secur contra flutes, storm, foy, furtardes, pesa 3ooo kg e custa 15000 francs. (Ex Schweiz. Allg. Volkszeitung, trad.H.F.Haller, Giubiasco),"
+        },
+        {
+          "view": 20,
+          "text": "Li munde besona hotémpore mannes e feminas animat per un grand ideal, qui va laborar por it, penar por it, qui va donar se absolutmen ne pro li glorie, ma pro li bonu del tot homan familie. Lansbury.--"
+        }
+      ]
+    },
+    {
+      "view": 21,
+      "top": 182,
+      "title": "Introduction por li poesie de sr. Koffman",
+      "id": "art-ocr-21",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 21,
+          "text": "Senior Kofman esset ante 40 annus un del unesim adherentes de Esperanto e su maxim activ propagator in Russia. Hodie (1930) malgré un grand età, il sempre combatte por li lingue international, ne plu por Esperanto, ma por Occidental, de quel li qualitàs ha enthusiasmat li old pionero."
+        },
+        {
+          "view": 21,
+          "text": "Noi publica ci secuent su ultim ovrette."
+        }
+      ]
+    },
+    {
+      "view": 21,
+      "top": 352,
+      "title": "Quartett",
+      "id": "art-h21-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 21,
+          "text": "(Ex J.A.Krglov. Fro russ trad.de A. Kofman, Odessa.)"
+        },
+        {
+          "view": 21,
+          "text": "Un àsino, un buc e urs grunaci\nDe un macaco instructet\nResoluet\nExecuter un die un quartett\nCaptent un harp, un flyt, du violines\nIli sidet sub l'ombre frisc de pine\nE fat li musica acter\nCon l'esperantie fier,\nPer sui art li munde ravisser,\nLi flyt ulula e. li harp stertora,\nLi violines miaulante plora,\nE omni tis, qui proxim es\nSin detener se, moca les.\n\"Stop, mei fratres!\"li macaco di,\n\"Nor musica ne ea ci,\nE ne sin cause, nam yo vide,\nque noi irregulari side.\nTu, urso, prende loc\nJust contra nor amabil buc,\nE l'àsino, il va opportunissim\nSider ci apu me. Alor",
+          "verse": true,
+          "columns": 2
+        },
+        {
+          "view": 21,
+          "text": "Li musica, it va ear bonissim\nE far un tal furor,\nQue l'occident e l'oriente\nVa applauder nor bell talente!\"\nE ili changea li loc;\nMa li emendation ne veni mem un poc.\n\"Halt!\"cria l'àsino, \"nor change,\nIt es tre mal, yo save li secret:\nPor li success de nor quartett,\nNoi mey sider in un sol range.\nLi bon consilie adoptet,\nDenove on li plazza correctet;\nMa lor symfonie\nEs sempre solmen un cacofonie,\nQuel leva un querella e coler,\nPri qualmen ili deve tà sider.\nE ili tant criat, nor amatores,\nQue del vicin arbores\nUn luciniette advolat\nA lor debatt.",
+          "verse": true,
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 22,
+          "text": "In joy ili petit con reverentie:\n\"Carissim, monstra vor clementie,\nRevela nos li grand secret;\nPor arrangear ci nor quartett,\nnoi have notes, musical'es\nE omni besonat detal'es.\nPles explicar nos solmen li manier,\nIn quel noi deve\"ci sider\".",
+          "verse": true,
+          "columns": 2
+        },
+        {
+          "view": 22,
+          "text": "Audiente lor parlada tant strang-\nLi cantator excellentissim (issim,\nDat li response eminent:\nPor far un musica, es besonat talent!\nE in quèlcunc fasson vu es sident,\nIn musica-per mei bec e ale-\nVu omni quar nequant ne vale!\"",
+          "verse": true,
+          "nextColumn": true,
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "view": 22,
+      "top": 352,
+      "title": "Charles XII, rey de Svedia, vulnerat in Pultawa",
+      "id": "art-ocr-22",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 22,
+          "text": "Ye li 27 mai 1709, durant li assedia, Charles XII recivet un tira de carabine quel perforat su bottes, e fracassat li osse del talon. On ne remarcat sur su visage li minim changeament quel posset far suspecter que il esset vulnerat: il continuat dar tranquilmen su imperas, e manet ancor presc sis hores sur cavalle. Un de su domesticos, perceptent que li sapate del botte del prince esset tot sanguant curret serchar li chirurgianes: li dolore del rey commensat esser tam brulant que on devet auxiliar le descender de cavalle e transportar le in su tenda. Li chirurgianes examinat su vulnere; illi estimat necessi cupar su gamb. Li consternation del armé esset inexpressibil. Un chirurgian nominat Neuman, plu habil e plu audacios quam li altres, affirmat que per profund incisiones, il vell salvar li gamb del rey. \"Labora do tre bentost, dit le li rey, trancha audaciosmen, time nullcos\". Il self tenet su gamb con li du manus, regardant li incisiones quel on fat le, quam si li operation vell har esset Voltaire. fet sur un altre."
+        }
+      ]
+    },
+    {
+      "view": 22,
+      "top": 750,
+      "title": "Precocità de alt intelligenties",
+      "id": "art-h22-1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 22,
+          "text": "Dante composit su unesim sonetto ye su 9-esim annu; Tasso scrit su unesim verses ye l0 annus. Calderon commensat scrir ye l3 annus. V. Hugo esset laureate del Academie del floral ludes de Toulouse ye l4 annus. Byron composit verses ye l2 annus. Meyerber dat public auditiones de piano ye 6 annus. Claude Vernet dessinat tre bon ye 7 annus. Mirabeav scrit libre ye ll annus. Haendel composit li musica de un messe ye l3 annus. Pascal, ye 12 annus, hat soluet li 32 propositiones de Euclide."
+        }
+      ]
+    },
+    {
+      "view": 23,
+      "top": 180,
+      "title": "Un sympathic litt ran",
+      "id": "art-ocr-23",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 23,
+          "text": "In un micri stagne vivet un litt ran, un bellissim litt ran, verdi quam un yun vivent folie, con fin pedes e gracios digites tenui.",
+          "columns": 2
+        },
+        {
+          "view": 23,
+          "text": "Sovent, levimen posat sur un larg folie de nenufar it spectat per su bon, grossi ocules li farm-mastressa quel quidat su animales. It secuet attentivmen su actiones. It esset un curios litt ente, ardent a conosser e coragios in su voluntà esser satisfat pri su curios. ità."
+        },
+        {
+          "view": 23,
+          "text": "Chascun vesper, it videt li farmmastressa intrar in un chambre del dom, con du grand sitelles plen de lacte, e bentost, it audit un grand rumor escapar de ti ci chambre. Tam bentost quam li bruida finit, li femina retornat. Sempre esset li sam bruida inter li intrada e li surtida del mastressa. Pro quo? Qual strani animal esset in ti chambrel quel on nequande fat promenar in li prates?"
+        },
+        {
+          "view": 23,
+          "text": "Noi ja dit que nor litt ran esset tre curios e sempre serchat satisfar su curiosità. Ma, ti-ci vez-- quo far?"
+        },
+        {
+          "view": 23,
+          "text": "Alcun vesper in fine it remarcat que li mastressa obliviat cluder totalmen li porta del chambre-- Strax, strax, it saltat fro su poste observatori."
+        },
+        {
+          "view": 23,
+          "text": "Si vu vell har posset contemplar it hastant, hastant, apen reposant sur li terre, sempre in li aer quam un litt genie del contes, eant directmen li via! E quant li altri ranes spectat it, e li insectes inquisitent."
+        },
+        {
+          "view": 23,
+          "text": "litt, micri-piccol8; yun=giovine; digite=dito; spectar=guardare; ocules=occhi; mastressa=padrona; cuidar=curare; satisfar=soddisfare; chascun=ogni; vesper= sera; chambre-stanza; dom-casa; sitelle= secchio; sam-medesimo; bruida=rumore; inter-tra, fra; intrada-entrata; surtida-sortita; nequande-mai; serchar=cercare; ti ci vez-questa volta; quo=cosa; remarcar=osservare; obliviar=obliare; cluder=chidere; strax-subito, difilato; hastar-affrettarsi; apen= a pena; quam=come; eant=andando;",
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 24,
+          "text": "\"la ù it ea tant rapidmen? Quo evenit pro que it viagia talmen?\" Indifferent, it curret.....Qual joya quande it arrivat al intrada del lacteria! Quant su cordie battet fort e rapid! Un ultim sal ta e it es in li chambre!!",
+          "columns": 2
+        },
+        {
+          "view": 24,
+          "text": "Quant it es f risc e obscur. Li litt ran aperta grand, grand su ocules. Ma null bestie respira ci.Li rumor es provenient de un del machines quel es li homes tant usa!!--la quo es brilliant sub ti table--- un grand pott brun. E quo es in it?"
+        },
+        {
+          "view": 24,
+          "text": "E volent vider (vermen li farm-mastressa ha esset max distraet ho-vesper pro obliviar covrir li pott)it in un bell sal ta, cadet graciosmen, ma cadet ù? In li crem quel li femina just separat del lacte per su roncant machine."
+        },
+        {
+          "view": 24,
+          "text": "Povri litt ran: Quant it sternutat in li viscos liquid! Vide it agitant su debil pedes tot gluant! It vole sal tar, ma li bordes del pott es tro alt e li porm ente recade in li medie del horribil liquid. Quant tempore, con infatigabil coragie nor litt camarade luctat contra li terribil liquid. Li nocte ha venit, e li ran sempre continua su efforties, reposant solmen quelc secundes, ma recomensant su agitationes, quande li pesa de su corpore menacia portar it in li fund del pott."
+        },
+        {
+          "view": 24,
+          "text": "De extra it audi li concert de su sestras laudant li bell nocte, dulci e luminos, e cantant li plesur del vive! E ti cantes fa plu activ su coragie. Ma li nocte avansa. Li concert tace. Sol in li grand silentie, li plaudada del fatigat pedes contra li lacte es audibil. Li forties de nor litt heroe comensa diminuer--e it desespera...."
+        },
+        {
+          "view": 24,
+          "text": "ù=dove; ear-andare; evenir-accadere; joya=gioia; cordie-cuore; apertar-aprire; frisc=fresco; homes-uomini; table=tavolo; sub-sotto; pott=vaso; vermen=veramente; ho-vesper-stasera; covrir=coprire; just=proprio allor roncar-rantolare; sternutar-starnuti gluar-appiccicare; tro=troppo; medie-mezzo; luctar-lottare; nocte=notte; effortie-sforzo; quelc=qualche; menaciar-minacciar de extra-fuori; sestra-sorella; plesur-piacere; vive-vita; avansar=avanzarsi;",
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 25,
+          "text": "Ma quo eveni? Li medie contra quel it lucta ne plu es li sam. Per su constant effortie it ha changeat li medie. Nu it es plu sal id. Micri globules appari. Ancor un poc de coragie. Victorie! Li micri globules accumula se e li litt digites senti formar se un bloc compact. Bentost it es subtenet de consistent materie, sur quel it posse reposar...e pos quelc minutes, in victorios sal ta, nor ran a tt ine li bord del pott, li pedes ancor un poc yelbat del floccos de butre.",
+          "columns": 2
+        },
+        {
+          "view": 25,
+          "text": "Glorie al coragie quel victoriat li medie, pos patient, long e doloros lucta. Ma quant li victorie, pro to, sembla bon e quant nor joyos sympathic ran canta fort su hymne de salvation."
+        },
+        {
+          "view": 25,
+          "text": "Ex frances, trad.senioretta J.Colas,(F1"
+        },
+        {
+          "view": 25,
+          "text": "Li resignation es bon e necessi avan li general e del vive, ma pertù ù li lucta es possibil, li resignatior antie, inpotentie e indolentie velat. Ma"
+        },
+        {
+          "view": 25,
+          "text": "evenir-accadere; changear-cambiare; nu=adesso, ora; micri=piccolo; subtener=sostenere; quelc=qualche; attiner-raggiungere; yelbar-ingiallire; butreburro; pos-dopo; Semblar-parere; joyos-allegro, gaio; hymne-inno; 1ncia). nevitabil factes 1 es solmen ignorrlinck.",
+          "nextColumn": true,
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "view": 25,
+      "top": 658,
+      "title": "Humor",
+      "id": "art-ocr-25",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 25,
+          "text": "\"Pro quo vu es tam trist?\" - \"omnicos va mal. Mi fi.",
+          "columns": 2
+        },
+        {
+          "view": 25,
+          "text": "noforte, sufre pro mal de gurgul, e mi mari ta, qui canta, l"
+        },
+        {
+          "view": 25,
+          "text": "Un seniora ne posset dormir. Li doctor dat la un me( cament e dit:"
+        },
+        {
+          "view": 25,
+          "text": "\"Si vu va trincar to chascun mi-hor durant li nocte, vu men til matin.\""
+        },
+        {
+          "view": 25,
+          "text": "Voce ex li telefon:\"Tom Fones es malad e ne posse : nir al scol hodie.\" - Docent:\"Qui parla?\". - Voce:\"Mi patre.\""
+        },
+        {
+          "view": 25,
+          "text": "\"Esque Harold es mi de- mi-fratre?\"_\"Yeg!\"-\"Nu, ù : li altri demi?\""
+        },
+        {
+          "view": 25,
+          "text": "la, qui lude pia-. vulnerat su manu.\" 1 a dormir profund-",
+          "nextColumn": true,
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "view": 26,
+      "top": 123,
+      "title": "Anglo-american fanfaronada",
+      "id": "art-ocr-26",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 26,
+          "text": "Un angles fat vis i tar London de un americano. Illi associat.se por comprar in Berlin paper quel on fat venir de Stockholm e quel illi volet revendir in Paris. Quande l'angleso arrivat avan li Tower, ye li extremità del City subitmen il sentit se plen de superbità:\"Nor max old monument\", il dit al americano con patriotic emfase,\"li mures de ti fortification have un spessore de 30 pe."
+        },
+        {
+          "view": 26,
+          "text": "des, du secules esset necessari por constructer it...\""
+        },
+        {
+          "view": 26,
+          "text": "Li americano considerat li turre succussent li cap e ne semblant tre astonat.-\"Yes\", il dit finalmen,\"in New York noi vell har besonat 20 annus, ne plu, por far it\", e il pulsat li mach-gum al al tri latere de su bocc."
+        },
+        {
+          "view": 26,
+          "text": "Li angleso, un poc vexat, replicat nequo, e conductet su gast avan li catedrale Sant Paul:\"Nor maestro-ovre, nor marvel\"il explicat. Ma li americano ne regardat ti prolegomenes:\"In quant tempore?\" il questionat bruscmen."
+        },
+        {
+          "view": 26,
+          "text": "Li Londoneso idignat, ne posset impedir se levar li epoles:\"Ples regardar ti portale, vide ti turrette, milles de ovreros esset necessari\". Ti ci f re, cert inexact, nullmen astonat li americano.\"In Chicago\", dit il,\"noi have similes; on besonat solmen six annus....\" Li angleso invelopant se in su flegma quam in un mantel, respondet nequo, ma il se jurat stoppar tà lor promenada e ne plu provar far admirar alcun cos de ti ci inepto. --Subitmen li du mannes trovat se avan li Parliament(parlamental palacie) e li americano tamen ne tro facilmen astonabil stoppat por admirar ti vast palacie harmonios e massiv. \"Quo do es ti ci edificie?\"il questionat su amico. Con max natural visage li angleso anc regardat li Parliament e respondet:\"Yo ne save....noi vell posser questionar un policist\". Li Yankee tre astonat, regardat su guidero, \"vermen\", il dit,\"vu ne save quo to es? ti grand edificie???\" \"No\", li angles dit inmobil,\"it ne esset tà yer in vesper. Trad. L.M.Guesnet, Paris."
+        },
+        {
+          "view": 26,
+          "text": "Un capitan monstrat un bussol al seniora.\"Ma, capitan,\"illa dit,\"it indica solmen li nord; qualmen vu save, ù es li sud?\""
+        }
+      ]
+    }
+  ]
+}
