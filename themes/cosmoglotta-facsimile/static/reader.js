@@ -221,7 +221,11 @@ async function start() {
     $('#before').disabled = !index;
     $('#after').disabled = index === articles.length - 1;
     $('#byline').textContent = entry.authors.join(' · ');
-    const fragment = source.querySelector('#' + entry.section).cloneNode(true);
+    const original = source.querySelector('#' + entry.section);
+    // Keep independently addressable poems side by side when the panel has room.
+    const pair = original.closest('[data-poem-pair]');
+    const fragment = (pair && body.clientWidth >= 28 * parseFloat(getComputedStyle(document.documentElement).fontSize)
+      ? pair : original).cloneNode(true);
     fragment.querySelectorAll('.page-marker').forEach(node => node.remove());
     if (entry.parts) {
       // Preserve source IDs for bookmarks, quotations and subheading links.

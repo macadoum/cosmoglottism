@@ -24,7 +24,9 @@
     <a href="{{ reader.url|default(issue.facsimile_path) }}">Facsimile</a>
   </nav>
   {% endif %}
-  {% if issue.transcript is defined %}
+  {% if site.data.kosmoglott[issue.id] is defined %}
+  {% include 'kosmoglott.html.twig' with {doc: site.data.kosmoglott[issue.id]} %}
+  {% elseif issue.transcript is defined %}
   <div class="issue-body">
     <aside class="issue-side">
       <details class="contents" open>
@@ -85,7 +87,7 @@
     <p><a href="{{ issue.scan|default(issue.bibliography.source) }}">{{ issue.scan_provider|default('Plan de aparition') }}</a></p>
   </div>
   {% endif %}
-  {% if site.data.ocr[issue.id] is defined %}
+  {% if site.data.ocr[issue.id] is defined and site.data.kosmoglott[issue.id] is not defined %}
     <div class="reading ocr-supplement" data-pagefind-body data-title="{{ issue.title }}" data-period="{{ issue.period }}"
          data-series="{{ issue.series }}" data-year="{{ issue.year }}"
          data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">

@@ -1,0 +1,823 @@
+{
+  "articles": [
+    {
+      "id": "front",
+      "title": "Kosmoglott — Nr. 6",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "JURNAL SCIENTIC INDEPENDENT DE LINGUE INTERNATIONAL REDACTET IN LINGUE OCCIDENTAL"
+        },
+        {
+          "view": 1,
+          "text": "ORGAN DEL SOCIETÉ KOSMOGLOTT"
+        },
+        {
+          "view": 1,
+          "text": "Nr. 6 · Julí 1922"
+        },
+        {
+          "view": 1,
+          "text": "Abonement annual (valuta frances) 4.— Fr.",
+          "columns": 2
+        },
+        {
+          "view": 1,
+          "text": "Singli numero 0.50 Fr."
+        },
+        {
+          "view": 1,
+          "text": "Annuncias par qcm. 0.30 Fr."
+        },
+        {
+          "view": 1,
+          "text": "Publication de articules ne interessent redaction custa pro loc de 1000 litteres 6.— Fr."
+        },
+        {
+          "view": 1,
+          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs.",
+          "nextColumn": true
+        },
+        {
+          "view": 1,
+          "text": "DIRECTOR E REDACTOR E. de WAHL"
+        },
+        {
+          "view": 1,
+          "text": "REVAL, NIKITINSTRAD 10",
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-1-0",
+      "title": "Parte official. Li societé Kosmoglott.",
+      "authors": [
+        "Li Comité"
+      ],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "1 del Statute del societé:"
+        },
+        {
+          "view": 1,
+          "text": "Li Societé have quam scope:"
+        },
+        {
+          "view": 1,
+          "text": "a) li scientic e filosofic exploration del probleme de mondilingue in general e lingue international in particulari."
+        },
+        {
+          "view": 1,
+          "text": "b) li critica de provas de solution del nominat probleme."
+        },
+        {
+          "view": 1,
+          "text": "c) i incoragement de novi experimentes e lor autores."
+        },
+        {
+          "view": 1,
+          "text": "d) evocation de interesse del publica al prohleme in general e al singli labores in partieulari."
+        },
+        {
+          "view": 1,
+          "text": "Rem. Li societé ne have quam scope propaganda de un lingue special."
+        },
+        {
+          "view": 1,
+          "text": "Omni interesset persones, e specialmen autores e autonomi laboratores del L. I, queles in li periodicos del special systemes ne have possibilité exposir su idées, trova un revue inpartial in li jurnal, Kosmoglott, organ independent del societé, in quel omni opiniones es liber. — On posse scrir articules in li principal lingues de Europa e in omni lingues international, queles es comprensibil sin studia, anc in Esperanto, Ido, e su variantes."
+        },
+        {
+          "view": 1,
+          "text": "Li membres recive omni publicationes del societé gratuitmen, ma pays por postal spensas li valore de 10 response-cupones in li lande del membre. Membres missent al altri membres del societé su publicationes gratuitmen es liberat del supre nominat payament. Max bon on misse moné per bancnotes in epistol registrat,"
+        },
+        {
+          "view": 1,
+          "text": "Li societé Kosmoglott invita omni persones interesset in un scientic solution del question de L. I. adherer al union „Kosmoglott“, qui junte in se adherentes de omni systemes."
+        },
+        {
+          "view": 1,
+          "text": "Annucias de adherentie ples directer al secretariatu del Societé: Ni-LiComité. kitinstrad 10, Reval, Estonia."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-1-1",
+      "title": "Parte inofficial. tri basis de lingu inter-european.",
+      "authors": [
+        "nik yucmanof"
+      ],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "(skript in etem.) eks 400 sistem de pasigrafi et pasilali solo un part es plus aut minus proksim a ideal de un lingu inter-european, cercat (e sh) per autor anonim de, via a lingu european“. da, esp-o“ al, interlingua“ nos trov seri long de sistem konkurant et plus aut minus simil a latin et altru"
+        },
+        {
+          "view": 2,
+          "text": "lingu roman, per suo leksik et struktur. ma eksist tri basis aut un basis triupl, an ki debi sta un lingu inter-european de futur, kual, suitant legend de popul rus, nostro planet sta an tri, balen“ (lat. cet-aceæ imposs #* me set, el me konfes, ke nul-hom rekognosk ceta in meo form ultrafonologik !). ist tri basis es etemisn:, automatism et dinamiko-internasionalism (tri nov et kurajos neologism."
+        },
+        {
+          "view": 2,
+          "text": "etemism es „ekonomi tempor, energi, medi!“ — prinsipi, ki me trov, elaborant imperativ energetikal ostvaldian in aplik a problem kosmoglotik. id postul korelat sever de „volapük“ clayerian : un liter — un son; me propos sistem alfabetik de e. p. foster (simil, ident a id de beermann et bauer), ubi e.sb, 3-zh(i frans),s semper sine vok (ss); x et q es usabil pro „kh“ et „ng“ de foster, ma tal son ne debi eksist in interlingu. ortografi latin es simplifikabil per skem suitant: C C’ CH Œ PH Q RH SC, SC’ T’ TH X Y Z CC CC’ RR."
+        },
+        {
+          "view": 2,
+          "text": "sk s t ks i s k ks r... e k s k e f k r gramatik es deskriptiv: plural(mult amik, plur kaval,10 mark), gener (lo italian, fa italian), preterit (me fe skript), futur (me va lekt), imperativ (ples apert!), kondisional (eks lingu slav: me bi am), infinitiv in kasu de nesesitat (to ekspekt): on kompar form, bene pronunciabil pér omni popul, ma ultra-long: kamaradulo, kamaradino, et form, imposibil pro rus ef plur altru popul: amiko, amika, a form, ekui-komod pro omni: lo amik, Ia amik! et form verbal amas, amos, amis, amus, imposibil pro bok (or) de rus, angl et portugalian, a form ekui-komod: am, le am, va am, bi am!"
+        },
+        {
+          "view": 2,
+          "text": "automatism es tendensi a Jeksik sine arbitri individual. peano aksept leksik latin ko omni arkaism ; tcecixin rekomend leksik anglo-fransogerman ko prerogativ kunntitativ, ki anihil parol internasional: aqua wasser:o, okul —- ey:o, nov neuffa! me propos selekt solo radik et parol, akseptat in usu german (, fremdwôrterbuch“) et rus (, slovar’ inostranoïx slav“), ergo: element greko-roman. selektat (durant epok long!) per literatur germano-slav! pro eksempl, aqua (lat. aqua) eksist in aqua-vit, aqua-tint, aqua-marin et plur altru ksenologism german et slav. ergo, akva es pleni-european, inter-european, + internasional! ma, fingro“ de esp-o et ido,. finger:o“ de nepo ne es in leksik roman et slav, nbi nos trov digit-al, trovabil et in leksik germano-slav. ma on né pot dik, ke radik german es, veto“-isat: me prefer foks a „vulp“ et blind a „siek. coeeum...“ per-ke omni rekognosk id in foks-terier, foks-trot, blind-aj, tren blindat ets.: radik slav es in favor ne-grand : on Kognosk solo plur (ne mult\") kasu, p. e. pogrom, vodka, samovar, ukas, soviet. ma ne semper nos pot trov tal parol inter-european ; si nos ne frov, nos kompos id eks element, internasional“, de ubi — form de „inf.-ism dinamikal*: a’ pencil, f crayon, g’ (blei-)stift, r/ karandacgrafit-ik (propos de inj. v. petracevitc), a’ bed, f lit, g/ bett, r’ kroval dormi-et (kp. kuc-et. couchette), a’ stocking, f’ bas, g/ strump, r/ teulok kals-et (kontra kals-on). a‘ phonetician?, f/ phonéticien, g phonetiker, r fouetik - fonetik-ist aut... fonolog! si un parol „lolapükoid* es intelektibil sine pre-studi, id ne plus es, volaptikik, ma simplemente un kasu de int.-ism dinamikal, ki pas in nostro serebr trans sentr de zamenhof, si sentr de peano ne don pas-permis!"
+        },
+        {
+          "view": 2,
+          "text": "tri basis, eksposat per me in ist artikul, es meo, strategi“ kosmoglotik: meo, taktik“ es ido: fanatism et anti-perfektism de esp-o puls omni spirit liberal a ekskomunik; labor isolat, sine amik numeros, es kuasi ne-desiderat in nostro epok: ma in ido et idistaro me trov sosietet kultural. ki reform lingu et ne es inamik de altru sistem konkurant. et me labor pro ido, komposant leksik, mult artikul ets, sperant, ke kongres 5-im de 1925 aut 10-im de 1930 va aksept totalitat aut part de neoreform."
+        },
+        {
+          "view": 2,
+          "text": "nik yucmanof, petropol, 4. 6 22.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-3-0",
+      "title": "Tres progressus in lingua internationale.",
+      "authors": [
+        "Pinth J. B."
+      ],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "(script in Interlingua.)"
+        },
+        {
+          "view": 3,
+          "text": "Grammatica de Volapük (1879) habe declinatione synthetico et conjugatione synthetico, formato per praefixos et suffixos. Verbo indica persona et pluralitate. Vocabulario deforma quasi semper voces de linguas naturale."
+        },
+        {
+          "view": 3,
+          "text": "1, Grammatica de Esperanto (1887) es progresu grande in simplification de lingua internationale. I! elimina formatione synthetico de genitivo et de dativo, supprime praefixos de conjugatione. et verbo indica nec persona nec pluralitate. Esperanto adopta voces plus naturale pro vocabulario, sed saepe deforma illos. Multos de suo voces non es internationale, sed electo secundum arbitratu ex linguas diverso. Per suppressione de praefixos in conjugatione, radices de verbos mane plus cognoscibile, et mechanismo fi minus complicato."
+        },
+        {
+          "view": 3,
+          "text": "2 Secundo passu in via de progressu es facto per Ido (1907). I supprime, sicut in multo linguas classico, etiam suffixo de accusativo ; voces de suo vocabulario es plus internationale quam illos de Esperanto, sed non semper sine alterationes, etiam orthographia de illo es meliore. 3, Tertio passu grande es facto per Interlingua 1910, qui supprime etiam suffixos de conjugatione. Esperanto et Ido, ad instar de Volapük. conserva conjugatione synthetico, qui, per suo sufixos arbitrario. deforma plure milles de voces naturale et es etiam minus facile. Propter tot deformationes, conjugatione synthetico es in lingua internationale nune rejecto de scientia. Interlingua, Occidental ete. adopta voces internationale sine deformar illos, et habe solmen 2—4 suffixos de conjugatione, per que aspectu de verbos naturale non fi mutato (-r, -nt, -L Ido habe 21). Verbos mane plus cognoscibile, et conjugatione fi plus facile. Vero fautores de lingua internationale debe relinquer conjugatione synthetico, damnato ad morte, et debe transir ad systema cum conjugatione analytico. Lingua sinico (D. chinesisch), Jocuto per 350 millione de homines, habe conjugatione completomen analytico. Illo ute nullo suffixo de conjugatione, et tamen es lingua claro, in que omne vocabulos mane semper tale, quale illos es scripto in vocabulario, sine mutilatione, et sine additemento. Praefixos et suffixos de conjugatione es compensato per parvo adverbios non variabile."
+        },
+        {
+          "view": 3,
+          "text": "Luxemburg, Casinostr."
+        },
+        {
+          "view": 3,
+          "text": "Pinth J. B.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-3-1",
+      "title": "Rectification.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Noi recive secuent rectification (scrit in Occidental) ye occasion del frase :,si li bolchevism va triumfar it va constructer un nov cultur Esperantal“ in Nr. 3 de K."
+        },
+        {
+          "view": 3,
+          "text": "In nome de Viennes commudistic section de, Emancipanta Stelo* mi peti vos prender adnota li sequent correction."
+        },
+        {
+          "view": 3,
+          "text": "Un esperantan culture ne es fundat. Li bolchevism favore li mundlinguistic movement, ma ne prefere nulmen Esp. Nu es un commission de studies occupat adoptar un official lingue auxiliari por li 3-im Internationale. In li communistic movement l’Espo have solmen tre minimal importantie e Ido have hodie almen tant adherentes quam Espo inter Bolchevistes, malgré li, tal-nomat“ plu aristocratic aspect p. e. „instructiva, nationo“ ete,*) „Noi spera que li bolchevic commission de studies va decider-se por un systema tre proxim al Occidental. Noi nega l'opinion que Hi bolchevism represente l’Espo, quam ne respondent a! factes."
+        },
+        {
+          "view": 3,
+          "text": "Cun cordial manupression Vor Duval-Dampierre."
+        },
+        {
+          "view": 4,
+          "text": "Resp. Noi joya audir que li proletarial movement have un commission de studies por li L. I. e ne es jurat in un special systeme, ma studia fi tot movement.It vell esser bon, si ti commission vole concordar su labores con li altri grand organisationes con li sam scope, quam: Liga de Nationes, Association de academies, International Research Council, American, British e Italian societés de avantiamente de scienties, é altri."
+        },
+        {
+          "view": 4,
+          "text": "Red.",
+          "signature": true
+        },
+        {
+          "view": 3,
+          "text": "*) In Ido ne existe paroles instructiva, nationo, ma instrukltiva, nacioneo in aspectu min aristocratic. Red.",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-4-1",
+      "title": "Senior Peus accepte.",
+      "authors": [
+        "E. W."
+      ],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "Mi joya annunciar que Sr. P. accepte li proposition fat a il in Nr. 4, editer un brochurete con textes parallel in German, Ido e Occidental. To va esser un bon comparation por li comités explorativ. E. W."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-4-2",
+      "title": "Lingual Questiones. Mi e yo (io)",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "M1e yo (lo)(in un dialectspecial)."
+        },
+        {
+          "view": 4,
+          "text": "A1 facte de mt subj. ne manca-ri qui opose-ri ti de fo regim, fundant se in que mult persones dice, p. e in mi lingue: „Yo m'agrada“ (it place « me (io)„Vina a io“ (veni a mi)... Vo vole evitar combinationes a io, de lo... ma un poc post vo ja no secue sam criteri con pronomine tu — te, dint a tu, de tu... formes ne minu rar. Vo di-ra que tu es minu usat, ma to es question de gust, de mode, e probabilmen li pronomin tu esse-ra semper usat in literature, in amicitá, in religion... e V. fa-ra tre bon ne proscrint, ni limitant su usu."
+        },
+        {
+          "view": 4,
+          "text": "J. Rosselló-Ordines.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-4-3",
+      "title": "Conjugation analitic o sintetic.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "plu proprimen in nor casu, prepositiv o pospositiv, al unesim de queles io ne augura tam bon successes quam vo crede. Nor cultur, nor evo-Jution latin ne exi de sam loc quam exotie lingues, ex-e Chines."
+        },
+        {
+          "view": 4,
+          "text": "L'eror, apare a me, es que on ha credet de part de mults que il dit sist. analitic consiste-ba solmen in aliger quelc prefixes anteverbal (quasi sempre in pugna con tradition e genie latin), e que existe-ba alii procediment analitic quam ti prepositiv."
+        },
+        {
+          "view": 4,
+          "text": "Omnes dialectes novilatin...ha conservat solmen simplificat principal caracteres de conjugation desinential... Camino do es ben definit: simplificar, regularisar conjug. latin-roman, ma ne cambiar it von exotie adimentes..."
+        },
+        {
+          "view": 4,
+          "text": "Si alqui adoptant sistem anal. pospositiv forma-ba amar fe, amar Va, amar vell*) vo anc ne have-ri ration invocar idee de barbarisme v desfiguration. De ci a mi casu, un passu... Io adopto sist. analitic pospositiv ama-vi, ama-ra, ama-ri. J. Rosselló-Ordines."
+        },
+        {
+          "view": 4,
+          "text": "Resp. Paroles Va vell fe ne es prefixes ma auxiliares, samli quam ha, contra quel Sr prof. R. O. ne protesta. Ti procedentie ne es exotic proque it es observat ne solmen in À ma anc in notori roman dialectes, do ne posse esser contra li spiritu de latin. Li metode separar li sufixes final ne va haver plu probabilitá de existentie quam li famosi apostrofes de Dr. Zamenhof in su du unesim libres. In S mem li pronomines personal ha juntet se al verbe, lo sam ha occaset in R con li reflexive. In general conjugation analytice 0 syntetic es forme de guste. Mi personalmen"
+        },
+        {
+          "view": 5,
+          "text": "trova li system analytic plu clar e plu facil e productent minu barbarismes in li verbal formes (compar. fa-vi o face-vi, di-vi o dice-vi) plu repugnant al genie latin quam,va serir“. To mi posse dir proque mi durant pluri annus ha practicat mu system Auli simil a ti de Sr R. O. (compar. Progres 1906 e Correspondense International 1908).*)"
+        },
+        {
+          "view": 5,
+          "text": "Li max bon metode constatar, quel systema es plu bon es usar it in correspondentie, publicationes e in jurnales. Quo es bon, va esser secuet del altri scritores e talmen va expander se."
+        },
+        {
+          "view": 4,
+          "text": "*) In lingues roman es formes futural — contractiones de infinitiv + indice. de auxiliar haber — formes temporal posposit.",
+          "footnote": true
+        },
+        {
+          "view": 5,
+          "text": "*) Talmen Auli existe ja in 1906 e ne in 1910 quam nota Prof. Guérard in su historie.",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-5-1",
+      "title": "Recepter, reciver.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "Sr. Gerald A. Moore questiona pro quo reciver e ne recepter, suggestet per reception."
+        },
+        {
+          "view": 5,
+          "text": "Resp. Mi usa anc recepter, ma con un poc altri sense."
+        },
+        {
+          "view": 5,
+          "text": "re e iver -.A to get, to receive, D erhalten, bekommen, F recevoir, R non recepter — À to receive, to take, D empfangen, recipieren, aufnehmen, R (p accepter A to take, to accept, D annehmen, R npníumatb, co-Re cepter have un sense plu official, plu sciential, evident in li derivates: Ples comparar F ré e eptif, ré e eption, ré e epteur apu réceveur, recette."
+        },
+        {
+          "view": 5,
+          "text": "Ma it es comprensibilmen solmen un predilection personal. Forsan li futur academie va abolir reciver e contentar-se con recepter, quel es naturalmen total just Solmen it have tro mult senses, e to on ne ama in li tempores de Esp-o."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-5-2",
+      "title": "Preterit -v.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "Mi senti li manca de un suffixe por indicar li Preterite. Forse =v vell es plu bon quam -t, nam it es convenient anc por li imperfect. Proque omni lingues Romanic e Germanic bave un tal suffixe, mi opine que anc li L. I. deve haver it."
+        },
+        {
+          "view": 5,
+          "text": "G. A. Moore.",
+          "signature": true
+        },
+        {
+          "view": 5,
+          "text": "Res p.Mi ne ama li suffix -y."
+        },
+        {
+          "view": 5,
+          "text": "Ît ha perdit se in li evolution in li perfect totalmen. In li imperfect it ha restat in Italian official, ma in li progresset lingues it ha desaparit, in F e Valac totalmen, in S. P. e Prov. it es solmen in li unesim conjugation, in li altri it ha desaparit. Samli it ne existe plu in li dialectes Italian: Sardin, Logudoresi e Campidanesi. — It appare me esser contra li direction de evolution lingual reintroducter -v. In ti occasion mi vell preferer li forme proposit ante ge Sr. M. -t — participie, quel on posse considerar quam contraction del form de perfect: mi amat — mi ha amat. In general mi ne posse comprender li manca de Sr. M.: mi fe amar, mi ha amat, mi ha hat amat, mi ha esset amant etc. Esque vermen it ne es ancor sufficent? Li sol casu u li conjugation analytic posse esser un poc pesos, es in li verbes auxiliari: mi fe esser amat, mi fe posser amar, ma noi have tal formes anc in li lingues F e A."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-5-3",
+      "title": "Fut : va cómpra.",
+      "authors": [
+        "E. W."
+      ],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "In general esque ne es plu bon omisser li infinitiv-suffixe in li future e condit.? va cómpr a, vell á ma es plu curt e plus pregnant quam va compr ár etc. Es plu bon haver li tonic accentu super li radic."
+        },
+        {
+          "view": 5,
+          "text": "G. A. Moore.",
+          "signature": true
+        },
+        {
+          "view": 5,
+          "text": "Resp. Professor Guérard, li autor del libre, History of the International Language Movement“ criticante Esperanto, di, que inaccentuat sillabes as, is, os, us va haver li tendentie intermixter se e talmen perdir"
+        },
+        {
+          "view": 6,
+          "text": "susense. Mi va dir lu sam priv a e ó m p r a.On ne posse haver du uccentes super du syllabes vicini, e talmen,va“ va perdir su accente. Ples observar que just li lingue angles, quel accentua li radica e ne li flexion, ha perdit omni flexiones e ha transit a conjugation analytic por posser posir li secentu su li flexion, i. e sur li auxiliare,1 shall go“. Occidental in su construction general es novilatin e suffix-accentuat, e li proposition de Sr. M, mi time, vell introducter un misstylie in li spiritu del lingue, quam appare me. Ma mi posse errar."
+        },
+        {
+          "view": 6,
+          "text": "In tal casu on vell forsan far ane li infinitive in metode anglo-valac per preposition A to, Val a, quam fa Peano in Interlingua, qui usa de. Forsan vell convenir un preposition do, compromiss inter to e de, ma tande on vell dever accepter anc un regul que do desapari pos li auxiliares p f es, va, ve 1 l, f e, mey e pos verbes posse, vo i e e forsan ancor quele, In tal casu nos styra in li direction opposit ad Esp-o e aproxima nos a etom de Sr, Ynushmanow, un prove de quel lingue li letores trova in li present Nr."
+        },
+        {
+          "view": 6,
+          "text": "Ta omni finales es completmen abolit, e on nu ja tutmen ne posse distin'er substantives, adjectives, verbes ete. (Tamen li articul de Sr. Y. ts tutmen comprensibil, un argument que li finales de Esp. es totalmen superflu)."
+        },
+        {
+          "view": 6,
+          "text": "Mi opine tamen que omni extremes es temporari e li veri via es sempre li medial. On ne posse sin grav inconvenienties e rupturas secuer li principie radical e rigorosi de finales absolutmen definit, quam in Esperanto, ma anc li complet abolition, quam in etem e in Universal de Dr, Molenar, ducte ad desclaritäs. Pro to mi pensa que Hi romamie form del infinitive in r es a conservar, anc in li formes composit cony a, y e 11 etc. - Ma it es certmen un question principal, quel va oveupar Hi commissiones de elaboration de un L. I. In omni casu it es necessi provar e experimentar, e pos informar nos pri lor resultates."
+        },
+        {
+          "view": 6,
+          "text": "E. W.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-6-1",
+      "title": "Recensiones.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "Neolatine."
+        },
+        {
+          "view": 6,
+          "text": "Un nov prova reviventar latin, ma con quele particularitás novi, de queles li max typic es li introduction del genitiv saxon ye ’s.Ma quo distin'e it del egal form in altri lingues, quam A. D, es que it es postpositiv: ne patre’s dome ma dome patre's, Proque s nu es occupat, li plural e ha li finition a o ia ; li singulare de omni nomines es ye e. Generes es distin'et per articules lo e la. Gradation du adjective per ior, -issim Conjugation : Infinitive — latin; Presente —, pur radica, Preterit — ba: Future analytic con prefix (auxiliare) f ore, Passiv adjunte r. infinitive ri Adverbia —- um. — Vocabularium del latin classic."
+        },
+        {
+          "view": 6,
+          "text": "Li foliete es recivibil che G, Semprini. R. Università. Bologna."
+        },
+        {
+          "view": 6,
+          "text": "Nov latin logui, de Karl Pompiati, Vienna 1918."
+        },
+        {
+          "view": 6,
+          "text": "Quelc exemples: homi home, homo — mascul, homa femina, homo eunue home 1 1 i infant, home 1 1 o garson, h e me lla.... flicca, home 1 1 u 1 i infantete, homia homanité, hometi popul-finition — u i coses productet ex o per, ferruiferral'a, pingui pictura, e pieturese pinguin!"
+        },
+        {
+          "view": 6,
+          "text": "Mai habe bel legoris mi have bell libres,"
+        },
+        {
+          "view": 6,
+          "text": "In general un intéressent e ingeniosi system, etsi fort artitrari, ma mult coses bon remarcat a habilmen aplicat. Malgré to hodio apene usabil. Si aparit strax pos Volpiik, vell haver successe. BE. W."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-7-0",
+      "title": "Nepo.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 7,
+          "text": "La transcription latine de ce texte russe („Nepo russe“) est faite selon le système adopté par les sociétés savantes Russes: Géographique, Entomologique etc. Le texte de la traduction est écrit en Nepo International (une variante d’Esperanto). Pour comprendre le texte en Nepo suffit avoir les dictionnaires et savoir la grammaire d’Esperanto avec une règle nouvelle: un, deux, trois points devant la terminaison signifient que le mot est pris de la langue française (.), ou allemande (:), ou latine (:.). L’adresse pour les informations sur la transcription et le Nepo: Petrograd (Russie). Vas. Ostr., 10 ligne, Nr. 29, Vsevolod Tsheshichin."
+        },
+        {
+          "view": 7,
+          "text": "Всем, всем, всем!",
+          "runs": true,
+          "columns": 3
+        },
+        {
+          "view": 7,
+          "text": "Россия живет под знаком интернационализма. Пора ей бросать письмо на гражданке Петра I, переходить на латиницу и пользоваться общепонятным всемирным языком Непо (вариантом Эсперанто)!"
+        },
+        {
+          "view": 7,
+          "text": "Al vesj-oj, vesj-oj, vesj-oj!",
+          "runs": true,
+          "nextColumn": true
+        },
+        {
+          "view": 7,
+          "text": "Rossija-o zhitj-as pod znak-o de internatzionalizm-o. Pora (estas) al ona brosatj-i pisjmo-on na grazhdanka-o de Petr-o I, perechoditj-i na latinitza-o i poljzovatsja-i per obstsheponjatnyj-a vsemirnyj-a jazyk-o Nepo (variant-o de Esperanto)!"
+        },
+        {
+          "view": 7,
+          "text": "Al chiuj, chiuj, chiuj!",
+          "runs": true,
+          "nextColumn": true
+        },
+        {
+          "view": 7,
+          "text": "Russie.o vivere:.as sub signe.o de internationalisme.o. Estas temps.o por shi abandonner.i scriptura:.on je alphabet.o civil.a de Petrus I, transire:.i al alphabet.o latin.a kaj profiter.i commun.e-intelligible.an universel.an langue.on Nepo (variante.on de Esperanto)!",
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-7-1",
+      "title": "Nor Criticantes.",
+      "authors": [
+        "E. W."
+      ],
+      "blocks": [
+        {
+          "view": 7,
+          "text": "L In L'Esperanto nr. 5 Sr G. Meazzini seri:,Li jetas a omni leentes (sic!) nelojalan prejudicialon kontrau la Esperantistoj, 1) Qualmen on pronuncia li parol sic? esque sits?! segun li regules de Esp-o? o per qual maniere li ininstructet Esp-ist posse saver it, que ci on deve pronunciar sik” 2) Li parol, leentes“ quel Sr M. apostrofa talmen es li participie del verbe occidental leer, quel es in Esp, legi“, e leentes — legantoi. Ti formes appare a Sr Meazzini risibil."
+        },
+        {
+          "view": 7,
+          "text": "To memora me un, aperçu“ de Prof. Guérard :, Quande Senator Lafontaine fe leer avan li Liga de Nationes quelc frases in Esperanto, li presentes fe rider.8 Si Sr L. vell haver leet it in vice de Esperanto in un natural min conosset lingue, p. e. ruman o hungar, ili vell haver ridet ancor plu.“ Nu, Sr Meazzini! li form leer es purmen hispan (!), quel lingue possede anc li form leedor! Tre comic!"
+        },
+        {
+          "view": 7,
+          "text": "3) In recompensa li Esperanto de Sr M. es ane tre comic, e un fundamentisto vell dever plu secuer li bon exemple del, Kara majstro quel scri antaujugho e ne, prejudicialo“, quel porol tutmen ne existe in Esp. e es fals segun li regules de Esp."
+        },
+        {
+          "view": 7,
+          "text": "4) Un prejudicie on anc ne posse nominar mu critica, proque un prejudicie on posse haver ante conosser un afere, e ne pos quam on ha parstudiat it. Nu, forsan Sr. M. save, que pos Grabowski mi es li duesim autor de un librete in Esperanto. — Ma tande mi ha esset yun. Do mu hodiari judicie es plu un pos judicie, e ne un pre judicie."
+        },
+        {
+          "view": 7,
+          "text": "6) Mu judicie ne posse esser inlojal, proque mi ne es adherent del system Esperanto depos li conosset votation de 500 persones, quel ha stabilisat Esperanto contra progressu, i. e. ja 30 annus."
+        },
+        {
+          "view": 7,
+          "text": "Sr. M. persecue :, Kio ne havas fundamenton, ne povas longe stari."
+        },
+        {
+          "view": 8,
+          "text": "Nu, Occidental! have anc su fundamente: li paroles international. Ti fundamente es plu stabil quam li decretes di Dr. Zamenhof*) quel postula que on mey dir fnternacta in vice de International. Occidental apoya se sur li acustomation de 900 milliones Europanes e Americanes. Esp-o vole fortiar les parlar contra nature e custome. Noi va vider, qué vu esser plu fort, li dictatura de Esperanto o li inertie del 900 milliones. -— H. Contra li articul de P. St, in E. T. li comité del societé Kosmoglott ha misset un rectification a li nominat gazete, e pro to mi ne va"
+        },
+        {
+          "view": 8,
+          "text": "E. w. parlur ci de it."
+        },
+        {
+          "view": 8,
+          "text": "*) quem personalmen mi ha sempre alt estimat quam hom e genie.",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-1",
+      "title": "In afere propri.",
+      "authors": [
+        "E. de Wahl"
+      ],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Con plesure mi constatar que li miscomprension relatent al „XIV Kongress de Experanto* es anullat e mi joya incontrar li samideanos do Esperanto ye occasion de lor festa. E. de Wahl."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-2",
+      "title": "Gazetes e Jurnales.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Arguso Nr. 8."
+        },
+        {
+          "view": 8,
+          "text": "Bizantio, Marto-Aprilo 1922."
+        },
+        {
+          "view": 8,
+          "text": "Roletin Comercial Nr. 7 Chiapas-Mexico, con mention de Kosmoglott. Fugenia Nr. 16."
+        },
+        {
+          "view": 8,
+          "text": "Export Esperantist Nr. 5."
+        },
+        {
+          "view": 8,
+          "text": "La Intershangho Nr. 5."
+        },
+        {
+          "view": 8,
+          "text": "La moderna Edukisto Nr. 3."
+        },
+        {
+          "view": 8,
+          "text": "L'Edukero Nr, 5,"
+        },
+        {
+          "view": 8,
+          "text": "Libero Aceordo Nr. 299."
+        },
+        {
+          "view": 8,
+          "text": "L'idisto Katolika Nr. 61-62, 63-64. Linguo Internaciona Nr. 5."
+        },
+        {
+          "view": 8,
+          "text": "Oriental idisto Nr. 2."
+        },
+        {
+          "view": 8,
+          "text": "Sennacieca Revuo Nr.9, con mention de Occidental, ma sin nomine de nor Jurnal."
+        },
+        {
+          "view": 8,
+          "text": "The British Esperantist Nr. 207. Wiener Blätter für die Freunde der Antike, Juni-Juli. English, May 1922,"
+        },
+        {
+          "view": 8,
+          "text": "Esperantista Junularo Nr. 8."
+        },
+        {
+          "view": 8,
+          "text": "La Feuille, Juin 1922."
+        },
+        {
+          "view": 8,
+          "text": "La Nova Epoko, Junio 1922, Moskva. La Policisto Nr. 2,"
+        },
+        {
+          "view": 8,
+          "text": "Svensk Polis-Tidning Nr. 13, 20, 23."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-3",
+      "title": "Henk Bylsma",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Henk Bylsma, Ackersdijkstraat 116-a Rotterdam, Nederland, vole comprar libres, brochures, vocabulariums, revues, critics, e. c. pri omni lingue international, surtut pri li natural lingues international."
+        }
+      ]
+    }
+  ],
+  "regions": [
+    [
+      0,
+      1,
+      25,
+      15,
+      980,
+      307
+    ],
+    [
+      1,
+      1,
+      25,
+      310,
+      980,
+      797
+    ],
+    [
+      2,
+      1,
+      25,
+      798,
+      980,
+      956
+    ],
+    [
+      2,
+      2,
+      25,
+      72,
+      980,
+      953
+    ],
+    [
+      3,
+      3,
+      25,
+      66,
+      980,
+      619
+    ],
+    [
+      4,
+      3,
+      25,
+      620,
+      980,
+      919
+    ],
+    [
+      4,
+      3,
+      25,
+      920,
+      976,
+      947
+    ],
+    [
+      4,
+      4,
+      25,
+      66,
+      980,
+      192
+    ],
+    [
+      5,
+      4,
+      25,
+      193,
+      980,
+      311
+    ],
+    [
+      6,
+      4,
+      25,
+      312,
+      980,
+      509
+    ],
+    [
+      7,
+      4,
+      25,
+      510,
+      980,
+      921
+    ],
+    [
+      7,
+      4,
+      25,
+      922,
+      976,
+      952
+    ],
+    [
+      7,
+      5,
+      25,
+      69,
+      980,
+      192
+    ],
+    [
+      8,
+      5,
+      25,
+      193,
+      980,
+      468
+    ],
+    [
+      9,
+      5,
+      25,
+      469,
+      980,
+      779
+    ],
+    [
+      10,
+      5,
+      25,
+      780,
+      980,
+      931
+    ],
+    [
+      7,
+      5,
+      25,
+      932,
+      976,
+      946
+    ],
+    [
+      10,
+      6,
+      25,
+      74,
+      980,
+      532
+    ],
+    [
+      11,
+      6,
+      25,
+      533,
+      980,
+      942
+    ],
+    [
+      12,
+      7,
+      25,
+      72,
+      980,
+      494
+    ],
+    [
+      13,
+      7,
+      25,
+      495,
+      980,
+      956
+    ],
+    [
+      13,
+      8,
+      25,
+      70,
+      980,
+      240
+    ],
+    [
+      14,
+      8,
+      25,
+      241,
+      980,
+      373
+    ],
+    [
+      15,
+      8,
+      25,
+      374,
+      980,
+      774
+    ],
+    [
+      16,
+      8,
+      25,
+      792,
+      980,
+      921
+    ],
+    [
+      13,
+      8,
+      25,
+      775,
+      976,
+      791
+    ]
+  ],
+  "sha1": "a41c026d2ea8839321f78b2a6b5625328b90c81f",
+  "labels": [
+    "Págine 33",
+    "Págine 34",
+    "Págine 35",
+    "Págine 36",
+    "Págine 37",
+    "Págine 38",
+    "Págine 39",
+    "Págine 40"
+  ]
+}

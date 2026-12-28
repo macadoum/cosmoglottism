@@ -1,6 +1,7 @@
 // Apply the same editorial decisions to the compact facsimile export and pilot.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { parseHTML } from 'linkedom';
 
 const read = file => JSON.parse(readFileSync(file, 'utf8'));
 const write = (file, value) => writeFileSync(file, JSON.stringify(value));
@@ -68,6 +69,37 @@ function boundaries(base,id,doc,map) {
 
 export function reviewReaders(base) {
   if (!existsSync(join(base,'catalog.json'))) return;
+  // The facsimile and continuous reading must use exactly the same text.
+  for (const [id, edition] of Object.entries(read('data/kosmoglott.json'))) {
+    const file = join(base,id,'issue.json');
+    const doc = read(file);
+    const zoneFile = join(base,id,'zones.json');
+    const index = join(base,id,'index.html');
+    const { document } = parseHTML(readFileSync(join(base,'..',edition.path,'index.html'),'utf8'));
+    const text = document.querySelector('.transcription');
+    if (!text || text.querySelectorAll('section').length !== edition.articles.length ||
+        !doc.articles.every(a => text.querySelector('#'+a.id)) || doc.pages.length !== edition.pages.length)
+      throw Error('Kosmoglott: incomplete transcription for '+id);
+    text.querySelectorAll('.page-marker').forEach(el => el.remove());
+    text.removeAttribute('data-pagefind-body');
+    text.setAttribute('data-pagefind-ignore','all');
+    doc.notice = edition.notice;
+    doc.articles = edition.articles.map(({id,title,authors}) =>
+      ({id,section:id,title,authors,kind:id==='front'?'masthead':'section'}));
+    for (const [i,page] of doc.pages.entries()) {
+      if (page.label !== edition.pages[i].label || page.view !== i+1) throw Error('Scan order '+id);
+      page.key = page.view;
+    }
+    const html = readFileSync(index,'utf8');
+    const marker = '<template id="source">';
+    const pos = html.indexOf(marker);
+    const end = html.indexOf('</template>',pos);
+    if (pos<0 || end<0) throw Error('Missing template '+id);
+    writeFileSync(index,html.slice(0,pos+marker.length)+text.outerHTML+html.slice(end));
+    write(file,doc);
+    write(zoneFile,{...read(zoneFile),zones:edition.zones});
+  }
+
   for (const [id, config] of Object.entries(read('data/article_groups.json'))) {
     const file = join(base,id,'issue.json');
     const doc = read(file);

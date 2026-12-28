@@ -1,0 +1,743 @@
+{
+  "articles": [
+    {
+      "id": "front",
+      "title": "Kosmoglott — Nr. 1",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "JURNAL SCIENTIC INPARTIAL DE LINGUE INTERNATIONAL"
+        },
+        {
+          "view": 1,
+          "text": "ORGAN DEL SOCIETÉ KOSMOGLOTT, NIKITINSTRAD 10, REVAL, ESTONIA"
+        },
+        {
+          "view": 1,
+          "text": "Nr. 1 · Februar 1922"
+        },
+        {
+          "view": 1,
+          "text": "Abonement annual 4.— Fr.",
+          "columns": 2
+        },
+        {
+          "view": 1,
+          "text": "Singli numero 0.50 Fr."
+        },
+        {
+          "view": 1,
+          "text": "Annuncias par qcm. 0.30 Fr."
+        },
+        {
+          "view": 1,
+          "text": "Publication de articules ne mandat per redaction custa pro loc de 1000 litteres 6.— Fr."
+        },
+        {
+          "view": 1,
+          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs.",
+          "nextColumn": true
+        },
+        {
+          "view": 1,
+          "text": "DIRECTOR E REDACTOR E. de WAHL"
+        },
+        {
+          "view": 1,
+          "text": "REVAL, NIKITINSTRAD 10",
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "id": "art-letores",
+      "title": "A nor letores",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "Proque nu ja grand Institutiones international, quam Liga de Nationes, British Association for advancement of science, li Cruce Rubi, li Chambres de comercie in divers cités, e mult altri ha monstrat interesse por li problema de lingue international, it es necessi que omni institutiones e persones, interessat in ti ci problema, posse judicar absolut ínpartialmen, queles es li avantages e queles li mancas del proposit lingues e lingueprojectes; e ili es mult; e chascun have su merites. Pro to noi besona un organ de critica ínpartial, quel es líber a omni opinion pronunciat in mode scientific.",
+          "columns": 2
+        },
+        {
+          "view": 1,
+          "text": "Li societé KOSMOGLOTT, havente ti scope in su statutes, ha resoluet editer ti ci revúe mensual por reunir sub su standarte omni ti qui have interesse in un ver e scientic solution de ti ci problema. Ni metodes de vanitation per masse de adherentes *), ni metodes de diplomatie misteriós o comercial ne va sucusser nor statupunctu de sciential ínpartialitá. Noi peti li antiqui colaboratores de \"Linguist, Correspondens international, Lingua Internationale, Discussiones, The International Language\" e.c. prender parte in ti ci grav afere per su colaboration scientific. Omni colaborator posse scrir in tel lingue"
+        },
+        {
+          "view": 1,
+          "text": "quel plese a il. Plu clar e comprensibil va esser su stil e su dialect, plu bon il va propagar su idés, plu grand va esser li influentie de su opinion in li mentalitá de su letores. To va demonstrar clarmen a omni leentes 1), qual lingue es li max simplic e comprensibil.",
+          "nextColumn": true
+        },
+        {
+          "view": 1,
+          "text": "Nor revúe va esser misset a omni institution international o de valore, a omni person eminent quel posse influentiar li grand afere e noi pete letores 1) furnir nos adresses, pro comunication de queles noi va esser mersiós. Ma to postula grand capitales, e nor medies es tre limitat. Solmen per auxilia activ nor revúe posse crescer e atinger li position, quel it deve ocupar quam sol ligament inter omni laboratores scientific e omni ti qui ne es jurat partisanes de un sanct e ínfallibil \"fundamento\", quel on vole imposir al munde per votation de masses. It es possibil que Esperanto es li max bon forme de un lingue international, tande (alor) lass it monstrar su superioritá (plubonitá) scienticmen in líber dispute, e ti ci revúe es apert a omni sciential discussion por monstrar nos li max bon solution del question de lingue auxiliari. Ínfelicimen li spacie de nor revúe es limitat pro li grand custas de printation. Pro to articules, ne expressent li opiniones del redaction o ne judicat suficent interessant, es printat solmen, si por ili es payat li custas de printa,",
+          "endColumns": true
+        },
+        {
+          "view": 2,
+          "text": "i.e. al moment 6 frcs por loc de 1000 lítteres \"petit\". Si li statu financial de nor revúe va permisser it in futur, it es possibil que noi va reducter li payament, quel ne es simpatic, ma til ulterior noi ne",
+          "columns": 2
+        },
+        {
+          "view": 2,
+          "text": "posse acter altrimen. Alqui deve payar li custas, - o li abonnantes, o li contributores, i.e. ti qui have li interesse esser audit in li instanties del judicatoria mundal in li afere del lingue international.",
+          "nextColumn": true,
+          "endColumns": true
+        },
+        {
+          "view": 1,
+          "text": "1) Vide nota linguistic.",
+          "footnote": true
+        },
+        {
+          "view": 1,
+          "text": "*) queles in total representa 1/50000 de neadherentes, queles on vole majorisar.",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "id": "art-38",
+      "title": "W.K. Rosenberger †",
+      "authors": [
+        "J. Linzbach",
+        "E. de Wahl"
+      ],
+      "blocks": [
+        {
+          "view": 2,
+          "text": "Li societé de lingue international KOSMOGLOTT (Petrograd e depoy 1921 in Reval) have li trist deve anunciar li morte de nu anteyan meritet fundator e presidente Excellentie W.K. Rosenberger, ingeniero de relvias Russian, li max conosset cosmoglottist del munde. W.K. Rosenberger, filio del medico principal de marine Russian K.J. Rosenberger, ha nascet 1849 in Petersburg. Pos absolution de gimnasie il ha studiat in institute de ingenieros in Petrograd, e 1873 ha intrat in servicie statal. Noi ne va descrir li honorabil carriere servicial, quel ha finit 1909 con su reposa con pension e titul de excellentie, proque it nos ci ne interesse. Noi vole ci sequer li evolution linguistic de ti ci eminent laborator in camp de lingue international.",
+          "columns": 2
+        },
+        {
+          "view": 2,
+          "text": "1886 R. fa conossentie de Volapük (Vp) per libre de Holin. Il aprende li lingue e strax prende parte in li movement volapükistic, bentost il atinget li gradu de instructor (tidel) e poy de professor de vp. *) 1887, 6-9 august eveni li congress international in Munic (Müncher) ye quel es fundat academie de lingue universal (kadem volapüka) e W.K.R. electet quam membre de academie por Russia. 1893 il es ja director del academie, e depoy 1898 vicedirector. Pos li decadentie del Vp pro aparition de Esperanto, quel ha genitet necessitá de reformes in Vp, Rosenberger ha laborat con li academie por transformar Vp ad un aspect modern. Li resultate de ti labores, fat sub conducte de R. es Idiom Neutral (primitiv) 1902. Ma li"
+        },
+        {
+          "view": 2,
+          "text": "orígine ex Vp ha esset sentibil per mult caracteres e ruditás de ti ci lingue. Editente depoy 1906 su jurnal \"Progres\" redactet in Neutral, R. ha comensat sentir divers ínnaturalitás e mancas in su sistema. Utilisante li labores de altri interlinguistes, e precipue li explorationes íneditet de Wahl in Reval (vide Progres No 6 e seq.) Rosenberger ha comensat perlaborar denov su Neutral, quel ha aparit 1912 sub totalmen nov form \"Reform Neutral\", in quel nu ha esset redactet li jurnal Progress, quel ha existet til 1915, quande li guerre ha posit fine anc a ti ci interprense, quam a mult altri in omni landes. Li sequent revolution in Russia con su fame horribil ha desfortiat al fine anc W.K.R. quel ha morit in decembre 1918 de pneumonie in etá de presc 70 annus. On posse solmen admirar li imens labor-capabilitá, li fidelitá al idé e li friscore de vive de ti ci veteran ínfatigabil, quel du vez in su vive ha videt su labor ruinar se completmen, e ne ha perdit su energie reconstructer it un triesim vez, tri vez transformante su punctu de vise secun li progresse e li evolution del idé de interlingue. To monstra un extraordinari energie. Quant del 10000 volapükistes sta ancor in li movement mundlingual? On posse contar les per fingres. Ma Rosenberger ha esset fidel al grand idé til su morte tragic. Li memorie de ti fidel laborator ínfatigabil ne va morir nequande. Pace a su cindre!",
+          "nextColumn": true
+        },
+        {
+          "view": 2,
+          "text": "In nómine del societé",
+          "signature": true
+        },
+        {
+          "view": 2,
+          "text": "KOSMOGLOTT",
+          "signature": true
+        },
+        {
+          "view": 2,
+          "text": "Presidente: J. Linzbach",
+          "signature": true
+        },
+        {
+          "view": 2,
+          "text": "Secretario: E. de Wahl",
+          "signature": true,
+          "endColumns": true
+        },
+        {
+          "view": 2,
+          "text": "*) Abreviation de Volapük.",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "id": "art-liga",
+      "title": "Kosmoglott e li Liga de Nationes",
+      "authors": [
+        "J. Linzbach",
+        "E. de Wahl"
+      ],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Vigilante súper li scientic solution del lingue international, li Societé KOSMOGLOTT ha adressat al LIGA DE NATIONES li comunicate sequent, a quel ha venit li response dat infra con traduction in tri lingues Esperanto, Ido e Occidental."
+        },
+        {
+          "view": 3,
+          "text": "A la Société des Nations."
+        },
+        {
+          "view": 3,
+          "text": "Communiqué concernant la question d'une langue universelle."
+        },
+        {
+          "view": 3,
+          "text": "Quand il s'agit de présenter un sentiment officiel sur l'introduction d'une langue internationale, il importe avant tout de bien choisir la langue, que l'on veut recommander, car il y a maintenant déjà quelques centaines de projets de langues, dont la plupart n'a jamais été employées. Le Volapük p. ex., après avoir joui d'une certaine vogue est mort a présent. D'autres languaes comme l'Esperanto, l'Ido, le Neutral, l'Universal et l'Interlingua sont répandues jusqu'à un certain point. C'est l'Esperanto qui grâce à son ancienneté, à sa simplicité apparente et a l'immense propagande faite en sa faveur a l'aide du capital interessé, a été le plus généralement adopté. Il existe en outre d'autres projets de langues peut être meilleures et plus parfaites qui pour des raisons pratiques n'ont pu arriver à aucune notoriété faute de moyens ou de réclame. Voilà pourquoi nous addressons à la Société des Nations la prière de vouloir bien prendre eu considération les thèses suivantes d'après lesquelles on devrait choisir la langue universelle."
+        },
+        {
+          "view": 3,
+          "text": "THÈSES",
+          "runs": true
+        },
+        {
+          "view": 3,
+          "text": "I. IL FAUT CHOISIR LA LANGUE LA PLUS PARFAITE EN SOI, ET NON LA PLUS RÉPANDUE",
+          "runs": true
+        },
+        {
+          "view": 3,
+          "text": "Exposé des motifs:"
+        },
+        {
+          "view": 3,
+          "text": "La langue universellement adoptée de pouvent être remplacée de sitôt par une autre, il va sans dire qu'on ne procederà a son choix qu'après un examen scientifique des plus objectifs et minutieux. Le fait que l'une ou l'autre des langues ci dessus mentionnées est la plus répandue au moment de son adoption possible, ne devrait pas déterminer le choix des experts, le e des personnes qui la parlent étant relativement restreint. Quand il s'agit de centaines de millions d'hommes, il ne faut pas s'arreter a des considérations de second ordre. Il faut se dire au contraire, que le travail et les frais qu'exigerait l'institution d'une langue moinse répandue mais meilleure en soi seraient largement compensés plus tard par les avantages qu'elle offira."
+        },
+        {
+          "view": 3,
+          "text": "En Esperanto et Ido par exemple on prononce \"ca\" comme \"tsa\". Toute l'orthographe internationale et la nomenclature chimique s'en trouve bouleversée. Il serait certainement préférable de renoncer a ces langues et de sacrifier également leur littérature, representée presque uniquement par des traductions."
+        },
+        {
+          "view": 3,
+          "text": "LA LANGUE QU'IL SERAIT LE PLUS ÉCONOMIQUE ET LE PLUS PRATIQUE D'INTRODUIRE, SERA DONC CELLE, DONT LA VALEUR INTRINSÈQUE SERA LA PLUS GRANDE."
+        },
+        {
+          "view": 3,
+          "text": "II. LA MEILLEURE LANGUE UNIVERSELLE EST CELLE, QUI EST LA PLUS INTERNATIONALE, c'est à dire celle qui paraît la plus familière au monde civilisé et par conséquent est la plus facile à apprendre.",
+          "runs": true
+        },
+        {
+          "view": 3,
+          "text": "Exposé des motifs:"
+        },
+        {
+          "view": 3,
+          "text": "Nous apprenons d'autant plus facilement une langue qu'elle contient plus de termes connus. Il est donc évident que toutes les expressions scientifiques internationales, qui se retrouvent dans toutes les langues civilisées, doivent figurer dans la langue universelle et en être la base même. Il ne faut qu'il s'y trouve des mots monstrueux formés arbitrairement par l'inventeur d'après des règles également arbitraires. On dit p. ex. en Esperanto: \"Europo, katalikismo, redaktisto, imperiestro, multobligo\""
+        },
+        {
+          "view": 4,
+          "text": "au lieu de \"Europa, catolicisme, redactor, imperator, multiplication\", ou en Ido: \"dekoruro, antipatioza, graveso\" au lieu de \"decoration, antipatie, gravitation\"."
+        },
+        {
+          "view": 4,
+          "text": "L'objection, qu'on ne pourrait pas admettre tous les mots latins irrégulièrement formés, ne tient pas debout, l'usage nous ayant rendus ces termes si familiers qu'ils ne nous paraissent plus irréguliers. D'ailleurs on n'aurait qu'à former les règles de la nouvelle langue universelle de manière, que les termes connus en résultent. Ce n'est pas chose facile, mais possible, comme on pet voir des projets récents. Il ne faut pas à la manière des bolchevistes renverser le monument de culture représenté par le vocabulaire international avec toutes sec acceptions, ses nuances. C'est un capital qui appartient en commun aux peuples du monde entier, c'est un précieux héritage que nous ont lègués les générations précédentes et que la SOCIÉTÉ DES NATIONES est appelée à garder, la nouvelle langue internationale n'étant pas uniquement un moyen à peine suffisant pour s'entendre mais une langue destinée à remplir une haute mission civilisatrice et à être la pierre angulaire de la civilisation actuelle et future de l'humanité."
+        },
+        {
+          "view": 4,
+          "text": "III. POUR ARRIVER À TROUVER LA LANGUE INTERNATIONALE LA PLUS PARFAITE IL FAUDRAIT OUVRIR UN CONCOURS GENERAL.",
+          "runs": true
+        },
+        {
+          "view": 4,
+          "text": "Le terme devrait en être fixè à un an au moins à partir du jour de sa publication, afin que tous les interessés eussent la possibilité de présenter leurs considérations. Des subventions en argent pour faire imprimer les projets presentés en manuscrit devraient être prévues."
+        },
+        {
+          "view": 4,
+          "text": "Nous osons nous adresser à la SOCIÉTÉ DES NATIONS avec la prière de vouloir bien prendre en considération les idées ci-dessus exprimées et de faire nommer au cas où elle les approuverait, un comité composé d'hommes experts et surtout impartiaux, qui s'occuperaient d'examiner les projets de langue universelle au point de vue de leur valeur pratique et scientifique conformément aux thèses ci-dessus. Le résultat de leur déliberations serait présenté à la Société des Nations, qui les ratifierait. Il va de soi que les membres de ce comité de devraient être partisans d'aucun système. Pour donner des explications nécessaires il faudrait admettre aux séances un représentant de chaque projet et lui accorder le droit de voix consultative."
+        },
+        {
+          "view": 4,
+          "text": "KOSMOGLOTT",
+          "columns": 2
+        },
+        {
+          "view": 4,
+          "text": "Société de lingue international, Reval"
+        },
+        {
+          "view": 4,
+          "text": "Adresse: Reval - EStonia, Nikitini t. 10"
+        },
+        {
+          "view": 4,
+          "text": "Le president: J. Linzbach",
+          "signature": true,
+          "nextColumn": true
+        },
+        {
+          "view": 4,
+          "text": "Le sécretaire: E. de Wahl",
+          "signature": true,
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "id": "art-nitobe",
+      "title": "Société des Nations · Inazo Nitobé",
+      "authors": [
+        "Inazo Nitobé"
+      ],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "Genève, le 23 septembre 1921"
+        },
+        {
+          "view": 4,
+          "text": "Monsieur le Secrétaire!"
+        },
+        {
+          "view": 4,
+          "text": "J'ai l'honneur d'accuser réception de votre lettre du 5 courant et du Communiqué concernant la question d'une langue internationale."
+        },
+        {
+          "view": 4,
+          "text": "L'Assemblée de la Société des Nations a adopté depuis, le 15 septembre, une résolution entièrement conferme à votre point de vue, en changeant le Secrétariat de préparer, pour la prochaine Assemblée, un rapport complet e documenté sur cette question."
+        },
+        {
+          "view": 4,
+          "text": "Agréez, je vous prie, Monsieur le Secretaire, l'expression de ma haute considération."
+        },
+        {
+          "view": 4,
+          "text": "Inazo Nitobé",
+          "signature": true
+        },
+        {
+          "view": 4,
+          "text": "Sous-Secrétaire Général,"
+        },
+        {
+          "view": 4,
+          "text": "Directeur de la Section des Bureaux Internationaux",
+          "signature": true
+        },
+        {
+          "view": 4,
+          "text": "KOSMOGLOTT"
+        },
+        {
+          "view": 4,
+          "text": "Société de la langue internationale"
+        },
+        {
+          "view": 4,
+          "text": "Reval - ESTONIE"
+        },
+        {
+          "view": 5,
+          "text": "Ido",
+          "runs": true
+        },
+        {
+          "view": 5,
+          "text": "Ligo di Nacioni,"
+        },
+        {
+          "view": 5,
+          "text": "Genève la 23 septembro 1921."
+        },
+        {
+          "view": 5,
+          "text": "Sioro Sekretario!"
+        },
+        {
+          "view": 5,
+          "text": "Me havas la honoro atestar la recevo di vua letro de 5 nuna e di komuniko koncertanta la questiono di linguo internaciona."
+        },
+        {
+          "view": 5,
+          "text": "L'Asembluro di la Ligo di Nacioni adoptis pose, la 15 septembro, rezolvo integre konforma a vua opiniono, komisante la Sekretarierio preparar, por la proxim Asembluro, raporto kompleta e dokumentizita pri ta questiono."
+        },
+        {
+          "view": 5,
+          "text": "Aceptez, me pregas vu, Sioro Sekretario, l'expreso di mea alta estimo."
+        },
+        {
+          "view": 5,
+          "text": "Inazo Nitobé",
+          "signature": true
+        },
+        {
+          "view": 5,
+          "text": "Direktero di la Seciono di Kontori Internaciona."
+        },
+        {
+          "view": 5,
+          "text": "KOSMOGLOTT"
+        },
+        {
+          "view": 5,
+          "text": "Societo di linguo internaciona"
+        },
+        {
+          "view": 5,
+          "text": "Reval - ESTONIA."
+        },
+        {
+          "view": 5,
+          "text": "Esperanto",
+          "runs": true
+        },
+        {
+          "view": 5,
+          "text": "Ligo de Nacioj,"
+        },
+        {
+          "view": 5,
+          "text": "Ghenevo la 23 de septembro 1921."
+        },
+        {
+          "view": 5,
+          "text": "Sinjoro Sekretario!"
+        },
+        {
+          "view": 5,
+          "text": "Mi havas la honoron konfirmi la ricevon de Via letero de la 5 nuna kaj de la komunikigho, tushanta la demandon pri la lingvo internacia."
+        },
+        {
+          "view": 5,
+          "text": "La kunveno de la Ligo de Nacioj alprenis poste, la 15 septembron decidon tute konforman al via opinio, komisiante la sekretariaron prepri por la proksima kunveno plenan kaj dokumentitan raporton pri tiu chi demando."
+        },
+        {
+          "view": 5,
+          "text": "Ricevu, mi petas, Sinjoro Sekretario, la esprimon de mia alta estimo."
+        },
+        {
+          "view": 5,
+          "text": "Inazo Nitobé",
+          "signature": true
+        },
+        {
+          "view": 5,
+          "text": "Direktanto de la sekcio de internaciaj oficejoj"
+        },
+        {
+          "view": 5,
+          "text": "KOSMOGLOTT"
+        },
+        {
+          "view": 5,
+          "text": "Societo de lingvo internacia"
+        },
+        {
+          "view": 5,
+          "text": "Reval - ESTONIA."
+        },
+        {
+          "view": 5,
+          "text": "Occidental",
+          "runs": true
+        },
+        {
+          "view": 5,
+          "text": "Liga de Nationes,"
+        },
+        {
+          "view": 5,
+          "text": "Geneve li 23 septembre 1921."
+        },
+        {
+          "view": 5,
+          "text": "Senior Secretario!"
+        },
+        {
+          "view": 5,
+          "text": "Mi have li honor atestar li reception de Vor epistul del 5 current e del comunicatu, concernent li question de lingue international."
+        },
+        {
+          "view": 5,
+          "text": "Li Reunion del Liga de Nationes ha adoptet depoy, li 15 septembre, un resolution tot conform a Vor punctu de vise, comissent li Secretariatu preparar por li proxim reunion un raport complet e documentat pri ti ci question."
+        },
+        {
+          "view": 5,
+          "text": "Ples accepter, Senior Secretario li expression de mu alt estimation."
+        },
+        {
+          "view": 5,
+          "text": "Inazo Nitobé",
+          "signature": true
+        },
+        {
+          "view": 5,
+          "text": "Director del Section de concores international."
+        },
+        {
+          "view": 5,
+          "text": "KOSMOGLOTT"
+        },
+        {
+          "view": 5,
+          "text": "Societé de lingue international"
+        },
+        {
+          "view": 5,
+          "text": "Reval - ESTONIA."
+        }
+      ]
+    },
+    {
+      "id": "art-196",
+      "title": "Fusione de Ido et de Interlingua.",
+      "authors": [
+        "Pinth J. B."
+      ],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "Scrit in Interbingua.",
+          "signature": true
+        },
+        {
+          "view": 6,
+          "text": "Omne amatores de lingua internationale deplora scissiones, qui existe inter fautores de tale lingua. Nullo fractione vole ceder in aliquo re, et obstinatione procede usque ad puncto, quod multos dice: aut vincer, aut mori. Sed plures es plus placabile et opina, quod fusione de Ido et de Interlingua es possibile. Me ipso essere felice de poter participar isto spe, sed es somnio vano. Interlingua recognosce base unico, i. e. lingua latino, ex que suffixos de substantives, de adjectives et de conjugatione flue in modo quasi automatico ; nihil in illos depende de nostro voluntate personale. Si aliquo permuta uno de ce formas per alio forma nationale aut artificiale (arbitrario), nostro base solido corrue. A propone hoc, decem alios propone res alio, et resultatu es: instabilitate, arbitratu personale et scissiones. Formas pro plurale de Interlingua es:"
+        },
+        {
+          "view": 6,
+          "text": "Singulare : -a, -o, -e, -u Plurale : -as, -os, -es, -us"
+        },
+        {
+          "view": 6,
+          "text": "In Ido nos habe suffixos sequente de conjugatione : Praes. -as, Futuro -os, Imperat. -ez, Condit. -us. Lectore vide, quod Ido fac parte de suo conjugatione per eodem formas, per que Interlingua fac plurale. Formas de Esperanto et de Ido es valde arbitrario, et per eodem jure alios pote statuer id sequente aut etiam res alio: Infin. -i; Praes. -is; Praeterit. -us; Imperat. -oy; Condit. -as."
+        },
+        {
+          "view": 6,
+          "text": "Difficultates simile surge etiam circa alio partes de grammatica et de vocabulario. Qui debe ceder? In nullo puncto Interlingua pote ceder, sine facer fractura in suo base naturale, objectivo et univoco. Esperanto et Ido pote ceder in omne puncto, nam suo formas proveni ab solo arbitratu personale. Sed quaestione habe alio vultu in practica. Si parte de Idistas es parato ad ceder, omne libros impresso perde suo valore: multo pecunia es perdito et multo pecunia et labore es necesse pro publicar novo grammaticas, vocabularios etc. Auctores, librarios et omnes, qui non habe tempore vel inclinatione pro discer lingua novo, oppone, et tunc Ido fi posito ante catastrophe, sicut Esperanto in anno 1908."
+        },
+        {
+          "view": 6,
+          "text": "Luxemburg, Casinostr.",
+          "signature": true
+        },
+        {
+          "view": 6,
+          "text": "Pinth J. B.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "id": "art-202",
+      "title": "Qual instructiones da nos li historie de lingue universal.",
+      "authors": [
+        "E. de Wahl"
+      ],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "Si noi compara li successiv exflore (florescentie) de Volapük, Esperanto, Ido e. c., noi posse constatar que chascun vez triumfa un nov idé. Ante Volapük on ha meditat solmen un solution filosofic con paroles electet segun categories de pensation, tam lontan de omni practic e vivent pensamaniere, que null de ti projectes ha posset jamas incarnar-se in li realitá. Unesim li intelligent e energic clerico Johann Martin Schleyer ha conceptet un regulari, schematic e suficent simplic grammatica, por quel il ha prendet paroles del lingues Europan, principalmen del angles, queles ha esset adaptat a su arbitrari systema grammatical, quo ne ha esset possibil sin mutilation e deformation complet. P. e. in Volapük omni radicas deve comensar e finir per consonant, pro vocalic finitiones de declination e vocalic prefixes de conjugation. Talmaniere omni paroles comensant per vocal ha esset excludet e viceat per arbitrari formes. Ma anc parol quam „ros“ ne ha trovat plazz in Volapük, proque „r“ ha esset removet pro chineses, e „s“ ne ha esset tolerabil, proque it es suffix de plurale. Talmen „ros“ in Volapük ha devenit „lol“. Talmen Vp ha recivet un aspect plu African quam Europan: „Menade bal püki bal“ (a un homanite un lingue) li motto del Vp."
+        },
+        {
+          "view": 6,
+          "text": "Malgré tal grav defectes Vp ha fat imensi progresses, queles on posse attribuer solmen al grand idé e ne al solution bizarr. In 6 annus Vp"
+        },
+        {
+          "view": 7,
+          "text": "have 22 jurnales, gazetes e altri periodicos, inter il un illustrat jurnal humoristic, quel ha existet plu quam du annus. Tri congresses hn esset urangiat. E pos ti ci florentie, Vp ha morit ubsolut durante du annus. Li cause de tal rapid desapparition ha esset Hi apparition de Esperanto e li reformes radical, per queles on ha penat salvar li vive de Vp contra tai terribil concurrent. Ma li concurrent ha esset tro genial e li reformat Vp nominat, Neutral* es un embrionacho, quel depoy hu evoluet se til „Reform Neutral* quel tamen anc ne es vivicapabil in tal form."
+        },
+        {
+          "view": 7,
+          "text": "Del sorte tragie de Vp Esperanto ha traet li fals consequentie que solmen li reformes ha mortat (desexistentat) Vp e pro to pos li unesmi proves de reformation on ha completmen refusat omni reformas, ha proclamat su, sankta fundamento“ e concentrat omni forties in propaganda."
+        },
+        {
+          "view": 7,
+          "text": "Si noi compara nu li resultates atin'et per Vp in six annus e per Esperanto in 36, on déve constatar que it ne es favorabil à Esperanto, malgré li superiorità incontestabil e genialitá enorm de Esperanto. Appare a mi que Hi cause es, que Vp ha esset sol, it ne ha havet concurrentes, proque li projectes quam Spelin de Bauer e altri ha apparit tande, quande Vp ja fe esser in decadentie, dum li apparation de masses de projeetes pos li morte de Vp ha afrigidat Hi publica por Esperanto. Ma li tactica de Esperanto appare me precipitat e fals., Pos li decadentie de Vp li interesse del munde ha talmen deminvet, que Esperanto ha posset far li reformes necessi durante 10 annus, e li statu tande vell esser li sam, quam li atin sin reformas, Ma li obstination contra reformas ba includet un altri grand dangere. Li max bon e conosset Esperantistes pos quele tempor ha comensat. abandonar Esperanto vidente li impossibilità perfectionar Esperanto quel ja ne fe responder al postulationes del nov tempor, quam li genialissim machine de Watt es ja antiquat in tempor modern,"
+        },
+        {
+          "view": 7,
+          "text": "Ex mult centes de Esperanto-renegates :ni va citar solmen quele max conosset interlinguistes: Beaufront, Couturat, Michaux, Schneeberger, Ahlberg. G. Moch, Janotta Saussure, e.c, ec. Ti ci fuyida, in comensa de singli persones, ha in fine productet un grand reform-moviment quel ha finit in li grand schisma „Esperanto-Ido“, ti ci du fratres inamic. Do noi posse vider que li tactica ha esset dangeros. Quel na ha esset Hi vie de evolution de Ido? In comensa apparent quam Esperanto umeliorat. bentost it plu e plu complica se, unesimli aceumulant li dictionarium: per masses de synonimes purmen frances & tre desfacil por homos ne conossent lor minuciosi differenties; e duesimli per plu e plu matematic e pseudoscientific metode de parolformation, accumulant monstrositäs quam desarmizado (desarmation), martelagar (martellar), reguloza(regulari), simpatloza, kronizo e. e.In general Ido ne es plu facil! quam Esperanto e monstra manca denité. ma mersie a introduction de mult paroles international e desapparentation de mult, charades* de Esperanto, es plu comprensibil a unesim vide. Esperanto es un poc savagi ma autonom e unitari quam product de un sol genial hom: Ido es un creation de 10—20 persones intelligent ma nulimen genial! queles in ultra ne ha comprendet li fundamental erra (errore) de Samenhof, consistent in li arbitrari finitiones a, o, u, e, i."
+        },
+        {
+          "view": 7,
+          "text": "Noi ha dit in comensa que omni ti provas representa li victorie de un nov ide. In Volapük ha victoriat li idé combinar a un elar systema grammatical paroles simil a paroles in lingues vivent. It es li max neutral l'ngue international, samii extran ‘por negres quam por Eurepanes ma fi minst international. Post Vp lingues filosofie ja esse inpossibil. Esperanto ha prendet li radicas de omni. paroles de 3—4 europan lingues e ha combinat les per arbitrari grammatica e demiarbîtrari parolformation. Esp-o es un lingue quasi Europan."
+        },
+        {
+          "view": 7,
+          "text": "Pos Esp-o lingues quam Vp, havent radicas ne Europan es inpossibil. Li autores de Ido ha comprendet que absolut"
+        },
+        {
+          "view": 8,
+          "text": "regularitá ne es possibil, ni desirabil e que suffixes deve esser electet e applicat segun logica e scientie."
+        },
+        {
+          "view": 8,
+          "text": "Fos |do lingues ne basat sur scientie e con parolformation arbitrari ha devenit inpossibil. Infelicimen li redactores de IDO ne ha esset versat in li materie, ma dilettantes. Pro to resultat es dubios. Ultre to noi vide que a Ido samli quam à Neutral(primitiv), elaborates de pluri persones, manca li unitá e friscore de Vp, Esp-o, Universal e altri autonom projectes. Si noi torna nos à total altri flanc, al naturalistes, noi vide que comensante per Julius Lott en Vienna(1889). Daniele Rosa, Molenaar, Hartl, Meysmans e e. e finiente per prof. Peano in Turin, lor lingues es quasi solmen dialectes de un sol lingue, e omni comprensibil a unesim vide. Proqué ti ci direction ha restat steril? Li cause es que ili depende del latin con su irregulari derivationes e ne havent un clar propri systema de derivation ne posse formar autonom noviformationes de paroles. Solmen Rosenberger in su Reform-Neutra!l ha provat soluer li problema, utilisante mu explorationes tande ancor ne finit e ne publicat, Ma, basante se sur principie volapükatr il ha misviat."
+        },
+        {
+          "view": 8,
+          "text": "Mu pos Neutral on posse vider, que nu un lingue contenent un arbitrari grammatica quam Esperanto-Ido esinpossibil."
+        },
+        {
+          "view": 8,
+          "text": "E noi posse ju vider que li ver futur lingue international es situat inter Esp.-Ido, Reform Neutral, Universal e Interlingua. Li terren ne es tro grand, e noi posse pro to preciser su qualitás: Grammatica analyfie, simil al angles. Ortografie simil al grand nationes de Europa. Suffixes, scientificmen explorat e finissim definit in lor sense, es adaptat al autonom parolformation, quel per just usation de regules producte paroles derivat identic o simil al international paroles existent in natural lingues de occidental civilisation. Regularité maximum in accord von internationalitá e naturalitA maximum. Ne absolutismes, ma practical e Unitari compromisses de omni postulationes, E. de Wahl."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-1",
+      "title": "Notas linguistic.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "1) leer (F lire A to read D lesen) letor, letion, letura. Pro quo ne lecter, lector, lection etc? Radica lect have un altri sens, quel appare in li composites colecter, electer, selecter. Ultre to noi besona far differentie inter letor (reader, Leser) e lector (gradu academic e F conférencier, D Vortragender), inter letion e lection (F leçon, conférence). Ma it es possibil que l’academie futur va abolir ti differenties e junter omni ti different senses sub un form commun."
+        },
+        {
+          "view": 8,
+          "text": "2) Abreviationes usat in nor jurnal."
+        },
+        {
+          "view": 8,
+          "text": "A. angles, F. frances, D. german, S. hispanian, I. italian, R. russ, L. latin, U. hungarian, J. japanes, C. chines, Fn. finn, Est. estonian, Sl. slavic, Rm. roman, Ru. ruman, Ch. chek, Pl. polones, Esp. esperanto, Vp. volapük, Esp-ida esperantida, N. neutral, Usl. universal, Oc. occidental, LF. latino sine flexione, Int. interlingua."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-2",
+      "title": "Omni gazetes",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Omni gazetes mencionant nor jurnal es petit misser nos li numer con su critica. Cambia de publicationes es desirat."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-3",
+      "title": "Anuncia",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Grammatica de Occidental in frances, angles e german va apparir bentost. Vocabularium in 4 lingues es in preparation. Mandationes es acceptet."
+        },
+        {
+          "view": 8,
+          "text": "Li Redaction.",
+          "signature": true
+        }
+      ]
+    }
+  ],
+  "regions": [
+    [
+      0,
+      1,
+      19,
+      15,
+      980,
+      302
+    ],
+    [
+      1,
+      1,
+      19,
+      304,
+      980,
+      963
+    ],
+    [
+      1,
+      2,
+      19,
+      15,
+      980,
+      199
+    ],
+    [
+      2,
+      2,
+      19,
+      201,
+      980,
+      963
+    ],
+    [
+      3,
+      3,
+      19,
+      15,
+      980,
+      963
+    ],
+    [
+      3,
+      4,
+      19,
+      15,
+      980,
+      650
+    ],
+    [
+      4,
+      4,
+      19,
+      651,
+      980,
+      963
+    ],
+    [
+      4,
+      5,
+      19,
+      15,
+      980,
+      963
+    ],
+    [
+      5,
+      6,
+      25,
+      92,
+      980,
+      590
+    ],
+    [
+      6,
+      6,
+      25,
+      591,
+      980,
+      931
+    ],
+    [
+      6,
+      7,
+      25,
+      91,
+      980,
+      936
+    ],
+    [
+      6,
+      8,
+      25,
+      88,
+      980,
+      524
+    ],
+    [
+      7,
+      8,
+      25,
+      525,
+      980,
+      761
+    ],
+    [
+      8,
+      8,
+      25,
+      762,
+      980,
+      823
+    ],
+    [
+      9,
+      8,
+      25,
+      824,
+      980,
+      902
+    ]
+  ],
+  "sha1": "5dc983855e5c990881a33b3bc17c6298cdab641a",
+  "labels": [
+    "Págine 1",
+    "Págine 2",
+    "Págine 3",
+    "Págine 4",
+    "Págine 5",
+    "Págine 6",
+    "Págine 7",
+    "Págine 8"
+  ]
+}

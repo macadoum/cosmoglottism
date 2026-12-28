@@ -1,0 +1,653 @@
+{
+  "articles": [
+    {
+      "id": "front",
+      "title": "Kosmoglott — Nr. 5",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "JURNAL SCIENTIC INDEPENDENT DE LINGUE INTERNATIONAL REDACTET IN LINGUE OCCIDENTAL"
+        },
+        {
+          "view": 1,
+          "text": "ORGAN DEL SOCIETÉ KOSMOGLOTT"
+        },
+        {
+          "view": 1,
+          "text": "Nr. 5 · Junio 1922"
+        },
+        {
+          "view": 1,
+          "text": "Abonement annual (valuta frances) 4.— Fr.",
+          "columns": 2
+        },
+        {
+          "view": 1,
+          "text": "Singli numero 0.50 Fr."
+        },
+        {
+          "view": 1,
+          "text": "Annuncias par qcm. 0.30 Fr."
+        },
+        {
+          "view": 1,
+          "text": "Publication de articules ne interessent redaction custa pro loc de 1000 litteres 6.— Fr."
+        },
+        {
+          "view": 1,
+          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs.",
+          "nextColumn": true
+        },
+        {
+          "view": 1,
+          "text": "DIRECTOR E REDACTOR E. de WAHL"
+        },
+        {
+          "view": 1,
+          "text": "REVAL, NIKITINSTRAD 10",
+          "endColumns": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-1-0",
+      "title": "Li Facilitá del Esperanto.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 1,
+          "text": "On fanfarona tant pri li facilité de Esp-o que li publica finalmen crede it, proque generalmen Esp es vermen un lingue tre facil comparat con li lingues natural (inter artificial lingues existe lingues plu facil quam Esp) ; ma existe mult parties in li grammatica de Esp queles es plu desfacil quam in lingues natural, e to ne deve esser. Un tal punctu es li accusative obligatori, quel es tre desfacil por persones ne havent it in su lingue matrin. Ma quam desfacil it es in verité, posse compreder-se, si on deve constatar, que li max eminent e guidant persones e jurnales ne posse usar it rectmen. In li official jurnal de UEA p. ex. tal erras es un aparition tre comun. Dr. Epmond Privat, p. ex. scri fn Nr, 9/10 de „Esperanto“ sur pagin 149, Aldonan statuton estu presentota en Helsinki.“ Lu interessent es ci H aparition, que noi ne have afere con un oblivia de l accusative ne usat in li lingue frances, ma un super-usa, proque il mete in accusative li subyecte del frase. Que to ne es un erra accidental, o de printa, ma un erra psycologic, monstra nos li fact que ti erra et tre frequent. P. ex. in li sam numero mi trova li secuent exemples : pag. 56, lin 1,La visitkartojn en tiuj kazoj faras grandan servon“ ; pag: 65 lin 29, estu starigita kursom ne deviga“ (ci pro inconosset cause li adjective ne concorda con su substantive e sta in nominative); pag. 168 lin 3 „Oficiale venis proponojn“. In altri loe pag. 150 lin. 9 on have altri accordation geviroj, alvenintajn“. A Altri erras on vell posser explicar quam erras de desatentivité p. ex., trovighantajn en la kongresdokumentojn“ pag. 15. On ne posse regardar omni ni erras quam erras de printa, queles in li bon editet jurnal prese ne existe. Mi anc memora que un de mu antiqui correspondentes, un irlandes, sovente ha fat ti erra. E il es un hom hant studiat lingues, un de unesim d conductores de Esp."
+        },
+        {
+          "view": 1,
+          "text": "Mi opine que si tal eminent person quam li mencionat fa erras contra li usa del accusative, on deve eli r it totalmen, tam plu que tande li finition n vell posser servir in Esp 7. li verb quel nu have li finition s quel es mult plu bon e natural por li plurale. Li ultim remarcas rélate naturalmen anc Ido, e on ne comprende pro quo li Idistes ne ha fat pg labor in reformation de Esp, utilisante li experienties de Neutral, Un rsal o altri. Quancam noi opine que omni experimentes reformar Es ranto es van labor, no va bentost publicar un prova de un nov Reformat Esperanto, quel monstra, què on vell har posset atiner anc conservante li principies de Esperanto, queles segun nor opinion posse tre bon dar un lingue sufficent facil, ma ne international e cultural in sense modern."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-2-0",
+      "title": "Du Formules.",
+      "authors": [
+        "E. W."
+      ],
+      "blocks": [
+        {
+          "view": 2,
+          "text": "Quande Schleyer ha inventet su Volapük, il ha mettet in supra li motto Menade bal püki bal“ —,a un homanité un lingue“. Mi ne posse dir if Schleyer self ha havet ti pensa, o if solmen li altri ha interpretat ti ci motto talmen, que deve exister solmen un lingue, e omni altri va esser abolit. Ma it es cert, que in tre grand circules tal opinion fe exister, e it ha esset usat por agitar contra li idé del L. I”) e con jure. Un tal abolition de omni natural lingues con lor sentimental contenentie tam divers in chascun lingue vell esser un perde incalculabil, nam li L. L scientic e aferic in su construction e contenentie ne posse e ne deve offrir tant psycologie finesses, quam un lingue national, e solmen in un suole de national lingue matrin posse nascer li grand ovres de bell arte."
+        },
+        {
+          "view": 2,
+          "text": "Pro to it ha esset un liberation de un cauchmar quande Esperanto—Ido e li altri nov dialectes ha subliniat, que li L. I. deve esser ni plu ni minu, quam solmen li duesim lingue apu li matrin. E talmen per li nov formul es expandet li opinion que li lingues national resta li principali e l l L. I. va esser solmen un lingue secundari, auxiliari."
+        },
+        {
+          "view": 2,
+          "text": "Li veritA es sempre in li medie."
+        },
+        {
+          "view": 2,
+          "text": "Quant li unesim formul ha superat li ver valor del lingue, tant li duesim resta infre de it."
+        },
+        {
+          "view": 2,
+          "text": "Si li lingue International deveni un tal medie, que in omni landes, in omni scoles it va esser studiat, talmen que omni hom con medikri instruction va conosser ti ci lingue, tande vermen universal, alor omni publicationes scientific va esser publicat unesimli in L. L ja por atin’er plu grand numere de letores e por economisar témpore e pecunie necessi i Le traductiones. Omni grand mundan jurnales, queles seri por un puu- lica international va esser publicat in L. I. por haver plu grand expansion, plu grand aplomb, plu grand efect."
+        },
+        {
+          "view": 2,
+          "text": "In omni districtes con mixt population on va publicar decretes in L. I. por economisar custas e tempore. Li diplomatic, politic e anc comercial transactiones va producter-se ye maxim parte in L. I."
+        },
+        {
+          "view": 2,
+          "text": "In omni congresses on va conferer in L. L, in omni hoteles e restoranes on va parlar L. I Multi reclames e editiones, visant un grand international publica, va aparir in L. I."
+        },
+        {
+          "view": 2,
+          "text": "Il es clar, que si li ne international un vez atin’e su expansion complet, it ne va esser plu li duesim lingue. It va esser li unesim, li max grand e important lingue del munde, li lingue de cultura, de comunication, li principal lingue del munde, apu quel omni national lingues, anc tales quam angles, frances, german etc. va descender a rang inferior de duesim lingues."
+        },
+        {
+          "view": 2,
+          "text": "Pro to justmen li grand nationes contra-acte in general L L quam concurrent e adversario, e it ne es sin signification que just li minim nationes favorisa Esp. On deve subliniar que to tutmen ne significa que ili trova just Esperanto max bon o max convenient por ti scope. Mi ne explora li valor initern de proposit lingue; mem in li max muiti casus ili ne save que existe ancor altri plu bon systemes. Ili solmen protecte li idé del L. I."
+        },
+        {
+          "view": 2,
+          "text": "E si li grand nationes per lor resistentie de inertie va posser retardar li introduction de Esperanto, quel per su qualités mancosi ne posse ancor substituer les in deliberationes postulant juridic exactità al olut, ili tamen ne posse impedir li evolution del idé tii un tal gradu, e un die li concurrentie va victoriar."
+        },
+        {
+          "view": 2,
+          "text": "To suggeste nos du penses:"
+        },
+        {
+          "view": 3,
+          "text": "1) Ne ante on va fortiar li grand nationes de Europan cultura preferer studiar un lingue artificial al studie del Anglesi, Francesi o Germani, ne ante, mi repeti, quam li proposit lingue va -esser talmen evoluet, rich e clar, qué it posse subtener li concurentie con li grand lingues cultural."
+        },
+        {
+          "view": 3,
+          "text": "2) Li grand nationes, gardatores del civilisation Europan, deve far opposition al introduction de alcun dialect insufficent, bruscant Hi traditiones international e pro to ne pressent exactmen expresser li cultural pensada Europan til que li ver L. L va prender li hegemonie."
+        },
+        {
+          "view": 3,
+          "text": "It es nor problema evoluentar li L. I. til quei it va posser expresser omni idé del modern vive e adaptar-se a omni nov possibilitás; ma to pos se solmen un ente organic, ma nunca un machine. To deve ne obliviar ar adherentes del rigid artificial systemas. E. W."
+        },
+        {
+          "view": 2,
+          "text": "*) Abreviationes: Esp = Esperanto, L I = lingue international, A = angles, F = france D = german, S = hispanian, P = portugales, I = italian, R = russ, Sv = sved, Gr. Vp. = Volapük, N = Neutral.",
+          "footnote": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-3-1",
+      "title": "Videant Consules.",
+      "authors": [
+        "E. W."
+      ],
+      "blocks": [
+        {
+          "view": 3,
+          "text": "Proque li provas adaptar li classic latin al usu international til nun ne ha conductet a un resultate practic pro desfacilité insuperabil del grammatica e manca de paroles modern, on ha fat anc mult experimentes utilisar li re gen vocabularium latin con un systematic simpli i haie Pos li projektes de prof. Daniele Rosa, Dr. Ernst, Prof. Hartl. l. aroc V. Moeser 6 altri, on posse dir que li sol seriosi de ti ci directiones Interlingua die Prof. Peano, subtenet del „Academia pro Interlingua\", a or a a adhere mult professores e scientistes. Specialmen li labor scientific c e Prof. Peano e de au colaboratores: Basso, Pinth, Canesi e altri es grand, e por cert regiones de scientie quam: mathematica, astronomia ja ha havet aplication. Ma li academia ne ha dat exemples de usa de Interlingua por modern temas de divers contenentie. E it ne posse dar tal exemples, proque li nov paroles ne adapta se al scrition e ancor minu al pronunciation arcaie de ti dialecte. On ne posse dir in it p. ex. chec, y chef, putch, chocolade, equipage, guitarre, on, jungle, jonglero, djunke, etc, etc... proque ne existe sones sibslant, ch es pronunciat quam kh in kha n, e mem e ante e es pronunciat k, p. ex. concert, procession, procent es pronunciat konkert, procession, procent, etc."
+        },
+        {
+          "view": 3,
+          "text": "Omni lingue have.li qualità assimilar-se paroles extran, incadrar les in su propri formes e regules. Talmen li lingue frances ha assimilat mult german vacabules, p. e bollwerk (boulevard), heriberga (auberge), biwacht (bivae), stolz (estout), mast (mât). Li lingue german ha incorporat mult latin e grec paroles, p. ex, carcer (Kerker), paraveredus (Pferd), archiatros (Arzt), episcopus (Bischof) etc."
+        },
+        {
+          "view": 3,
+          "text": "Omni modern lingues possede mult extran paroles transformat e adaptat al pronunciation, al form, al style pm “= To es un process quem on posse persecuer partu in li nature: assimilation in e olo re (compar. li blanc urso, li blanc lupo in li pr. pce polari); in forme (comp. mimicry e li form de omni animales vivent in mare simil al pisc: balen, foc e mem li 20 qu in movimentes (métode de volar che li colibris e li grand papiliones de nocte) ete. etc..."
+        },
+        {
+          "view": 3,
+          "text": "To ha bon remarcat e aplicat in su „Esperanto“ li genial Zamenhof, stylisante li proles angles: frances e german, queles il ha pruntat, p. e. serch, kripl, pelt ete."
+        },
+        {
+          "view": 3,
+          "text": "Soimen per tal maniere on posse obtenir un unitari 5 am del lingue, specialmen un lingue, quel essent international, deve incorporar muit extran paroles. Sin un tal stylisation it va esser un vinagrette. Mi pores que just pro ti cause li doctissim professor Peano ha bornat se ye ye rm latin del tempore antemedieval. Ma il tace omni nov modern paroles e lor pronunciation e scrition, ma altrimen concede inpossibilitäs"
+        },
+        {
+          "view": 4,
+          "text": "quam p. ex, li parol „Deutsch“ quel ultra persones conossent german, nequi save pronunciar; e pronunciat segun li normal regules de Inter-Hingur va esser totalmen inreconossibil."
+        },
+        {
+          "view": 4,
+          "text": "Por esser consecuent li academia pro Interlinga vell dever: o, 1) modernisar su ortografie e su pronunciation, 0 2) retrovoluer omni supra mentionat paroles : chef, equipage, chocolade etc ad un form medieval, quo naturalmen vell far les inreconossibil e pesant „o 3) stipalar un special altri ortografie e re maire por paroles nelatin, quo es un problema suficent desfacil, concernente li divers origine de ti paroles, e tro desfacil in usation pro nelatinistes."
+        },
+        {
+          "view": 4,
+          "text": "Apare que solmen li unesim via es marchabil, ma anque que it deve esser marchat, si Interlingua ne vole aridijar e morir ante haver vivet. Noi save que si on vole reviventar un árbor, o transplantar it in altri suole, 0 inocular sur altri arbor, on cise li branches e tande li fortie concentrat pussa novi branches de omni costas, anc in tal directiones queles ante ne ha esset observat."
+        },
+        {
+          "view": 4,
+          "text": "Just to sam noi ha posset observar in li exflorentie del lingues roman in medievie, e anc to noi vide recentmen in Esp. quel ha monstrat un vivifortie remarcabil. Regrettabilmen on ha retrociset li trunc del árbor tro mult, til li radica, talmen que it ne posse plu crescer in li sam direction in altore, e nu exubera in li poc directones permisset per li regul de finales e del poc restat 6 desdirectionat sufixes. Un Arbor es rapidmen dehaccat, ma mult annus es necessi por crescentar it til altore Ancian. Ma bonmen ciset e directet, li arbor rage vell haver posset crescer ad altore e grandore multe superant li ancian trunc."
+        },
+        {
+          "view": 4,
+          "text": "Just ti interni fortie de pussar nov branches e folies manca totalmen à Interlingua del academia. Noi ne vide ni un sol noviformation autonom, & ni un sol nov inoeculat branche extran con bon fructes, Li elimination del latin grammatica ha esset tro poc. On deve ancor for-ciser mult arid rames e folies e inocular in li vel árbor nov modern branches in li loc del forciset, por que li bell grand arbor ne vell morir. It es in dangere. Li malherbe de Esperanto-Ido forprendi li suces, Solmen restriction e renovation va salvar li bellissim Insupleibil arbor de cultura latin. Ancor it es témpore. Bentost omni provas va esser van. Li academia deve reorganisar se de un museo de antiquitäs in un jardinerie modern. Altrimen Hi arbor es perdit."
+        },
+        {
+          "view": 4,
+          "text": "Videant consules. E. W."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-4-1",
+      "title": "Timore de Esperantistes.",
+      "authors": [
+        "E. de Wahl"
+      ],
+      "blocks": [
+        {
+          "view": 4,
+          "text": "Volente prender parte in li XIV congress de Esperanto in Helsingfors, mi fe misser mu cotisation al „Loka kongressa komitato“, de quel mi ha recivet li response secuent:"
+        },
+        {
+          "view": 4,
+          "text": "lu Loka Kongressa komitato ne povas senplue akcepti vin kiel kongresanon car vi faras kontraúesperantan propagandon. La L. K. K. sin turnis en la demando al la K. K. K., kies decido nun estas atendata“."
+        },
+        {
+          "view": 4,
+          "text": "Quante mi save, li comité de congress tutmen ne have li jure accepter 0 ne accepter persones quam membres de congress. Ili deve solmen registrar li persones anunciat. Anc li excusa que solmen Esperantistes e& admisset, ne posse valer, proque in li unesim congress in Boulogne ès acceptet un resolution, que on comprende sub parol Esperantist un person qui save Esperanto e usa it, egalmen pro qual scope. Nu, pos Grabowski mi es un del unesim autores in Esperanto e mi usa ti ci lingue in correspondentie con Esperantistes e anc in parla, quam Hi Helsiagforsan Esperantistes memora del estive del annu a Do un tal refusa es completmen inleyal."
+        },
+        {
+          "view": 5,
+          "text": "Ma quô ne fa on pro timore? Quancam vou finlandan samideanos vell dever conosser me de mu visita in Helsinfors, ili time propaganda dangeros de un singli person in lor congress de plu quam 1000 esperantistes. Esque vermen mi es tam terribil? Mi mersia I L. K. K. del alt opinion de mu forties, e peti les ne angustiar-se. Si mi vell far propro- undn, it vell sufficer luar 10 Eprece por distribuer alcun propagandfolietes a omni persones con verdi stelle. Por to it ne es mem necessi viagiar til Helsingfors!"
+        },
+        {
+          "view": 5,
+          "text": "Li seniores del L. K. K. visibilmen ha obliviat in li parol Esperantist li sense del sufixe ist, deposit de Zamenhof: persone quel ocupa se ye alquo; e ha substituet li sense del sufixe — ist in Occidental: adherent de uni systema, de un — ism. Occidental sembla esser vermen tre dangerosi."
+        },
+        {
+          "view": 5,
+          "text": "E. de Wahl.",
+          "signature": true
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-5-1",
+      "title": "Lingual questiones. „Mi“ o „yo“.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 5,
+          "text": "Professor Rossello-Ordines Maiorca-Hispania scri ios in un propri dialecte, mult simil al ancian dialect Auli (antecessor de Occidental)"
+        },
+        {
+          "view": 5,
+          "text": "In personal pronomines Vo distin'e li casu-subjecte e Hi ca mi mi-me, tu-te, etc. To appare me bene. In mi projecte io solmen faceba distin’tion in 1-m persone, just por fuger de ti desgraciat mi—subjecte."
+        },
+        {
+          "view": 5,
+          "text": "In su origin e in lingues, quem io conosse li mi (plu o minu modificat) es casu obliqui (ne subjecte); ma Vo adopta mi por nominativ. Vo ja comprende-ra (va comprender) que por ti casu io prefere un pronomine netimen subjectal. Ez tolerabil li mi 0 me — subj. in ti lingues, queles usa les a ambi casus, ma un vez que Vo adopta du, io ne vide suficient ration pro que ne accepter un forme plu apropriat por nominativ."
+        },
+        {
+          "view": 5,
+          "text": "Quem electer? Indiscutabilmen un derivat modern del ego greco-latin. L evolution de ti pronomin es conosset: eo, ieo, ieu, io, jeo, jo, jou, je, yo, you. On deve quam caracteric conservar li f (y o j) e li o. Do apare adoptabil 10, yo o jo. Chascun have motives por esser electet; tamen io prefere l’ unesim pro esser ti quel memora melior! originari e proque, ‘ultra to, 1! Î se trova anc in li pron. personal angles I e in german feh."
+        },
+        {
+          "view": 5,
+          "text": "Altri avantage de substituer li mi con lo es ti que sic mf posse utilitar-se por expler un ofice plu propriat quam es ti de Pa Mi possessiv ja es trovat in latin frocuttvt. Li hispanian ne fa-(ce) it altrimen (mi libro), e formes aparet, grafic o foneticmen, se trova in A my, Sv min, ! mio etc."
+        },
+        {
+          "view": 5,
+          "text": "Response. Li observationes del estimat professor me ha esset conosset, e mi self ha longmen meditat li afere. Li desfacilità es situat in un tut altri angul. To es li usation de prepositiones. On deve usar les naturalmen con un casu, 0 nominative o accusative. Proque li accusative. existe solmen in quelc pronomines, it es plu general dir: prepositiones reye li nominative, e in ti casu fo o yo tutmen ne es posibil: „de io, a io, per io\"1! Do, on vell dever posir il regul: Omni preposition reye li accusative. Ma in tal casu noi have li constellationes: de le, a la, a les, de les, de quem, a quem, queles ne es tam expressiv quam de il, a illa, a li, de in, de qui „a qui. Ili apare me tro febli (desforti), proque li formes.,Le, la, les“ es solmen formes enelytie adjuntent se al verbes. Anc in hispan, portugues e italian ili ne es usat separatmen con prepositiones. Deplu li form mi. F moi, es un form plu fort quam Jo. Si on questione: qui es ta? on in omni"
+        },
+        {
+          "view": 6,
+          "text": "roman lingues responde mi, moi e nequande yo, fo. — In general ti ci question es discutabil e mi peti li letores exposir su opinion."
+        },
+        {
+          "view": 6,
+          "text": "Pri mt e mu mi ha publicat un articul in, Lingua Internationale 1911. Ta mi demonstra que existe un tendentie assimilar li pronomines personal. méus, tuus, suus, noster, vester, illorum ba devenit in li lingues roman: P meu, teu seu, nosso vosso, loro F. mon, ton, son, notre, votre. Talmen, proque tu e su ha ambi li vocal u e solmen meus o i, it es natural far li assimilation in direction del u. mu, tu, su. tamplu que li form mu existe in li lingue estonian. Samli li serie: noster voster illorum deveni notre, votre, lor e finalmen nor, vor, lor, formes proposit ye unesim vez de Dr Molenar in su"
+        },
+        {
+          "view": 6,
+          "text": "E. W. „Universal."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-6-1",
+      "title": "Analytic conjugation.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 6,
+          "text": "Li sistem de conjug. analitic apare me oneros e povri, sin computar que es poc facil electer prefixes perfect. Jo vole-ré conosser l'origin de vor prep. de futur va. Casualmen in mi lingue, catalan, ti ci prefixe verbal es usat por monstrar li preterit: ell va cantar — fi te cantar segun vo. Im hispan va es tempor del verbe ir, e quelc vez da a verbes un sense de realisation inmediat: el va a cantar il es prest comensar su cante. Va frances anc ne ha signification futur."
+        },
+        {
+          "view": 6,
+          "text": "José Rosselló-Ordines.",
+          "signature": true
+        },
+        {
+          "view": 6,
+          "text": "Response. Va frances have just li sense de futur inmediat: il va chanter. Do in hispan e frances tal form ha un sense de futur. It es ver, it have li sense de futur inmediat. Ma to ne fa necos. It es un fact conosset que omni excitation perdi su fortie per repetition e pro to deve esser viceat per un plu fort expedient. Samli paroles excedent con tempore perdi su sense acri. p. ex. F très nu significa solmen un alt gradu, ma su ver signification ha esset, ultra norm“. Talmen anc in li expression il va chanter-e similes li sense de inmediat, at, B. à poc perdi se e resta li sense de futur, to es rect in vise de filologie epsycologie. Ples leer „Wundt - Völkerpsychologie, Grober Grunc iss des romanischen Philologie, Diez — Romanische Grammatik, etc.“"
+        },
+        {
+          "view": 6,
+          "text": "Paroles usat quam nuanciant particules in general perdi su autonomie e deveni con tempere particules, ja ne havent connexe con li parol fundamental. In sam maniere va in Occidental ja ha perdet su original connexe con li verb vadere quel ha substituet li desaparit ire, divenit finalmen un sol vocale i. To es un process quel on posse persecuer in omni lingue e quel es connosset e familiari a omni filologos,"
+        },
+        {
+          "view": 6,
+          "text": "Que occasionalmen li particul va in li lingue Catalan per un poc altri evolution ha li sense de preterit, ne posse influenthur nos. Vo sempre va trovar un lingue quel have ee un parol just li sense contrari. Ples com y 1! caldee D kalt; o in Esperanto li pronômines personal es I ni, l vi, ma in Svedian it es just contrari I vie I ni. In hispan li infinitive de mult verbes fini ye ar e li presente ya a, in svedian it es just contrari. Tal exemples on posse allegar per centes."
+        },
+        {
+          "view": 6,
+          "text": "Ma li question principal es, if it es desirabil haver un conjugation analytic in maniere angles, o un syntetic in li metode roman-oficial, proque in li dialectes roman on vide partú li tendentie transir al metode analytic. Prof. Rosselló self monstra un exemple del lingue catalan. Li sam metode es in Ti montes „Vosges“ in Francia: el remesser ; - in aleun dialectes italian, e in german,er tat singen“ — il fe cantar. did : did you sing? Li scientistes observa atentmen li vive del dialectes, proque just tá, sin pancere de convention oficial, manifesta se li"
+        },
+        {
+          "view": 7,
+          "text": "leyes psycologic del Hngues, queles on deve secuer : „Naturam expellere furca, tamen usque recurret“. E just to mi ha fat. In „future* ti metode es ja sanctionat in lingues AFDR, e comensas de it on “posse vider in li form roman: il va chanter. Minu general es li form de preterit, e t, e ba contra it leva se aleun voces. Legalisat e oficial it es solmen in A. n A. D e Roman it rencontra se in dialectes ; in lingues slavic it es totalmen inconosset. Es sir 4 mirabil, que lt opositon contra ti metode ne veni ni ex Rusia, ni ex Checoslovacia or Bulgaria, ma ex Anglia e Catalonia. Esque it es tro bentost introducter it? Li evolution va monstrar nos, qual via es li max bon."
+        },
+        {
+          "view": 7,
+          "text": "Senior Gerald A. Moore suggeste un preterit — A oaphstid e p. ex: Hiere mi scrit epistol, simil al metod angles, — Mi anc ha ja long considerat ti metode, quel tamen apare me ducter a ambiguitás p. e. „li hom battet curret e cadet“ esque to signifiea, li hom ba battet, ha curret e ha cadet“, o,li hom battet ha curret e ha cadet?“ Ti metode ha esset ja proposit de Prof. Blondel, e it ha mult sympatic e corésponde a un evolution simplificant, Tal construction es trovat dialectic ane in D. Brief geschrieben = (mi ha) serit ere Anc li actual preterit Russ es un participie de preterit sin, copula“„ja lubil“ — Esp.,mi (estas) aminta“, Certmen anc puristes ne posse despermisser tal usa del perfect sin auxiliari."
+        },
+        {
+          "view": 7,
+          "text": "Li particul Russ del conditionale by es un reste de form verbal, byh «jélubil by“ == mi vell amar, es egal in construction al form Esperantal „mi aminta esus (esis)."
+        },
+        {
+          "view": 7,
+          "text": "Sr. Moore proposi vud in vez de vell (comp. À would. D würde F voudrais)."
+        },
+        {
+          "view": 7,
+          "text": "Mi ha electet ve 11 proque it es plu latin, ma si on trova in general vud plu bon, to ne va destructer li construction del lingue. Mi peti 1! letores exposir su opinion in ti question,"
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-7-1",
+      "title": "Tu (possessiv).",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 7,
+          "text": "Quele amicos critica li sam form tu por li pronomine personal e possessiv. Ili pensa que to posse geniter ambiguitá, p. ex. in paternoster „tu es li regnia, tu es li potentie e glorie por eterni."
+        },
+        {
+          "view": 7,
+          "text": "Ma si un tal ambiguitá es expectabil,•on posse ja adjunter li finale adjectival i: tul."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-7-2",
+      "title": "Gazetes e Jurnales.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 7,
+          "text": "Li redactiones de jurnales mentionant o criticant Occidental o Kosmoglott, es petit misser nos su critica. Cambiation de jurnales e publicationes es desirat.."
+        },
+        {
+          "view": 7,
+          "text": "A Comuna Nr. 86."
+        },
+        {
+          "view": 7,
+          "text": "Corriere Balcanico-Esperantista Nr. 10, 11. Eugenia Nr. 15."
+        },
+        {
+          "view": 7,
+          "text": "ee Esperantist Nr. 3, 4. L'Amiko Idista Nr. 14. La Policisto Nr. 1."
+        },
+        {
+          "view": 7,
+          "text": "Libereso Nr. 1, 2, 3, 4, 5, 6. Libero Accordo Nr. 55. L'Idisto Katolika Nr. 57—60. Oriental Idisto Nr. 1. Paraviana Nr. 4, 5."
+        },
+        {
+          "view": 7,
+          "text": "Sennacieca Revuo Nr. 7, 8. Freedom, June 1922."
+        },
+        {
+          "view": 7,
+          "text": "La Feuille Nr. 6 Juin."
+        },
+        {
+          "view": 8,
+          "text": "Verda Utopio, Aprilo 1922."
+        },
+        {
+          "view": 8,
+          "text": "L'Esperanto, Nr. 5, Majo, con critica de Kosmoglott e Occidental per J. Meazzini."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-1",
+      "title": "Libres e brochures.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Dro Jnhan Wilms. La malbonaj flankoj de sporto trudukis J. Vahtker!. A. A. G. Choeolat Tobler-Bern. Weltfirma und Weltsprache. lgo Basso. Vocabulario Internationale: Interlingua — English — Français — Italiano."
+        },
+        {
+          "view": 8,
+          "text": "L. de Beaufront. Ido. Exercaro."
+        },
+        {
+          "view": 8,
+          "text": "Gaeteno Canesi. Vocabulario Interlingua — Italiano (inglese). H. Hörbiger. La glaciala Kosmogonio."
+        },
+        {
+          "view": 8,
+          "text": "Jan À. Kajs. Ido, uplni ucebnice pro samouky."
+        },
+        {
+          "view": 8,
+          "text": "Alpinoto Natucci — Compendio di Matematica."
+        },
+        {
+          "view": 8,
+          "text": "Prof. G. Peano. Vocabulario commune, Editione Il 1915, Cavoretto-Torino."
+        },
+        {
+          "view": 8,
+          "text": "Karl Pompiati, Die neue Weltsprache Nov latin logui. Friedrich Schneeberger. Inaugural diskursi."
+        },
+        {
+          "view": 8,
+          "text": "Vocabulaire Usuel, Ido-Français, Français-Ido."
+        },
+        {
+          "view": 8,
+          "text": "Prof. A. Wallenskäld. Kortfattad lärobok i Ido."
+        },
+        {
+          "view": 8,
+          "text": "F. Westhoff. Leichtestes Lernbuch der Weltsprache. 1 Heft. Cordial mersias a omni missentes."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-2",
+      "title": "Anuncies.",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Academia pro Interlingua habe origine in songe de Mtinchen, anno 1887, in tempore de Volaptik Tone, Academia sub directore prof. Kerkhoffs in Paris 1887- 1892, ing. Rosenberger in Pedrograd 1893- 88, rev. Holmes in New-York 1898—1908, seque et promove progressu de lingua internationale per studio theorico et applicatione."
+        },
+        {
+          "view": 8,
+          "text": "Post 1909 directione es in Torino."
+        },
+        {
+          "view": 8,
+          "text": "Quota de associatione es Fr. 10 per anno. Ingrossu es libero ad fautores de omni forma de interlingua. Majoritate de socios adopta vocabulos internationale in forma de thema latino, sine grammatica. Lectore, si cognosce uno lingua de Europa, intellige Interlingua sine studio, aut cum auxilio de vocabulario latino Pro scribe in interlingua es necessario de cognosce voces internationale. Vide vocabulorios de Basso; Peano, Pinth, Canesi."
+        },
+        {
+          "view": 8,
+          "text": "Praesidente:"
+        },
+        {
+          "view": 8,
+          "text": "G. Peano, prof. Università Cavoretto-Torino"
+        },
+        {
+          "view": 8,
+          "text": "Thesaurario:"
+        },
+        {
+          "view": 8,
+          "text": "ing. G. Canesi, Via Costiglione 1, Torino."
+        }
+      ]
+    },
+    {
+      "id": "art-ocr-8-3",
+      "title": "Grammaticas de Occidental",
+      "authors": [],
+      "blocks": [
+        {
+          "view": 8,
+          "text": "Ha aparit curt grammaticas de Occidental in lingues Frances (60 cent.), Angles (4 pence) e German (5 mark)."
+        },
+        {
+          "view": 8,
+          "text": "In lingue Occidental ha apparet brochurete:"
+        },
+        {
+          "view": 8,
+          "text": "Transcendent Algebra. Ideografie matematical. Experiment de un lingue filosofie. — De Jacob Linzbach (2 fr.)."
+        },
+        {
+          "view": 8,
+          "text": "Mathematische Ideographie, jurnal bimensual (in lingue german), redactet de Jacob Linzbach."
+        },
+        {
+          "view": 8,
+          "text": "Omni ti editiones es recivibil che! administration de nor jurnal."
+        }
+      ]
+    }
+  ],
+  "regions": [
+    [
+      0,
+      1,
+      25,
+      15,
+      980,
+      322
+    ],
+    [
+      1,
+      1,
+      25,
+      325,
+      980,
+      928
+    ],
+    [
+      2,
+      2,
+      25,
+      61,
+      980,
+      901
+    ],
+    [
+      2,
+      2,
+      25,
+      902,
+      976,
+      937
+    ],
+    [
+      2,
+      3,
+      25,
+      72,
+      980,
+      304
+    ],
+    [
+      3,
+      3,
+      25,
+      305,
+      980,
+      962
+    ],
+    [
+      3,
+      4,
+      25,
+      69,
+      980,
+      632
+    ],
+    [
+      4,
+      4,
+      25,
+      633,
+      980,
+      944
+    ],
+    [
+      4,
+      5,
+      25,
+      70,
+      980,
+      286
+    ],
+    [
+      5,
+      5,
+      25,
+      287,
+      980,
+      971
+    ],
+    [
+      5,
+      6,
+      25,
+      76,
+      980,
+      280
+    ],
+    [
+      6,
+      6,
+      25,
+      281,
+      980,
+      953
+    ],
+    [
+      6,
+      7,
+      25,
+      70,
+      980,
+      504
+    ],
+    [
+      7,
+      7,
+      25,
+      505,
+      980,
+      643
+    ],
+    [
+      8,
+      7,
+      25,
+      644,
+      980,
+      944
+    ],
+    [
+      8,
+      8,
+      25,
+      73,
+      980,
+      124
+    ],
+    [
+      9,
+      8,
+      25,
+      125,
+      980,
+      439
+    ],
+    [
+      10,
+      8,
+      25,
+      440,
+      980,
+      760
+    ],
+    [
+      11,
+      8,
+      25,
+      761,
+      980,
+      918
+    ]
+  ],
+  "sha1": "6a6b717b13f95840f726f207e86e0cc1cea56b85",
+  "labels": [
+    "Págine 25",
+    "Págine 26",
+    "Págine 27",
+    "Págine 28",
+    "Págine 29",
+    "Págine 30",
+    "Págine 31",
+    "Págine 32"
+  ]
+}

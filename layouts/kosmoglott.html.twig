@@ -1,0 +1,74 @@
+{% macro marker(p) %}
+  <div id="p-{{ p.anchor }}" class="page-marker" data-edition data-pagefind-ignore="all"><a href="#p-{{ p.anchor }}">{{ p.label }}</a></div>
+{% endmacro %}
+{% macro grid(size) -%}
+class="print-columns" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,{{ size }}rem),1fr));gap:0 1.25rem;align-items:start;overflow-wrap:anywhere"
+{%- endmacro %}
+<div class="issue-body">
+  <aside class="issue-side">
+    <details class="contents" open>
+      <summary>Contenete</summary>
+      <nav aria-label="Contenete del númere"><ol>
+        {% for a in doc.articles %}<li><a href="#{{ a.id }}">{{ a.title|e }}</a></li>{% endfor %}
+      </ol></nav>
+    </details>
+    <details class="page-index">
+      <summary>Págines original</summary>
+      <nav aria-label="Págines original">
+        {% for p in doc.pages %}<a href="#p-{{ p.anchor }}">{{ p.label }}</a>{% endfor %}
+      </nav>
+    </details>
+  </aside>
+  <div class="reading">
+    <p class="editorial-note">{{ doc.notice }}</p>
+    <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}"
+         data-series="{{ issue.series }}" data-year="{{ issue.year }}"
+         data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">
+      <div class="transcription" data-pagefind-body>
+      {% for a in doc.articles %}
+        {% if a.marker|default %}{{ _self.marker(a.marker) }}{% endif %}
+        {% if a.beside|default %}<div data-poem-pair {{ _self.grid(13) }}>{% endif %}
+        <section class="review-article" id="{{ a.id }}" aria-labelledby="{{ a.id }}-title">
+          <h2 id="{{ a.id }}-title" data-kosmoglott data-view="{{ a.view }}" data-leaf="p-{{ a.view }}"><span id="ocr-{{ a.id }}">{{ a.title|e }}</span></h2>
+          {% if a.id == 'front' and issue.cover %}
+            <img src="{{ issue.cover.web }}" width="{{ issue.cover.width }}" height="{{ issue.cover.height }}" alt="{{ issue.cover.alt|e }}" style="max-width:100%;height:auto">
+          {% endif %}
+          {% for b in a.blocks %}
+            {% if b.marker|default %}{{ _self.marker(b.marker) }}{% endif %}
+            {% if b.columns|default %}<div {{ _self.grid(b.columns == 3 ? 9 : 13) }}><div style="min-width:0">
+            {% elseif b.nextColumn|default %}</div><div style="min-width:0">{% endif %}
+            {% set place = 'data-kosmoglott data-view="' ~ b.view ~ '" data-leaf="p-' ~ b.view ~ '"' %}
+            {% if b.cells|default %}
+              <p {{ place|raw }} role="table" style="overflow:auto;text-align:left;text-indent:0;max-width:100%;overflow-wrap:anywhere">
+                {% for row in b.cells %}
+                  <span role="row" style="display:grid;grid-template-columns:repeat({{ row|length }},minmax(6em,1fr));gap:.5em">{% for cell in row %}<span role="cell">{{ cell|e }} </span>{% endfor %}</span>
+                {% endfor %}
+              </p>
+            {% elseif b.verse|default or b.lines|default %}
+              <p {{ place|raw }} style="white-space:pre-wrap;text-align:left;text-indent:0;overflow-wrap:anywhere">{{ b.text|e }}</p>
+            {% elseif b.runs|default %}
+              <h3 {{ place|raw }}>{{ b.text|e }}</h3>
+            {% elseif b.footnote|default %}
+              <p {{ place|raw }} role="doc-footnote"><small>{{ b.text|e }}</small></p>
+            {% elseif b.signature|default %}
+              <p {{ place|raw }} class="edition-credit"><em>{{ b.text|e }}</em></p>
+            {% else %}
+              <p {{ place|raw }}>{{ b.text|e }}</p>
+            {% endif %}
+            {% if b.endColumns|default %}</div></div>{% endif %}
+          {% endfor %}
+        </section>
+        {% if a.right|default %}</div>{% endif %}
+      {% endfor %}
+      </div>
+    </div>
+    <details class="references">
+      <summary>Fontes e notas</summary>
+      <a href="{{ issue.facsimile_path }}">Facsimile complet</a>
+      {% if issue.transcript|default %}<a href="{{ issue.transcript }}">Transcription partial · PBworks</a>{% endif %}
+      <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
+      <a href="{{ issue.pdf }}">PDF del fonte</a>
+      {% if issue.cover %}<a href="{{ issue.cover.source }}">Original · {{ issue.cover.label }}</a>{% endif %}
+    </details>
+  </div>
+</div>

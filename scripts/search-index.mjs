@@ -11,6 +11,8 @@ catalogue.push(...JSON.parse(readFileSync('data/helvetia.json','utf8')));
 catalogue.push(...JSON.parse(readFileSync('data/periodica.json','utf8')));
 catalogue.push(...JSON.parse(readFileSync('data/continuation.json','utf8')));
 const supplements = JSON.parse(readFileSync('data/ocr.json', 'utf8'));
+const reviewed = JSON.parse(readFileSync('data/kosmoglott.json', 'utf8'));
+for (const id of Object.keys(reviewed)) delete supplements[id];
 const provisional = JSON.parse(readFileSync('data/facsimile_ocr.json', 'utf8'));
 catalogue.push(...Object.values(provisional).filter(i => i.path));
 const readers = existsSync('_site/lectura/catalog.json');
@@ -21,7 +23,7 @@ for (const { id, path, series, year, date, transcript } of catalogue) {
   const { document } = parseHTML(readFileSync(join('_site', path, 'index.html'), 'utf8'));
   const transcription = searchText(document.querySelector('.transcription'));
   const ocr = searchText(document.querySelector('.ocr-supplement'));
-  if ((transcript && !transcription.trim()) || ((supplements[id] || provisional[id]) && !ocr.trim())) {
+  if (((transcript || reviewed[id]) && !transcription.trim()) || ((supplements[id] || provisional[id]) && !ocr.trim())) {
     throw Error('Missing searchable text for ' + id);
   }
   if (!transcription && !ocr) continue;
@@ -31,6 +33,7 @@ for (const { id, path, series, year, date, transcript } of catalogue) {
   if (reader) {
     for (const [anchor, article] of citations) {
       destinations.set(path + '#' + anchor, '/lectura/' + id + '/#' + article);
+      if (reviewed[id]) destinations.set(path + '#ocr-' + anchor, '/lectura/' + id + '/#' + article);
     }
     const dir = join('_site', 'lectura', id);
     const file = join(dir, 'issue.json');
