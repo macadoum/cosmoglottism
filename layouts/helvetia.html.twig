@@ -1,7 +1,15 @@
 {% extends 'base.html.twig' %}
 {% set sectionStyles = ['css/helvetia.css'] %}
 {% block body_class %}swiss{% if page.series_code|default('H') != 'H' %} periodical{% endif %}{% if page.series_code|default == 'G' %} continuation{% endif %}{% endblock %}
-{% block head %}<script defer src="/js/periodica.js"></script>{% endblock %}
+{% block head %}<script defer src="/js/periodica.js"></script>{% if page.series_code|default == 'M' %}
+<style>
+@media(max-width:740px) {
+  .swiss-years {display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+  .swiss-years a {padding:.6rem 0}
+  .swiss-line section {scroll-margin-top:6rem}
+}
+</style>
+{% endif %}{% endblock %}
 {% block main %}
 {% import 'thumbnails.html.twig' as thumbs %}
 {% set series = page.series_code|default('H') %}
