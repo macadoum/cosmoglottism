@@ -241,12 +241,16 @@ def verify(dep, files, bodies, draft):
     if draft:
         probes.update(p for p in bodies if p.endswith('.pf_fragment'))
     def probe(path):
-        data = api.public(base,path,files[path])
+        # Netlify serves /404.html and /404/index.html but redirects /404/ to /404.
+        url = '/404' if path == '/404/index.html' else path
+        data = api.public(base,url,files[path])
         if path == CHAPTER:
             require(b'/jonathan/dessins/' in data, 'Illustrations manquantes')
         if draft and path in (CHAPTER,'/jonathan/search.json'):
             require(MARK.lower().encode() in data.lower(), 'Témoin absent du brouillon')
-        if path.startswith('/lectura/') and path.endswith('/index.html'):
+        if path == '/lectura/index.html':
+            require(b'catalogue-index' in data and b'href="/lectura/' in data, path)
+        elif path.startswith('/lectura/') and path.endswith('/index.html'):
             require(b'viewer' in data or b'id="source"' in data, path)
     with concurrent.futures.ThreadPoolExecutor(5) as pool:
         list(pool.map(probe, probes))

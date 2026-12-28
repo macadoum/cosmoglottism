@@ -47,6 +47,30 @@ class DigestTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Média'):
                 api.protect({}, {'/narod/extra.jpg':digest}, set())
 
+    def test_shared_navigation_checks(self):
+        from publish import verify, CHAPTER
+        samples = {
+            '/404/index.html': b'404',
+            '/lectura/index.html': b'<main class="catalogue-index"><a href="/lectura/cg161/">161</a></main>',
+            '/lectura/a1/index.html': b'viewer', '/lectura/b105/index.html': b'viewer',
+            CHAPTER: b'/jonathan/dessins/', '/jonathan/search.json': b'[]',
+            '/pagefind/pagefind-entry.json': b'{}', '/js/theme.js': b'',
+        }
+        files = {path:sha(data) for path,data in samples.items()}
+        def public(base, path, digest):
+            if path == '/404':
+                path = '/404/index.html'
+            elif path == '/404/index.html':
+                raise AssertionError('Use the canonical /404 URL')
+            self.assertEqual(digest, sha(samples[path]))
+            return samples[path]
+        with patch.object(api,'inventory',return_value=files), patch.object(api,'public',side_effect=public):
+            verify({'id':'test'},files,samples,False)
+            samples['/lectura/a1/index.html'] = samples['/lectura/index.html']
+            files['/lectura/a1/index.html'] = sha(samples['/lectura/index.html'])
+            with self.assertRaisesRegex(ValueError,'/lectura/a1/'):
+                verify({'id':'test'},files,samples,False)
+
     def test_pagination(self):
         row = dict(path='/a',sha=sha(b'a'))
         next_page = ([row],{'Link':'<page=2>; rel="next"'})
