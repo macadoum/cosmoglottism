@@ -19,7 +19,7 @@ JS = 'static/js/theme.js'
 EXACT = re.compile(r'^/(?:sercha/\d+|jonathan/search|libres/search|lectura/[^/]+/(?:reading|issue))\.json$')
 TOOLING = {'scripts/assemble.py', 'scripts/publish.py', 'scripts/netlify_digest.py',
            'scripts/test_publish.py', 'scripts/inputs.mjs'}
-GENERATED = re.compile(r'^/(?:styles\.[a-f0-9]{32}\.css|(?:[A-Za-z0-9._/-]+/)?(?:atom\.xml|index\.html)|'
+GENERATED = re.compile(r'^/(?:llms\.txt|styles\.[a-f0-9]{32}\.css|(?:[A-Za-z0-9._/-]+/)?(?:atom\.xml|index\.html)|'
                        r'lectura/[^/]+/(?:reading|issue|tabs|zones)\.json|sercha/\d+\.json)$')
 
 
@@ -60,7 +60,7 @@ def scope(old, ref):
             if (path.startswith('static/js/') and path != 'static/js/matches.js') or path.startswith(THEME):
                 continue
         if path.startswith(('pages/','layouts/','themes/','data/','static/')) or path in (
-                'cecil.yml','package.json','package-lock.json','scripts/build.mjs','scripts/publication.mjs',
+                'cecil.yml','package.json','package-lock.json','scripts/build.mjs','scripts/publication.mjs','scripts/seo.mjs',
                 'scripts/helvetia.mjs','scripts/review-readers.mjs','scripts/search-index.mjs',
                 'scripts/reader-links.mjs','scripts/cecil.mjs'):
             full = True

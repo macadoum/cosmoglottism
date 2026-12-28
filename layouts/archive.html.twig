@@ -84,7 +84,7 @@
                     <span class="swiss-source">{% if cover %}{{ view.total|default(issue.views|default(0)) }} images · {% if issue.extracts|default(false) %}OCR provisori{% elseif issue.transcript|default(false) %}Transcription{% elseif site.data.ocr[issue.id] is defined %}OCR provisori{% else %}Facsimile{% endif %}{% else %}Notice bibliografic{% endif %}</span>
                   </a>
                   {% if readers and (issue.transcript is defined or site.data.ocr[issue.id] is defined or issue.extracts|default(false)) %}
-                    <a class="reader-access" href="{{ issue.path }}?letura=continuat" aria-label="Letura continuat · {{ issue.title }}">Letura continuat</a>
+                    <a class="reader-access" href="{{ issue.path }}" aria-label="Letura continuat · {{ issue.title }}">Letura continuat</a>
                   {% elseif not readers and issue.facsimile_path is defined %}
                     <a class="scan-link" href="{{ issue.facsimile_path }}">Facsimile</a>
                   {% endif %}
@@ -99,6 +99,9 @@
         <ol class="issue-list sorted" hidden></ol>
       </div>
       <nav class="archive-pages" aria-label="Págines del archives" hidden></nav>
+      <nav class="archive-sources" aria-label="Índexes">
+        <a href="/numeros/">Omni númeres A e B</a> · <a href="/facsimile/">Facsimiles A e B</a> · <a href="/lectura/">Facsimiles de libres e revúes</a>
+      </nav>
       <p class="archive-sources"><a href="/serie-b-1949-1950/">Serie B · Fontes del nros 100–107 (1949–1950)</a></p>
     </div>
   </section>

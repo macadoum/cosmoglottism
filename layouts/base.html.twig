@@ -4,8 +4,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% set labels = {
+    '/': 'Cosmoglotta e Kosmoglott · Archives in Occidental-Interlingue',
+    '/annus/': 'Kosmoglott e Cosmoglotta per annu · 1922–1950',
+    '/cronologie/': 'Cronologie de Occidental-Interlingue',
+    '/biblioteca/': 'Libres e documentes in Occidental-Interlingue',
+    '/cosmoglotta-1951/': 'Cosmoglotta · 1951–1972',
+    '/cosmoglotta-modern/': 'Cosmoglotta modern · 2000–2026',
+    '/cosmoglotta-comunite/': 'Cosmoglotta Comunité · 2025–2026',
+    '/helvetia/': 'Helvetia e Svissia · 1928–1933',
+    '/ie-munde/': 'IE-Munde · 2010–2015',
+    '/facsimile/': 'Facsimiles de Kosmoglott e Cosmoglotta',
+    '/numeros/': 'Kosmoglott e Cosmoglotta · Series A e B',
+    '/lectura/': 'Lectura · Facsimiles de libres e revúes',
+    '/salute-jonathan/': 'Salute, Jonathan! · Libre audio in Occidental'
+  } %}
+  {% set headline = page.seo_title|default(labels[url(page)]|default(page.title)) %}
   {% embed 'partials/metatags.html.twig' %}
-    {% block title %}{{ page.title }}{% if page.title != 'Cosmoglotta' %} · Cosmoglotta{% endif %}{% endblock %}
+    {% block title %}{{ headline }}{% if 'Cosmoglotta' not in headline and headline|length < 52 %} · Cosmoglotta{% endif %}{% endblock %}
     {% block description -%}
       {%- if page.description|default -%}{{ page.description }}
       {%- elseif page.pages is defined -%}{{ page.title }} · {{ page.pages|length }} documentes del archives de Cosmoglotta.
@@ -15,14 +31,15 @@
     {# The parent reads its rendered description back into these attributes.
        Pass the original text so quotes and ampersands are escaped only once. #}
     {% block metatags_og %}
-      {% set opengraph = opengraph|merge({title: page.title, description: page.description|default(opengraph.description)}) %}
+      {% set opengraph = opengraph|merge({title: headline, description: page.description|default(opengraph.description)}) %}
       {{- parent() -}}
     {% endblock %}
     {% block metatags_twitter %}
-      {% set opengraph = opengraph|merge({title: page.title, description: page.description|default(opengraph.description)}) %}
+      {% set opengraph = opengraph|merge({title: headline, description: page.description|default(opengraph.description)}) %}
       {{- parent() -}}
     {% endblock %}
   {% endembed %}
+  <meta name="twitter:card" content="{{ page.share_image|default ? 'summary_large_image' : 'summary' }}">
   {% if page.share_image|default %}
   <meta property="og:image" content="{{ url(page.share_image, {canonical:true}) }}">
   <meta name="twitter:image" content="{{ url(page.share_image, {canonical:true}) }}">

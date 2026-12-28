@@ -95,8 +95,11 @@ try {
   await view('Facsimile');
   await page.locator('#sequence').waitFor({state:'hidden'});
   await page.goto('/numeros/a/1929/056/');
+  await page.waitForSelector('.reading-bar');
+  assert.equal(new URL(page.url()).pathname, '/numeros/a/1929/056/');
+  await view('Facsimile');
   await wait();
-  await check('redirect');
+  await check('from-transcription');
   await page.setViewportSize({width:320,height:650});
   await check('narrow');
   await page.setViewportSize({width:740,height:360});

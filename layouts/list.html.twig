@@ -5,8 +5,8 @@
   {% if page.content %}{{ page.content|raw }}{% endif %}
   {% for entry in page.pages %}
   <article class="list-item">
-    <h2><a href="{{ url(entry) }}">{{ entry.title }}</a></h2>
-    {% if entry.date is defined and entry.date %}<time datetime="{{ entry.date|date('c') }}">{{ entry.date|format_date('long') }}</time>{% endif %}
+    <h2><a href="{{ url(entry) }}">{{ entry.seo_title|default(entry.title) }}</a></h2>
+    {% if entry.period|default and entry.period not in entry.title %}<p>{{ entry.period }}</p>{% endif %}
   </article>
   {% endfor %}
 </main>

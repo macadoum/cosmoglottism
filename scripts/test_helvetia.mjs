@@ -68,7 +68,10 @@ try {
   assert.equal(await page.locator('.person:not([hidden])').count(),3);
   assert.equal(await page.locator('.person [data-series=H]').count(),11);
   await page.goto('/helvetia/nr-1928-11/');
-  await page.waitForURL('**/lectura/h192811/');
+  await page.waitForSelector('.reading-bar');
+  assert.equal(new URL(page.url()).pathname, '/helvetia/nr-1928-11/');
+  await page.click('.reading-bar a:first-child');
+  await page.waitForURL('**/lectura/h192811/**');
   await page.locator('.leaf img').first().evaluate(img => img.decode());
   assert.deepEqual(errors,[]);
   console.log('Helvetia OK',baseURL);

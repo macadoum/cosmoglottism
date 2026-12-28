@@ -3,7 +3,6 @@
 {% set collection = site.data.catalogue %}
 {% set issue = collection|filter(n => n.id == page.issue_id)|first %}
 {% block body_class %}issue-page {{ issue.style }}{% endblock %}
-{% set available = site.data.readers|default([])|map(r => r.id) %}
 {% set reader = site.data.readers|default([])|filter(r => r.id == issue.id)|first %}
 {% block head %}
 {% if issue.transcript is defined or site.data.ocr[issue.id] is defined %}
@@ -109,8 +108,8 @@
       {% if entry.id == issue.id %}
         {% set previous = loop.first ? null : collection[loop.index0 - 1] %}
         {% set next = loop.last ? null : collection[loop.index0 + 1] %}
-        <div>{% if previous %}<a rel="prev" href="{{ previous.id in available ? '/lectura/' ~ previous.id ~ '/' : previous.path }}"><span>← Precedent</span>{{ previous.title }}</a>{% endif %}</div>
-        <div>{% if next %}<a rel="next" href="{{ next.id in available ? '/lectura/' ~ next.id ~ '/' : next.path }}"><span>Secuent →</span>{{ next.title }}</a>{% endif %}</div>
+        <div>{% if previous %}<a rel="prev" href="{{ previous.path }}"><span>← Precedent</span>{{ previous.title }}</a>{% endif %}</div>
+        <div>{% if next %}<a rel="next" href="{{ next.path }}"><span>Secuent →</span>{{ next.title }}</a>{% endif %}</div>
       {% endif %}
     {% endfor %}
   </nav>

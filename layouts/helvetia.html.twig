@@ -129,6 +129,7 @@
             <strong>{{ issue.period|split(' ')|first }}</strong>
             <span class="swiss-source">{{ issue.total }} images · {{ issue.status }}</span>
           </a>
+          <a class="reader-access" href="{{ issue.path }}" aria-label="Letura continuat · {{ issue.title }} · {{ issue.period }}">Letura continuat</a>
         </li>
         {% endfor %}
       </ol>

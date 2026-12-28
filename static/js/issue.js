@@ -4,16 +4,13 @@ import { readingBar } from './reading.js';
 const bar = document.querySelector('.reading-modes');
 const reader = bar.dataset.reader;
 const params = new URLSearchParams(location.search);
-if (reader && !location.hash && !params.has('trova') && !params.has('letura') && !params.has('tema')) {
-  location.replace(reader);
-} else {
-  start();
-}
+// The canonical URL serves the transcription, including with JavaScript enabled.
+start();
 
 async function start() {
   const scan = bar.querySelector('a').getAttribute('href');
   bar.replaceChildren();
-  const { facsimile, continuous } = readingBar(bar, scan, '?letura=continuat', 'Letura continuat');
+  const { facsimile, continuous } = readingBar(bar, scan, location.pathname, 'Letura continuat');
   continuous.onclick = event => { event.preventDefault(); window.scrollTo(0, 0); };
   const contents = document.querySelector('.contents');
   const compact = matchMedia('(max-width: 900px)');

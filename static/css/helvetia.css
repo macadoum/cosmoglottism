@@ -20,6 +20,7 @@
 .swiss-date p {margin-top:.7rem;line-height:1.45;color:var(--muted)}
 .swiss-line ol {list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.3rem 1.5rem}
 .swiss-line li a {display:grid;gap:.22rem;text-decoration:none}
+.swiss-line li a.reader-access {margin-top:.35rem;font:550 .82rem/1.5 var(--sans);text-decoration:underline;text-underline-offset:.2em}
 .swiss-line li a:hover strong {text-decoration:underline}
 .swiss-line li img {width:100%;aspect-ratio:1.23;object-fit:contain;background:#e4e3db;margin-bottom:.6rem;box-shadow:0 2px 6px #30240e20}
 .swiss-number {letter-spacing:.045em;font-size:.73rem}

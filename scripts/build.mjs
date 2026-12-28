@@ -4,6 +4,7 @@ import { spawnSync } from 'node:child_process';
 import { reviewReaders } from './review-readers.mjs';
 import { publishBulletins } from './helvetia.mjs';
 import { withPublicationPages } from './publication.mjs';
+import { publishDiscovery } from './seo.mjs';
 import { phar } from './cecil.mjs';
 
 function run(tool, args) {
@@ -38,6 +39,7 @@ withPublicationPages(config => run(process.env.PHP_BIN || 'php',
   [phar, 'build', config, '--no-interaction', '--no-ansi', ...options]));
 reviewReaders('_site/lectura');
 publishBulletins(media);
+publishDiscovery('_site');
 copyFileSync('_site/404/index.html', '_site/404.html');
 if (!incremental) {
   const pagefind = fileURLToPath(new URL('../node_modules/pagefind/lib/runner/bin.cjs', import.meta.url));

@@ -24,15 +24,15 @@ try {
   ]) {
     await page.goto('/');
     await page.click('.archive-description a[href="/'+path+'/"]');
-    assert.equal(await page.locator('.swiss-line li').count(),count);
-    assert.equal(await page.locator('.swiss-line section').count(),series==='M'?7:6);
+    assert.equal(await page.locator('.swiss-line li .reader-access').count(),count);
+    assert.equal(await page.locator('.swiss-line section').count(),series==='M'?13:6);
     for(const width of [1240,768,390,320]) {
       await page.setViewportSize({width,height:840});
       await fit(path+width);
     }
     await page.click('.swiss-years a:last-child');
     await page.waitForSelector('.swiss-years a:last-child[aria-current]');
-    await page.locator('.swiss-line li a').last().click();
+    await page.locator('.swiss-line li a:first-child').last().click();
     await page.locator('.leaf img').first().evaluate(img => img.decode());
     await fit(id+'-reader');
     await page.click('#toc');

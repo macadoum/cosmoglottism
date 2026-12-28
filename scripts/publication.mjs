@@ -5,10 +5,10 @@ const data = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
 
 function metadata() {
   const pages = new Map();
-  function add(path, description, image) {
+  function add(path, description, image, title, articles) {
     if (!path) return;
     const filename = path === '/' ? 'index.md' : path.slice(1,-1) + '.md';
-    pages.set(filename, {description, image});
+    pages.set(filename, {description, image, title, articles});
   }
   add('/', 'Archives digital de Kosmoglott e Cosmoglotta in Occidental-Interlingue. Explora li númeres per annu, autor o tema.', '/illustrationes/a56/covriment.webp');
   add('/annus/', 'Kosmoglott e Cosmoglotta de 1922 a 1950. Trova un númere per annu, mensu e serie.');
@@ -23,19 +23,30 @@ function metadata() {
   add('/cosmoglotta-1951/', 'Cosmoglotta de 1951 a 1972. Númeres conservat pos li serie de 1922 a 1950.');
   add('/cosmoglotta-modern/', 'Cosmoglotta modern · Organ oficial del Interlingue-Union, de 2000 a 2026.');
   add('/cosmoglotta-comunite/', 'Cosmoglotta Comunité · Revúe del comunité de Interlingue, desde octobre 2025.');
+  const groups = data('article_groups');
+  const early = data('kosmoglott');
   for (const issue of data('catalogue')) {
     const label = issue.title + ' · ' + issue.period;
     const cover = issue.cover?.web;
-    add(issue.path, label + (issue.facsimile_path ? ' · Edition digital in Occidental.' : ' · Notice bibliografic.'), cover);
-    add(issue.facsimile_path, 'Facsimile · ' + label + ' · ' + issue.scan_provider, cover);
+    const review = groups[issue.id];
+    const headings = source => early[issue.id]?.articles ??
+      JSON.parse(source.match(/^toc_entries: (.+)$/m)?.[1] ?? '[]')
+        .filter(a => !review?.omit?.includes(a.id))
+        .map(a => ({...a, title:review?.titles?.[a.id] ?? a.title}));
+    add(issue.path, label + (issue.facsimile_path ? ' · Edition digital in Occidental' : ' · Notice bibliografic.'), cover, label, headings);
+    add(issue.facsimile_path, 'Facsimile · ' + label + ' · ' + issue.scan_provider, cover, 'Facsimile · ' + label);
   }
   for (const collection of ['helvetia','continuation','periodica','libres']) {
+    const books = collection === 'libres';
+    const texts = books ? null : data(collection === 'helvetia' ? 'bulletins' : collection + '_text');
     for (const item of data(collection)) {
-      add(item.path, [item.title,item.period,item.topic,item.total + ' págines'].filter(Boolean).join(' · '), item.cover);
+      const label = item.title + ' · ' + item.period;
+      const description = [label, item.topic, item.total + (item.total === 1 ? ' págine' : ' págines')].filter(Boolean).join(' · ');
+      add(item.path, description, item.cover, label, books ? null : () => texts[item.id].articles);
     }
   }
   for (const item of data('narod')) {
-    add(item.path, [item.title, item.period, item.status].join(' · '), item.cover);
+    add(item.path, [item.title, item.period, item.status].join(' · '), item.cover, null, () => item.contents ?? []);
   }
   const drawings = data('jonathan_drawings');
   add('/salute-jonathan/', 'Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman por aprender Occidental.', drawings[1][0].path);
@@ -63,7 +74,19 @@ export function withPublicationPages(build) {
       const lines = [];
       if (hidden) lines.push('metatags:', '  robots: "noindex,follow"');
       if (info) {
-        lines.push('description: ' + JSON.stringify(info.description));
+        let description = info.description;
+        // Quote real headings in reading order, respecting the reviewed table of contents.
+        const topics = new Set();
+        for (const {id, title} of info.articles?.(original) ?? []) {
+          const text = title.trim().replace(/^#+\s*/, '').replace(/\s+/gu, ' ');
+          if (id === 'front' || text === 'IN OCCIDENTAL)' || text.length < 6 || /^(svissia|helvetia|contenete|redaction|editorial|articul redactori|págine \d+|cosmoglotta( · .*)?)$/iu.test(text)) continue;
+          if (description.length + text.length + 3 > 165 || topics.has(text)) continue;
+          description += ' · ' + text;
+          topics.add(text);
+          if (topics.size === 3) break;
+        }
+        lines.push('description: ' + JSON.stringify(description));
+        if (info.title) lines.push('seo_title: ' + JSON.stringify(info.title));
         if (info.image) lines.push('share_image: ' + JSON.stringify(info.image));
       }
       mkdirSync(dirname(target), {recursive:true});

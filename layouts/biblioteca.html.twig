@@ -58,7 +58,7 @@
             <p>{{ book.period }}</p>
             <small>{{ book.total }} {{ book.total == 1 ? 'págine' : 'págines' }}</small>
             <div class="access">
-              <a href="{{ book.path }}?letura=continuat">Letura</a>
+              <a href="{{ book.path }}">Letura</a>
               <a href="{{ book.pdf }}">PDF ↗</a>
               {% if book.parallel|default %}<a href="{{ book.parallel }}">Textu bilingue</a>{% endif %}
             </div>

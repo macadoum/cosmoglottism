@@ -1,4 +1,6 @@
 """Check the URLs exposed by Cecil, the Atom feeds and the responsive image files."""
+import json
+import re
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from xml.etree import ElementTree as ET
@@ -7,7 +9,7 @@ from PIL import Image
 
 site = Path(__file__).resolve().parents[1] / '_site'
 sitemap = ET.parse(site / 'sitemap.xml')
-locations = [node.text for node in sitemap.findall('.//{*}loc')]
+locations = [node.text for node in sitemap.findall('{*}url/{*}loc')]
 base = next(url for url in locations if urlsplit(url).path == '/')
 assert len(locations) == len(set(locations))
 assert all(url.startswith(base) for url in locations)
@@ -38,6 +40,9 @@ class Metadata(HTMLParser):
 def local(url):
     return site / unquote(urlsplit(url).path).lstrip('/')
 
+for image in sitemap.findall('.//{*}image/{*}loc'):
+    assert image.text.startswith(base) and local(image.text).is_file(), image.text
+assert base + 'sitemap.xml' in (site / 'llms.txt').read_text(encoding='utf-8')
 descriptions, variants, sheets = set(), set(), set()
 for url in locations:
     page = local(url) / 'index.html'
@@ -49,6 +54,12 @@ for url in locations:
     description, = fields['description']
     assert description and fields['og:description'] == [description], url
     assert fields['og:title'][0] and 'noindex' not in fields['robots'][0], url
+    schema, = re.findall(r'<script type="application/ld\+json">(.*?)</script>',source)
+    record = json.loads(schema)
+    assert record['url'] == url and record['description'] == description, url
+    assert record['name'] == fields['og:title'][0] and record['inLanguage'] == 'ie', url
+    for part in record.get('mainEntity', {}).get('hasPart', []):
+        assert part['url'].startswith(url + '#') and 'id="' + urlsplit(part['url']).fragment + '"' in source, part
     descriptions.add(description)
     for image in fields.get('og:image', []):
         assert image.startswith(base) and local(image).is_file(), (url,image)
