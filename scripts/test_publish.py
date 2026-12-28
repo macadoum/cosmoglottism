@@ -47,6 +47,18 @@ class DigestTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'Média'):
                 api.protect({}, {'/narod/extra.jpg':digest}, set())
 
+    def test_modern_media(self):
+        path = '/periodica/cm309/original.pdf'
+        digest = api.MODERN[path]
+        with patch.object(api,'validate'):
+            api.protect({}, {path:digest}, set())
+            with self.assertRaisesRegex(ValueError,'Média'):
+                api.protect({path:digest}, {path:sha(b'other')}, set())
+            with self.assertRaisesRegex(ValueError,'Média'):
+                api.protect({path:digest}, {}, {path})
+            with self.assertRaisesRegex(ValueError,'Média'):
+                api.protect({}, {'/periodica/cm309/extra.pdf':digest}, set())
+
     def test_shared_navigation_checks(self):
         from publish import verify, CHAPTER
         samples = {

@@ -35,7 +35,7 @@ def revision():
 
 
 def static_path(path):
-    if path.startswith('static/narod/') and path[6:] in api.NAROD:
+    if path.startswith(('static/narod/','static/periodica/')) and path[6:] in api.IMPORTS:
         return path[6:]
     if re.fullmatch(r'static/(?:js/[\w-]+\.js|css/[\w-]+\.css|pagines/[\w-]+\.json|libres/[Zz]alosti\.txt)', path):
         return path[6:]
@@ -167,7 +167,7 @@ def check_links(site, bodies, removed, target):
     for path in set(paths) | bodies.keys():
         if path.startswith('/pagefind/'):
             continue
-        if path in api.NAROD:
+        if path in api.IMPORTS:
             continue
         data = bodies[path] if path in bodies else paths[path].read_bytes()
         for dead in dropped:
@@ -209,13 +209,17 @@ def assemble(old, ref, files, test, allowed, additions=None):
     previous = read(cache)
     with tempfile.TemporaryDirectory(dir=CACHE) as d:
         stage = Path(d)
-        inputs, pf, exact = build(stage,ref,files,catalog,previous,test)
+        imported = {p:data for p,data in (additions or {}).items() if p in api.IMPORTS}
+        for path, data in imported.items():
+            require(sha(data) == api.IMPORTS[path], 'Empreinte invalide ' + path)
+        available = {**files, **{p:api.IMPORTS[p] for p in imported}}
+        inputs, pf, exact = build(stage,ref,available,catalog,previous,test)
         site = stage / '_site'
         bodies, removed = delta(site,previous,files,pf,exact)
         if test:
             require(all(p.startswith('/pagefind/') for p in removed),
                     'Suppression hors Pagefind pendant le test')
-        target = plan(files,bodies,removed,allowed)
+        target = plan(files,{**bodies, **imported},removed,allowed)
         # Newly imported scans and PDFs travel directly from Git, outside Cecil.
         check_links(site,bodies,removed,{**target, **(additions or {})})
         if test:
@@ -237,7 +241,7 @@ def verify(dep, files, bodies, draft):
     probes = {'/lectura/a1/index.html','/lectura/b105/index.html',CHAPTER,'/jonathan/search.json',
               '/pagefind/pagefind-entry.json','/js/theme.js'}
     probes.update(p for p in bodies if not p.startswith('/pagefind/') and not api.MEDIA.search(p))
-    probes.update(p for p in bodies if p in api.NAROD)
+    probes.update(p for p in bodies if p in api.IMPORTS)
     if draft:
         probes.update(p for p in bodies if p.endswith('.pf_fragment'))
     def probe(path):

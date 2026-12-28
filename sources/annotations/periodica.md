@@ -17,3 +17,34 @@
 - Les sommaires d’IE-Munde sont repérés sur les pages du corps. Le premier numéro donne par exemple la page 4 pour les deux légendes de Lyø, dont le titre est sur la page 5. Dans le n° 11, la rubrique poétique commence en page 11, malgré le renvoi à la page 10.
 
 Les 11 numéros d’IE-Munde et les nos 327 à 330 ont un texte extrait du PDF. Les nos 331 à 338 utilisent un OCR provisoire. Les colonnes, les tableaux et les sauts de ligne peuvent perturber la transcription. Les zones de lecture indiquent le début et la suite de chaque rubrique. Les signatures sont relevées partiellement, avec les traductions identifiées. Les signatures Valodnieks et Thomas Schmidt restent distinctes.
+
+## Numéros 309, 318 et 319
+
+Les trois PDF fournis pour publication sont conservés sans modification dans
+`static/periodica/cmNNN/original.pdf`. Les transcriptions sources
+[309](cm309.json), [318](cm318.json) et [319](cm319.json) indiquent le nom original,
+le SHA-256, l'ordre des vues PDF, les signatures et les zones par article.
+Aucune licence supplémentaire n'est attribuée. Les vues de lecture et les
+aperçus sont des rendus de ces PDF.
+
+Les 24 vues ont été soumises à l'OCR de Windows. La transcription combine la couche
+texte, les lignes retrouvées par OCR et une comparaison avec les fac-similés.
+Les colonnes sont lues séparément, les césures ordinaires réunies et les ligatures
+fi et fl développées. Les pieds de page courants sont représentés par les folios.
+Les rubriques conservent les légendes, les vers et les signatures, sans développer les initiales.
+
+- 309, janvier–juin 2010. Les quatre planches 8/1, 2/7, 6/3 et 4/5 sont séparées
+  et remises en ordre. La page 2 porte bien « aco- » suivi de « aconosse ».
+  La signature de la traduction de Toine reste « R. B. ». Le poème allemand et
+  sa traduction de F. R. Pope sont lus l'un après l'autre.
+- 318, juillet–décembre 2014, pages 9 à 16. L'OCR restitue la fin de la mention
+  de la bibliothèque de St. Gallen dans le sommaire, le début du paragraphe
+  « Li plan consiste » en page 14 et le titre sur Shakespeare en page 16.
+- 319, janvier–juin 2015. Rétablissement de « Un superdimensionat, max » en
+  couverture et de la fin de la deuxième hypothèse en page 6 (« pos-se monstrar
+  li premie… »). Les deux poèmes de Jaroslav Podobský en page 7 ont leurs
+  propres zones. Les mentions de rédaction des numéros 318 et 319 ont été
+  relevées sur les dernières pages.
+
+Exécuter `python scripts/import_modern_pdf.py` pour reconstruire les notices,
+les pages, les zones et les références sans toucher aux autres sources.

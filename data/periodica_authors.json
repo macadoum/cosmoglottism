@@ -88,5 +88,17 @@
     "name": "Erich Werner",
     "letter": "W",
     "works": []
+  },
+  {
+    "slug": "sebastian-hartwig",
+    "name": "Sebastian Hartwig",
+    "letter": "H",
+    "works": []
+  },
+  {
+    "slug": "fratres-grimm",
+    "name": "Fratres Grimm",
+    "letter": "G",
+    "works": []
   }
 ]

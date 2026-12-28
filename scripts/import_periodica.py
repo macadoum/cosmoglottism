@@ -266,4 +266,7 @@ def generate():
     existing={a['slug'] for a in read(root/'data/autores.json')}
     put(root/'data/periodica_authors.json',[dict(slug=s,name=name,letter=fold(name.split()[-1])[0].upper(),works=[]) for s,name in names.items() if s not in existing])
 
-if __name__=='__main__':generate()
+if __name__=='__main__':
+    from import_modern_pdf import merge
+    generate()
+    merge(root)

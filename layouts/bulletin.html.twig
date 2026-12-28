@@ -53,7 +53,9 @@
       </div>
       <details class="references">
         <summary>{{ libre ? 'Fontes' : 'Fontes del númere' }}</summary>
+{% if issue.scan != issue.pdf|default('') %}
         <a href="{{ issue.scan }}">{{ issue.scan_provider }}</a>
+{% endif %}
         {% if libre %}<a href="{{ issue.pdf }}">PDF original</a>{% elseif historic %}<a href="{{ issue.iiif }}">Manifest IIIF</a>{% else %}
           <a href="{{ issue.pdf }}">PDF original · {{ issue.series == 'I' ? 'IE-Munde' : (issue.series == 'C' ? issue.publication : 'Interlingue-Union') }}</a>
           {% if issue.license|default %}<a href="{{ issue.license }}">{{ 'publicdomain/mark' in issue.license ? 'Public Domain Mark 1.0' : 'CC ' ~ (issue.license|split('/')|slice(-3,1)|first|upper) ~ ' 4.0' }}</a>{% endif %}

@@ -133,6 +133,17 @@
       "anchor": "art-4",
       "path": "/lectura/cm330/",
       "title": "Li tunnel"
+    },
+    {
+      "year": 2014,
+      "code": "Cosmoglotta · Nr 318",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm318",
+      "signed": "Trad. Thomas Schmidt",
+      "anchor": "art-6",
+      "path": "/lectura/cm318/",
+      "title": "Pri li dulci puré"
     }
   ],
   "evgeny-a-khvalkov": [
@@ -227,6 +238,17 @@
       "anchor": "art-2",
       "path": "/lectura/cm337/",
       "title": "Un lingue inter du continentes"
+    },
+    {
+      "year": 2015,
+      "code": "Cosmoglotta · Nr 319",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm319",
+      "signed": "Hannes Marmsoler",
+      "anchor": "art-4",
+      "path": "/lectura/cm319/",
+      "title": "Li enigma del tri portas"
     }
   ],
   "vicente-costalago": [
@@ -491,6 +513,95 @@
       "anchor": "art-3",
       "path": "/lectura/cm338/",
       "title": "Erich Werner"
+    }
+  ],
+  "guy-de-maupassant": [
+    {
+      "year": 2010,
+      "code": "Cosmoglotta · Nr 309",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm309",
+      "signed": "Guy de Maupassant",
+      "anchor": "art-2",
+      "path": "/lectura/cm309/",
+      "title": "Toine"
+    }
+  ],
+  "j-w-von-goethe": [
+    {
+      "year": 2010,
+      "code": "Cosmoglotta · Nr 309",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm309",
+      "signed": "Johann Wolfgang Goethe",
+      "anchor": "art-3",
+      "path": "/lectura/cm309/",
+      "title": "Nur wer die Sehnsucht kennt"
+    }
+  ],
+  "f-r-pope": [
+    {
+      "year": 2010,
+      "code": "Cosmoglotta · Nr 309",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm309",
+      "signed": "Trad. F. R. Pope",
+      "anchor": "art-3",
+      "path": "/lectura/cm309/",
+      "title": "Nur wer die Sehnsucht kennt"
+    }
+  ],
+  "sebastian-hartwig": [
+    {
+      "year": 2010,
+      "code": "Cosmoglotta · Nr 309",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm309",
+      "signed": "Sebastian Hartwig",
+      "anchor": "art-4",
+      "path": "/lectura/cm309/",
+      "title": "Al fontes!"
+    }
+  ],
+  "fratres-grimm": [
+    {
+      "year": 2014,
+      "code": "Cosmoglotta · Nr 318",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm318",
+      "signed": "Fratres Grimm",
+      "anchor": "art-6",
+      "path": "/lectura/cm318/",
+      "title": "Pri li dulci puré"
+    }
+  ],
+  "jaroslav-podobsky": [
+    {
+      "year": 2015,
+      "code": "Cosmoglotta · Nr 319",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm319",
+      "signed": "Jaroslav Podobský",
+      "anchor": "art-6",
+      "path": "/lectura/cm319/",
+      "title": "NE ABANDONA ME"
+    },
+    {
+      "year": 2015,
+      "code": "Cosmoglotta · Nr 319",
+      "series": "M",
+      "kind": "bulletin",
+      "issue": "cm319",
+      "signed": "Jaroslav Podobský",
+      "anchor": "art-7",
+      "path": "/lectura/cm319/",
+      "title": "CHRYSANTHEMES"
     }
   ]
 }

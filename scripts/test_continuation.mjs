@@ -21,13 +21,13 @@ try {
   for(const [path,series,count,id,word,art,view] of [
     ['cosmoglotta-1951','G',28,'cg266','caligrafie','art-7',7],
     ['cosmoglotta-comunite','C',3,'cc3','Neogallic','art-3',3],
-    ['cosmoglotta-modern','M',13,'cm326','hebreic','art-2',2]
+    ['cosmoglotta-modern','M',16,'cm326','hebreic','art-2',2]
   ]) {
     await page.goto('/');
     await page.click('.publications summary');
     await page.click('.publications a[href="/'+path+'/"]');
     assert.equal(await page.locator('.swiss-line li .reader-access').count(),count);
-    assert.equal(await page.locator('.swiss-line section').count(),series==='C'?2:series==='M'?13:7);
+    assert.equal(await page.locator('.swiss-line section').count(),series==='C'?2:series==='M'?15:7);
     for(const width of [1240,768,390,320]) {
       await page.setViewportSize({width,height:840});
       await fit(path+width);

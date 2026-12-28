@@ -124,12 +124,21 @@ def validate(files):
         '/index.html','/sitemap.xml','/atom.xml','/404.html','/pagefind/pagefind.js',
         '/lectura/a1/index.html','/lectura/b105/index.html','/jonathan/search.json',CHAPTER]),
         'Inventaire incomplet')
+    # Allow either the intact previous release or the entire new collection.
+    added = bool(files.keys() & MODERN.keys())
+    if added:
+        require(MODERN.items() <= files.items(), 'Collection moderne incomplète ou modifiée')
+        for uid in MODERN_IDS:
+            require(all(f'/lectura/{uid}/{part}' in files for part in
+                        ('index.html','reading.json','issue.json','zones.json','tabs.json'))
+                    and f'/cosmoglotta-modern/nr-{uid[2:]}/index.html' in files,
+                    'Lecteur moderne incomplet ' + uid)
     for prefix, suffix, expected in [
         ('/facsimiles/', '',2280),('/lectura/scans/', '.webp',3386),('/lectura/preview/', '.webp',2184),
         ('/jonathan/dessins/', '.webp',426),('/jonathan/img/','',424),('/jonathan/audio/','.mp3',100),
-        ('/thumbnails/','.webp',1516),('/libres/','.webp',3315),('/periodica/','.webp',592),
+        ('/thumbnails/','.webp',1516),('/libres/','.webp',3315),('/periodica/','.webp',643 if added else 592),
         ('/continuation/','.webp',980),('/helvetia/','.webp',1766),
-        ('/lectura/','/issue.json',423),('/lectura/','/reading.json',411)]:
+        ('/lectura/','/issue.json',426 if added else 423),('/lectura/','/reading.json',414 if added else 411)]:
         n = sum(p.startswith(prefix) and p.endswith(suffix) for p in files)
         require(n == expected, f'{prefix}*{suffix} attendu {expected}, reçu {n}')
 
@@ -146,12 +155,22 @@ require(len(NAROD) == 84 and all(
     and re.fullmatch(r'[0-9a-f]{40}', digest) for path,digest in NAROD.items()), 'Manifeste Narod')
 
 
+MODERN_IDS = ('cm309','cm318','cm319')
+MODERN = read(ROOT / 'sources/periodica_medias.json')
+expected_modern = {f'/periodica/{uid}/{file}' for uid in MODERN_IDS
+                   for file in ['original.pdf','cover.webp', *[
+                       f'{n:03}{size}.webp' for n in range(1,9) for size in ('','-s')]]}
+require(MODERN.keys() == expected_modern and all(re.fullmatch('[a-f0-9]{40}', digest)
+        for digest in MODERN.values()), 'Manifeste des PDF modernes')
+IMPORTS = {**NAROD, **MODERN}
+
+
 def protect(old, new, removed):
     require(old.keys() - new.keys() == set(removed), 'Suppression imprévue')
     for p in old.keys() | new.keys():
-        if p in NAROD:
-            require(new.get(p) == NAROD[p] and (p not in old or old[p] == new[p]),
-                    'Média Narod modifié ou absent ' + p)
+        if p in IMPORTS:
+            require(new.get(p) == IMPORTS[p] and (p not in old or old[p] == new[p]),
+                    'Média importé modifié ou absent ' + p)
         elif MEDIA.search(p) or p in (CONFIG,'/_headers','/_redirects'):
             require(old.get(p) == new.get(p), 'Média ou règle modifié ou absent ' + p)
     validate(new)
@@ -238,7 +257,7 @@ def transfer(base, ref, files, bodies, draft):
             require(needed <= by_hash.keys(), 'Netlify réclame du contenu non modifié')
             def put(key):
                 path, data = by_hash[key]
-                require(sha(data) == key and (not MEDIA.search(path) or NAROD.get(path) == key), path)
+                require(sha(data) == key and (not MEDIA.search(path) or IMPORTS.get(path) == key), path)
                 call('/deploys/' + deploy + '/files' + parse.quote(path), 'PUT', data)
                 return key, len(data)
             if needed:

@@ -32,5 +32,8 @@ export function publishBulletins(media) {
     write(dir+'zones.json',{zones});
     navigation.push({id,title,period,number,url,series,interactive:true});
   }
-  write(nav,navigation);
+  // The modern series draws on two catalogues. Keep its menu in print order.
+  const modern = navigation.filter(n => n.series === 'M').sort((a,b) => Number(a.number)-Number(b.number));
+  let i = 0;
+  write(nav,navigation.map(n => n.series === 'M' ? modern[i++] : n));
 }

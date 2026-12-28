@@ -51,3 +51,11 @@ Ce mode réutilise publish.sh dans un dossier neuf, remplace sa révision par le
 ## Ajout des éditions Narod
 
 Les nouveaux fichiers binaires de cette collection passent directement de Git au déploiement par empreintes. L’import enregistre les 84 chemins et leurs empreintes dans `sources/narod/medias.json`. Le premier ajout est limité à ces fichiers vérifiés. Une fois publiés, ces chemins sont protégés contre le remplacement et le retrait comme les autres médias. Le ZIP de lecture est public. Le ZIP des sources originales reste dans Git.
+
+## PDF modernes 309, 318 et 319
+
+Le manifeste sources/periodica_medias.json couvre exactement 54 fichiers.
+Les trois originaux, 24 vues, 24 aperçus et trois vignettes sont publiés ensemble
+avec leurs lecteurs. Le contrôle accepte l'inventaire antérieur ou la collection
+complète et protège les médias déjà publiés. Le script de publication reste inchangé
+dans son usage.

@@ -26942,5 +26942,2580 @@
         ]
       }
     ]
+  },
+  "cm309": {
+    "pages": [
+      {
+        "id": "p-1",
+        "view": 1,
+        "key": 1,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/001.webp",
+        "preview": "/periodica/cm309/001-s.webp",
+        "label": "Págine 1",
+        "source": "/periodica/cm309/original.pdf#page=1"
+      },
+      {
+        "id": "p-2",
+        "view": 2,
+        "key": 2,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/002.webp",
+        "preview": "/periodica/cm309/002-s.webp",
+        "label": "Págine 2",
+        "source": "/periodica/cm309/original.pdf#page=2"
+      },
+      {
+        "id": "p-3",
+        "view": 3,
+        "key": 3,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/003.webp",
+        "preview": "/periodica/cm309/003-s.webp",
+        "label": "Págine 3",
+        "source": "/periodica/cm309/original.pdf#page=3"
+      },
+      {
+        "id": "p-4",
+        "view": 4,
+        "key": 4,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/004.webp",
+        "preview": "/periodica/cm309/004-s.webp",
+        "label": "Págine 4",
+        "source": "/periodica/cm309/original.pdf#page=4"
+      },
+      {
+        "id": "p-5",
+        "view": 5,
+        "key": 5,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/005.webp",
+        "preview": "/periodica/cm309/005-s.webp",
+        "label": "Págine 5",
+        "source": "/periodica/cm309/original.pdf#page=4"
+      },
+      {
+        "id": "p-6",
+        "view": 6,
+        "key": 6,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/006.webp",
+        "preview": "/periodica/cm309/006-s.webp",
+        "label": "Págine 6",
+        "source": "/periodica/cm309/original.pdf#page=3"
+      },
+      {
+        "id": "p-7",
+        "view": 7,
+        "key": 7,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/007.webp",
+        "preview": "/periodica/cm309/007-s.webp",
+        "label": "Págine 7",
+        "source": "/periodica/cm309/original.pdf#page=2"
+      },
+      {
+        "id": "p-8",
+        "view": 8,
+        "key": 8,
+        "width": 1660,
+        "height": 2347,
+        "scan": "/periodica/cm309/008.webp",
+        "preview": "/periodica/cm309/008-s.webp",
+        "label": "Págine 8",
+        "source": "/periodica/cm309/original.pdf#page=1"
+      }
+    ],
+    "articles": [
+      {
+        "id": "art-1",
+        "title": "La Chaux-de-Fonds - heredage mundal del UNESCO",
+        "authors": [],
+        "view": 1,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 1,
+            "text": "ISSN 0010-9533"
+          },
+          {
+            "view": 1,
+            "text": "ORGAN OFICIAL DEL INTERLINGUE-UNION"
+          },
+          {
+            "view": 1,
+            "text": "COSMOGLOTTA"
+          },
+          {
+            "view": 1,
+            "text": "69-im annu—nró 309"
+          },
+          {
+            "view": 1,
+            "text": "www.interlingue.org Januar—junio 2010"
+          },
+          {
+            "view": 1,
+            "text": "Chascun Interlingueist conosse certmen li nómine del sviss cité La Chaux-de-Fonds. It es li cité u vivet, directmen al Avenue Léopold Robert, arterie principal de circulation, Alphonse Matejka, autor de nor vocabularium Interlingue-German e del “Cursu complet in Interlingue”. Li cité es li “mekka” de omni interessates in planlingues, pro que it alberga li biblioteca del CDELI, Centre de Documentation e Exploration de Lingues International, u Alphonse Matejka passat ínnumerabil hores con"
+          },
+          {
+            "view": 1,
+            "text": "Contenete"
+          },
+          {
+            "view": 1,
+            "text": "La Chaux-de-Fonds"
+          },
+          {
+            "view": 1,
+            "text": "Cité-manufactura del horlogeros"
+          },
+          {
+            "view": 1,
+            "text": "Toine"
+          },
+          {
+            "view": 1,
+            "text": "Novelle de Guy de Maupassant"
+          },
+          {
+            "view": 1,
+            "text": "Nur wer die Sehnsucht kennt"
+          },
+          {
+            "view": 1,
+            "text": "Traduction de un ínmortal poema in Interlingue"
+          },
+          {
+            "view": 1,
+            "text": "Al fontes!"
+          },
+          {
+            "view": 1,
+            "text": "Interlingue: Old prejudicies refutat desde long"
+          },
+          {
+            "view": 1,
+            "text": "Sparniar energie"
+          },
+          {
+            "view": 1,
+            "text": "Eficient functionament del cerebre"
+          },
+          {
+            "view": 2,
+            "text": "su amico Frédéric Lagnel, responsabil por li printation de “Cosmoglotta”."
+          },
+          {
+            "view": 2,
+            "text": "In junio 2009 La Chaux-de-Fonds esset inscrit, juntmen con Le Locle, in li liste del heredage mundal del UNESCO. It es li unesim vez que li UNESCO aco-aconosse du cités quam “testimonies del historie industrial del 19-im e 20-im secul”. Qual es li historie e li caractere special de La Chaux-de-Fonds quel ha ductet al nomination de heredage mundal?"
+          },
+          {
+            "view": 2,
+            "text": "La Chaux-de Fonds (“terren calcinosi”) es un del max alt situat cités de Svissia. Li loc trova se in li francesi parlant west-Svissia, plu exactmen in li montes del Jura del canton Neuchâtel, in un altitudine de 1'000 m, u li clima es rud e li important arteries de trafic es lontan. Pos li abolition del edicte de Nantes in 1685 ti poc populat montan regiones devenit li refugie de huguenotes queles trovat ta un loc plu o minu isolat por practicar lor profession e religion in lor lingue matrin - e sovente lor profession esset ti de horlogeros. Talmen ili dat nascentie a un industrial centre quel plu tard atraet desocupates in un tal dimension que vers 1860 plu quam un quart del population trovat labor in li industrie horlogeri."
+          },
+          {
+            "view": 2,
+            "text": "Li historie del du cités es ti de paisanes queles laborat quam artisanes durant li mensus de hiverne; li artisanes devenit laboreros; ex tis devenit comerciantes, poy litt industrial interprensores, in li fine patrones de firmas."
+          },
+          {
+            "view": 2,
+            "text": "Omni ti carieras posset comensar solmen sur un litt table che li fenestre del hem. Forsan un die arivat li moment u li table devenit tro litt, e un tot chambre devet esser reservat al labor. Quande anc li chambre monstrat se tro limitat, on installat un ateliere in li tot terr-etage e translocat li habitation ad-in li unesim etage. O alternativmen on etablisset un ateliere in li mansarde, sub li tegment del dom, u on profitat del bon luce (li max alt etage del dom es specialmen apt por creativ labores, dí li psicologos). Con nov besones de spacie on devet pensar a un propri edificie por un manufactura. It es ti historic developament del artisanatu quel es reflexet per li architectura del du cités."
+          },
+          {
+            "view": 2,
+            "text": "Le Locle e La Chaux-de-Fonds es “gemelles” in li comun fate que ambi cités esset destructet per incendies, Chaux-de-Fonds in 1794, Le Locle poc"
+          },
+          {
+            "view": 2,
+            "text": "Avenue Léopold-Robert (keystone)"
+          },
+          {
+            "view": 3,
+            "text": "annus plu tard. Ti malfortunosi experientie esset perceptet per li Chaux-de-Fondsanes ne primarimen quam un desfortun, ma plutost quam un chance: li chance de un fundamental nov construction del cité in li forme de chactabul. Li disposition rectangulari e apert del cité – notabilmen sin li traditional medievial valles – permisset li líber expansion del cité e ofertat curt vias ínter li specialisat atelieres. Li habitationes del laboreros trovat se in vicinitá del fabricas, li atelieres apu li domes del patrones; quam secundari efecte de ti intermixtura social esset favorisat un proxim e amical conviventie vice li pensada de classes. To auxiliat evitar social conflictes."
+          },
+          {
+            "view": 3,
+            "text": "Li cultural traditiones del population have lor radicas principalmen in li severi doctrines del reformator Jean Calvin: discipline, sobrietá, rationalitá, ma ili es anc caracterisat per li facultás de adaptabilitá e pragmatisme. Tal vertús e proprietás es in facte li base del economic developament del Jura in li canton Neuchâtel."
+          },
+          {
+            "view": 3,
+            "text": "Consequentmen, in un plan de cité quam ti de La Chaux-de-Fonds es integrat factores quam órdine, economic eficientie, luce, aeration, higiene."
+          },
+          {
+            "view": 3,
+            "text": "Li luce por exemple es un max important precondition por un labor de precision. Li architectura del edificies es dunc strett, li fenestres grand, li distanties ínter li edificies es spaciosi caus larg stradas (quo es anc practic por remover li nive in hiverne) o litt jardines (queles servi anc al recreation del laboreros)."
+          },
+          {
+            "view": 3,
+            "text": "Un tot cité del 19-im secul totalmen subordinat al besones de un profession - ti constellation ne escapat al analitic ocules del grand filosof del economie de ti témpor, Karl Marx. In su ovre “Li capitale” il anota que La Chaux-de-Fonds posse esser considerat quam un sol manufactura de horloges. Il prende li cité del horlogeros quam un exemple por un detalliat analise del modelles de division de labor."
+          },
+          {
+            "view": 3,
+            "text": "In facte, e to es corect til nor dies, li production de un mastre-ovre quam un horloge es ínpensabil sin li strett cooperation de un grand númere de professiones altmen specialisat. It es astonant, in qual detalliat mesura Karl Marx ha studiat li functionament del factic “citémanufactura”, con un precision quel es digni al mecanisme de un horloge ex li sviss Jura."
+          },
+          {
+            "view": 3,
+            "text": "Li qualitá, li autenticitá e intact functionalitá de La-Chaux-de-Fonds (e Le Locle quam su continuation vers li west) ductet al inscrition in li inventarie del heredage mundal."
+          },
+          {
+            "view": 3,
+            "text": "Noi interlingueistes posse imaginar que in un clima de rational pensada, ínfatigabil serchada de innovation, spíritu líber, progressiv e interprensori, un logicmen pensant e progressivmen orientat hom quam Alphonse Matejka trovat se in un circumité fundamentalmen conform a su personalitá."
+          }
+        ]
+      },
+      {
+        "id": "art-2",
+        "title": "Toine",
+        "authors": [
+          "Guy de Maupassant"
+        ],
+        "view": 4,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 4,
+            "text": "Novelle de Guy de Maupassant"
+          },
+          {
+            "view": 4,
+            "text": "It es con grand plesura que noi reproducte li sequent resumé del famosi novelle publicat 1885 in li revúe Gil Blas. Li autor portreta li vive calorosi in li Charente, region linguisticmen interessant quam límite de lingues (occitan). In li originale, li parlat textus contene mult elementes ex li local dialecte. Ti brilliant pezze litterari aparit in Cosmoglotta nró 108/1936; noi ha fat poc adaptationes al actual version de Interlingue."
+          },
+          {
+            "view": 4,
+            "text": "Li patre Toine, proprietario del trincatoria de un micri village de Bretagne (Francia), esset famosi in li circumité pro su jovialitá ínfatigabil e su grassitá. Il esset li max grand hom del canton e su dom semblat derisorimen tro exigui por contener le."
+          },
+          {
+            "view": 4,
+            "text": "Su café havet quam nómine: \"Li rendevú del amicos\" e li patre Toine esset in veritá li amico de omni su vicines. On venit de tre lontan por vider le e por rider escutante le, nam ti gross hom vell har fat rider un petre de tombe. Il havet un special maniere blagar li homes sin incolerar les, poy palpebrar por expresser quo il ne dit, poy tapar sur su crure in su access de gayitá."
+          },
+          {
+            "view": 4,
+            "text": "Anc it esset curios audir le querellar con su sposa. To esset un tal comedie que on vell har payat su plazza sin hesitation. Desde triant annus, durant queles ili esset maritat, ili querellat omni dies. Ma Toine ridet, durant que su femina fulminat. Ella esset un grand paisana, marchant per long passus e portant sur un córpore magri e platt un cap de ul in coler. Ella passat su témpor per elevar gallinas in un micri corte, detra li trincatoria e ella esset conosset per su talent ingrassar li avies domestic."
+          },
+          {
+            "view": 4,
+            "text": "Ma ella hat nascet in mal humor e continuat esser íncontent pri omnicos. Colerant contra li tot munde, ella reprochat specialmen a su marito su sanitá, su grassitá, e su... pigritá. Ella reprochat le que il manjat e trincat quam deci homes sin voler laborar. E sempre exasperat, ella criat:"
+          },
+          {
+            "view": 4,
+            "text": "- Esque su plazza ne vell esser in un stall de svines? Quande on have tam mult grasse... Il va crevar quam un sacc tro plen.",
+            "dash": true
+          },
+          {
+            "view": 4,
+            "text": "Toine ridet cordialmen e tapante sur su ventre, il respondet:"
+          },
+          {
+            "view": 4,
+            "text": "- Eh! mi planc, prova ingrassar tui gallina tam bon quam me. Prova!",
+            "dash": true
+          },
+          {
+            "view": 4,
+            "text": "E li trincatores eclatat de ride e sputat al suol in un delirie de gayitá."
+          },
+          {
+            "view": 4,
+            "text": "Furiosi, li olda repetit:"
+          },
+          {
+            "view": 4,
+            "text": "- Noi va vider, unvez tu va crevar quam un sacc de granes. Noi va vider, quo va evenir.",
+            "dash": true
+          },
+          {
+            "view": 4,
+            "text": "It evenit que Toine havet un vez un subit atacca de apoplexie e restat paralysat. On cuchat ti colosse in un chambrette detra li palete del trincatoria a fin que il mey ancor parlar con su amicos. Nam, si su enorm córpore esset frappat de immobilitá, in revancha su idés esset ancor clar."
+          },
+          {
+            "view": 5,
+            "text": "Il manet tamen gay, ma plu timid avan su sposa, quel criat li tot jorn:"
+          },
+          {
+            "view": 5,
+            "text": "- Vide ti pigri, ti trincard, ti fa-necos.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "E al trincatores quel venit visitar le, ella repetit sempre plu in coler:"
+          },
+          {
+            "view": 5,
+            "text": "- Vide le, nu, ti gross pigro quel yo deve nutrir, quel yo deve lavar, quel yo deve nettar quam un svin.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Vidente la sempre plu exasperat, un del trincatores dit la un vez:"
+          },
+          {
+            "view": 5,
+            "text": "- Hé, matre, save-vu quo yo vell far, in vor plazza? Il es calid quam un forn, vor sposo. Nu! yo vell far le covar oves.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Ella restat stupefat, pensante que on mocat la, ella questionat:"
+          },
+          {
+            "view": 5,
+            "text": "- Esque to es possibil?",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "- Pro quo ne? Si on fa covar oves in calid buxes, pro quo on ne vell posser far covar alcunes in un lette.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Ella esset frappat de ti rasonament e departet calmat."
+          },
+          {
+            "view": 5,
+            "text": "Ott dies plu tard, ella intrat in li chambre de Toine con su avantale plen de oves. E ella dit:"
+          },
+          {
+            "view": 5,
+            "text": "- Yo ha just mettet li yelb gallina in su nest con deci oves. Vi deci por te. Attente ne aplastar les.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Toine, astonat, questionat:"
+          },
+          {
+            "view": 5,
+            "text": "- Quo tu vole?",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "- Yo vole que tu cova les, specie de ínutil!",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Il ridet e refusat. Ma li olda, furiosi, declarat:"
+          },
+          {
+            "view": 5,
+            "text": "- Tu va reciver null manjage tam long quam tu ne va covar.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Toine ínquiet, respondet necos. E quande il audit sonar midí, il vocat:"
+          },
+          {
+            "view": 5,
+            "text": "- Hé, matre, esque li sup es cocinat?",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Li olda criat de su cocine:"
+          },
+          {
+            "view": 5,
+            "text": "- It ne existe sup por te, gross pigro.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Il credet que to es un joca, jurat, supplicat; desesperat, il tapat li mur, vanmen. Il devet con resignation lassar introducter in su lette quin oves contra su levul flanc, e quin contra su dextri. Pos quo, il obtenet su sup."
+          },
+          {
+            "view": 5,
+            "text": "Quande su amicos arrivat, ili credet le plu malad, nam il semblat drolli e genat. Ili questionat:"
+          },
+          {
+            "view": 5,
+            "text": "- Esque tui brasses devenit paralysat?",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "- Yo have quasi un pesa in li epol.",
+            "dash": true
+          },
+          {
+            "view": 5,
+            "text": "Subitmen, li borgo-mastre e su adjunct intrat in li café e comensat discusser pri li afferes del village. Pro que ili parlat per bass voce, Toine volet apoyar su orel al mur, e, obliviante su oves, il fat un brusc movement quel cuchat le sur un omelette."
+          },
+          {
+            "view": 5,
+            "text": "Ye li blasfema quel il criat, li matre Toine ad-curret e divinant li desastre, decovrit su lette per un sucusse. Ella manet in prim immobil, indignat, tro suffocat por parlar avan li cataplasma yelb glutinat sur li flanc de su sposo."
+          },
+          {
+            "view": 5,
+            "text": "Poy, trement de furie, ella precipitat se sur li paralytico e comensat batter le per grand colpes sur li ventre, quam quande ella lavat su linage in li bord del stagne."
+          },
+          {
+            "view": 5,
+            "text": "Li amicos de Toine ridet til eclatar, tussante, sternutante, criante, e li gross hom, terrorisat protectet se contra su femina, ma con prudentie por ne aplastar li quin oves restant sur li altri flanc."
+          },
+          {
+            "view": 5,
+            "text": "Toine esset victet. Il devet covar, il devet renunciar li lude, li movement, nam li olda supresset li nutritura con ferocitá chascun vez quande il ruptet un ove."
+          },
+          {
+            "view": 6,
+            "text": "Il manet sur li dorse, li regard vers li plafon, immobil, li brasses sublevat quam ales, calentant contra le li germines de gallines includet in blanc shelles."
+          },
+          {
+            "view": 6,
+            "text": "Il questionat su sposa:"
+          },
+          {
+            "view": 6,
+            "text": "- Esque li yelb gallina ha manjat yer?",
+            "dash": true
+          },
+          {
+            "view": 6,
+            "text": "E li olda eat sin halta de su gallinas a su hom e de su hom a su gallinas, obsedet del preoccupation del micri gallinelles, quel esset maturijant in li lette e in li nest."
+          },
+          {
+            "view": 6,
+            "text": "Li vicinos, quel conosset li historie del covation, venit curios e serios, reciver novas pri Toine. Ili intrat per levi passus, quam on intra che malades e questionat con interesse pri li situation."
+          },
+          {
+            "view": 6,
+            "text": "Ma, un matin, su femina intrat tre emoet e declarat:"
+          },
+          {
+            "view": 6,
+            "text": "- Li yelba have sett gallinelles. Tri oves esset mal.",
+            "dash": true
+          },
+          {
+            "view": 6,
+            "text": "Toine sentit su cordie batter. Il questionat pri su propri fate con un angustie de femina quel es parturient."
+          },
+          {
+            "view": 6,
+            "text": "Li amicos, essent prevenit que li termine esset proxim, arrivat bentost, con ínquietitá. On parlat pri li eveniment in omni domes. On eat informar se che li vicinos."
+          },
+          {
+            "view": 6,
+            "text": "Circa hora tri, Toine indormit se. Subitmen, il esset avigilat per un strangi titilla sub li dextri brass. Il avansat su levul manu e captet un creatura covrit de yelb lanuge, quel moet in su fingres."
+          },
+          {
+            "view": 6,
+            "text": "Su emotion esset tal que il criat, e lassat escapar li gallinelle quel curret sur su pector. Li café esset plen de homes. Li trincatores precipitat se, invadet li chambre, e gruppat se circum Toine quam circum un acrobat; e li olda captet con precaution li aviette celat sub li barb de su marito."
+          },
+          {
+            "view": 6,
+            "text": "Nequí plu parlat. It esset un bell jorn calid de april. On audit, per li fenestre apert, li yelb gallina vocante su novnascetes."
+          },
+          {
+            "view": 6,
+            "text": "Toine, quel sudat de emotion, de angustie e de ínquietitá, murmurat:"
+          },
+          {
+            "view": 6,
+            "text": "- Yo have ancor un micre sub li levul brass.",
+            "dash": true
+          },
+          {
+            "view": 6,
+            "text": "Su sposa plongeat in li lette su grand magri manu, e con prudent movementes de acuchera extraet un secund gallinelle."
+          },
+          {
+            "view": 6,
+            "text": "Li vicinos volet vider it. Ili examinat it, li un pos li altri, attentivmen, quam si it esset un fenomen."
+          },
+          {
+            "view": 6,
+            "text": "Pos duant minutes, quar altris surtit in sam témpor de lor shell."
+          },
+          {
+            "view": 6,
+            "text": "Evenit un grand rumore che li assistentes. Toine subridet, content de su success e comensat inorgoliar se pro su singulari patrinitá. Vermen, il esset un drolli mann."
+          },
+          {
+            "view": 6,
+            "text": "- Vi ancor un, criat Toine.",
+            "dash": true
+          },
+          {
+            "view": 6,
+            "text": "Ma il hat errat; ili esset tri."
+          },
+          {
+            "view": 6,
+            "text": "Un triumf! Li ultim gallinelle crevat su velop ye hora sett in vésper. Omni oves esset bon! E Toine afollat de joy, liberat, glorios, besat sur li dors li debil animal, presc suffocat it per su labies. Il volet conservar it in su lette til li sequent die, pro un tendresse de matre por ti ente tam micri a quel il hat dat li vive; ma li olda forprendet it quam li altres, sin escutar li supplicationes de su sposo."
+          },
+          {
+            "view": 6,
+            "text": "trad. de R. B.",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-3",
+        "title": "Nur wer die Sehnsucht kennt",
+        "authors": [
+          "Johann Wolfgang Goethe",
+          "Trad. F. R. Pope"
+        ],
+        "view": 7,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 7,
+            "text": "Li sequent excellent traduction del famosi poema de Johann Wolfgang Goethe proveni de un extensiv corespondentie de Adrian J. Pilgrim con F. R. Pope. Adrian Pilgrim scri nos que nor decedet coidealist Pope scrit poesie in Interlingue „con un mastrisation fluent e vermen astonant, juveles poetic quel il hat ó scrit self ó traductet ex un dozene de lingues europan“. Adrian Pilgrim oferta ti poemas a Cosmoglotta con li remarca que ili deve esser li comun heredage de nos omni. Il adjunte que il ha conservat li ortografie e anc li usage quelcvez non-standard de Pope."
+          },
+          {
+            "view": 7,
+            "text": "Solmen lis languient"
+          },
+          {
+            "view": 7,
+            "text": "Nur wer die Sehnsucht kennt,"
+          },
+          {
+            "view": 7,
+            "text": "Weiß was ich leide!"
+          },
+          {
+            "view": 7,
+            "text": "Allein und abgetrennt"
+          },
+          {
+            "view": 7,
+            "text": "Von aller Freude,"
+          },
+          {
+            "view": 7,
+            "text": "Seh ich ans Firmament"
+          },
+          {
+            "view": 7,
+            "text": "nach jener Seite."
+          },
+          {
+            "view": 7,
+            "text": "Ach! Der mich liebt und kennt,"
+          },
+          {
+            "view": 7,
+            "text": "Ist in der Weite."
+          },
+          {
+            "view": 7,
+            "text": "Es schwindelt mir, es brennt"
+          },
+          {
+            "view": 7,
+            "text": "Mein Eingeweide"
+          },
+          {
+            "view": 7,
+            "text": "Nur wer die Sehnsucht kennt"
+          },
+          {
+            "view": 7,
+            "text": "Weiß was ich leide!"
+          },
+          {
+            "view": 7,
+            "text": "Solmen lis languient"
+          },
+          {
+            "view": 7,
+            "text": "Sav' quant me dole!"
+          },
+          {
+            "view": 7,
+            "text": "Con omni joy absent"
+          },
+          {
+            "view": 7,
+            "text": "E l' viv-sapore"
+          },
+          {
+            "view": 7,
+            "text": "Al supra firmament"
+          },
+          {
+            "view": 7,
+            "text": "Yo vers' mi plore."
+          },
+          {
+            "view": 7,
+            "text": "Ah! me lontan, silent"
+          },
+          {
+            "view": 7,
+            "text": "Es mi tresore."
+          },
+          {
+            "view": 7,
+            "text": "Me l'ánim falli, lent"
+          },
+          {
+            "view": 7,
+            "text": "Brula li cuore."
+          },
+          {
+            "view": 7,
+            "text": "Solmen lis languient"
+          },
+          {
+            "view": 7,
+            "text": "Sav' quant me dole!"
+          },
+          {
+            "view": 7,
+            "text": "Li poema apari in li roman Wilhelm Meisters Lehrjahre (Aprentisage de Wilhelm Meister). Wilhelm esset just confrontat con li aparition de un ínconosset yun dama de grand bellitá a cavall. In ti moment de ardent emotion li complicat figura de Mignon - yun filia, quelcvez yun mann, li nómine Mignon es li forme masculin - canta li poema. Pro to, li poema es sovente intitulat „Mignon“. Ma in li Aprentisage hay tri altri famosi poemas recitat per Mignon. Li universalmen conosset „Conosse tu li país u floresce li limones?“ es sovente intitulat „canzon de Mignon“. In facte, it esset mettet in musica per mult compositores, quam Beethoven, Tchaikovsky, Schubert, Schumann, Wolf. Pri li roman de Wilhelm Meister Goethe scrit: „Apropó, ti ovre apartene al max íncalculabil productiones, a quel a me self presc manca li clave“."
+          }
+        ]
+      },
+      {
+        "id": "art-4",
+        "title": "Al fontes!",
+        "authors": [
+          "Sebastian Hartwig"
+        ],
+        "view": 8,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 8,
+            "text": "Ultim págine"
+          },
+          {
+            "view": 8,
+            "text": "Al fontes! In discussion con esperantistes on sovente incontra li sam fals stereotypic prejudicies pri Occidental, li interlingue, quam ante 80 annus. On es amemorat al antiqui frase „Necos nov sub li sole“ (Eccles. 1, 10). E on vide, que anc nov coidealistes, interessates pri Occidental sovente ne conosse li motivation por cert grammatical e lexical detallies del lingue. On ne deve sempre denove inventer li rote. Justmen in li comensa del public activitá por Occidental on esset confrontat con ti sam objectiones, e ja tande on provat responder a les e refutar les."
+          },
+          {
+            "view": 8,
+            "text": "It es interessant e instructiv leer li articules e polemicas, queles aparit in ti epoca in Cosmoglotta. Li textus de Cosmoglotta ex ti tost témpore es leibil in li internet che li infra stant adresse. Qui ne vole leer les sur su ecran e ne posse printar les self, posse scrir al autor de ti-ci articul e petir un brochura con li textus del annu-collectiones 1927 e 1928 contra inviation de 5 euros (por payar copiada e postal custas)."
+          },
+          {
+            "view": 8,
+            "text": "http://www.interlingue.org/cmg"
+          },
+          {
+            "view": 8,
+            "text": "Sebastian Hartwig",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-5",
+        "title": "Sparniar energie - anc in li cerebre!",
+        "authors": [],
+        "view": 8,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 8,
+            "text": "Angela intra. Ella intra. Li information es identic, suposit que „ella“ es „Angela“. Ma li efortie del cerebre por comprender li du frases es diferent. Un pronómine es ambigui, un nómine es un exact information. Támen, quande provandes leet un nómine, li reserchatores del University of South Carolina in Columbia mesurat un activitá cerebral plu grand. Un nómine crea in li cerebre un plastic imagination del person con elementes quam li aspecte, li voce e altris. Tal pluridimensional imagines besona capacitás queles ne es plu a disposition por comprender li contextu. Benque pronómines es ambigui, li comprension es plu facil usante les. Un comparabil programma de sparniament de energie es observat in li geste-lingue por persones con reductet facultá del audition. Si li parlator introducte un nov person, il indica un cert imaginari punctu in li spacie. Quande il reveni al sam person, il indica denov li sam punctu. Li usada de pronómines in li lingue parlat functiona in simil eficient maniere."
+          },
+          {
+            "view": 8,
+            "text": "NeuroReport, vol.18, p.1215",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-6",
+        "title": "Redaction e administration",
+        "authors": [],
+        "view": 8,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 8,
+            "text": "COSMOGLOTTA"
+          },
+          {
+            "view": 8,
+            "text": "Organ oficial del"
+          },
+          {
+            "view": 8,
+            "text": "Interlingue-Union"
+          },
+          {
+            "view": 8,
+            "text": "Redaction e administration:"
+          },
+          {
+            "view": 8,
+            "text": "Bedřich Plavec, Zeleznicarska 1749, CZ-47001 Ceská Lípa, Tchekia"
+          },
+          {
+            "view": 8,
+            "text": "Tel. +42 +48 776 3777—e-mail: b.plavec@interlingue.org"
+          },
+          {
+            "view": 8,
+            "text": "Erich Werner, Weidpark 3, CH-6280 Hochdorf/Luzern, Svissia"
+          },
+          {
+            "view": 8,
+            "text": "Tel. +41 (0)41 910 16 24—e-mail: e.werner@interlingue.org"
+          },
+          {
+            "view": 8,
+            "text": "Postconto: Interlingue-Union, CH-9016 St. Gallen, conto nró 90-58315-6"
+          }
+        ]
+      }
+    ],
+    "zones": [
+      {
+        "article": "art-1",
+        "page": "p-1",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-1",
+        "page": "p-2",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-1",
+        "page": "p-3",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-2",
+        "page": "p-4",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-2",
+        "page": "p-5",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-2",
+        "page": "p-6",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-3",
+        "page": "p-7",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-4",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            55,
+            69
+          ],
+          [
+            941,
+            69
+          ],
+          [
+            941,
+            454
+          ],
+          [
+            55,
+            454
+          ]
+        ]
+      },
+      {
+        "article": "art-5",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            55,
+            458
+          ],
+          [
+            941,
+            458
+          ],
+          [
+            941,
+            780
+          ],
+          [
+            55,
+            780
+          ]
+        ]
+      },
+      {
+        "article": "art-6",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            55,
+            784
+          ],
+          [
+            941,
+            784
+          ],
+          [
+            941,
+            913
+          ],
+          [
+            55,
+            913
+          ]
+        ]
+      }
+    ]
+  },
+  "cm318": {
+    "pages": [
+      {
+        "id": "p-1",
+        "view": 1,
+        "key": 1,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/001.webp",
+        "preview": "/periodica/cm318/001-s.webp",
+        "label": "Págine 9",
+        "source": "/periodica/cm318/original.pdf#page=1"
+      },
+      {
+        "id": "p-2",
+        "view": 2,
+        "key": 2,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/002.webp",
+        "preview": "/periodica/cm318/002-s.webp",
+        "label": "Págine 10",
+        "source": "/periodica/cm318/original.pdf#page=2"
+      },
+      {
+        "id": "p-3",
+        "view": 3,
+        "key": 3,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/003.webp",
+        "preview": "/periodica/cm318/003-s.webp",
+        "label": "Págine 11",
+        "source": "/periodica/cm318/original.pdf#page=3"
+      },
+      {
+        "id": "p-4",
+        "view": 4,
+        "key": 4,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/004.webp",
+        "preview": "/periodica/cm318/004-s.webp",
+        "label": "Págine 12",
+        "source": "/periodica/cm318/original.pdf#page=4"
+      },
+      {
+        "id": "p-5",
+        "view": 5,
+        "key": 5,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/005.webp",
+        "preview": "/periodica/cm318/005-s.webp",
+        "label": "Págine 13",
+        "source": "/periodica/cm318/original.pdf#page=5"
+      },
+      {
+        "id": "p-6",
+        "view": 6,
+        "key": 6,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/006.webp",
+        "preview": "/periodica/cm318/006-s.webp",
+        "label": "Págine 14",
+        "source": "/periodica/cm318/original.pdf#page=6"
+      },
+      {
+        "id": "p-7",
+        "view": 7,
+        "key": 7,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/007.webp",
+        "preview": "/periodica/cm318/007-s.webp",
+        "label": "Págine 15",
+        "source": "/periodica/cm318/original.pdf#page=7"
+      },
+      {
+        "id": "p-8",
+        "view": 8,
+        "key": 8,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm318/008.webp",
+        "preview": "/periodica/cm318/008-s.webp",
+        "label": "Págine 16",
+        "source": "/periodica/cm318/original.pdf#page=8"
+      }
+    ],
+    "articles": [
+      {
+        "id": "art-1",
+        "title": "Parol del editores",
+        "authors": [],
+        "view": 1,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 1,
+            "text": "ORGAN OFICIAL DEL INTERLINGUE-UNION"
+          },
+          {
+            "view": 1,
+            "text": "COSMOGLOTTA"
+          },
+          {
+            "view": 1,
+            "text": "73-im annu - nró 318 www.interlingue.org Julí—decembre 2014"
+          },
+          {
+            "view": 1,
+            "text": "Quelc de nor letores save ancor que durant decennies li redaction de COSMOGLOTTA esset in li manus de Alphonse Matejka, durant que Fred Lagnel cuidat pri li administration del Interlingue-Union e li printation de COSMOGLOTTA."
+          },
+          {
+            "view": 1,
+            "text": "Li procede de retraida ex li functiones fat a ambi ti Seniores mult ventre-dolor e esset un afere de sat long durada. Con li intention preparar li suol por un bon futur del Interlingue-Union (IU), Alphonse Matejka creat nov statutes queles orientat se al efectiv situation del Interlingue-Union e petit li letores de COSMOGLOTTA devenir membres del IU. Ili aprobat li statutes e electet un „Comité directiv“ ex quel surtit un nov presidente e un secretario. Con minim changes, li statutes vale til hodie."
+          },
+          {
+            "view": 1,
+            "text": "Li membritá in un organisation es un grand valor, por li membres quam por li organisation. Hodie it es nor sucie reviventar li membritás e ganiar ne solmen letores, ma membres. Vu trova ci-includet un apelle devenir membre del IU."
+          },
+          {
+            "view": 1,
+            "text": "Li Interlingue-Union have mult taches: Li publication de COSMOGLOTTA, libres e e-libres, li creation de un nov inter-net-págine, exchanges pri li creation de nov paroles, li information del publica. Interlingue ne conosse un tradition de incontras; in futur, noi vole organisar incontras e congresses. Ma por li realisation de nor intentiones noi besona vor proximitá, vor suport. Mersí por devenir membre del Interlingue-Union! Noi desira vos un bon e successosi nov annu."
+          },
+          {
+            "view": 1,
+            "text": "Ex li contenete"
+          },
+          {
+            "view": 1,
+            "text": "Parol del editores"
+          },
+          {
+            "view": 1,
+            "text": "AlpTransit rula ad-avan"
+          },
+          {
+            "view": 1,
+            "text": "Nov tunnel de base tra li Gotthard"
+          },
+          {
+            "view": 1,
+            "text": "20 annus „nov“ historic ponte in Luzern"
+          },
+          {
+            "view": 1,
+            "text": "Cives prefere poc originales a mult copies"
+          },
+          {
+            "view": 1,
+            "text": "Pri li historie del jure"
+          },
+          {
+            "view": 1,
+            "text": "Exposition in li abatial biblioteca de St. Gallen"
+          },
+          {
+            "view": 1,
+            "text": "Li max old dessine architectural del Occidente"
+          },
+          {
+            "view": 1,
+            "text": "Nov facsimile de un carolingian plan"
+          },
+          {
+            "view": 1,
+            "text": "Pri li dulci puré"
+          },
+          {
+            "view": 1,
+            "text": "Classic raconta del fratres Grimm"
+          },
+          {
+            "view": 1,
+            "text": "Ultim págine"
+          }
+        ]
+      },
+      {
+        "id": "art-2",
+        "title": "AlpTransit rula ad-avan",
+        "authors": [],
+        "view": 2,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 2,
+            "text": "Qui traversa Svissia in tren o auto per li axe Nord-Sud del Sanct Gotthard, va remarcar numerosi important labores de construction e vider panneles con li parol „AlpTransit“. To es, in un land con quar lingues, li lingue-neutral denomination por NTFA, „Nov Transversale Ferroviari del Alpes“, in german NEAT, li projecte del actualmen max long tunnel in li munde."
+          },
+          {
+            "view": 2,
+            "text": "Li unesim demarches in li direction de un nov traversada del Alpes evenit ja in 1960, ma, quam to es sovente li casu in Svissia, on havet dúbites e hesitat. Li unesim labores de planation esset alor comensat in li annus 1980."
+          },
+          {
+            "view": 2,
+            "text": "In 1991, li sviss federal consilie, organ executiv de Svissia quel consiste de 7 consilieros, proposit al parlament ex pluri variantes ti de un rete de du axes: Lötschberg e Gotthard. Li du parlamentari chambres aprobat li projecte. Li verdi partise in contra, inquietat per li consequenties por li circumdantie, propagat un „degrassat“ variante e colectet presc exactmen 50‘000 signaturas (just li minimum secun li lege) por un referendum. In 1992 li popul esset dunc apellat al urnes. 64% del votantes dit yes al grand projecte. Li via al ulteriori planation esset apert."
+          },
+          {
+            "view": 2,
+            "text": "Un labor-gruppe composit de representantes del diferent partises intrat in function e pos su raporte al consilie federal, ti-ci presentat un „projecte pri li construction e financiament del infrastructura del public transportes“ quel esset denov acceptat per li popul in un votation populari. It es ver, li sviss democratic sistema besona su témpor, ma adminim li decisiones es alor legitimat per li majoritá del sviss cives queles participat in li votation. E li resultates del votationes es respectat, benque ne sempre strax realisat."
+          },
+          {
+            "view": 2,
+            "text": "Li actual linea ferroviari del Gotthard, apertet in 1882, es scarpat e have mult curves e un intens circulation. Ti ovrage de construction es un mirácul de ingeniositá e in li execution li ovre de millenes de ovreros ex li vicin Lombardia e li povri Piemonte. 199 de les lassat lor vive durant li labores."
+          },
+          {
+            "view": 2,
+            "text": "Li historic tunneles del Gotthard seque li „helicoidal“ modelle, to es tunneles queles have un ángul de rotation til 270° o mem 360° (spiral tunneles) por ganiar altitúdine. Contra to, un „tunnel de base“ quam ti quel es actualmen in construction sub li Gotthard, es un tunnel quel ducte in un plu o minu strett linea trans li pede de un monte."
+          },
+          {
+            "view": 2,
+            "text": "Li nov tunnel de base del Gotthard ducte de Erstfeld (canton Uri, german parlant) a Bodio (canton Ticino, italian parlant) e vice versa in du separat tubes. Li traforation esset atinget in 2011."
+          },
+          {
+            "view": 2,
+            "text": "Ante du mensus un altri memorabil etappe esset festat in Bodio: li position del ultim traverse, li talmen nominat „aurin“ traverse. In li du tubes un total de 380‘000 traverses de beton esset positionat durant li quar passat annus,"
+          },
+          {
+            "view": 3,
+            "text": "omni singul traverse con li max grand precision, mult de les med penibil manual labor—nam un posteriori corectura in li betonat fix via de circulation es ínpossibil!"
+          },
+          {
+            "view": 3,
+            "text": "Li tot 57 kilometres del max long tunnel del munde es nu passabil per diesel locs quo es un nov „término“ in historie de su construction. 29 totmen nov trenes ha esset comendat. Li oficial festas de apertura es anunciat por li 4 e 5 junio 2016. Li tunnel de base del Gotthard va esser in servicie con li change del tren-horarium in decembre 2016. Li apertura del additional tunnel del Ceneri es previdet por li horarium de decembre 2019."
+          },
+          {
+            "view": 3,
+            "text": "Li trenes tra li duesim axe, li nov tunnel de base del Lötschberg quel es realisat in li unesim fase, rula ja desde 2007 de Bern vers Domodossola/Milano. Ma li auto-trenes es sempre ancor in servicie in li old tunnel: Anc li statal financies deve esser prendet in consideration..."
+          },
+          {
+            "view": 3,
+            "text": "Li svissos have mult simpatie por un dens rete de public transportes con modern trenes e autobus, nam li stradas ha interim arivat a su límites. Li grand projecte de „Tren 2000“ con un absolutmen regulari horarium del trenes, quel repeti se in omni hores o plutost omni minute de un hor e assecura talmen li conectiones con omni parteneros del public transport, esset un enorm success. Continuant etappat passus es in curse in li cadre del consecutiv projecte „Tren 2030“."
+          },
+          {
+            "view": 3,
+            "text": "Con ti custosi projectes (completat per mult altri mesuras) Svissia intente realisar un politica de circulation quel respecta li circumdantie. Hodie un enorm númere de camiones percurre Svissia in li axe de Germania/Italia per li autostrada del Gotthard. It es un del grand scopes instalar un „strada rulant“ de Basel a Milano per li transferte del camiones, queles barra li stradas, ex li stradas sur li tren. Ma li successe depende de corespondent coordinat mesuras del vicinos por li tren-accesses in li nord e sud, dunc de volentie e moné."
+          },
+          {
+            "view": 3,
+            "text": "we",
+            "signature": true
+          },
+          {
+            "view": 3,
+            "text": "In li absolut record-témpor de solmen 400 dies esset constructet ante 125 annus li max scarpat tren de rote dentat del munde. Li rubi vagones ducte del rive del lago Vierwaldstätten, pos un hor de Luzern sur li vapor-nave, directmen al sómmit del monte Pilatus. Li constructor del tren-linie, Eduard Locher de Zürich, qui esset anc ocupat in li construction de pontes in li Gotthard, developat un completmen nov principie de rotes dentat queles superat ascensiones til 48 % sur un rute de 4,2 kilometres. Li vapor-locomotives esset un mastre-ovre del ingenieros del „Sviss Fabrica de Locomotives e Machines“ in Winterthur. Un exemplare trova se hodie in li German Museum del Transportes in München. Li tren es electrificat desde 1937. Jamá tant persones viageat sur li Pilatus quam in 2013: 623‘000 persones volet experir li perle del excursiones de Central Svissia. In 1888 li retorn-billette custat 17 francs (hodie 68 francs), ma li salarie mensual esset tande ca. 20 francs."
+          }
+        ]
+      },
+      {
+        "id": "art-3",
+        "title": "20 annus „nov“ historic ponte in Luzern",
+        "authors": [],
+        "view": 4,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 4,
+            "text": "Ante 20 annus li Ponte del Capelle in Luzern/Svissia esset reapertet al publica pos un incendie. Li construction es li max important atration por li turistes e un del max mult fotografat constructiones de Svissia. Li tracies del incendie va restar visibil."
+          },
+          {
+            "view": 4,
+            "text": "In li nocte del 18 august 1993 un incendie, causat probabilmen per un cigarette brulant, destructet li historic, 600 annus old Ponte del Capelle in Luzern transformante tri quaresimes del ponte in carbonat ruinas."
+          },
+          {
+            "view": 4,
+            "text": "Li ponte junte li “old cité” al “litt cité” de Luzern, supra li fluvie Reuss, e es li max old covrit ponte lignin de Europa. Con un longore de 202.9 metres it es li duesim in li munde pos li ponte quel junte Bad Säckingen (Germania) con Stein (Svissia) supra li Rhen e es 203.7 metres long."
+          },
+          {
+            "view": 4,
+            "text": "In li die mem del incendie li consternat guvernament decidet li reconstruction del ponte. In facte, li ponte e li octogenal turre de aqua es li simboles del cité e conosset in li tot munde."
+          },
+          {
+            "view": 4,
+            "text": "Quande li nov constructet ponte esset reapertet ott mensus plu tard, li 14 april 1994, in li presentie de 200 raporteros ex li tot munde e con 15’000 festa-visitantes, tis queles conosset li old construction esset ne poc surprisat: mem hodie, 20 annus plu tard, on posse esser levimen iritat per li color del relativmen fresc ligne in li max grand parte del ponte."
+          },
+          {
+            "view": 4,
+            "text": "Li reconstruction in un tal curt témpor esset possibil proque li fundationes e li plu grand parte del substructura pontal esset intact. Adplu it esset solmen 25 annus desde li ultim grand renovation del ponte. Li planes e li know-how esset ancor present. In li curse de su historie, li ponte hat esset renovat adminim 15 vezes; támen on trovat ye li examination pos li incendie partes queles orígina ex li témpor ante 1350 quande li ponte esset constructet."
+          },
+          {
+            "view": 4,
+            "text": "Evidentmen un grand perde es li destruction de un grand parte del triangulic picturas datat ex li 17-im secul, queles ornat li frontones sub li tegment. Li picturas monstra scenes ex li historie del cité e del Sviss Confederation. Solmen 25 del 110 picturas posset esser salvat, renovat e plazzat denov in li frontones. In li 19-im sécul li ponte esset acurtat de 85 metres, e on havet picturas ancor deposit, per queles altri 25 destructet picturas posset esser remplazzat. Li restant frontones manet vacui. Li órdine del picturas quel on vide hodie, vole intentionalmen far visibil li perde historic e cultural causat per li incendie."
+          },
+          {
+            "view": 4,
+            "text": "Ma to ne plese a omnes. In 2008 un citean de Luzern, mecen e amator del arte, ofertat reproductiones del picturas queles il hat fat etablisser por 2 milliones de sviss francs payat ex su propri tasca."
+          },
+          {
+            "view": 4,
+            "text": "Li guvernament refusat, volente monstrar al citeanes e turistes exclusivmen li restant originales e argumentante que li copies es tro colorosi e"
+          },
+          {
+            "view": 5,
+            "text": "ne sufice al exigenties del administrationes del historic monumentes."
+          },
+          {
+            "view": 5,
+            "text": "It format se resistentie contra ti argumentation, e un comité de cives colectet li necessi signaturas por lansar un initiative pri quel esset votat li 1 decembre 2014. Li initiative esset rejectet con 14’280 contra 11’578 voces. Li lacunes va dunc restar e li guvernament va haver anc in li futur li jure decider qual picturas es exposit sur li du lignin pontes de Luzern."
+          },
+          {
+            "view": 5,
+            "text": "we",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-4",
+        "title": "Pri li historie del jure",
+        "authors": [],
+        "view": 5,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 5,
+            "text": "Li bibilioteca abatial de St. Gallen, Svissia, esset visitat de un publica exigent de 120‘000 persones in 2013. Li nov exposition annual de 2014/15 vole dar un idé pri nov centennies de historie del jure. In six vitrines es presentat exemplari exponates demonstrant li comenses e developament del civil e ecclesiastic jure desde li antiquitá til li fine del medievie."
+          },
+          {
+            "view": 5,
+            "text": "Qui ha fat li jure? In qual maniere it es developat? A qui apartene li juridiction? Proquo li jure es fixat per scrit e plu tard interpretat? To es questiones in queles li exposition es interessat."
+          },
+          {
+            "view": 5,
+            "text": "Un del temas es li imperator e li papa. Un altri, dedicat al proceduras juridic, exea del clarmen regulat processus de inquisition por monstrar qualmen li jure esset sempre plu inrangeat in exactmen comprensibil, documentat processes. Un dessine monstra li scene de un tortura, tema de terribil actualitá."
+          },
+          {
+            "view": 5,
+            "text": "Un vitrine es dedicat al vendida de indulgentie in li medieval catolic eclesie. Mult severi es li regules del claustre etablisset per Columban, instructor de Gallus, fundator del claustre. Hay mult clarmen definit punitiones, anc punitiones per colpes, anc por litt delictes."
+          },
+          {
+            "view": 5,
+            "text": "In li dominia del gurmandie, li cité de St. Gallen es conosset per su famosi salsices vacellin. In un del documentes trova se li certmen max old nomination de ti salsice, quande un exemple de juridiction in li munde del animales es presentat in li verse: „Dit li cat al can: Por te, salsices ne es san“."
+          },
+          {
+            "view": 5,
+            "text": "Un can curre in li bucheria e furte un grand salsice. Li buchero conosse li proprietario del can, su vicino, un advocate. Il telefona al advocate e demanda: „Esque tu deve remplazzar mi salsice, si tui can furte it ex mi bucheria?“ - Li advocate responde: „Ma naturalmen, qual es li precie del salsice?“ - „15 euros“. - Pos quelc dies li buchero recive un chec de 15 euros per li posta. Includet es un factura: „Juristic information, 70 euros“."
+          },
+          {
+            "view": 5,
+            "text": "we",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-5",
+        "title": "Li max old dessine architectural del Occidente",
+        "authors": [],
+        "view": 6,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 6,
+            "text": "Li carolingian \"plan del claustre\" es un del grand tresores del biblioteca abatial de St. Gallen. On suposi que ti max old dessine architectural del Occidente orígina ex li annus inter 819 e 826 e nascet in li claustre insulari de Reichenau situat in li lago Bodensee. Li du claustres intertenet strett relationes. Forsan li document servit quam li plan de un claustre ideal por li abate Gozbert qui intentet important constructiones in ti annus por su claustre in St. Gallen."
+          },
+          {
+            "view": 6,
+            "text": "Li plan consiste de quin partes de juntsuet pergamenes agnin. Un autentic facsimile del plan in li original grandore de ca. 112 x 77 centimetres esset presentat li 3 april 2014 per li biblioteca abatial. Li comentarie ex li plum del ancian bibliotecario Ernst Tremp explica li plan sur quel es dessinat li eclesia, scolas, spacies artisanal, panificerías e birerías, hospicies por li peregrinantes e habitationes, stalles, jardines con li plantes, un stockage de grand bariles ..."
+          },
+          {
+            "view": 6,
+            "text": "Secun un teorie, li plan contene un secret missage celat in li rond inscrition del stall por li ganses: Singul lítteres lassa interpretar se quam roman ciffres, de queles li addition resulta in li ciffre del annu 819."
+          },
+          {
+            "view": 6,
+            "text": "http://www.e-codices.unifr.ch/en"
+          },
+          {
+            "view": 6,
+            "text": "Sur li litt excerpte del plan in supra on vide, secun Konrad Hecht, li du turres del claustre con li helicoid scalieres, i.e. in li forme de spirales. To quo trova se in li centre, ne es un flor, ma li simbol quel indica que li tegment del turre es conic. A levul del turre trova se li edificies anexet al dom del gastes (de quel un litt pezze es visibil in alt del excerpte). In li spacie central on vide a levul li brassería u li quar circules es interpretat quam li fornes por li brassage. A dextre seque li tabul por li panificería e li grand rond forn “fornax”. Adjacent in bass es situat li chambre frigid u li bir es frigidat: “hic refrigeratur cervisa”. Li geometrie del plan posset esser definit sur li base del carolingian pede (de 34.32 cm), introductet de Carolus Magnus in 793/794, considerante li diminution del pergamen durant li centennies, in comparation con li plan e li existent turre del catedrale de Ulm."
+          },
+          {
+            "view": 6,
+            "text": "Fonte: Konrad Hecht, Der St. Galler Klosterplan, 1982",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-6",
+        "title": "Pri li dulci puré",
+        "authors": [
+          "Fratres Grimm",
+          "Trad. Thomas Schmidt"
+        ],
+        "view": 7,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 7,
+            "text": "Fabul del fratres Grimm"
+          },
+          {
+            "view": 7,
+            "text": "Traductet de Thomas Schmidt",
+            "signature": true
+          },
+          {
+            "view": 7,
+            "text": "It esset unquande …"
+          },
+          {
+            "view": 7,
+            "text": "… un povri, pie puella qui vivet sol con su matre, e ellas ne plu havet alquó por manjar. Tande li infanta surtit ad-in li forest e ta ella incontrat un old fémina qui ja savet pri li grive del puella e donat la un pottette a quel ella mey dir: „Pottette, cocina“, tande it cocinat un bon e dulci puré de milette, e quande ella dit „Pottette, cessa\", tande it cessat cocinar."
+          },
+          {
+            "view": 7,
+            "text": "Li puella portat li pottette a hem a su matre, e nu ellas esset líber de lor povritá e de lor fame e manjat li dulci puré tam sovente quam ellas volet."
+          },
+          {
+            "view": 7,
+            "text": "Durant un témpor li puella hat surtit e li matre dit: „Pottette, cocina\", e tande it cocinat e ella manjat til satietá. E nu, ella vole que li potette denov cessa cocinar, ma ella ne save li just parol. Ergo it continua cocinar e li puré monta súper li borde del pottette e continua sempre cocinar, li cocinería e li tot dom es plen e li duesim dom e poy li strada quam si it vole satiar li tot munde, e it es li max grand misere e null hom save qualmen remediar. Finalmen quande it resta solmen ancor un unic dom, li infanta retorna a hem e di: „Pottette, cessa\", e it cessa e fini cocinar. E qui volet denov ear al cité, ti devet permanjar se tra li dulci puré."
+          }
+        ]
+      },
+      {
+        "id": "art-7",
+        "title": "Ultim págine · Li max mult mortal dramas de Shakespeare",
+        "authors": [],
+        "view": 8,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 8,
+            "text": "Quo vu save ancor pri li max conosset litterari ovres de William Shakespeare? In li ocasion del nascentie del exceptional autor avan 450 annus, li sequent „mortal statistica“ aparit in Neue LZ."
+          },
+          {
+            "view": 8,
+            "text": "LI MAX MULT MORTAL DRAMAS DE SHAKESPEARE"
+          },
+          {
+            "view": 8,
+            "text": "14 mortes: TITUS ANDRONICUS"
+          },
+          {
+            "view": 8,
+            "text": "Inter li victimes: li titul-heróe. Li altri nómines es conosset solmen per li specialistes."
+          },
+          {
+            "view": 8,
+            "text": "Géneres de morte: transpication, decapitation, foy, pendida. Demetrius e Chiron, filios de Tamora, regina del Gothes, es perlaborat in un pastete quel es servit a Tamora."
+          },
+          {
+            "view": 8,
+            "text": "Excusa por Shakespeare: Ti pezze ne vale quam su max bon, plutost li contrarie."
+          },
+          {
+            "view": 8,
+            "text": "10 mortes: MACBETH"
+          },
+          {
+            "view": 8,
+            "text": "Inter li victimes: mult figuras principal quam Macbeth, Lady Macbeth, Banquo e Duncan, rey de Scotia."
+          },
+          {
+            "view": 8,
+            "text": "9 mortes: REY LEAR"
+          },
+          {
+            "view": 8,
+            "text": "Inter li victimes: li titul-heróe. E mem li bouffon - atipic por Shakespeare - deve morir."
+          },
+          {
+            "view": 8,
+            "text": "Géneres de morte: transpication, intoxication, pendida, choc caus ciecation, ruptet cordie (rey Lear)."
+          },
+          {
+            "view": 8,
+            "text": "9 mortes: HAMLET"
+          },
+          {
+            "view": 8,
+            "text": "Inter li victimes: li titul-heróe. Ceterimen presc omnes, quam: rey Claudius, Laertes, Polonius, reyessa Gertrude e naturalmen Ophelia."
+          },
+          {
+            "view": 8,
+            "text": "Géneres de morte: venen, transpication, colpe venenosi, decapitation, aqua (Ophelia)."
+          },
+          {
+            "view": 8,
+            "text": "6 mortes: ROMEO E JULIA"
+          },
+          {
+            "view": 8,
+            "text": "Inter li victimes: Mercutio, Tybald e, in specialmen frustrant maniere caus miscomprense, li du titul-heróes."
+          },
+          {
+            "view": 8,
+            "text": "Géneres de morte: transpication, venen, ruptet cordie (Lady Montague)."
+          }
+        ]
+      },
+      {
+        "id": "art-8",
+        "title": "Redaction e administration",
+        "authors": [],
+        "view": 8,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 8,
+            "text": "COSMOGLOTTA"
+          },
+          {
+            "view": 8,
+            "text": "Organ oficial del"
+          },
+          {
+            "view": 8,
+            "text": "Interlingue-Union"
+          },
+          {
+            "view": 8,
+            "text": "Redaction e administration:"
+          },
+          {
+            "view": 8,
+            "text": "Bedřich Plavec, Železničářská 1749, CZ-47001 Česká Lípa, Tchekia"
+          },
+          {
+            "view": 8,
+            "text": "Tel. +420 487 763 777 - e-mail: b.plavec@interlingue.org"
+          },
+          {
+            "view": 8,
+            "text": "Erich Werner, Weidpark 3, CH-6280 Hochdorf/Luzern, Svissia"
+          },
+          {
+            "view": 8,
+            "text": "Tel. +41 (0)41 910 16 24 - e-mail: e.werner@interlingue.org"
+          },
+          {
+            "view": 8,
+            "text": "Postconto: Interlingue-Union, CH-9016 St. Gallen, conto nró 90-58315-6"
+          }
+        ]
+      }
+    ],
+    "zones": [
+      {
+        "article": "art-1",
+        "page": "p-1",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-2",
+        "page": "p-2",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-2",
+        "page": "p-3",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-3",
+        "page": "p-4",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-3",
+        "page": "p-5",
+        "status": "reviewed",
+        "points": [
+          [
+            51,
+            80
+          ],
+          [
+            957,
+            80
+          ],
+          [
+            957,
+            230
+          ],
+          [
+            51,
+            230
+          ]
+        ]
+      },
+      {
+        "article": "art-4",
+        "page": "p-5",
+        "status": "reviewed",
+        "points": [
+          [
+            51,
+            232
+          ],
+          [
+            957,
+            232
+          ],
+          [
+            957,
+            905
+          ],
+          [
+            51,
+            905
+          ]
+        ]
+      },
+      {
+        "article": "art-5",
+        "page": "p-6",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-6",
+        "page": "p-7",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-7",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            50,
+            70
+          ],
+          [
+            956,
+            70
+          ],
+          [
+            956,
+            770
+          ],
+          [
+            50,
+            770
+          ]
+        ]
+      },
+      {
+        "article": "art-8",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            50,
+            773
+          ],
+          [
+            956,
+            773
+          ],
+          [
+            956,
+            908
+          ],
+          [
+            50,
+            908
+          ]
+        ]
+      }
+    ]
+  },
+  "cm319": {
+    "pages": [
+      {
+        "id": "p-1",
+        "view": 1,
+        "key": 1,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/001.webp",
+        "preview": "/periodica/cm319/001-s.webp",
+        "label": "Págine 1",
+        "source": "/periodica/cm319/original.pdf#page=1"
+      },
+      {
+        "id": "p-2",
+        "view": 2,
+        "key": 2,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/002.webp",
+        "preview": "/periodica/cm319/002-s.webp",
+        "label": "Págine 2",
+        "source": "/periodica/cm319/original.pdf#page=2"
+      },
+      {
+        "id": "p-3",
+        "view": 3,
+        "key": 3,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/003.webp",
+        "preview": "/periodica/cm319/003-s.webp",
+        "label": "Págine 3",
+        "source": "/periodica/cm319/original.pdf#page=3"
+      },
+      {
+        "id": "p-4",
+        "view": 4,
+        "key": 4,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/004.webp",
+        "preview": "/periodica/cm319/004-s.webp",
+        "label": "Págine 4",
+        "source": "/periodica/cm319/original.pdf#page=4"
+      },
+      {
+        "id": "p-5",
+        "view": 5,
+        "key": 5,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/005.webp",
+        "preview": "/periodica/cm319/005-s.webp",
+        "label": "Págine 5",
+        "source": "/periodica/cm319/original.pdf#page=5"
+      },
+      {
+        "id": "p-6",
+        "view": 6,
+        "key": 6,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/006.webp",
+        "preview": "/periodica/cm319/006-s.webp",
+        "label": "Págine 6",
+        "source": "/periodica/cm319/original.pdf#page=6"
+      },
+      {
+        "id": "p-7",
+        "view": 7,
+        "key": 7,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/007.webp",
+        "preview": "/periodica/cm319/007-s.webp",
+        "label": "Págine 7",
+        "source": "/periodica/cm319/original.pdf#page=7"
+      },
+      {
+        "id": "p-8",
+        "view": 8,
+        "key": 8,
+        "width": 1660,
+        "height": 2566,
+        "scan": "/periodica/cm319/008.webp",
+        "preview": "/periodica/cm319/008-s.webp",
+        "label": "Págine 8",
+        "source": "/periodica/cm319/original.pdf#page=8"
+      }
+    ],
+    "articles": [
+      {
+        "id": "art-1",
+        "title": "Parol del editores",
+        "authors": [],
+        "view": 1,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 1,
+            "text": "ISSN 0010-9533"
+          },
+          {
+            "view": 1,
+            "text": "ORGAN OFICIAL DEL INTERLINGUE-UNION"
+          },
+          {
+            "view": 1,
+            "text": "COSMOGLOTTA"
+          },
+          {
+            "view": 1,
+            "text": "74-im annu - nró 319 www.interlingue.org Januar—junio 2015"
+          },
+          {
+            "view": 1,
+            "text": "Car letores! Li adressarium de COSMOGLOTTA ne es imens, ma li „Parol del editores“ in li precedent numeró ne restat sin ecó. Vu ha audit nor apelle e mem exaudit it! Un grand mersí a omni tis queles ha ja respondet. Noi peti li altris anunciar nos lor membritá o abonnament. It es un motivation si noi save que li publication trova un interesse e ne aterra inmediatmen in li papercorb."
+          },
+          {
+            "view": 1,
+            "text": "Si COSMOGLOTTA vole vermen esser „nor“ publication e ne un „via in direction unic“, it deve viver anc ex li contributiones de Vu, car letores. Noi mersia Hannes Marmsoler por du contributiones in ti numeró. „Li capre-dilemma“ es un practic explication del calcul de probabilitá, e „150 annus del Ringstrasse Vienna“ apari quasi quam un continuation de diferent contenetes in nor ultim numerós."
+          },
+          {
+            "view": 1,
+            "text": "Un superdimensionat, max bell postmarca trovat se sur li carte de un letor ex Polonia. Un demande che li expeditor aportat clarté: It es un partie ex un ovre del pictor polonesi Jan Matejko, „Battallie apu Grunwald“ (1410). Ti ovre ductet al articul pri li Consilie de Konstanz (1411—1415) quel es amemorat durant quar annus in Konstanz."
+          },
+          {
+            "view": 1,
+            "text": "Ex li contenete:"
+          },
+          {
+            "view": 1,
+            "text": "Parol del editores"
+          },
+          {
+            "view": 1,
+            "text": "150 annus del Ringstrasse in Vienna"
+          },
+          {
+            "view": 1,
+            "text": "Apreciation de un del max bell stradas del munde"
+          },
+          {
+            "view": 1,
+            "text": "600 annus desde li Concil de Konstanz"
+          },
+          {
+            "view": 1,
+            "text": "Li cité de Konstanz amemora un grand témpor de su historie"
+          },
+          {
+            "view": 1,
+            "text": "Li enigma del tri portas"
+          },
+          {
+            "view": 1,
+            "text": "Hannes Marmsoler explica un fenomen inter matematica e psicologie"
+          },
+          {
+            "view": 1,
+            "text": "Angul litterari"
+          },
+          {
+            "view": 1,
+            "text": "Du poemas de Jaroslav Podobský"
+          },
+          {
+            "view": 1,
+            "text": "Ultim págine"
+          },
+          {
+            "view": 1,
+            "text": "„Halló munde!“"
+          }
+        ]
+      },
+      {
+        "id": "art-2",
+        "title": "150 annus del Ringstrasse in Vienna",
+        "authors": [],
+        "view": 2,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 2,
+            "text": "Li 1-esim de may 1865, imperator austrian-hungarian Franz Joseph I inaugurat li Ringstrasse quel circumda li centre del anteyan capitale imperial. Li Ring es circa 5,4 kilometres de longore e medialmen 57 metres de largore. Along li bulevard, un exemple extraordinari del urbanistica recent, trova se numerosi edificies, parcs e monumentes. Li construction es precipue li merite de un gruppe de architectes visionari, inter altris Theophil Hansen, Heinrich von Ferstel, Gottfried Semper e alcunes de su scoleros."
+          },
+          {
+            "view": 2,
+            "text": "Li pluparte del edificies hodie ancor servi a lor scope original, inter ili muséos, li dom municipal, li parlament, pluri teatres, hoteles e óperadomes. Ne solmen oficial institutiones etablisset se along li Ring, numerosi nóbilos, cavallieros e borgeses ex li tot imperia ocupat se con li construction de palaces privat. Ili solicitat architectes egalmen yun e etablisset e negociat con li planificatores pri li locos max demandat. Haver li construction max imposant e audaci esset un question de prestigie e reputation por li constructores. Nu, presc un secul pos li abrogation del nobilitá, ti Ringstrassenpalais es utilisat quam cafeerías, hoteles o logimentes tre exclusiv."
+          },
+          {
+            "view": 2,
+            "text": "Un del objectives del nov bulevard esset li detraction del trafic e comercie fro li nucleo del cité e crear vast, líber spacies por diminuer li densitá del circulation de passantes e vehicules. Un altri objective, possibilmen max important, esset li creation de un bulevard representativ. D u n c p o r ne desbellar li sceneríe, li transporte de merces devet esser deviat sur altri stradas queles percurre paralelmen. Ti-ci regulament es li casu ancor hodie."
+          },
+          {
+            "view": 2,
+            "text": "Li architectes creat un nov stil, benque imperial e pomposi, diferent de altri capitales de ti-ci era. Durant que li stil del cités imperial esset usualmen classicistic, imitant li urbes antiqui, li architectes del Ringstrasse serchat lor ideales e archetipes in pluri epocas architectural del passate, dunc ili sequet li moda del historisme quel atinget su apogé durant ti-ci annus. Li Ringstrassenstil es un sequentie harmonic de formes classicistic, romanic, gotic, baroc e renascential. Durant que li anteyan"
+          },
+          {
+            "view": 2,
+            "text": "Anteyan bursa-edificie neo-renascential (Arch. Theophil von Hansen)"
+          },
+          {
+            "view": 3,
+            "text": "bursa-edificie suggeste un serenitá sudic in referentie al palaces florentin, li parlament es constructet quam un massiv temple antiqui grec. Li alusion es evident pro to, que li modern sistema bankari orígina in Italia renascential, durant que li idé del democratie parlametari nascet in li Grecia antiqui. Li statue marmorin de Pallas Athene perfectiona li simbolisme."
+          },
+          {
+            "view": 3,
+            "text": "Benque Vienna esset li metropole triesim max grand del munde in ti-ci témpor, it ne suggestet li sublimitá de un capitale imperial ante li construction del Ring. Ti-ci gigantesc projecte, partialmen ínfinit pro li comense del guerre e li subsequent abolition del monarchie, anc 150 annus pos su inauguration perdit nequó de su magnificentie. Un promenada in li tram along li bulevard es adminim tam reverberant hodie quam tande."
+          },
+          {
+            "view": 3,
+            "text": "Ópera Statal in 1898, ancor hodie un del óperadomes max prestigiosi del munde"
+          },
+          {
+            "view": 3,
+            "text": "Li Naturhistoric Muséo, secun architectural planes evaluat e aprobat per Gottfried Semper"
+          },
+          {
+            "view": 3,
+            "text": "Li 20 decembre 1857, Su Imperial-Reyal Apostolic Majestá FRANZ JOSEPH I dignat aprobar un Max alt Manuscrit al ministro del Interior quel comensat con li paroles sequent:"
+          },
+          {
+            "view": 3,
+            "text": "Car Freiherr von Bach! It es mi voluntá, que li expansion del cité interior Vienna, egardante un corespondent conjunction de ti-ci con li suburbes, es max rapidmen comensat, respectante anc li regulation e abellament de mi cité de residentie e capitale imperial…."
+          }
+        ]
+      },
+      {
+        "id": "art-3",
+        "title": "600 annus desde li Concil de Konstanz",
+        "authors": [],
+        "view": 4,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 4,
+            "text": "Un historic eveniment es festat durant quin annus, de 2014 a 2018, in li german cité de Konstanz quel es situat al bordes del lago de Bodensee: It es li memorie del europan reunion eclesiastic de 1414—1418, un eveniment quel es hodie ancor mult present in central locos, ma anc in mult litt angules in li bell preservat cité de Konstanz."
+          },
+          {
+            "view": 4,
+            "text": "Ante 600 annus, Konstanz presentat se quam un centre del munde occidental. Rey Sigismund, filio de Carolus IV, hat invitat al assemblé eclesiastic con li intention finir un schisma eclesial quel durat ja 40 annus. Durant ti témpor regnat du papas, un de les con sede in Roma (ne aconosset per li cardinales francesi), e li altri quam antipapa in Avignon. Li consequentie esset anc political conflictes in queles Sigismund ne esset interessat."
+          },
+          {
+            "view": 4,
+            "text": "Un del papas, Johannes XXIII, venit de Pisa, loc de residentie de un triesim papa in ti témpor, por fortificar su position. Il arivat li 28 octobre 1414 in Konstanz, acompaniat per nin cardinales, sur cavall blanc, con omni papal insignies e protectet per un drap aurin. Il apertet solemnimen li Concil, ma li participantes ne esset disposit aconosser le quam papa, sam quam li altri papas. Omni tri perdit lor charges eclesiastic e un nov legal papa esset electet per li Concil. Quam va bentost monstrar li historie, anc reformes del eclesie vell har esset necessi, ma li tema esset ajornat. Un ombre terribil flottat sur li reunion. Rey Sigismund hat assecurat li imunitá (“salvus conductus”) al magistro e reformator Jan Hus de Praha e garantit que il va posser presentar securmen ante li reunion su teses de un eclesie reformat e poy retornar sin dangere, munit del reyal atestation de protection. Ma li rey ruptet su parol e lassat"
+          },
+          {
+            "view": 4,
+            "text": "Session del doct episcopos, cardinales e li antipapa in li catedrale de Konstanz, secun li cronica de Ulrich Richental, 1456"
+          },
+          {
+            "view": 5,
+            "text": "Jan Hus al líber disposition del patres conciliari qui declarat le quam heretico e condamnat le al splintiere. Su fidel companion Hieronymus de Praha, qui volet defender le, sequet le un annu plu tard."
+          },
+          {
+            "view": 5,
+            "text": "“Hus” vole dir “gans” in tchek lingue. Quande Jan Hus devet esser brulat vivent, il dit: “Hodie, noi rosta un gans, ma ex li cindre va originar un cigne”. 100 annus plu tard, li nómine del cigne esset Martin Luther."
+          },
+          {
+            "view": 5,
+            "text": "Lass nos ne obliviar in ti occasion li merites de Jan Hus concernent li traduction del Evangelies, quo contribuet al formation de un tchek lingue scrit. Jan Hus esset li defensor del tchek lingue anc in li public vive e demandat por Bohemia li índependentie del german e bohemian imperator, quo ne esset salutat de Sigismund. In li consequentie, li evenimentes de Konstanz creat un social e national bohemian movement revolutionari quel directet se contra rey Sigismund e iniciat li sanguin guerres del hussites (1419—1436)."
+          },
+          {
+            "view": 5,
+            "text": "Li selection de Konstanz quam loc del Concil esset un sagi decision. Li cité esset lontan del sedes del concurrent papas e trovat se, situat al nord del Alpes, directmen in li area de influentie del rey. Konstanz esset un bon situat líber cité imperial con un comercial importantie, fortificat e circumdat de mures. It disposit de constructet habitationes patrician e borgesi, de claustres e eclesias, e ante omnicos li catedrale ofertat sat mult spacie por li reunion. Desde secules, Konstanz esset un sede de episcopos con grand possessiones. Un suficent provision con merces e alimentation esset garantit, anc per li nave."
+          },
+          {
+            "view": 5,
+            "text": "Li cive Ulrich Richental, contemporan testimon del evenimentes, scrit e pictet un extensiv cronica del Concil, ne in li tande “normal” lingue latin, ma in german. Il raporta li omnidial vive in li cité con su festas e processiones. Il contat du papas e plu quam 300 dignitarios eclesiastic ex li max alt hierarchie. Li potentie temporal del altri látere esset present per rey Sigismund e su marita, plu quam 200 príncipes, ducs e comtos e 500 doctores del teologie e del jure. Adplu advenit 1’400 comerciantes, artisanes, restoratores, mult musicantes. Secun li historicos li litt cité de Konstanz con su 6’000 habitantes esset visitat per plu quam 70’000 persones, 20’000 de les quam participantes permanent in alqual function. A ne obliviar li cavalles! Benedetto da Piglio, secretario papal de Johannes XXIII qui devet abdicar in Konstanz, scri que in tot Italia ne existet un cité capabil suportar li póndere de un simil cantonament. Rey Sigismund obliviat payar li facturas."
+          },
+          {
+            "view": 5,
+            "text": "we",
+            "signature": true
+          },
+          {
+            "view": 5,
+            "text": "Li catedrale de Konstanz (1819), un del max grand romanic eclesias del sud de Germania, consacrat 1089"
+          }
+        ]
+      },
+      {
+        "id": "art-4",
+        "title": "Li enigma del tri portas",
+        "authors": [
+          "Hannes Marmsoler"
+        ],
+        "view": 6,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 6,
+            "text": "Un del curiositás matematic max famosi del annus passat es li Problema de Monty-Hall, anc conosset quam Problema del tri portas o Capre-dilemma. Li question de un letor aparit in un revúe in 1990 e til hodie inspira publicationes scientific e ocupa mult amatores. Anc li stochastic natura del problema es questionabil e mem on vell posser serchar por it un explication filosofic."
+          },
+          {
+            "view": 6,
+            "text": "In un lude-show televisiv, li candidate posse selecter inter tri portas. Detra un porta trova se un nov auto durant que detra li altris es un capre. Li candidate opta por porta numeró 1. Li presentator del show nu aperte li porta numeró 3, detra quel trova se un capre, dunc remane un capre e li auto. Li presentator poy questiona li candidate, ca il vole eventualmen changear su decision e specular ye porta numeró 2. Qualmen il deve decider se preferibilmen?"
+          },
+          {
+            "view": 6,
+            "text": "Li probabilitá al comense es 1:3 por ganiar li auto. Pos que resta solmen du portas, li probabilitá naturalmen vell dever esser 1:2 e it vell dever esser distribuet egalmen inter li du portas. Li lusor dunc ne deve changear necessimen. Ti-ci es un hipotese ya conclusiv ma experimentes empiric curiosimen da un altri resultate: in plu quam 60% del casus, li candidate quel va selecter li altri porta, gania li auto."
+          },
+          {
+            "view": 6,
+            "text": "Pro quo nu un tal resultate?"
+          },
+          {
+            "view": 6,
+            "text": "Por trovar li solution just, on deve incorporar anc li aspecte del moderator:"
+          },
+          {
+            "view": 6,
+            "text": "☺ (1) Si li auto es detra li porta 1, li candidate índiferent victe."
+          },
+          {
+            "view": 6,
+            "text": "☺ (2) Si li auto es detra li porta 3, li presentator va aperter porta 2 proque il ne posse monstrar li premie, dunc li candidate quel changea su selection inicial gania."
+          },
+          {
+            "view": 6,
+            "text": "☺ (3) Si li auto es detra li porta 2, un changeament resulta denov favorabil."
+          },
+          {
+            "view": 6,
+            "text": "In du ex li tri casus possibil, li changeament recompensa li lusor."
+          },
+          {
+            "view": 6,
+            "text": "Or hay modificationes del problema original queles suposi un presentator o pigri, quel sempre aperte li porta 3 in su proximitá, o insidiosi, de quel li role es ínsecurar li candidate. Li ganie-probabilitá tamen es sempre adminim 50%, medialmen e in li casu inicial it es mem 67%. Li candidate dunc have quasi sempre chances superiori al premie."
+          },
+          {
+            "view": 6,
+            "text": "Li problema nu ne vermen have usu practic except que on es coincidentmen un statistico, ma it posse esser un auxilie interessant in li vive ordinari, considerante que un conclusion central del enigma esset: «changear nequande es minu bon quam persister.»"
+          },
+          {
+            "view": 6,
+            "text": "Hannes Marmsoler",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-5",
+        "title": "Angul litterari",
+        "authors": [],
+        "view": 7,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 7,
+            "text": "Jaroslav Podobský—instructor-specialist in li scola primari superiori in Rovensko pod Troskami, nascet li 22.4.1895 in li sam cité, esset un del max activ tchec interlinguistes. Il esset esperantist 1908–1912, idist 1912–1923. A Occidental il adheret ja in 1924. Il esset membre del Occidental-Academie e in 1938 il recivet li Diploma de docentie. In 1956 il adheret a Interlingua e morit li 28.9.1962."
+          },
+          {
+            "view": 7,
+            "text": "Su litterari activitá esset rich. Il esset li principal colaborator in Jazyk mezinárodní (Lingue international) e in Occidental. Il contribuet a Cosmoglotta, Helvetia e Schola et vita. Il composit li informativ prospectu Co jest Occidental? (Quo es Occidental?) e un sinoptic grammatica de Occidental (Jazyk mez. Nr. 10, 1932)."
+          },
+          {
+            "view": 7,
+            "text": "Ultra articules e noticies tchec pri Occidental e cursus il laborat anc lexicalmen (lexicos tchec-occ. e occ.-tchec). Il monstrat se anc quam habil traductor e stilist, precipue in Micri chrestomatie, Ovre, Al memorie del grand democrat T. G. Masaryk etc."
+          },
+          {
+            "view": 7,
+            "text": "Il provat anc cavalcar sur Pegas. Li presentat poemas veni ex li duesim edition del librette \"Li astres del verne\" (1947)."
+          }
+        ]
+      },
+      {
+        "id": "art-6",
+        "title": "NE ABANDONA ME",
+        "authors": [
+          "Jaroslav Podobský"
+        ],
+        "view": 7,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 7,
+            "text": "Ne abandona me,"
+          },
+          {
+            "view": 7,
+            "text": "mi sole car aurin,"
+          },
+          {
+            "view": 7,
+            "text": "li mund va trist esser"
+          },
+          {
+            "view": 7,
+            "text": "del vésper til matin."
+          },
+          {
+            "view": 7,
+            "text": "Ne abandona me,"
+          },
+          {
+            "view": 7,
+            "text": "mi dulci car amor,"
+          },
+          {
+            "view": 7,
+            "text": "ne fa al ánim trist"
+          },
+          {
+            "view": 7,
+            "text": "ancor plu grand dolor..."
+          },
+          {
+            "view": 7,
+            "text": "In van, in van esset"
+          },
+          {
+            "view": 7,
+            "text": "mi anxios clamor –"
+          },
+          {
+            "view": 7,
+            "text": "in vast lontanie"
+          },
+          {
+            "view": 7,
+            "text": "fugit mi sol – lʹamor..."
+          },
+          {
+            "view": 7,
+            "text": "Li sol va ascender"
+          },
+          {
+            "view": 7,
+            "text": "denove in matin,"
+          },
+          {
+            "view": 7,
+            "text": "ma con mi prim amor –"
+          },
+          {
+            "view": 7,
+            "text": "es ja por sempre fin..."
+          }
+        ]
+      },
+      {
+        "id": "art-7",
+        "title": "CHRYSANTHEMES",
+        "authors": [
+          "Jaroslav Podobský"
+        ],
+        "view": 7,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 7,
+            "text": "Sur li prate de estive"
+          },
+          {
+            "view": 7,
+            "text": "mult blanc flores quam li nive ..."
+          },
+          {
+            "view": 7,
+            "text": "Nu consulta yo ti dulci flor:"
+          },
+          {
+            "view": 7,
+            "text": "esque senti il por me lʹamor?"
+          },
+          {
+            "view": 7,
+            "text": "Blanc foliette cade sur li terr ..."
+          },
+          {
+            "view": 7,
+            "text": "Qual response yo va reciver?"
+          },
+          {
+            "view": 7,
+            "text": "Yes o no? Li últim dí me: yes!"
+          },
+          {
+            "view": 7,
+            "text": "Quam felici yo nu vermen es!"
+          },
+          {
+            "view": 7,
+            "text": "Ó tu flor mi, pur e car,"
+          },
+          {
+            "view": 7,
+            "text": "quam es bell it dir: a m a r !"
+          }
+        ]
+      },
+      {
+        "id": "art-8",
+        "title": "Ultim págine · „Halló munde! Posse vu audir me?“",
+        "authors": [],
+        "view": 8,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 8,
+            "text": "It es li véspere del 13 junio 2015 in Europa. Li radio-signales con li alegri salutation „Halló munde!“ orígina ex li aterrator Philae. Philae es stationat sur li comet 67P/„Chury“ e invia les a Rosetta. Li sonde Rosetta torna circum Chury in un distantie de 200 km e redirecte li signales ínmediatmen vers li terra. Per li rapiditá del luce, li signales besona 16.8 minutes por arivar in California. De ta, li „Halló munde“ es instantmen redicrectet a Germania. In Darmstadt, it es ye 22:45 h. de central europan témpor estival quande li controlero responsabil audi li signales de alarme e vide li missage sur li scren. Strax il consulta li „Instructiones operational“ („Action Sheet“) e recurre al telefon. It es li comense de un catene de information."
+          },
+          {
+            "view": 8,
+            "text": "Twitter intra in function. Durant li proxim hores, un sempre crescent jubilation va expander se che li reserchatores de ESA (Europan Spacie-Agentie) e che mult amicos in li tot munde de queles Philae hat ganiat li afection tra li social medies."
+          },
+          {
+            "view": 8,
+            "text": "Ja in novembre 2014 Philae con su póndere de 100 kilos hat aterrat sur Chury. It laborat durant 60 hores ante que su primari batteries refusat li servicie. Pos un hivernation til junio 2015, Philae reintrat in vive por 85 secundes, durant queles il inviat un important pacca de dates al terra. Li ESA-specialistes espera que un exact orientation del antennes de Rosetta vers Philae va far possibil un regulari comunication."
+          },
+          {
+            "view": 8,
+            "text": "In li 762 kg pesant petre de Rosetta quel trova se in li British Museum in London es ingravat inscritiones in hieroglifes, old Egiptian (demotian) e Grec. Philae es li insul u esset trovat, al rives del fluvie Nil, un obelisco con un bilingual inscrition in ancian grec e hieroglifes. Comparante li inscritiones, it esset possibil deciffrar li egiptian scrituras e aperter un fenestre sur li old egiptian civilisation. Li aterrator Philae e li sonde Rosetta vole aperter un fenestre sur li max old elementes de nor sistema solari: li cometes."
+          },
+          {
+            "view": 8,
+            "text": "Philae, videt tra li ocules del dessinator"
+          },
+          {
+            "view": 8,
+            "text": "we",
+            "signature": true
+          }
+        ]
+      },
+      {
+        "id": "art-9",
+        "title": "Redaction e administration",
+        "authors": [],
+        "view": 8,
+        "ocr": false,
+        "blocks": [
+          {
+            "view": 8,
+            "text": "COSMOGLOTTA"
+          },
+          {
+            "view": 8,
+            "text": "Organ oficial del"
+          },
+          {
+            "view": 8,
+            "text": "Interlingue-Union"
+          },
+          {
+            "view": 8,
+            "text": "Redaction e administration:"
+          },
+          {
+            "view": 8,
+            "text": "Bedřich Plavec, Železničářská 1749, CZ-47001 Česká Lípa, Tchekia"
+          },
+          {
+            "view": 8,
+            "text": "Tel. +420 487 763 777 - e-mail: b.plavec@interlingue.org"
+          },
+          {
+            "view": 8,
+            "text": "Erich Werner, Weidpark 3, CH-6280 Hochdorf/Luzern, Svissia"
+          },
+          {
+            "view": 8,
+            "text": "Tel. +41 (0)41 910 16 24 - e-mail: e.werner@interlingue.org"
+          },
+          {
+            "view": 8,
+            "text": "Postconto: Interlingue-Union, CH-9016 St. Gallen, conto nró 90-58315-6"
+          }
+        ]
+      }
+    ],
+    "zones": [
+      {
+        "article": "art-1",
+        "page": "p-1",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-2",
+        "page": "p-2",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-2",
+        "page": "p-3",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-3",
+        "page": "p-4",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-3",
+        "page": "p-5",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-4",
+        "page": "p-6",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            65
+          ],
+          [
+            957,
+            65
+          ],
+          [
+            957,
+            909
+          ],
+          [
+            45,
+            909
+          ]
+        ]
+      },
+      {
+        "article": "art-5",
+        "page": "p-7",
+        "status": "reviewed",
+        "points": [
+          [
+            45,
+            75
+          ],
+          [
+            954,
+            75
+          ],
+          [
+            954,
+            451
+          ],
+          [
+            45,
+            451
+          ]
+        ]
+      },
+      {
+        "article": "art-6",
+        "page": "p-7",
+        "status": "reviewed",
+        "points": [
+          [
+            100,
+            467
+          ],
+          [
+            499,
+            467
+          ],
+          [
+            499,
+            903
+          ],
+          [
+            100,
+            903
+          ]
+        ]
+      },
+      {
+        "article": "art-7",
+        "page": "p-7",
+        "status": "reviewed",
+        "points": [
+          [
+            508,
+            520
+          ],
+          [
+            929,
+            520
+          ],
+          [
+            929,
+            851
+          ],
+          [
+            508,
+            851
+          ]
+        ]
+      },
+      {
+        "article": "art-8",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            47,
+            79
+          ],
+          [
+            960,
+            79
+          ],
+          [
+            960,
+            781
+          ],
+          [
+            47,
+            781
+          ]
+        ]
+      },
+      {
+        "article": "art-9",
+        "page": "p-8",
+        "status": "reviewed",
+        "points": [
+          [
+            47,
+            784
+          ],
+          [
+            960,
+            784
+          ],
+          [
+            960,
+            904
+          ],
+          [
+            47,
+            904
+          ]
+        ]
+      }
+    ]
   }
 }

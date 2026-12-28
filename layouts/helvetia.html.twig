@@ -4,9 +4,9 @@
 {% block head %}<script defer src="/js/periodica.js"></script>{% if page.series_code|default == 'M' %}
 <style>
 @media(max-width:740px) {
-  .swiss-years {display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+  .swiss-years {display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
   .swiss-years a {padding:.6rem 0}
-  .swiss-line section {scroll-margin-top:6rem}
+  .swiss-line section {scroll-margin-top:9rem}
 }
 </style>
 {% endif %}{% endblock %}
@@ -14,6 +14,7 @@
 {% import 'thumbnails.html.twig' as thumbs %}
 {% set series = page.series_code|default('H') %}
 {% set issues = series == 'H' ? site.data.helvetia : site.data.continuation|merge(site.data.periodica)|filter(n => n.series == series) %}
+{% if series == 'M' %}{% set issues = issues|sort((a,b) => a.date <=> b.date) %}{% endif %}
 {% set years = issues|map(n => n.year)|reduce((years,y) => y in years ? years : years|merge([y]),[]) %}
 {% set supplement = site.data.cg317 %}
 {% set narodYears = site.data.narod|map(n => n.year)|reduce((years,y) => y in years ? years : years|merge([y]),[]) %}
@@ -31,7 +32,7 @@
       <p>Un revúe del comunité de Interlingue (Occidental), con su propri numerotation. Li unesim númere aparit in octobre 2025.</p>
       <p class="related">Anc in li biblioteca · <a href="/cosmoglotta-modern/">Cosmoglotta modern</a></p>
       {% elseif series == 'M' %}
-      <p>Organ oficial del Interlingue-Union. Pos <a href="/cosmoglotta-1951/">Cosmoglotta de 1951–1972</a>, ci vu trova <a href="#annu-2000">12 númeres e un suplement de 2000 a 2004</a>, li <a href="#annu-{{ supplement.year }}">nr 317 in PDF</a> e li {{ issues|length }} númeres de nr 326 a nr 338 con textu serchabil.</p>
+      <p>Organ oficial del Interlingue-Union. Pos <a href="/cosmoglotta-1951/">Cosmoglotta de 1951–1972</a>, ci vu trova <a href="#annu-2000">12 númeres e un suplement de 2000 a 2004</a>, li <a href="#annu-{{ supplement.year }}">nr 317 in PDF</a> e li {{ issues|length }} númeres con textu serchabil (309, 318, 319 e 326–338).</p>
       <p><a href="/narod/collection.zip" download>Descargar li collection de 2000–2004 · ZIP, 3 MB</a></p>
       <p class="related">Anc in li biblioteca · <a href="/cosmoglotta-comunite/">Cosmoglotta Comunité</a></p>
       {% elseif series == 'I' %}
@@ -50,7 +51,7 @@
     </a>
   </header>
   <nav class="swiss-years" aria-label="Ear al annu">
-    {% if series == 'M' %}{% for year in narodYears %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}<a href="#annu-{{ supplement.year }}">{{ supplement.year }}</a>{% endif %}{% for year in years %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
+    {% if series == 'M' %}{% for year in narodYears %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}{% endif %}{% for year in years %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
   </nav>
   <div class="swiss-line">
     {% if series == 'M' %}
@@ -72,21 +73,6 @@
         </ol>
       </section>
       {% endfor %}
-    <section id="annu-{{ supplement.year }}" aria-labelledby="tit-{{ supplement.year }}">
-      <div class="swiss-date">
-        <h2 id="tit-{{ supplement.year }}">{{ supplement.year }}</h2>
-        <p>{{ supplement.period }} · {{ supplement.total }} págines</p>
-        <p>Fonte · <a href="{{ supplement.source }}">IE-Munde ↗</a></p>
-      </div>
-      <div>
-        <a href="{{ supplement.pdf }}"><strong>{{ supplement.title }} · PDF ↗</strong></a>
-        <div>
-          {% for item in supplement.contents %}
-          <p><a href="{{ supplement.pdf }}#page={{ item.page }}">{{ item.page }} · {{ item.title }}</a></p>
-          {% endfor %}
-        </div>
-      </div>
-    </section>
     {% endif %}{% for year in years %}
     <section id="annu-{{ year }}" aria-labelledby="tit-{{ year }}">
       <div class="swiss-date">
@@ -101,6 +87,11 @@
         {% elseif year == 1959 %}<p>Del nr 208 al nr 213.</p>
         {% elseif year == 1960 %}<p>Li du unesim númeres del annu.</p>
         {% elseif year == 1972 %}<p>Li 70-im anniversarie de A. Matejka.</p>{% endif %}
+        {% elseif series == 'M' and year == 2010 %}<p><a href="/cosmoglotta-modern/nr-309/#art-2">Toine</a> de Guy de Maupassant.</p>
+        {% elseif series == 'M' and year == supplement.year %}
+        <p>{{ supplement.period }} · {{ supplement.total }} págines</p>
+        <p><a href="{{ supplement.source }}">IE-Munde ↗</a></p>
+        {% elseif series == 'M' and year == 2015 %}<p><a href="/cosmoglotta-modern/nr-319/#art-4">Li enigma del tri portas</a> de Hannes Marmsoler.</p>
         {% elseif year == 2020 %}<p>Un sol númere por li tot annu.</p>
         {% elseif year == 1928 %}<p><em>Svissia</em> · Bulletin mensual. Li serie ci comensa con nr 6.</p>
         {% elseif year == 1929 %}<p><a href="/lectura/h192902/#art-8">Li nov titul <em>Helvetia</em></a> apari in nr 9. Li númeres 8, 10 e 11 manca in ti collection.</p>
@@ -121,10 +112,18 @@
         {% endif %}
       </div>
       <ol>
+        {% if series == 'M' and year == supplement.year %}
+        <li>
+          <a href="{{ supplement.pdf }}"><strong>{{ supplement.title }} · PDF ↗</strong></a>
+          {% for item in supplement.contents %}
+          <p><a href="{{ supplement.pdf }}#page={{ item.page }}">{{ item.page }} · {{ item.title }}</a></p>
+          {% endfor %}
+        </li>
+        {% endif %}
         {% for issue in issues|filter(n => n.year == year) %}
         <li>
           <a href="{{ issue.url }}">
-            <img src="{{ issue.cover }}" {{ thumbs.sources(issue.cover, [288,576], '(max-width: 700px) 46vw, 270px') }} alt="" loading="lazy">
+            <img src="{{ issue.cover }}" {% if issue.thumbnail|default %}srcset="{{ issue.thumbnail }} 288w, {{ issue.cover }} {{ issue.previewWidth }}w" sizes="(max-width: 700px) 46vw, 270px"{% else %}{{ thumbs.sources(issue.cover, [288,576], '(max-width: 700px) 46vw, 270px') }}{% endif %} alt="" loading="lazy">
             <span class="swiss-number">{{ issue.publication }} · Nr {{ issue.number }}</span>
             <strong>{{ issue.period|split(' ')|first }}</strong>
             <span class="swiss-source">{{ issue.total }} images · {{ issue.status }}</span>
@@ -142,6 +141,7 @@
     <p>PDF de <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">occidental-lang</a>{% if series == 'G' %}, includente anc <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/Cosmoglotta_1957_I.pdf">nr 196</a>{% endif %}. Li textu per OCR es provisori. Ples verificar it in li facsimile.</p>
     {% elseif series == 'M' %}
     <p>Nres 289–302 e suplement 302A · <a href="https://cosmoglotta.narod.ru/">Edition web de Sergey Belitzky</a>. Li nres 291, 294, 295 e 296 es disponibil quam scans e in PDF. Li altri textus de ti collection es serchabil.</p>
+    <p>Nres 309, 318 e 319 · PDF original del Interlingue-Union. Transcription del PDF completat per OCR.</p>
     <p>Nr 326 de <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/resources/Cg_326_2020.pdf">occidental-lang</a> (OCR provisori). Nres 327–338 · PDF del Interlingue-Union che <a href="https://archive.org/search?query=creator%3A%22Interlingue-Union%22&amp;sort=-date">Internet Archive</a>. Li dates seque li númeres printat. Del nr 331 li textu per OCR es provisori. Ples verificar it in li facsimile.</p>
     {% elseif series == 'I' %}
     <p><a href="https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html">Índex original de IE-Munde</a> · <a href="https://archive.org/details/iemunde11">PDF che Internet Archive</a>. Li textu es extraet del PDF. Li sommarie seque li comense del articules.</p>
