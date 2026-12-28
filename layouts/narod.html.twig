@@ -1,0 +1,66 @@
+{% extends 'base.html.twig' %}
+{% set issues = site.data.narod %}
+{% set issue = issues|filter(n => n.id == page.issue_id)|first %}
+{% block body_class %}issue-page bulletin{% endblock %}
+{% block head %}
+  <script type="module" src="/js/narod.js"></script>
+  <style>
+    .narod {max-width: min(100% - 2rem, 55rem); padding-bottom: 4rem}
+    .narod-nav {display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;margin-block:1.4rem;font:600 .94rem/1.5 var(--sans)}
+    .narod .transcription {overflow-wrap:anywhere}
+    .narod article > :first-child {margin-top:0}
+    .narod article > :is(p,div,table) {margin-block:.85em}
+    .narod article hr {clear:both}
+    .narod article img {display:inline;vertical-align:middle;max-width:100%;height:auto}
+    .narod img[align="left"],.narod img[align="right"] {max-width:48%;margin:.3em .6em}
+    .narod font[size="7"] {font-size:clamp(1.42rem,7vw,3rem)}
+    .narod font[size="3"] {font-size:inherit}
+    .narod article [id],.narod figure {scroll-margin-top:5rem}
+    .narod article table {table-layout:fixed}
+    .narod article td {overflow-wrap:anywhere}
+    .narod article table[width="344"] td {width:auto;height:auto;text-align:center;padding:2px}
+    .narod figure {margin:2rem auto;width:fit-content;max-width:100%}
+    .narod figure img {box-shadow:0 2px 8px #0002}
+    .narod figcaption {font: .97rem/1.6 var(--sans);margin-bottom:.45rem}
+    @media(max-width:850px) {
+      .narod table[width="687"],.narod table[width="687"]>tbody,.narod table[width="687"]>tbody>tr,
+      .narod table[width="687"]>tbody>tr>td {display:block;width:100%;height:auto}
+    }
+    @media(max-width:540px) {.narod td {font-size:.84rem}}
+  </style>
+{% endblock %}
+{% block main %}
+<main class="frame narod" id="contenete">
+  <header class="issue-masthead">
+    <h1>{{ issue.title }}</h1>
+    <div class="issue-deck">
+      <a href="/cosmoglotta-modern/#annu-{{ issue.year }}">Cosmoglotta modern · {{ issue.period }}</a>
+      {% if issue.pdf|default %}<a href="{{ issue.pdf }}">PDF · 8 págines</a>{% endif %}
+      <a href="{{ issue.source }}">Narod · Sergey Belitzky ↗</a>
+    </div>
+  </header>
+  {% if issue.scans|default %}
+  <nav aria-label="Págines" class="narod-nav">
+    {% for scan in issue.scans %}<a href="#p-{{ loop.index }}">p. {{ loop.index }}</a>{% endfor %}
+  </nav>
+  {% for scan in issue.scans %}
+    <figure id="p-{{ loop.index }}">
+      <figcaption><a href="{{ scan }}">Págine {{ loop.index }} ↗</a></figcaption>
+      <a href="{{ scan }}"><img src="{{ scan }}" alt="{{ issue.title }} · págine {{ loop.index }}"{% if not loop.first %} loading="lazy"{% endif %}></a>
+    </figure>
+  {% endfor %}
+  {% else %}
+    <div id="edition" class="edition" data-title="{{ issue.title }}" data-period="{{ issue.period }}" data-series="M" data-year="{{ issue.year }}"
+         data-pagefind-meta="title[data-title], periode[data-period]" data-pagefind-filter="Serie[data-series], Annu[data-year]">
+      <div class="transcription" data-pagefind-body>{{ site.data.narod_text[issue.id]|raw }}</div>
+    </div>
+  {% endif %}
+  <nav class="narod-nav" aria-label="Númeres">
+    {% for n in issues %}{% if n.id == issue.id %}
+      {% if not loop.first %}{% set prev = issues[loop.index0 - 1] %}<a rel="prev" href="{{ prev.path }}">← Nr {{ prev.number }}</a>{% endif %}
+      <a href="/cosmoglotta-modern/#annu-{{ issue.year }}">Cosmoglotta modern</a>
+      {% if not loop.last %}{% set next = issues[loop.index] %}<a rel="next" href="{{ next.path }}">Nr {{ next.number }} →</a>{% endif %}
+    {% endif %}{% endfor %}
+  </nav>
+</main>
+{% endblock %}

@@ -21,7 +21,7 @@ function metadata() {
   add('/helvetia/', 'Helvetia e Svissia, organ del Sviss Association por Occidental. Númeres de 1928 a 1933.');
   add('/ie-munde/', 'IE-Munde · Novas, litteratura e lectiones de conversation in Interlingue, de 2010 a 2015.');
   add('/cosmoglotta-1951/', 'Cosmoglotta de 1951 a 1972. Númeres conservat pos li serie de 1922 a 1950.');
-  add('/cosmoglotta-modern/', 'Cosmoglotta modern · Organ oficial del Interlingue-Union, de 2020 a 2026.');
+  add('/cosmoglotta-modern/', 'Cosmoglotta modern · Organ oficial del Interlingue-Union, de 2000 a 2026.');
   add('/cosmoglotta-comunite/', 'Cosmoglotta Comunité · Revúe del comunité de Interlingue, desde octobre 2025.');
   for (const issue of data('catalogue')) {
     const label = issue.title + ' · ' + issue.period;
@@ -33,6 +33,9 @@ function metadata() {
     for (const item of data(collection)) {
       add(item.path, [item.title,item.period,item.topic,item.total + ' págines'].filter(Boolean).join(' · '), item.cover);
     }
+  }
+  for (const item of data('narod')) {
+    add(item.path, [item.title, item.period, item.status].join(' · '), item.cover);
   }
   const drawings = data('jonathan_drawings');
   add('/salute-jonathan/', 'Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman por aprender Occidental.', drawings[1][0].path);

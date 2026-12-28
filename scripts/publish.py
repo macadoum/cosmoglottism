@@ -35,6 +35,8 @@ def revision():
 
 
 def static_path(path):
+    if path.startswith('static/narod/') and path[6:] in api.NAROD:
+        return path[6:]
     if re.fullmatch(r'static/(?:js/[\w-]+\.js|css/[\w-]+\.css|pagines/[\w-]+\.json|libres/[Zz]alosti\.txt)', path):
         return path[6:]
     if path.startswith(THEME) and path[len(THEME):] in ('reader.js','reader.css','viewport.js','sheet.js'):
@@ -165,6 +167,8 @@ def check_links(site, bodies, removed, target):
     for path in set(paths) | bodies.keys():
         if path.startswith('/pagefind/'):
             continue
+        if path in api.NAROD:
+            continue
         data = bodies[path] if path in bodies else paths[path].read_bytes()
         for dead in dropped:
             require(dead.encode() not in data.lower(), 'Référence résiduelle ' + dead + ' dans ' + path)
@@ -189,7 +193,7 @@ def check_links(site, bodies, removed, target):
                     'Lien vers ' + link + ' absent dans ' + path)
 
 
-def assemble(old, ref, files, test, allowed):
+def assemble(old, ref, files, test, allowed, additions=None):
     key = api.fingerprint({p:v for p,v in files.items() if p.startswith('/thumbnails/')})
     meta = CACHE / ('images-' + key + '.json')
     if not meta.exists():
@@ -212,7 +216,8 @@ def assemble(old, ref, files, test, allowed):
             require(all(p.startswith('/pagefind/') for p in removed),
                     'Suppression hors Pagefind pendant le test')
         target = plan(files,bodies,removed,allowed)
-        check_links(site,bodies,removed,target)
+        # Newly imported scans and PDFs travel directly from Git, outside Cecil.
+        check_links(site,bodies,removed,{**target, **(additions or {})})
         if test:
             require(MARK.encode() in bodies[CHAPTER] and MARK.lower().encode() in bodies['/jonathan/search.json']
                     and pf and any(MARK.encode() in gzip.decompress(data)
@@ -232,6 +237,7 @@ def verify(dep, files, bodies, draft):
     probes = {'/lectura/a1/index.html','/lectura/b105/index.html',CHAPTER,'/jonathan/search.json',
               '/pagefind/pagefind-entry.json','/js/theme.js'}
     probes.update(p for p in bodies if not p.startswith('/pagefind/') and not api.MEDIA.search(p))
+    probes.update(p for p in bodies if p in api.NAROD)
     if draft:
         probes.update(p for p in bodies if p.endswith('.pf_fragment'))
     def probe(path):
@@ -280,7 +286,7 @@ def publish(args):
     ready = time.monotonic()
     print('Préparation %.2f s' % (ready-started), flush=True)
     if full or args.test or deleted:
-        bodies, removed = assemble(old,head,files,args.test,args.remove)
+        bodies, removed = assemble(old,head,files,args.test,args.remove,changes)
         bodies.update(changes)
         removed.update(deleted)
     else:

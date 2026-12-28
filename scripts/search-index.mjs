@@ -10,6 +10,10 @@ const catalogue = JSON.parse(readFileSync('data/catalogue.json', 'utf8'));
 catalogue.push(...JSON.parse(readFileSync('data/helvetia.json','utf8')));
 catalogue.push(...JSON.parse(readFileSync('data/periodica.json','utf8')));
 catalogue.push(...JSON.parse(readFileSync('data/continuation.json','utf8')));
+// Narod supplied either web transcriptions or scans, never a paired reader.
+const narod = JSON.parse(readFileSync('data/narod.json','utf8')).filter(n => n.transcript);
+const unpaired = new Set(narod.map(n => n.id));
+catalogue.push(...narod);
 const supplements = JSON.parse(readFileSync('data/ocr.json', 'utf8'));
 const reviewed = JSON.parse(readFileSync('data/kosmoglott.json', 'utf8'));
 for (const id of Object.keys(reviewed)) delete supplements[id];
@@ -29,7 +33,7 @@ for (const { id, path, series, year, date, transcript } of catalogue) {
   if (!transcription && !ocr) continue;
   if (!years.has(year)) years.set(year, []);
   const citations = new Map();
-  const reader = readers || ['H','M','I','G','C'].includes(series) ? readerLinks(id, document, supplements[id] || provisional[id], citations) : undefined;
+  const reader = !unpaired.has(id) && (readers || ['H','M','I','G','C'].includes(series)) ? readerLinks(id, document, supplements[id] || provisional[id], citations) : undefined;
   if (reader) {
     for (const [anchor, article] of citations) {
       destinations.set(path + '#' + anchor, '/lectura/' + id + '/#' + article);

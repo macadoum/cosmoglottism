@@ -9,7 +9,7 @@ import re
 import time
 from urllib import error, parse, request
 
-from assemble import BASE, CACHE, CHAPTER, DEPLOY, ORIGIN, read, require, save, sha
+from assemble import BASE, ROOT, CACHE, CHAPTER, DEPLOY, ORIGIN, read, require, save, sha
 
 SITE = '76a640f1-20c4-41bc-9a6b-bfe683375311'
 API = 'https://api.netlify.com/api/v1'
@@ -138,10 +138,21 @@ def fingerprint(files):
     return hashlib.sha256(json.dumps(files, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
 
 
+# Only the new files from this issue collection can enter the media inventory.
+# Once a path is live it is immutable, including on subsequent releases.
+NAROD = read(ROOT / 'sources/narod/medias.json')
+require(len(NAROD) == 84 and all(
+    re.fullmatch(r'/narod/(?:[a-f0-9]{20}\.(?:jpg|gif)|cg(?:291|294|295|296)\.pdf|collection\.zip)', path)
+    and re.fullmatch(r'[0-9a-f]{40}', digest) for path,digest in NAROD.items()), 'Manifeste Narod')
+
+
 def protect(old, new, removed):
     require(old.keys() - new.keys() == set(removed), 'Suppression imprévue')
     for p in old.keys() | new.keys():
-        if MEDIA.search(p) or p in (CONFIG,'/_headers','/_redirects'):
+        if p in NAROD:
+            require(new.get(p) == NAROD[p] and (p not in old or old[p] == new[p]),
+                    'Média Narod modifié ou absent ' + p)
+        elif MEDIA.search(p) or p in (CONFIG,'/_headers','/_redirects'):
             require(old.get(p) == new.get(p), 'Média ou règle modifié ou absent ' + p)
     validate(new)
 
@@ -227,7 +238,7 @@ def transfer(base, ref, files, bodies, draft):
             require(needed <= by_hash.keys(), 'Netlify réclame du contenu non modifié')
             def put(key):
                 path, data = by_hash[key]
-                require(sha(data) == key and not MEDIA.search(path), path)
+                require(sha(data) == key and (not MEDIA.search(path) or NAROD.get(path) == key), path)
                 call('/deploys/' + deploy + '/files' + parse.quote(path), 'PUT', data)
                 return key, len(data)
             if needed:

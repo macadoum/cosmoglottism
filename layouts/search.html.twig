@@ -2,7 +2,7 @@
 {% block body_class %}search-page{% endblock %}
 {% block head %}<script type="module" src="/js/search.js"></script>{% endblock %}
 {% block main %}
-{% set issues = site.data.catalogue|filter(n => n.transcript is defined or site.data.ocr[n.id] is defined)|merge(site.data.periodica)|merge(site.data.continuation)|merge(site.data.facsimile_ocr|filter(n => n.path is defined)) %}
+{% set issues = site.data.catalogue|filter(n => n.transcript is defined or site.data.ocr[n.id] is defined)|merge(site.data.periodica)|merge(site.data.continuation)|merge(site.data.narod|filter(n => n.transcript is defined))|merge(site.data.facsimile_ocr|filter(n => n.path is defined)) %}
 {% set years = issues|map(n => n.year)|reduce((years, year) => year in years ? years : years|merge([year]), [])|sort %}
 <main id="contenete" class="frame search">
   <h1>Sercha in li archives</h1>

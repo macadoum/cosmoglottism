@@ -180,3 +180,11 @@ La traduction de Goldoni réserve les droits à la maison d’édition et au tra
 ### Cosmoglotta n° 317 · janvier–juin 2014
 
 Le [PDF de l’Interlingue-Union](https://web.archive.org/web/20230921082813id_/https://www.ie-munde.com/get_file.php?id=27899270&vnr=562803) signalé par IE-Munde contient huit pages numérotées de 1 à 8. La [notice et le sommaire](data/cg317.json) conservent la provenance et l’empreinte SHA-256. Les liens pointent sur les pages du PDF archivé, sans redistribution ou indexation du texte en l’absence de licence explicite. Ce supplément reste distinct des 37 numéros d’occidental-lang.
+
+## Cosmoglotta de 2000 à 2004
+
+Le [catalogue de Sergey Belitzky](https://cosmoglotta.narod.ru/) donne accès aux numéros 289 à 292, 294 à 296, 298 à 302 et au supplément 302A. Il signale les lacunes 293 et 297. Les crédits et les graphies des neuf éditions web sont conservés. Les numéros 291, 294, 295 et 296 ont chacun huit pages JPEG. Les PDF reprennent ces images sans recompression. Les dates saisonnières de 2000 conservent leur libellé et utilisent juin et septembre pour le tri.
+
+Les [127 fichiers originaux](sources/narod/Sources-Narod.zip) sont archivés avec [leur provenance et leurs empreintes](sources/narod/inventaire.json). Le HTML d’origine contient des scripts de l’hébergeur. Pour lire ces numéros hors ligne, utiliser la [collection autonome](static/narod/collection.zip) et ouvrir son index après extraction. Elle restitue le JPEG du portrait du n° 292 après le préfixe nul et corrige deux ancres de sommaire et le titre de l’onglet du n° 300. Les sources restent intactes.
+
+Exécuter `python scripts/import_narod.py` depuis la racine avec lxml, Pillow et pypdf pour valider les deux archives, régénérer les données et les pages, puis contrôler le manifeste des fichiers publics. Le moteur de recherche indexe les neuf transcriptions. Les quatre fac-similés sont signalés dans le catalogue et restent consultables page par page.

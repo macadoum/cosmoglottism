@@ -47,3 +47,7 @@ COSMO_BUNDLE=/mnt/c/Users/Hugo/Documents/ChatGPT/interlingue/netlify-bundle pyth
 ~~~
 
 Ce mode réutilise publish.sh dans un dossier neuf, remplace sa révision par le HEAD vérifié et omet le cache des vignettes pour tout refaire. Il produit .cache/publication/complet-<commit> sans publication distante. La procédure complète du bundle est conservée. Toute mise en ligne exceptionnelle doit être coordonnée avec une nouvelle référence vérifiée. Ne jamais envoyer une archive de compilation pour une correction ordinaire.
+
+## Ajout des éditions Narod
+
+Les nouveaux fichiers binaires de cette collection passent directement de Git au déploiement par empreintes. L’import enregistre les 84 chemins et leurs empreintes dans `sources/narod/medias.json`. Le premier ajout est limité à ces fichiers vérifiés. Une fois publiés, ces chemins sont protégés contre le remplacement et le retrait comme les autres médias. Le ZIP de lecture est public. Le ZIP des sources originales reste dans Git.

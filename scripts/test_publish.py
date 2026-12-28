@@ -35,6 +35,18 @@ class DigestTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 api.safe(path)
 
+    def test_narod_media(self):
+        path = '/narod/cg291.pdf'
+        digest = api.NAROD[path]
+        with patch.object(api,'validate'):
+            api.protect({}, {path:digest}, set())
+            with self.assertRaisesRegex(ValueError,'Média'):
+                api.protect({}, {path:sha(b'other')}, set())
+            with self.assertRaisesRegex(ValueError,'Média'):
+                api.protect({path:digest}, {}, {path})
+            with self.assertRaisesRegex(ValueError,'Média'):
+                api.protect({}, {'/narod/extra.jpg':digest}, set())
+
     def test_pagination(self):
         row = dict(path='/a',sha=sha(b'a'))
         next_page = ([row],{'Link':'<page=2>; rel="next"'})
