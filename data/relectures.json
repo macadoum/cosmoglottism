@@ -54955,13 +54955,17 @@
    {
     "id": "art-1",
     "view": 1,
-    "title": "Lettres in Occidental",
+    "title": "A Fred Lagnel · 19 februar 1935",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 1,
-      "text": "Tallinn 19 II 36"
+      "text": "E. de Wahl · Tallinn, Estonia · Eha 10"
+     },
+     {
+      "view": 1,
+      "text": "Tallinn 19 II 35"
      },
      {
       "view": 1,
@@ -54970,59 +54974,392 @@
      {
       "view": 1,
       "text": "Chapelle (Vaud)"
+     },
+     {
+      "view": 1,
+      "text": "Car coidealist, yo va ci solmen curt responder Vor 2 lettres del 13 II e 16 II."
+     },
+     {
+      "view": 1,
+      "text": "Francs [?]. Yo ne memora plu quo Vu ha recivet e quant rabatte yo ha garantisat Vos. Ples preparar un factura e misser it me por subscrition."
+     },
+     {
+      "view": 1,
+      "text": "Indices de Kosmoglott. Esque it ne es providet usar por li mimeograf plu fin paper p. ex. ti del normal postpaper quam in Vor lettres?"
+     },
+     {
+      "view": 1,
+      "text": "Vienna. It ne esset sabotage ma absolut manca de moné e témpor. Nu Hromada va visibilmen haver li possibilitá prender li labor."
+     },
+     {
+      "view": 1,
+      "text": "Creux. Yo consenti: li edition es exhaustet."
+     },
+     {
+      "view": 1,
+      "text": "Cosmoglotta. It ne es sempre solmen printerras, ma anc fals formes usat secun li lexico de Berger, quel contene mult erras. Sovente es usat francesismes, íncomprensibil por altri persones. Ultra to constant usat fals formes. P. ex. pregar ne es F prier D bitten A to beg, ma D beten, A to pray F faire sa prière, prier Dieu. Li unesim sense es expresset in Occ per li parol petir (F pétition) S pedir. In li ultim Nr de Cglta es usat est (Osten), deve esser ost. To es tre important proque li confusion de tam simil sonant paroles quam west e est es íntolerabil sur mar, e posse haver funest catastrofes! Ci li germanic fundamental parol con altri vocal es solmen usat. Ma in Svissia on ne consulta li lexico Gär, ma ti de Berger quel have mult erras! To es just to, quo Vienna sempre sublinea, tamen ne li correctura de Janus Bifrons. To es un bagatelle e completmen legal. — Vu scri vendebil, de vendir deve esser vendibil, etc. Just pro to yo ha petit misser me li correcturfolio del printura. It ne fa grand damage si li Nr apari 1 semane plu tard ma almen sin tal erras! Cosmoglotta quam organ oficial deve evitar tal coses. Noi ne deve servir a Vienna materiale por criticar nos!",
+      "segments": [
+       {
+        "view": 1,
+        "text": "Cosmoglotta. It ne es sempre solmen printerras, ma anc fals formes usat secun li lexico de Berger, quel contene mult erras. Sovente es usat francesismes, íncomprensibil por altri persones. Ultra to constant usat fals formes. P. ex. pregar ne es F prier D bitten A to beg, ma D beten, A to pray F faire sa prière, prier Dieu. Li unesim sense es expresset in Occ per li parol petir (F pétition) S pedir. In li ultim Nr de Cglta es usat est (Osten), deve esser ost. To es tre important proque li confusion de tam simil sonant paroles quam west e est es íntolerabil sur mar, e posse haver funest catastrofes! Ci li germanic fundamental parol"
+       },
+       {
+        "view": 2,
+        "text": "con altri vocal es solmen usat. Ma in Svissia on ne consulta li lexico Gär, ma ti de Berger quel have mult erras! To es just to, quo Vienna sempre sublinea, tamen ne li correctura de Janus Bifrons. To es un bagatelle e completmen legal. — Vu scri vendebil, de vendir deve esser vendibil, etc. Just pro to yo ha petit misser me li correcturfolio del printura. It ne fa grand damage si li Nr apari 1 semane plu tard ma almen sin tal erras! Cosmoglotta quam organ oficial deve evitar tal coses. Noi ne deve servir a Vienna materiale por criticar nos!",
+        "anchor": "art-2"
+       }
+      ]
+     },
+     {
+      "view": 2,
+      "text": "Apostrofes. Li poc e rar apostrofes ne va far necos in li propaganda. Ples vider Espo! e ples vider Ido e Novial sin supersignes! Li centre de pesa jace in altri loc. Nu, ma to on va vider."
+     },
+     {
+      "view": 2,
+      "text": "Celia. Li publica ne conosse sat li linea de Occ e su curses, p. ex. pugne (A fist D Faust). Esque it have ancor li minimal logical conexe con „expugnar“ (adplu ne international) e „repugnar“!? Station balnearie absolutmen ne es international, to es un idiotism frances! 1) Station in sense international es altricos quam in F station. 2) Ples vider S. baño, bañadero A health resort, bathing place P banhos Cat. poble de bany I bagnatura."
+     },
+     {
+      "view": 2,
+      "text": "Public ne desirabil pro finale -ic por abstractes e radica publ! Ma tal special coses ne gena nor reformatores. Complet ignorantie."
+     },
+     {
+      "view": 2,
+      "text": "Pri comité special por technical vocabularium yo va meditar. Esque it ne es ancor un poc tro temporan! U es nor specialistes?!"
+     },
+     {
+      "view": 3,
+      "text": "E.W. a F.L. · 2 · 19 II 35",
+      "anchor": "art-3"
+     },
+     {
+      "view": 3,
+      "text": "Detail. Necú in li tot mund on pronuncia talmen!"
+     },
+     {
+      "view": 3,
+      "text": "Celia Circular. Yo va quant bentost possibil revider li materiale e misser a Dr. H."
+     },
+     {
+      "view": 3,
+      "text": "Tailliez. Pri il yo ha expresset mi opinion a Sr Berger, un dangerosi jesuit, quel visibilmen vole destructer Occ, proque su lingue es totalmen abstrus. Il mey forcar, quant plu rapid tant plu bon, e editer su propri lingue. Sam quam in Russia on ne tolera democrates, e in West e Central-Europa partises communistic, samli noi in Occidentalia ne posse tolerar persones quel decomposi nor organic structura!"
+     },
+     {
+      "view": 3,
+      "text": "Congress 1936. Yo ne save ca it es recomandabil far li congress in Svissia. It es un land con alt valuta do un poc car, e tre lontan del nord de Europa. Prendente in calcul que in li sud de Europa Grecia, Yugoslavia, Italia, Hispania noi have solmen scarsi membres, li medial centre de omni activ masse de nor organisationes es circa in Dania o Nordgermania. Proque 36 es anc li Olympia in Germania, do va esser certmen mult aleviationes in li precies del ferro-vias etc. Yo pensa que un congress in un de ti locs vell esser mult plu rational quam in Svissia quel por Occidentalia jace quasi in li extrem sud!"
+     },
+     {
+      "view": 3,
+      "text": "Jespersen. Probabilmen yo va esser che il in fin de April, comensa de mai, pro li pascal festas, queles yo pensa viagiar tra Svedia. Yo espera convicter le. Amerika va anc prender parte in ti conferentie. Amerika paga! Es necessi junter li tri parties: Occ., Nov. e progr. Idistes."
+     },
+     {
+      "view": 3,
+      "text": "Tre cordial salutationes. E. Wahl",
+      "signature": true
      }
     ]
    },
    {
-    "id": "art-2",
-    "view": 2,
-    "title": "Manuscrites · 2",
+    "id": "art-4",
+    "view": 4,
+    "title": "A R. Berger e F. Lagnel · 29 marte 1935",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
-      "view": 2,
-      "text": "[Manuscrit · vide li facsimile.]"
-     },
-     {
-      "view": 3,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-3"
+      "view": 4,
+      "text": "29 Marte 35 · Tallinn"
      },
      {
       "view": 4,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-4"
+      "text": "A Seniores R. Berger e F. Lagnel (chascun recive un copie)"
+     },
+     {
+      "view": 4,
+      "text": "Car coidealistes"
+     },
+     {
+      "view": 4,
+      "text": "Ples haver li bontá straxissim dismisser mi sequent circulare a omni celianos, academianos, omni landal organisationes e al Central Officie, Dr. Haenni e altri ductent Occidentalistes, queles Vu opine necessi:"
+     },
+     {
+      "view": 4,
+      "text": "Circulare del autor de Occidental e membre honorari del academie.",
+      "runs": [
+       "",
+       "Circulare del autor de Occidental e membre honorari del academie.",
+       ""
+      ]
+     },
+     {
+      "view": 4,
+      "text": "Li secretario del academie ha dismisset un circulare al academicos, celianos e altri ductent Occ-istes in quel il posi in votation sub 2, 3, 4, 5, 6, linguistic decisiones, queles ancor ne ha esset tractat in li academie."
+     },
+     {
+      "view": 4,
+      "text": "Yo protesta contra ti procedentie."
+     },
+     {
+      "view": 4,
+      "text": "1) Li jure posir in votation linguistic questiones apartene al presidente e ne al secretario sin autorisation del president."
+     },
+     {
+      "view": 4,
+      "text": "2) Si li president ne existe, ti jure vell apartener al vice-presidente, li consense de quel on ne ha petit."
+     },
+     {
+      "view": 4,
+      "text": "Proque yo vide in li action del secretario li intention posir nos ante „fait accompli“, yo invita omni conscient coidealistes junter se a mi protest e ne responder li questiones 2–6, proque un tal votation yo vell considerar quam illegal."
+     },
+     {
+      "view": 4,
+      "text": "E. Wahl",
+      "signature": true
+     },
+     {
+      "view": 4,
+      "text": "Vienna denove recomensa li guerre. To es ínpossibil! On vole reducter me a un puppe in li manus de Pigal, Jtta etc. On deve ruptir finalmen con ti banda."
+     },
+     {
+      "view": 4,
+      "text": "Vor cordialmen E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-5",
+    "view": 5,
+    "title": "A Fred Lagnel · 25 julí 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 5,
+      "text": "25 VII 35"
      },
      {
       "view": 5,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-5"
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 5,
+      "text": "Ci junt yo include Vor corespondentie con Sr Kemp. Li fine de Vor lettre Sr Berger ne ha misset me. Yo scrit a Kemp, correctet su lexico-prova e incoragiat le. Yo pensa tamen, que un lexico es mult plu urgent quam un grammatica. Noi ya have li curt gramm. de Biddle e mi clave. To es suficent por li unesim témpor. Ma sin lexico on ne posse far necos. Nor adeptes deve leer Cosmoglotta e altri letura por intrar in li style del lingue, e poy ja usar li lexico A-Occ. Por comprension li Radicarium suffice."
+     },
+     {
+      "view": 5,
+      "text": "Mersi pro omni Vor labor e cuides"
+     },
+     {
+      "view": 5,
+      "text": "Cordial salutationes de Vor sempre devoet"
+     },
+     {
+      "view": 5,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-6",
+    "view": 6,
+    "title": "A Fred Lagnel · 2 august 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 6,
+      "text": "A Sr Fred Lagnel · Chapelle, Vaud"
      },
      {
       "view": 6,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-6"
+      "text": "Tallinn li 2 Aug 35 · Respons a Vor lettre del 29 Jul."
+     },
+     {
+      "view": 6,
+      "text": "Car Coidealist"
+     },
+     {
+      "view": 6,
+      "text": "Si nor movement in Anglia va posser esser avigilat, tande Biddle va denove retornar a nos, ma si il es sol, il ne have fortie combatter e laborar, to es homan."
+     },
+     {
+      "view": 6,
+      "text": "Li project de Sr Tanner in Bern me es ínconosset, do yo ne ha parlat con Federn in Kopenhag. O esque Vu parla pri su idé editer li libre pri alpinistes quel il ha editet? Ti libre secun mi opinion es ínvendibil e va esser un falliment complet. Su idées sempre es lontan del practica."
+     },
+     {
+      "view": 6,
+      "text": "Mersi pro li 5 exemplares del Jespersen-Discussion."
+     },
+     {
+      "view": 6,
+      "text": "Jespersen self certmen ne sta detra li tricherie del editoria. Probabilmen il simplicmen instigat li printeria a hasta e pro li cose evenit. Ples max bon plendir che prof. J. self. E il va arangear li cose con li printeria. Il es un gentleman complet e desproxim a omni curt vias."
+     },
+     {
+      "view": 6,
+      "text": "It es naturalmen deplorabil, que li edition contene tant anuncies pri Novial. Ma esque Vu ne posse surprinter un frase „edition de prof. Jespersen“. Tande li cose es finit. Chascun va saver it. E to es ya li facte. Jespersen dit me que pro su edition il va junter li anuncies pri Novial e noi ya posse lassar printar nor anuncies in nor stok si noi paya li printa del anuncies. Li printeria probabilmen ha printat li tot por plu comoditá."
+     },
+     {
+      "view": 6,
+      "text": "Vor lettre a Frigide [?] misprende li situation in Germania quel ya ne have un líber presse. Do ta omni articules pri un L.I. va esser simplicmen refusat „contra posse nemo obligatur“.",
+      "segments": [
+       {
+        "view": 6,
+        "text": "Vor lettre a Frigide [?] misprende li situation in Germania"
+       },
+       {
+        "view": 7,
+        "text": "quel ya ne have un líber presse. Do ta omni articules pri un L.I. va esser simplicmen refusat „contra posse nemo obligatur“.",
+        "anchor": "art-7"
+       }
+      ]
      },
      {
       "view": 7,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-7"
+      "text": "Mersi pro Nr 9 del Bulletin de Sviss Assoc. p. Occ. Tre bon!"
+     },
+     {
+      "view": 7,
+      "text": "Yo scrit a Kemp, que li unesim tarea por Anglia es li lexico, li curt grammaticas suffice por li unesim témpor, ma sin lexico, anc si li grammatica existe on ne posse far necos. Yo ha correctet su folie provatori de dictionario e retro-misset it le."
+     },
+     {
+      "view": 7,
+      "text": "„Per sam currier“ es un pur gallicism ne comprensibil por germanes, slaves etc. Yo prefere „per li sam posta“ o „per retroposta“."
+     },
+     {
+      "view": 7,
+      "text": "Mult mersi pro omni Vor labor por Occidental e cordialissim salutationes de Vor sempre devoet e mersiosi"
+     },
+     {
+      "view": 7,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-8",
+    "view": 8,
+    "title": "A Fred Lagnel · 3 august 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 8,
+      "text": "A Senior Lagnel — Chapelle · Tallinn, 3 Aug 1935"
      },
      {
       "view": 8,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-8"
+      "text": "Car coidealist,"
+     },
+     {
+      "view": 8,
+      "text": "Vor considerationes pri li printation del lexico in 15 o 16 lingues es certmen grandiosi. Ma yo time que si on va printar omni 15 lingues junt in li unesim parte, to vell ja custar un grand summa. Ma si noi va ancor junter li parte II tande to va esser un grandissim libre de certmen mult plu quam Vor calculat 528 págines. Ples comparar li ne tre detalliat lexico in 6 lingues de Francisko de Almeida (855 págines micri litteres), li 5 lingue-lexico de Hinstorff, in 4 columnes e micrissim litteres = 1472 columnes, etc, i. e. 368 pag. — Almeida ha un spessore de 4 c. e formate de Cosmoglotta, it es li duplic de Gär in omni directiones! Quel va esser li precie de un monstru con ne 6 lingues ma 16! (Varela vole haver anc catalan!)? E qui va comprar un tal lexico? Ja mi Gär es ínvendit! Yo have plu quam 700 exemplares ínvendit, e malgré li fortmen abassat precie. Gär ha custat circa 1000 Krones!"
+     },
+     {
+      "view": 8,
+      "text": "Adplu li international formate ne es 146 × 210 quant yo save ma 148 × 210."
+     },
+     {
+      "view": 8,
+      "text": "In general li tot question consiste in li financial question e sam in practica! Bentost on va secun li dictionarium editer Occ-national lexicos in diversi lingues e tande li grand edition de 16 lingues va restar por li minor popules, queles tamen es povri e ne posse payar li altri 15 lingues por haver li propri. Nu, pos 13 annus, malgré li manca de altri Occ-national lexicos li Radicarium es ancor ínvendit (circa 200 ex.) e it have solmen 8 lingues! Adplu. Si printar in Estonia, yo ne vide pro quo printar li lingue russ per latin litteres. On ya ne scri russ per latin litteres! To ya es un nonsens! Yo vell comprender it, si in Dania on ne have li types, o proque Federn ne posse typoscrir les. Ma yo pensa que grand printerias in Kopenhag certmen possede anc li typos russ! Ma forsan ta to fa li printa plu custosi. Ma in Estonia to ne es necessi. Ci chascun printeria have li caracteres russ.",
+      "segments": [
+       {
+        "view": 8,
+        "text": "In general li tot question consiste in li financial question e sam in practica! Bentost on va secun li dictionarium editer Occ-national lexicos in diversi lingues e tande li grand edition de 16 lingues va restar por li minor popules, queles tamen es povri e ne posse payar li altri 15 lingues por haver li propri. Nu, pos 13 annus, malgré li manca de altri Occ-national lexicos li Radicarium es ancor ínvendit (circa 200 ex.) e it have solmen 8 lingues! Adplu. Si printar in Estonia, yo ne vide pro quo printar li lingue russ per latin litteres. On ya ne"
+       },
+       {
+        "view": 9,
+        "text": "scri russ per latin litteres! To ya es un nonsens! Yo vell comprender it, si in Dania on ne have li types, o proque Federn ne posse typoscrir les. Ma yo pensa que grand printerias in Kopenhag certmen possede anc li typos russ! Ma forsan ta to fa li printa plu custosi. Ma in Estonia to ne es necessi. Ci chascun printeria have li caracteres russ.",
+        "anchor": "art-9"
+       }
+      ]
      },
      {
       "view": 9,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-9"
+      "text": "Cosmoglotta Informationes.",
+      "runs": [
+       "",
+       "Cosmoglotta Informationes.",
+       ""
+      ]
+     },
+     {
+      "view": 9,
+      "text": "Li proposit formate por printar es extremli íncomod. Yo comprende que Vu usa ti formate pro li metode de polygrafar. Ma si printar, certmen solmen li formate de Cosmoglotta posse esser in question, ma ne un fantasie-formate ne usat in printa."
+     },
+     {
+      "view": 9,
+      "text": "Li idé del 3 lexicos con un minim de 6 lingues es dar li necessi lingues por un geografic o polític teren, u ti lingues es parlat. P. ex. li lingues Estonian, finn, sved, german, russ, polon junta li population del nordost de Europa, etc. Ma yo totalmen ne insiste in ti rubrication. Yo solmen di, que it existe poc interessates in 15–16 lingues. Ma ili deve payar por omni altri superflues. Yo pensa que Sr Federn nu fa un bon labor junter ti lingues in un ovre. Anc si noi ne printa it. Tande si necessi haver un lexico por un lingue on posse strax extraer it ex ti ovre, e editer separatmen. —"
+     },
+     {
+      "view": 9,
+      "text": "Li II parte Occ-Occidental, va esser comprat mult plu per li samideanes, queles ja conosse Occ!"
+     },
+     {
+      "view": 9,
+      "text": "Yo ne save ca it vale junter li 2 partes in un sol?"
+     },
+     {
+      "view": 9,
+      "text": "Forsan it vell esser bon questionar li opinion anc de altri competent samideanos."
+     },
+     {
+      "view": 9,
+      "text": "Cordial salutationes de Vor E. Wahl",
+      "signature": true
+     },
+     {
+      "view": 8,
+      "text": "100 sv. Fr. = 119.70 (121.20) E. kr.",
+      "footnote": true
+     },
+     {
+      "view": 9,
+      "text": "(Kajš, Matejka)",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-10",
+    "view": 10,
+    "title": "A Fred Lagnel · 4 august 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 10,
+      "text": "4 Aug 35, Tallinn"
      },
      {
       "view": 10,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-10"
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 10,
+      "text": "Yo scrit Vos un lettre pri Vor propositiones pri li lexico ma yo misset it in ante a Dr Federn, quel va junter su opinion e poy misser Vos ambi."
+     },
+     {
+      "view": 10,
+      "text": "Ci junt yo retromisse Vos Vor oferta paperes con petition explicar me cert expressiones, quel yo ne comprende e ne posse clarificar al printería, poy yo peti les retro con Vor explicationes. Yo ha fat lassar far anc calculationes ci por li sved lexico."
+     },
+     {
+      "view": 10,
+      "text": "Quam me scri Sr Berggren, til nu li precies in Estonia es li max módic."
+     },
+     {
+      "view": 10,
+      "text": "Yo expecta Vor indicationes."
+     },
+     {
+      "view": 10,
+      "text": "Interim con cordial salutationes"
+     },
+     {
+      "view": 10,
+      "text": "Vor E. Wahl",
+      "signature": true
      }
     ]
    },
@@ -55086,63 +55423,400 @@
    {
     "id": "art-12",
     "view": 12,
-    "title": "Manuscrites · 12",
+    "title": "A Fred Lagnel · 28 august 1935",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 12,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "Reval, 28 Aug 35"
+     },
+     {
+      "view": 12,
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 12,
+      "text": "Sur li avers de ti paper Vu trova li calculation por Cosmoglotta Informationes 420 × 297."
+     },
+     {
+      "view": 12,
+      "text": "Li altres yo ne dat nu a calcular, proque ili ja es „out of date“."
+     },
+     {
+      "view": 12,
+      "text": "Li parte I del lexico nu ja va esser probabilmen ne printat ma polygrafat, to es certmen li max bon metode, e por chascun lingue separat in form de un clave. Li grand lexico anc ancor ne sembla actual, quo concerne li printa. E it deve esser ancor fat. To es on va dever trovar un strict definition por chascun parol, e to certmen va prender ancor mult témpor, e til tande anc li precies va changear pro to it ne es bon ja nu disturbar li publica per calculationes quel nequand va esser realisat. Probabilmen li svedes va printar lor lexico in Estonia. Tande noi va ci haver un practic experiment sur quel noi va posser basar nos."
+     },
+     {
+      "view": 12,
+      "text": "Cordial salutationes"
+     },
+     {
+      "view": 12,
+      "text": "E. Wahl",
+      "signature": true
+     },
+     {
+      "view": 12,
+      "text": "P.S. Cosmoglotta No 103 yo misse al german gazette in Tartu (Dorpat). On va vider ca it va haver alcun efect. E. W.",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-13",
+    "view": 13,
+    "title": "A Fred Lagnel · 20 septembre 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 13,
+      "text": "Tallinn 20.9.35"
      },
      {
       "view": 13,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-13"
+      "text": "Response a Vor lettre del 16.9."
+     },
+     {
+      "view": 13,
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 13,
+      "text": "Deman yo va ear al printería e al central post-buró por reciver li precis e final precies. Til nu yo posse dir Vos lo sequent."
+     },
+     {
+      "view": 13,
+      "text": "In Estonia e landes con sam precie (Lettonia, Lituania) on posse dimisser jurnales por un rabattat precie de 0,4 est. sent (un coron have 100 sent) por li unesim 20 grammes per exemplare. To sembla suficer por li 4 págines. Por extrania por li majorité del países on paya 50% del normal tarif (5 s. por 50 gr) do 2½ s. Ma forsan on va posser attiner un special rabatt. Ma to yo ne posset constatar per telefon. Do deman yo va ear al post-buró."
+     },
+     {
+      "view": 13,
+      "text": "Li rabattat precies es valent solmen si 1) li jurnal appari almen 4 vezes per annu, e 2) es expedit junt che li posta ne minu quam 100 exemplares. Li rabattat precie advere ne es por omni landes, e yo deve regardar to in li liste quel posse vider solmen in li buró. Do deman."
+     },
+     {
+      "view": 13,
+      "text": "Ma quo nu concerne li precies del printería yo ne posse ancor dir li final statament, proque it depende del paper. Vu scri que li prova misset ne conveni Vos. Ples do straxissim inviar me quelc provas de paper quel plese Vos. Tande noi va posser electer ci un simil, nam absolut egal certmen ne va esser trovabil."
+     },
+     {
+      "view": 13,
+      "text": "Lexico parte II",
+      "runs": [
+       "",
+       "Lexico parte II",
+       ""
+      ]
+     },
+     {
+      "view": 13,
+      "text": "Naturalmen on posse anc nu editar li parte II quand it va esser pret. Li cose solmen es in question de capitale! Noi deve editar parte I, (li max necessi) payar li lexico angles, quo es certmen anc plu necessi quam li parte II del Occ-Occ lexico, proque li in cert gradu es ancor compensabil per Radicarium! To yo ha dit. Ples anc prender in calcul que li svedes nu va bentost finir lor vocabularium e strax editar it. Do ili ne va haver moné por li parte II. Si Rad. ne es vendibil pro su precie, on va posser abassar it. Ma solmen tande! Til nu it es li sol tal e yo ne desira ancor mult abassar li precie. It es ja abassat (vide Cmgtta) ye 50% e che Vos yo deve anc payar 50%, do in fact yo recive solmen 25% = 1.25. To es plu quam li duplic de to quo it custa me self. Ma yo sempre es pret a singul persones, specialmen fervent propagatores dar mem gratuit exemplares. Ma un general abassament yo ne trova apt. E bentost it va esser un bibliografic raritá. In tut cas mersí pro Vor offerte prender it per 1 Fr. sv. Forsan un die yo va usar pri Vor amabilitá.",
+      "segments": [
+       {
+        "view": 13,
+        "text": "Naturalmen on posse anc nu editar li parte II quand it va esser pret. Li cose solmen es"
+       },
+       {
+        "view": 14,
+        "text": "in question de capitale! Noi deve editar parte I, (li max necessi) payar li lexico angles, quo es certmen anc plu necessi quam li parte II del Occ-Occ lexico, proque li in cert gradu es ancor compensabil per Radicarium! To yo ha dit. Ples anc prender in calcul que li svedes nu va bentost finir lor vocabularium e strax editar it. Do ili ne va haver moné por li parte II. Si Rad. ne es vendibil pro su precie, on va posser abassar it. Ma solmen tande! Til nu it es li sol tal e yo ne desira ancor mult abassar li precie. It es ja abassat (vide Cmgtta) ye 50% e che Vos yo deve anc payar 50%, do in fact yo recive solmen 25% = 1.25. To es plu quam li duplic de to quo it custa me self. Ma yo sempre es pret a singul persones, specialmen fervent propagatores dar mem gratuit exemplares. Ma un general abassament yo ne trova apt. E bentost it va esser un bibliografic raritá. In tut cas mersí pro Vor offerte prender it per 1 Fr. sv. Forsan un die yo va usar pri Vor amabilitá.",
+        "anchor": "art-14"
+       }
+      ]
      },
      {
       "view": 14,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-14"
+      "text": "Lexico Gär pesa 250 gr. Do it es necessi diminuer li ponder del lexico."
+     },
+     {
+      "view": 14,
+      "text": "Lexico angles",
+      "runs": [
+       "",
+       "Lexico angles",
+       ""
+      ]
+     },
+     {
+      "view": 14,
+      "text": "Proque Kemp fa su lexico suficent detalizat yo pensa que it va passar adminim un annu, ante quam su manuscrit va esser pret."
+     },
+     {
+      "view": 14,
+      "text": "Credit",
+      "runs": [
+       "",
+       "Credit",
+       ""
+      ]
+     },
+     {
+      "view": 14,
+      "text": "Yo ha recivet del student Géza Jákó, Liivika, Suur turg 9 k 2, Tartu, Estonia, un abonnament de Cosmoglotta 2 Kr. (propagandist) e ja ha dat le li 4 numerós apparit. Esque Vu va misser le li venientes o esque yo deve far to de ci del exemplares in mi stock? Yo ha mutat li precie de Janotta Leitfaden [?] secun li precie in Cosmoglotta. Vu ja recive 50%."
      },
      {
       "view": 15,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "EW a FL · 20.9.35",
       "anchor": "art-15"
      },
      {
+      "view": 15,
+      "text": "Cosmoglotta – Occidental",
+      "runs": [
+       "",
+       "Cosmoglotta – Occidental",
+       ""
+      ]
+     },
+     {
+      "view": 15,
+      "text": "Yo pensa que de tactic motives it es absolutmen impossibil mutar li nómin. Occ. es ja in li du grand encyclopedies german Meyer e Brockhaus. It es conosset in omni círcules interlinguistic! Li necessi hodie es in Europa e ne in li oriente. Adplu al Japaneses on posse sempre citar li judicie de prof. Asakawa."
+     },
+     {
+      "view": 15,
+      "text": "Adplu noi ne have li juridic jure nominar nor lingue Cosmoglotta, proque ti titul Sr Guérard nor Protector ja ha usurpat por li futur factic L. I. e il ne es totalmen in consens con li hodial form de Occ. Forsan it vell esser bon per printa plu expresser li nómin Occ. in nor revue talmen que Cosmoglotta e Occidental es presc sam grand. E certmen noi ne posse mutar nu li nómin, just quand Occ comensa acquisiter un egaljurisat position apu Espo e Ido. To vell significar un comensa de nove. E quo ve far nor literatura sub li nómin Occ. Noi ne es sat rich por to. In omni cas por un tal decision vell esser necessi un decision del Congress! e consens e aprobation del Union."
+     },
+     {
+      "view": 15,
+      "text": "Bon chance a Vor prospecte. Pri li insuficent afrancat lettre ples ne cuidar, yo solmen indicat it por futuri casus, nam to vell esser un nonsens, egal qui paya it!"
+     },
+     {
+      "view": 15,
+      "text": "Tre cordial salutationes"
+     },
+     {
+      "view": 15,
+      "text": "Vor E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-16",
+    "view": 16,
+    "title": "A Fred Lagnel · 21 septembre 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
       "view": 16,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-16"
+      "text": "Tallinn, 21.9.35"
+     },
+     {
+      "view": 16,
+      "text": "Car Senior Lagnel,"
+     },
+     {
+      "view": 16,
+      "text": "Hodie yo esset in li printería e li post-buró. Ci junt Vu trova du textprovas quel yo pensa certmen va satisfar Vos."
+     },
+     {
+      "view": 16,
+      "text": "Li augmentation del precie por corpus 8 es 7 E. Kr por li tot pagin, partes in relativ diminution."
+     },
+     {
+      "view": 16,
+      "text": "Si li paper quel Vu va electer es plu custosi forsan li custas va un poc augmentar."
+     },
+     {
+      "view": 16,
+      "text": "Nu li custas del posta."
+     },
+     {
+      "view": 16,
+      "text": "Omni custas abassat es valid solmen si li jurnal appari ne minu quam 4 vez in annu, e si li pac contene almen 100 exemplares."
+     },
+     {
+      "view": 16,
+      "text": "Li precies es: In Estonia ½ s por No si it ne pesa plu quam 20 gr, altrimen 1 s. Si minu quam 10, tande 2 s por No."
+     },
+     {
+      "view": 16,
+      "text": "Lu sam es por Lettonia."
+     },
+     {
+      "view": 16,
+      "text": "Li majorité del altri landes da 50% rabatt, do proque li normal precie por printates infra 50 gr es 5 s, li abassat precie es 3 s."
+     },
+     {
+      "view": 16,
+      "text": "Li plen precie 5 s es payabil por li sequent states:"
+     },
+     {
+      "view": 16,
+      "text": "Italia, Irland, Island, Norvegia, Finnland, Lituania, Danzig (in Europa), U.S.A., Canada, Bolivia, Brasilia, China, Mexico, Egyptia, India e mult micri states quel certmen ne va haver 100 letores."
+     },
+     {
+      "view": 16,
+      "text": "Pri li adresses it es calculat que Vu misse les ja pret scrit o typat por glutinar. Ci on ne posse scrir les secun un general liste. On ne have garantie, que it va esser rectmen copiat e ultra to ne have tal organisation.",
+      "segments": [
+       {
+        "view": 16,
+        "text": "Pri li adresses it es calculat que Vu misse les ja pret scrit o typat por glutinar. Ci on ne posse scrir les secun un general liste. On ne have garantie,"
+       },
+       {
+        "view": 17,
+        "text": "que it va esser rectmen copiat e ultra to ne have tal organisation.",
+        "anchor": "art-17"
+       }
+      ]
      },
      {
       "view": 17,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-17"
+      "text": "Yo espera que ti informationes va suficer Vos."
+     },
+     {
+      "view": 17,
+      "text": "Cordial salutationes de Vor sempre devoet"
+     },
+     {
+      "view": 17,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-18",
+    "view": 18,
+    "title": "A Fred Lagnel · 3 octobre 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 18,
+      "text": "Tallinn, 3 Oct 35"
      },
      {
       "view": 18,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-18"
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 18,
+      "text": "Per special separat pacc yo expedi Vos 20 Rad. + 10 Index français. Si Vu ne trova li postmarcas sur li grand pacc, tande ples haver li bontá retroinviar me les, proque li alt valores del postmarcas in li ordinari corespondentie ne es usat, do manca in li collectiones."
+     },
+     {
+      "view": 18,
+      "text": "Li afrancament por Cmgl. Inf. ne posset esser rabattat. Li íncommoditá veni de to que chascun No pesa minu quam 50 gr. por quel li precie es 5 s., ma li demí-precie 3 s. e on ne have precis por Lett. etc. — Pri li lexico naturalmen li cose es un poc altri tam plu que it ne es printates in tant exemplares a divers adresses, ma posse esser expedit quam pacce per ferrovia ad editoria!"
+     },
+     {
+      "view": 18,
+      "text": "Yo tamen ne pensa que li demanda va esser tre grand por li lexico anc si Vu dimisse Cgl.-Inf. in 5000 ex. Noi videt que li edition de OdW quasi nullmen ha accelerat li progress e li beson del lexico Gär! Adplu yo dubita que on ja va posser editar li lexico Occ-Occ in li fine de 1936. On ja deve ancor elaborar li strict definition de chascun parol e to es mult plu desfacil quam serchar li traduction in li lexicos del respectiv lingue. Til nu Federn solmen ha compilat quasi li totalitá de nor paroles, ma li labor de definition del sense resta ancor."
+     },
+     {
+      "view": 18,
+      "text": "Lexico Angles",
+      "runs": [
+       "",
+       "Lexico Angles",
+       ""
+      ]
+     },
+     {
+      "view": 18,
+      "text": "Sr Kemp certmen va far su possibil por accelerar li lexico angles, ma il es tre occupat, e have poc témpor a consacrar a ti labor.",
+      "segments": [
+       {
+        "view": 18,
+        "text": "Sr Kemp certmen va far su possibil por"
+       },
+       {
+        "view": 19,
+        "text": "accelerar li lexico angles, ma il es tre occupat, e have poc témpor a consacrar a ti labor.",
+        "anchor": "art-19"
+       }
+      ]
      },
      {
       "view": 19,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-19"
+      "text": "Proque li paroles ha in multissim casus haver un altri sense quam su correspondente it ne va esser tam simplic far li clave Angles. E li clave posse far solmen un Angles quel es bon conossor de Occ. Ples vider p. ex. li francesos quel da a un simil parol de Occ omni senses usat in Francia, ma sovente solmen un de ti senses es international. P. ex. sortir in Occ significa solmen exear ma ne extirar, in quel sense Sr Berger ha usat it. Do un simplic calcation de paroles con simil aspect posse efecter catastroficmen. In Radicarium to es moderat per li apposit sense in altri lingues. Regretabilmen noi have tro poc laboratores competent."
+     },
+     {
+      "view": 19,
+      "text": "Li inviation de moné a extrania es sempre li sam che nos. It ne es permisset pri mandat expedir ne plu quam 6 est corones al sam person in mense, e ne plu quam un tal missage per die. Do garante nu posse expedir un abonnament. Ma li expedition es íneconomic pro li alt custas de expedition e li mal curs del valuta quel li posta calcula nos. Talmen it sempre es plu practic calcular per conto quam payar contant per post-transfert. E che nos Cosmoglotta 3.50 frs sv. es secun li curs del valuta 4.26 E. Kr. Ma in Estonia li salaris es tre bass. Por exemple li salarie de un Director de Gymnasie es 200 Kr. Mi pension pos 40 annus de servicie es 90 Kr per mensu, etc., proque li productes de agricultura es módic."
      },
      {
       "view": 20,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Do li abonnament de Cosmoglotta es suficent car e li interesse in general ne suficent grand por expenser li moné. Activ interessates noi ci presc ne have, ma pluri sympatisantes. Ma ili omni presc ne have moné.",
       "anchor": "art-20"
      },
      {
+      "view": 20,
+      "text": "Nu li cose con li change de nómin. In general yo es contra changes durant li propaganda, anc del nómin. Tam plu que Cosmoglotta es un pretension ancor nullmen rectificat per li factic extension de Occ. E reclama con tales queles posse esser risibil sembla me nullmen desirabil."
+     },
+     {
+      "view": 20,
+      "text": "Li japaneses etc. nullmen posse pretender que li L. I. vell esser alquicos Oriental, e Occ es certmen plu impartial quam angles, frances, russ e german e altri lingues ili ja nu studia! Nor nómin „Occ“ es ja conosset in omni círcules interessat. Malevolentes va trovar sempre motives por ridiculisar o moccar quelcunc nómin, anc li nómin „Cosmoglotta“ „in quó on va parlar it, in li cosmos?, o almen sur li lune?“ etc."
+     },
+     {
+      "view": 20,
+      "text": "Nor nómin enuncia li essentie de su self. It es to, quo it es, e necos plu. Li firm tenentie al factic situation sembla me li max secur e esperosi position in nor lucte pri li idé. „Nor occidental cultura“, to es nor devise. It sembla me que ti devise es un del max fort por collecter li entusiasmes del europan civilisation. E ili es índispensabil por victor. Li proletariatu sol (in Espo) posse victir solmen si nor Europan cultura rui."
+     },
+     {
+      "view": 20,
+      "text": "Verte"
+     },
+     {
       "view": 21,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Ne li nómin de un machine „automobil“ es to quo aporta li compratores, ma su intrinsic qualitás! E nor qualitá es tant supra omni altri fabricaturas til nu aparent que hodie ne un amelioration es necessi ma max vast propaganda e usation in omni branches por „ad oculos“ demonstrar al publica li avantages de Occ. Ad ci naturalmen anc pertine li necessitá extender e completar nor organisationes. Es necessi laboratores devoet e diligent. Si noi va haver un rich literatura pri max divers branches, tande anc li evolution del lingue va fluer tut naturalmen sin decisiones del academie etc.",
       "anchor": "art-21"
      },
      {
+      "view": 21,
+      "text": "Naturalmen, si Occ successa in Europa, tande anc in li altri munde. Ma it va successar solmen per Europa e ne per junt Asia e Africa! Li L. I. es completmen un problema de Europa e ci solmen li comun occidental cultura e civilisation es determinant ne divergent desires e opinions de prejudicie. Si un comun Europan occidental sentiment ne es attinibil, omni ideas pri un L. I. es van. Tande un die on va imposar nos un dialect chino-japanes! Ma si li comun sense existe e va esser perductet, solmen un lingue occidental va esser li ligamente. Li futur secules va aportar nos li grand lucte pri hegemonie inter oriente e occidente. Li nómin „Occidental“ es „omen“! It representa li idé de nor comunitá, de nor civilisation e cultura!"
+     },
+     {
+      "view": 21,
+      "text": "Cordialissim salutationes"
+     },
+     {
+      "view": 21,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-22",
+    "view": 22,
+    "title": "A Fred Lagnel · 22 octobre 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
       "view": 22,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-22"
+      "text": "Tallinn 22 Oct 35"
+     },
+     {
+      "view": 22,
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 22,
+      "text": "Yo nu ha consultat pluri printerías. In omnis on dit me que it es impossibil printar per corpus 8 in A5 4 columnes e in A6 3 columnes. On posse far to solmen per nonpareil, e to vell esser tre custosi e ínpractic, proque on ne posse printar du paroles A. e Occ in un linea per Corpus 8. On proposit me por A5 3 columnes e por A6 du. Yo self possede un grand stock de divers lexicos, ma ni un sol have un tal disposition quam Vu desira."
+     },
+     {
+      "view": 22,
+      "text": "Yo retromisse Vos do Vor comenda. Adplu yo deve junter que un tal paper quam usat por li covriment de Cosmoglotta ci ne existe, ni in li materie ni in li color. Nor es sive plu gris sive plu rubi e anc li spessore difer. Ples comunícar me Vor decisiones."
+     },
+     {
+      "view": 22,
+      "text": "A Vor assemblé general yo ha misset un salutation p. a. de Sr Berger."
+     },
+     {
+      "view": 22,
+      "text": "Yo espera que Vu ha recivet tam li Radicariums quam anc li Gär e li suplement a Gär."
+     },
+     {
+      "view": 22,
+      "text": "Federn sembla me voler editar un lexico (parte I) A, Romanic, German, sam do 8 lingues junt. To sembla me ínpractic, e qualmen tande va esser li cose con li clave (parte I) de A. Ples relatar con il pri ti cose."
+     },
+     {
+      "view": 22,
+      "text": "Tre cordial salutationes de Vor sempre devoet"
+     },
+     {
+      "view": 22,
+      "text": "E. Wahl",
+      "signature": true
      }
     ]
    },
@@ -55260,53 +55934,250 @@
    {
     "id": "art-26",
     "view": 26,
-    "title": "Manuscrites · 26",
+    "title": "A Fred Lagnel · 4 novembre 1935",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 26,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "Tallinn 4 Nov 35"
+     },
+     {
+      "view": 26,
+      "text": "Car Senior Lagnel"
      },
      {
       "view": 27,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Li cose es nu li que Vu ha nu indicat un altri plu larg e plu long formate del textu printat quam antey (i. e. de Cosmoglotta). Por to nu li paper ne es usabil, it es un poc plu strett e on deve prender paper por scrir, quel es plu larg e plu car. Do on va dever forcisar un poc. In omni cas it ne es tre joli haver tam strett márgines. Nu, to es Vor afere. Li calculation nu es por 8 págines + covritura con titul e alquicos in li ultim pagin: 1000 exemplares pret custa 90 E. Krones.",
       "anchor": "art-27"
      },
      {
+      "view": 27,
+      "text": "Altri paper, quam li juntet, por li covritura ci ne es recivibil, quel mey haver li sam color quam Cosmoglotta. Tal papere quam in extrania ci in nor povri land noi ne posse haver. Li types es li sam quam yo misset Vos prove."
+     },
+     {
+      "view": 27,
+      "text": "Li curs es circa 100 Fr = 120 E. Kr. to varia un poc."
+     },
+     {
+      "view": 27,
+      "text": "Li posta calcula che transferties un tre mal curs de change. Pro to it sembla plu bon misser billetes de banc, in recomandat lettre. Nu pri to altri vez."
+     },
+     {
+      "view": 27,
+      "text": "Esque mi salutation al assemblé in Biel, quel yo misset a Sr Berger ne ha arivet ye témpor? Yo misset it ja li 22 oct."
+     },
+     {
+      "view": 27,
+      "text": "Mersí pro li cart con salutationes ex Biel."
+     },
+     {
+      "view": 27,
+      "text": "Cordial salutationes"
+     },
+     {
+      "view": 27,
+      "text": "E. Wahl",
+      "signature": true
+     },
+     {
+      "view": 26,
+      "text": "[Sur un folie juntet] Prove del paper por li covriment. Altri simil al Vor ne existe.",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-28",
+    "view": 28,
+    "title": "A Fred Lagnel · 25 decembre 1935",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
       "view": 28,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-28"
+      "text": "Tallinn, 25 Dec 1935"
+     },
+     {
+      "view": 28,
+      "text": "Car Senior Lagnel."
+     },
+     {
+      "view": 28,
+      "text": "Ante omnicos mi sinceri bondesires al festas e al venient nov annu e mi mersí pro li grand e sacrificiosi labor quel Vu ha fat durant tant annus. Ma a ti mersí juncte se anc un nov petition. Li cose es sequent:"
+     },
+     {
+      "view": 28,
+      "text": "Pigal completmen renuncia su oficies: de director del Union, del secretariatu del academie etc. il resta solmen membre del academie. Nu por li secretariatu del academie yo va proposir nor yun energic coidealist Federn quel anc have bon conossenties del altri interlingues. Il es pret acceptar ti oficie por un provtémpor de un demi-annu e tande noi ja va posser vider. Ma li grand cose es li direction del Union. Dr. Homolka li president scrit me que il probabilmen ne va posser tener li Union sin li subtenentie de Pigal e Janotta. Pigal es nu extremmen occupat e va esser to in li proxim annus ancor plu. Li heriteros pro morte del Old Senior have null intention subtener Occ. Tam plu que ili nu devet payar plu quam 1000 RMk de garantie por li libre OdW quel Pigal malgré mi admonition a un módic edition ha dotat de un amplore quel evocat li exorbitant precie de 8 RMk por un incartonnat exemplare. Nu, qui va comprar un talmen car libre pri un cose quel es ancor totalmen ínconosset. Lis Hörbigers desira que on mey forprender li tot archiv ex lor burós. Ma omni mebles cartotecas etc apartene al firma. — Ti circumstantie e anc li divergenties del austrianes del linguistic conceptiones de me ha fat li decision de Pigal írrevocabil.",
+      "segments": [
+       {
+        "view": 28,
+        "text": "Pigal completmen renuncia su oficies: de director del Union, del secretariatu del academie etc. il resta solmen membre del academie. Nu por li secretariatu del academie yo va proposir nor yun energic coidealist Federn quel anc have bon conossenties del altri interlingues. Il es pret acceptar ti oficie por un provtémpor de un demi-annu e tande noi ja va posser vider. Ma li grand cose es li direction del Union. Dr. Homolka li president scrit me que il probabilmen ne va posser tener li Union sin li subtenentie de Pigal e Janotta. Pigal es nu extremmen occupat e va esser to in li proxim annus ancor plu. Li heriteros pro morte del Old Senior have null intention subtener Occ. Tam plu que ili nu devet payar plu quam 1000 RMk de garantie por li libre OdW quel Pigal malgré mi admonition a un módic edition ha dotat de un amplore quel evocat li exorbitant precie de 8 RMk por un incartonnat exemplare. Nu, qui va comprar un talmen car libre pri un cose quel es ancor totalmen"
+       },
+       {
+        "view": 29,
+        "text": "ínconosset. Lis Hörbigers desira que on mey forprender li tot archiv ex lor burós. Ma omni mebles cartotecas etc apartene al firma. — Ti circumstantie e anc li divergenties del austrianes del linguistic conceptiones de me ha fat li decision de Pigal írrevocabil.",
+        "anchor": "art-29"
+       }
+      ]
      },
      {
       "view": 29,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-29"
+      "text": "Janotta labora solmen si on paya le (il ya es sin labor). Ma si Dr. Homolka mem vell payar le, Vu comprende, que Janotta bentost vell acaparar un tal potentie in li Union, quel va esser nos tre íncomod. Vu ya conosse su extrem ambitiones. Altri colaboratores possent laborer e conossent Occ in Vienna ne existe, quam me scri Dr. H. Do si il anc va penar tener li O. U. til li verne, ma il ne posse esperar ducter it in constantie con li necessi energie e órdine. Do li translocation del Union va esser ínevitabil in li venient verne. Li svedes ne posse prender it proque ili es tro dissipat, e li Stockholmanes ne have suficent laboratores ni moné. (Berggren vive con su matre in 2 chambres. Lu sam es con Sköld, quel anc vive in du chambres con su marita e un filio.)"
+     },
+     {
+      "view": 29,
+      "text": "Tchecoslovacia have slavic temperament, i.e. grand élan por poc témpor e poy remerge in apatie. Adplu lor medies es tre restrictet. In omni casu to vell esser li ultim refugie. Yo torna me do a Vos, car coidealist e auxiliator, con li grand espere que Vu mey salvar nor organisation prendent sur Vor epoles anc li directoratu (central oficie) del Union. Svissia es certmen un max apt loc por nor Central Organisation. In Svissia apari Cosmoglotta e in Svissia es un suficent grand númer de conossóres de Occ, usant it anc practicmen. Vor propri organisatorí talentes es conosset a omni nor samideanes e yo es convictet que si Vu vell acceptar ti charge Vu vell haver li acclamation e mersí unanim de omnes! Proque Sr Berger es ya un del viceprésidentes e li redactor de Cosmoglotta e Vu ja desde long sta in constant colaboration con il, yo pensa anc ti colaboration va inprofundar se e aportar grand infortiation a nor nu descapitisat movement.",
+      "segments": [
+       {
+        "view": 29,
+        "text": "Tchecoslovacia have slavic temperament, i.e. grand élan por poc témpor e poy remerge in apatie. Adplu lor medies es tre restrictet. In omni casu to vell esser li ultim refugie. Yo torna me do a Vos, car coidealist e auxiliator, con li grand espere que Vu mey salvar nor organisation prendent sur"
+       },
+       {
+        "view": 30,
+        "text": "Vor epoles anc li directoratu (central oficie) del Union. Svissia es certmen un max apt loc por nor Central Organisation. In Svissia apari Cosmoglotta e in Svissia es un suficent grand númer de conossóres de Occ, usant it anc practicmen. Vor propri organisatorí talentes es conosset a omni nor samideanes e yo es convictet que si Vu vell acceptar ti charge Vu vell haver li acclamation e mersí unanim de omnes! Proque Sr Berger es ya un del viceprésidentes e li redactor de Cosmoglotta e Vu ja desde long sta in constant colaboration con il, yo pensa anc ti colaboration va inprofundar se e aportar grand infortiation a nor nu descapitisat movement.",
+        "anchor": "art-30"
+       }
+      ]
      },
      {
       "view": 30,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-30"
+      "text": "Vu ya posse bon junter li administration del Sapo e ti del central oficie. Yo pensa que to in pluri directiones va posser simplificar li administration si it es juntet. Si Vu accepte, Vu vell proposir un de Vor Svissian colaboratores quam secretario del Union. Tande yo vell proposir Vos al Senat. Ma certmen it va esser Vos necessi in ante relater con Sres Pigal e Homolka pri li practic possibilitás, pri detallies del organisation, transport etc ante definitivmen decider. Ma yo peti Vos tamen ja ante to informar me, esque Vu es in principie parat acceptar li nov charge, e devenir talmen li duesim salvator de Occidental."
      },
      {
       "view": 31,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Forsan Vu va proposir me tornar me a Sr Berger vice Vos. Ma unesimli Sr Berger es ja un del viceprésidentes del Union, duesimli il have ja li redaction del Cosmoglotta, 3) il es un del max activ e quelcvez acri polemicos in nor camp. Ma li central oficie es un organisation quasi diplomatic con sempre egalanim cortesitá e amabilitá quel nequand deve evocar animositá contra se. Do Vu va comprender e consentir que per omni ti causes Vu, car coidealist es inter li persones possibil ci max apt por ti posto. Do yo peti Vos tre sincerimen ne refusar mi pete, a quel, yo es cert, vell junter se li tot Occidentalité!",
       "anchor": "art-31"
      },
      {
+      "view": 31,
+      "text": "Ples reflecter e calcular e poy haver li corage quel da li fortie superar omni obstacules."
+     },
+     {
+      "view": 31,
+      "text": "Where is a will, there is a way."
+     },
+     {
+      "view": 31,
+      "text": "Esperante ye Vor „Goodwill“ e amicitá yo resta con grand mersí pro Vor til nu auxilie e firm manupression"
+     },
+     {
+      "view": 31,
+      "text": "Vor sempre devoet"
+     },
+     {
+      "view": 31,
+      "text": "E. Wahl",
+      "signature": true
+     },
+     {
+      "view": 30,
+      "text": "EW a F. L. · 25 XII 35",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-32",
+    "view": 32,
+    "title": "A Fred Lagnel · 2 januar 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
       "view": 32,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-32"
+      "text": "Tallinn, li 2 Jan 1936"
+     },
+     {
+      "view": 32,
+      "text": "Car Senior Lagnel."
+     },
+     {
+      "view": 32,
+      "text": "Quo es nu con nor afere? It sembla esser un crise de moné, forties e laborcapabilitá! Sr Berger es mut ja desde plu quam 3 menses. Li ultim N° de Cosmoglotta ne ha aparit. Ja quelc coidealistes torna se a me con questiones pri to. Berger ha esset in Bruxelles che Sra Morris (IALA), quam yo ha audit de Sr Dr. Auerbach, ma noi nequand ha audit alquicos pri to, quo ili ha tractat e con quel resultate."
+     },
+     {
+      "view": 32,
+      "text": "Yo save que il havet nu un grand professional labor, ma il ya posset comisser alcun altri coidealist informar me pri to, nam to ya have grand importantie por nos omnis. Esque Vu save, quo es li cause, e quand Cosmoglotta va aparir? Quo fa li franceses, de Guesnet, Robin, Ravasse etc. Ja desde long on ne audi necos de ili? Pigal scrit me que Vu es parat multiplicar li circulares del academie. Forsan it es desirabil misser li circulares por conossentie anc al Celianos, ma ne li vota-folies. Ili anc vell posser prender parte in li discussiones, ma ne in li decisiones. Li max grav decisiones del academie deve esser publicat anc in nor organes, specialmen Cosmoglotta."
+     },
+     {
+      "view": 32,
+      "text": "Con cordial salutationes e bondesires al nov annu"
+     },
+     {
+      "view": 32,
+      "text": "Vor sempre devoet"
+     },
+     {
+      "view": 32,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-33",
+    "view": 33,
+    "title": "A Fred Lagnel · 7 januar 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 33,
+      "text": "Tallinn 7 Jan 36"
      },
      {
       "view": 33,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-33"
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 33,
+      "text": "Mult mersí que Vu vole prender sur Vos li organisation del Occ-Central-Oficie in Svissia. Yo completmen consenti con Vos pri Vor propositiones. Yo pensa que Dr. Homolka deve restar president del Academie. Per to anc va esser conservat un cert colaboration del Vienneses. Yo es cert que omni landal organisationes va esser content con un tal solution del tema, anc li austrians proque ili ya self ne posse tener it. Do nu on va dever tractar oficialmen con li Vienneses. To yo va far e tande poy li Senat va dever decider. Ma it ya ne posse far altricos quam aplauder!"
+     },
+     {
+      "view": 33,
+      "text": "Clave Angles",
+      "runs": [
+       "",
+       "Clave Angles",
+       ""
+      ]
+     },
+     {
+      "view": 33,
+      "text": "Car Senior, yo ne posse demandar in li printería cent vezes li sam cose. Li calculation prende un témpor de circa un hor. Adplu yo ya ne possede li dates, yo ya ha misset les Vos. Ples regardar ta e Vu va trovar omnicos. Samli yo ha scrit Vos que just un tal paper quam li covritura de Cosmoglotta ci ne es trovabil, e yo ha anc misset Vos un specimen del paper max aproximativ. Li sol cose nov es que Vu desira li quar págines del covritura printat. To naturalmen va augmentar li precie."
+     },
+     {
+      "view": 33,
+      "text": "Li custas del covriture deve esser che Vos. Yo pensa que it esset por 8 págines 90 Est. krones. Do por 12 it va esser probabilmen circa 120 Kr. E por li printation anc del 4 págines del covritura it ne va esser mult plu módic quam li printation in Dania ma it es un avantage, que Sr I. Federn va self leer li correctura de su ovre. Ma quam Vu vole, li ultim direct comenda yo va naturalmen securar per contract (ne notarial) si to es necessi. Qualmen on va far con li payament? Probabilmen un avans va esser necessi. E li rest che li livration. Ne conossente li precis numer de págines forsan it vell esser plu bon stipular li payament del printation secun singul pagin, e li altri expenses por li tot 12 págines, paper, incartonnation etc. Quo Vu pensa.",
+      "segments": [
+       {
+        "view": 33,
+        "text": "Li custas del covriture deve esser che Vos. Yo pensa que it esset por 8 págines 90 Est. krones. Do por 12 it va esser probabilmen circa 120 Kr. E por li printation anc del 4 págines del covritura it ne va esser mult plu módic quam li printation in Dania"
+       },
+       {
+        "view": 34,
+        "text": "ma it es un avantage, que Sr I. Federn va self leer li correctura de su ovre. Ma quam Vu vole, li ultim direct comenda yo va naturalmen securar per contract (ne notarial) si to es necessi. Qualmen on va far con li payament? Probabilmen un avans va esser necessi. E li rest che li livration. Ne conossente li precis numer de págines forsan it vell esser plu bon stipular li payament del printation secun singul pagin, e li altri expenses por li tot 12 págines, paper, incartonnation etc. Quo Vu pensa.",
+        "anchor": "art-34"
+       }
+      ]
      },
      {
       "view": 34,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-34"
+      "text": "Che comenda in Tallinn ples expedir me li ultim calculation munit de mi remarcas, proque yo ne ha fat copie de it, e ne memora li detallies stipuland che li contract."
+     },
+     {
+      "view": 34,
+      "text": "Cordial salutationes e bon esperanties por li nov annu con nov vigore, nov energie e nov persones i. e. li old pruvat laboratores"
+     },
+     {
+      "view": 34,
+      "text": "Vor sempre devoet e mersiosi"
+     },
+     {
+      "view": 34,
+      "text": "E. Wahl",
+      "signature": true
      }
     ]
    },
@@ -55367,113 +56238,841 @@
    {
     "id": "art-36",
     "view": 36,
-    "title": "Manuscrites · 36",
+    "title": "A Fred Lagnel · 25 januar 1936",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 36,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "Tallinn 25,I,36"
+     },
+     {
+      "view": 36,
+      "text": "In respons al lettre del 19 Jan 36"
+     },
+     {
+      "view": 36,
+      "text": "Altestimat e car Senior Lagnel"
+     },
+     {
+      "view": 36,
+      "text": "Mersí pro Vor informationes. Sempre ancor ne ha venit omni votationes del academicos pri li question „tilde e y“. Til nu li majorité vota yes. Quande omnes va esser finit, noi va naturalmen publicar to in Cglta."
+     },
+     {
+      "view": 36,
+      "text": "Pri Seniora Morris yo dubita un poc. Su amor intim es Espo! Ma nu IALA sembla ne posser perducter su six-annu-plan pro manca de medies. Til nu li aparatu de Mrs Morris monstrat un budgete de 46000 dollars per annum. E proque li resultates es quasi null, visibilmen li mecenes plu ne vole payar, e Mrs Morris sol anc ne es inclinat. Con grand interesse yo vell audir quo Sr Berger ha conferet con illa, e quel esset su impression e resultates."
+     },
+     {
+      "view": 36,
+      "text": "Sr Dr. Auerbach scri me que inter li 4–7 I 36 li professori Collinson (Espist), Debrunner e Vendryes conveni che illa, e anc va venir un númer de linguistes fro Belgia e Holland. Pri quo ili va discusser regretabilmen noi ne conosse. Sra Morris scrit a Dr. Auerbach li 12 Sept: „A short while ago I had a good talk with Professor Berger of Switzerland who is an ardent Occidentalist. He is broad-minded, quite ready to make concessions, and somewhat discouraged over the whole I.L.-situation“."
+     },
+     {
+      "view": 36,
+      "text": "Ante quelc témpor yo ha recivet un cart con printat felicitation al nov annu in Occidental de Sres Bonmerel [?] e Fuentes, Arguelles 204, Cienfuegos, Cuba!! Esque Vu conosse ti firma?",
+      "segments": [
+       {
+        "view": 36,
+        "text": "Ante quelc témpor yo ha recivet un cart con printat"
+       },
+       {
+        "view": 37,
+        "text": "felicitation al nov annu in Occidental de Sres Bonmerel [?] e Fuentes, Arguelles 204, Cienfuegos, Cuba!! Esque Vu conosse ti firma?",
+        "anchor": "art-37"
+       }
+      ]
      },
      {
       "view": 37,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-37"
+      "text": "Occidental-Conferentie in Vienna",
+      "runs": [
+       "",
+       "Occidental-Conferentie in Vienna",
+       ""
+      ]
+     },
+     {
+      "view": 37,
+      "text": "It vell esser extrem util si Vu vell posser viagear a Vienna. Li precies Vu va posser obtener in li station de relvia, ma forsan ye Pasca on va far alcun diminutiones por turistes almen in li prospect de Vienna es indicat to. Forsan Vu posse informar-Vos in Vienna pri li rabattes sur austrian rel-vias."
+     },
+     {
+      "view": 37,
+      "text": "Li abonnamentes por Cglta ne va augmentar in Austria, si Sr Berger va continuar scrir un tal mal style e impossibil ortografie. It totalmen ne place me que on usa mi nómin quam membre del comité de redaction, si on publica un N° quam ti del Nov.-Decembre, quel tam per su ortografie quam per li bass nivelle de su contenentie ne posse esser usat por propaganda, e quel yo absolut ne ha mem videt antey."
+     },
+     {
+      "view": 37,
+      "text": "Si il publica tal numerós il mey declarar se self quam li autor, editor e ne abusar li nómines de me, Pašma etc. Yo ne desira servir quam masca e conculpabil. Yo ne vole scrir self pri to a Sr Bg por ne evocar un conflicte, ma forsan Vu va posser diplomaticmen informar le si unvez Vu vide le personalmen, ma ne scrir. C’est toujours le ton qui fait la musique."
      },
      {
       "view": 38,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "E W a F. Lg · Tallinn, 25 I 36",
       "anchor": "art-38"
      },
      {
+      "view": 38,
+      "text": "Anc pro to it vell esser bon printar Cglta in Kopenhag, proque Sr Federn, quel probabilmen va dever far li correctura, es un excellent conossor de Occ, do va evitar misstilies e erras."
+     },
+     {
+      "view": 38,
+      "text": "Cosmoglotta",
+      "runs": [
+       "",
+       "Cosmoglotta",
+       ""
+      ]
+     },
+     {
+      "view": 38,
+      "text": "Noi mey esperar que noi va posser subtener li edition de Cglta e secun Vor information noi sembla haver alcun esperantie. Lu desfacil es que in li majorité de landes es rigorosi leges pri exportation de devises, e talmen li payament sovente ínpossibil. P. ex. yo es extra possibilitá payar mem micri summas a Austria pro manca de special regulament inter nor guvernamentes pri transfert de summas per transfert-cartes. On posse misser solmen bancnotes in restrictet summa per special cludet lettres. Ma tal micri bancnotes denove ne existe! Li munde ha completmen tornat insan! e idiotic!"
+     },
+     {
+      "view": 38,
+      "text": "Vu ha misset me til nu 6 exemplares de Cosmoglotta, ma yo pensa 4 in general va esser suficent por li necessitás. Un por me, un retromisset con correcturas e remarcas e 2 por eventual necessitás e propaganda."
+     },
+     {
+      "view": 38,
+      "text": "Qualmen va developar se li nov organisation tam pri li Central Oficie, quam anc pri li academie, yo ancor tutmen ne save. Noi va vider in quel maniere li austrianes nu va reactir. Proque Pigal ha demissionat su directoratu del CC e anc secretariatu del academie, noi nu es in un interregnum. Li apparatu es sat complicat e pesosi e omni tal mutationes prende mult témpor.",
+      "segments": [
+       {
+        "view": 38,
+        "text": "Qualmen va developar se li nov organisation tam pri li Central Oficie, quam anc pri li academie, yo ancor tutmen ne save. Noi va vider in quel maniere li austrianes nu va reactir. Proque Pigal ha demissionat su directoratu"
+       },
+       {
+        "view": 39,
+        "text": "del CC e anc secretariatu del academie, noi nu es in un interregnum. Li apparatu es sat complicat e pesosi e omni tal mutationes prende mult témpor.",
+        "anchor": "art-39"
+       }
+      ]
+     },
+     {
       "view": 39,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-39"
+      "text": "Yo ha recivet un invitation al 4m Congress de linguistes in Copenhag (Aug-Sept 36) quam membre votant. Proque Jespersen es li president, on va probabilmen tractar anc li question del L. I. Do yo va provar far omnicos possibil por posser assister, e si possibil far un micri discurs. On va dever preparar propaganda-materiale a distribuer. Sr Federn va posser arangear ta omnicos."
+     },
+     {
+      "view": 39,
+      "text": "Forsan it vell esser bon junter al Congress un interlinguistic conferentie con presentation del principal lingues e lor principies per lor adherentes e monstrar li usabilitá e comprensibilitá in practica. To vell esser un extrem favorabil occasion, quel on vell dever utilisar. Sembla me que on deve far propaganda por ti idé, e anc in li altri campes."
+     },
+     {
+      "view": 39,
+      "text": "Tre cordial salutationes de Vor sempre devoet"
+     },
+     {
+      "view": 39,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-40",
+    "view": 40,
+    "title": "A Fred Lagnel · 13 februar 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 40,
+      "text": "13 II 36"
      },
      {
       "view": 40,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-40"
+      "text": "In response de Vor lettre del 9.2.36"
+     },
+     {
+      "view": 40,
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 40,
+      "text": "Occ. U. e C. Off.",
+      "runs": [
+       "",
+       "Occ. U. e C. Off.",
+       ""
+      ]
+     },
+     {
+      "view": 40,
+      "text": "It ne depende de me decider alquicos pri ti institution. Secun li statutes registrat in Austria ci deve votar li senat e li landal organisationes. Sr Homolka li president deve far li demarches necessi. Il volet ancor provar tener li officie in Vienna. Solmen si to le va esser ínpossibil, il va serchar un altri loc. Ma yo comunicat al C. O. que yo ha fat un question circulari al divers organisations e que Vu vell esser parat prender sur Vos li charge del direction del officie, quel on vell tande dever transportar a Chapelle. (Esque Chapelle have un station de relvia?) Plu yo ne posse far. Ma forsan on posse un poc instigar li landal organisationes e li membres del senat. To Sr Berger vell posser far quam un del viceprésidentes. Do til que ili labora noi posse atender."
+     },
+     {
+      "view": 40,
+      "text": "Cosmoglotta",
+      "runs": [
+       "",
+       "Cosmoglotta",
+       ""
+      ]
+     },
+     {
+      "view": 40,
+      "text": "Yo comprendi que it es tre desfacil far special Nos si on ne have mult colaboratores. E it ya ne es necessi in general. Yo solmen vole sublinear que existe NN quel sempre resta in grand quantité quam ballast, e existe tales, quel strax es exhaustet, sive pro su interessant articules, sive (e to es lu decisiv) pro lor specialmen efectiv propaganda-possibilitás. Nu just ti possibilitá es diferent p. ex in medies de scientie, e che Espistes, che Idistes, Novialistes etc, che studentes..... Do on deve si possibil por tal NN junter li max convictiv argumentes. Adplu it recomenda se restricter li numere de printat exemplares che li minu efectiv numerós, e augmentar ti del bon propagativ numerós.",
+      "segments": [
+       {
+        "view": 40,
+        "text": "Yo comprendi que it es tre desfacil far special Nos si on ne have mult colaboratores. E it ya ne es necessi in general. Yo solmen vole sublinear que existe NN quel sempre resta in grand quantité quam ballast, e existe tales, quel strax es exhaustet, sive pro su"
+       },
+       {
+        "view": 41,
+        "text": "interessant articules, sive (e to es lu decisiv) pro lor specialmen efectiv propaganda-possibilitás. Nu just ti possibilitá es diferent p. ex in medies de scientie, e che Espistes, che Idistes, Novialistes etc, che studentes..... Do on deve si possibil por tal NN junter li max convictiv argumentes. Adplu it recomenda se restricter li numere de printat exemplares che li minu efectiv numerós, e augmentar ti del bon propagativ numerós.",
+        "anchor": "art-41"
+       }
+      ]
      },
      {
       "view": 41,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-41"
+      "text": "Yo recive just de Jespersen un lettre in quel il informa me que li L. I. ne va esser tractat in ti Congress, solmen in li referate pri li ultim congress e ta il va anc mentionar nor discussion. Ma noi va posser distribuer al congressanes divers propaganda materiale. In plu J. scri que Sra Morris (IALA) have li plan de un convenida de un o du dies immediatmen ante li congress, e quel illa va invitar li linguistes, queles interessa se specialmen por L. I. (Vendryes, Collinson, […]…) Jespersen ha promesset anc assister a ti convenida. Il di que „naturalmen on vell salutar mi assistentie“ e que yo vell dever scrir Sra M. pro to. Yo pensa que yo va atender e lassar altres proposir me, forsan tande illa va payar un subvention por li viage."
+     },
+     {
+      "view": 41,
+      "text": "Yo bon comprende que Vu ne posse viagear a Vienna ma certmen it vell esser tre bon si it vell esser possibil."
      },
      {
       "view": 42,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "EW a F. L. · 13 II 36",
       "anchor": "art-42"
      },
      {
+      "view": 42,
+      "text": "Casse de quittantie",
+      "runs": [
+       "",
+       "Casse de quittantie",
+       ""
+      ]
+     },
+     {
+      "view": 42,
+      "text": "Yo time que ti cose ne va ear. Anc li Espistes con lor grandissim organisation ha provat it ma it sembla ne har successat. Li debit-summas che divers persones ya va esser tre diferent. Qualmen do payar?"
+     },
+     {
+      "view": 42,
+      "text": "Yo ne memora esque yo scrit Vos que Sr O. Paulsen (Tallinn, Tatari 64 A) ha payat me por li nov annu 1936 de Cosmoglotta 2 Kr 50 secun Vor rabattat precie por Estonia. Ples do scrir les in mi debit che Vos."
+     },
+     {
+      "view": 42,
+      "text": "Yo calcula que ne es necessi misser me 6 exemplares de Cosmoglotta. Sufice 3–4. 1 por me, 1 por Vos retro e 1–2 por propaganda. Solmen si es tre propagativ, ples misser plu. Ples notar mi abonnament che Vos in mi debit."
+     },
+     {
+      "view": 42,
+      "text": "Sr Berger til nu ne ha scrit necos pri su conferentie con Sra Morris. — Anc yo ne recivet response de Cuba."
+     },
+     {
+      "view": 42,
+      "text": "Ortografie",
+      "runs": [
+       "",
+       "Ortografie",
+       ""
+      ]
+     },
+     {
+      "view": 42,
+      "text": "Ti proposition quel yo fat e quel Vu publicat in Cglta-Inf. ne esset just intendet quam norma a sequer, ma quam proposition a discusser in Academie. Nu, it ya ne es un infelicitá si noi prova it in quelc numerós, por que li academianes vell posser vider li resultate in practica."
+     },
+     {
+      "view": 42,
+      "text": "Tre cordial salutationes e mult mersí pro omnicos. Ah, yo ha ancor obliviat un tre important cose: Quam Vu save Sr Pigal ha renunciat su officies, ante transdar les a su legal successor, e refusat preparar un circulare del academie. Esque Vu va posser interim polygrafar e dismisser les. Yo ha petit Sr Federn provisorimen far li administration, ma yo ancor ne have un respons de il. Vermen li Vienneses ne facilita li labor, de un látere ili postula strict observation del statut e de altri jetta li cose avan li porta, ples far quam Vu vole, ma quande yo scrit que yo va petir Sr Federn quam provisori secretario, il recivet de Pigal un pedagogic instruction que il mey atender til que on vell electer le, proque „decretes e ukases“ ne es previdet in nor statutes!!!",
+      "segments": [
+       {
+        "view": 42,
+        "text": "Tre cordial salutationes e mult mersí pro"
+       },
+       {
+        "view": 43,
+        "text": "omnicos. Ah, yo ha ancor obliviat un tre important cose: Quam Vu save Sr Pigal ha renunciat su officies, ante transdar les a su legal successor, e refusat preparar un circulare del academie. Esque Vu va posser interim polygrafar e dismisser les. Yo ha petit Sr Federn provisorimen far li administration, ma yo ancor ne have un respons de il. Vermen li Vienneses ne facilita li labor, de un látere ili postula strict observation del statut e de altri jetta li cose avan li porta, ples far quam Vu vole, ma quande yo scrit que yo va petir Sr Federn quam provisori secretario, il recivet de Pigal un pedagogic instruction que il mey atender til que on vell electer le, proque „decretes e ukases“ ne es previdet in nor statutes!!!",
+        "anchor": "art-43"
+       }
+      ]
+     },
+     {
       "view": 43,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-43"
+      "text": "Yo nu va tractar solmen con Dr. Homolka."
+     },
+     {
+      "view": 43,
+      "text": "Ma interim li labor deve esser fat."
+     },
+     {
+      "view": 43,
+      "text": "Qui nu es redactor de Cosmoglotta, Vu o Sr Berger? Yo pensa que si ni yo, ni Pašma o altres have alcun influentie sur li contenete on ne deve posir nor nómines quam comité de redaction. Nu, to in parenteses!"
+     },
+     {
+      "view": 43,
+      "text": "Cordial salutationes de Vor sempre devoet"
+     },
+     {
+      "view": 43,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-44",
+    "view": 44,
+    "title": "A Fred Lagnel · 21 februar 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 44,
+      "text": "Tallinn li 21 II 36"
      },
      {
       "view": 44,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-44"
+      "text": "Altestimat car Senior Lagnel"
+     },
+     {
+      "view": 44,
+      "text": "Mersí pro li misset materiales, queles secue in apart covritura. Yo devet payar un pena pro ne suficent afrancatura. Por paccas de afere on deve payar advere quam por printates, ma con li minimal tarif de un cludet simplic lettre, do por Vos probabilmen 30 cts. — Yo ha juntet un articul por motivar mi proposition del nov ortografie. To es necessi proque Vu ja ha publicat li regul in Cgta-Inf. Altrimen it va semblar al publica denove quam un decrete de un papa, quo yo vole evitar quant possibil."
+     },
+     {
+      "view": 44,
+      "text": "C. Officie",
+      "runs": [
+       "",
+       "C. Officie",
+       ""
+      ]
+     },
+     {
+      "view": 44,
+      "text": "Yo va scrir a nor organisationes e petir les far propositiones al presidente, e anc a Sr Dr Homolka, que il mey inaugurar li election del nov director."
+     },
+     {
+      "view": 44,
+      "text": "Cosmoglotta",
+      "runs": [
+       "",
+       "Cosmoglotta",
+       ""
+      ]
+     },
+     {
+      "view": 44,
+      "text": "It ne es li ballast quel inquieta me, ma plu li manca del tre necessi numerós pro su extra bon propagativ contenete, p. ex. li N° in quel Pigal ha exposit li essentie de Occ. O si Vu ne vole variar li númer de exemplares del singul N° forsan it vell esser bon far extra-printa de cert articules propagativ o pri linguistic questiones, quel va posser utilisat anc pos annus. E just pro li exhaustion de tal exemplares on ne posse far complet collectiones. To yo nu experi in li restant materiales de Kosmoglott. Manca de singul NN me ínpossibil formar complet collectiones pro manca de un o du NN!",
+      "segments": [
+       {
+        "view": 44,
+        "text": "It ne es li ballast quel inquieta me, ma plu li manca del tre necessi numerós pro su extra bon propagativ contenete, p. ex. li N° in quel Pigal ha exposit li essentie de Occ. O si Vu ne vole variar li númer de exemplares del singul N° forsan it vell esser bon far extra-printa de cert articules propagativ o pri linguistic questiones, quel va posser utilisat anc pos annus. E just pro li exhaustion de tal exemplares on ne posse"
+       },
+       {
+        "view": 45,
+        "text": "far complet collectiones. To yo nu experi in li restant materiales de Kosmoglott. Manca de singul NN me ínpossibil formar complet collectiones pro manca de un o du NN!",
+        "anchor": "art-45"
+       }
+      ]
      },
      {
       "view": 45,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-45"
+      "text": "Yo pensa pri special NN p. ex. por linguistes, por políticos, por interlinguistes, por profan intelectual publica. Esque Vu conosse li revuette „Die Auslese“ con sempre tre interessant contenentie. Ples demandar un provenumeró (Lüken & Lüken, Berlin SO 16, Köpenickerstr. 55). Yo pensa que un tal revue vell trovar un grand interesse che li profan publica e talmen propagar Occ in practica. — Esque Vu conosse li nu regretabilmen cessat revue de Kajš Occidental, quel secun mi opinion esset plu alt in li nivelle quam Cosmoglotta. — Naturalmen yo fide a Vor tact diplomatic in tractar ti coses con Sr Berger, quel have tro grand merites pro su energie e devotion, ma visibilmen ne have li criterie por li materiale quel il accepta, durant que su propri articules es sempre interessant, advere sovente un poc tro agressiv."
+     },
+     {
+      "view": 45,
+      "text": "Casse de quittanties",
+      "runs": [
+       "",
+       "Casse de quittanties",
+       ""
+      ]
+     },
+     {
+      "view": 45,
+      "text": "Yo pensa que max bon es un transferentie che nor divers organisations. Almen che Esperanto li cupones ne ha havet success."
+     },
+     {
+      "view": 45,
+      "text": "Abt a Cgta",
+      "runs": [
+       "",
+       "Abt a Cgta",
+       ""
+      ]
+     },
+     {
+      "view": 45,
+      "text": "It es tro desfacil trovar abonnatores ci. Li majorité es solmen passiv e adplu in tre restrictet situation. Li plu interessates es absolut sin medies."
      },
      {
       "view": 46,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "EW a F. L. · 21.II.36",
       "anchor": "art-46"
      },
      {
+      "view": 46,
+      "text": "Noi ja ha cessat prender alcun contribution por li societé Kosmoglott, yo es ja content si li publica veni al invitationes. Li expenses yo fa self. Ili ya ne es tre grand."
+     },
+     {
+      "view": 46,
+      "text": "Mersí pro li circulare N° 5 quel yo recivet yer. It esset tre bon. Mersí pro Vor complasentie far li polygrafation. Sr Federn es parat far li matrices, til que on va electer un secretario. Li action de Sr Pigal jettar omnicos ante election de un successor es vermen tre desbell. Nu, noi va esperar que anc ti cose va arangear-se."
+     },
+     {
+      "view": 46,
+      "text": "Li congress de linguistes ti vez ne va tractar li L. I. quam prof. Jespersen scrit me. Li adresses del membres ya ne es nu necessi proque on ya ne va tractar li question, ma on ya posse inmanuar a chascun venient al Congress li necessi propaganda-material. E forsan mem arangear un table con libres por vendir."
+     },
+     {
+      "view": 46,
+      "text": "In li revue de Jespersen „Novialiste“ nu anc comensa li peste de correcturas e discussiones pri changes. Ma yo pensa que ta ti maladie es plu dangerosi quam che nos. Volapük strax morit. Espo salvat se solmen per amputation. Yo pensa que Novial va morir con su autor, a quel yo tamen desira ancor long annus de vive. Il nu ne posse mult ocupar-se pri li L. I. proque il vole finir su ovre de vive, un pur ultra-scientic detalisation. Quande ti cose va esser fat, tande yo espera que il va posser plu penetrar in li idé e systema de Occ quel il visibilmen ancor ne ha comprendet, e tande yo espera que il va dever agnoscer ancor pluri de su erras e hobby’s por finalmen junter se a nos. Si noi va posser attiner to, to va esser un absolut victorie, regardente li conosset autoritá in linguistic círcules! Il ya es un tre amabil e modest hom e complet gentleman!",
+      "segments": [
+       {
+        "view": 46,
+        "text": "In li revue de Jespersen „Novialiste“ nu anc comensa li peste de correcturas e discussiones pri changes. Ma yo pensa que ta ti maladie es plu dangerosi quam che nos. Volapük strax morit. Espo salvat se solmen per amputation. Yo pensa que Novial va morir con su autor, a quel yo tamen desira ancor long annus de vive. Il nu ne posse"
+       },
+       {
+        "view": 47,
+        "text": "mult ocupar-se pri li L. I. proque il vole finir su ovre de vive, un pur ultra-scientic detalisation. Quande ti cose va esser fat, tande yo espera que il va posser plu penetrar in li idé e systema de Occ quel il visibilmen ancor ne ha comprendet, e tande yo espera que il va dever agnoscer ancor pluri de su erras e hobby’s por finalmen junter se a nos. Si noi va posser attiner to, to va esser un absolut victorie, regardente li conosset autoritá in linguistic círcules! Il ya es un tre amabil e modest hom e complet gentleman!",
+        "anchor": "art-47"
+       }
+      ]
+     },
+     {
       "view": 47,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-47"
+      "text": "Do noi mey esperar e desirar le long vive."
+     },
+     {
+      "view": 47,
+      "text": "Ma noi va dever penar attiner ancor plu regularitá e autonomie e forjettar li copiation tro strett del frances, quo regretabilmen nor frances parlant coidealistes ne posse judicar, proque ili ne senti to! Naturalmen por ili just it es tro desfacil limitar to quo es rect occidental e to quo es occidentalisat francés, tam plu si ili ne mastriza altri ne romanic lingues. Just pro to it es necessi un controle de persones de altri nationalitá."
+     },
+     {
+      "view": 47,
+      "text": "Noi mey atender quande Sr Biddle va retrovenir! Que Auerbach scrit in Occ ne significa necos il mastriza omni L. I. completmen. To posset esser solmen gentilitá e cortesie. Il es un tre intelligent hom."
+     },
+     {
+      "view": 47,
+      "text": "Cordial salutationes de Vor"
+     },
+     {
+      "view": 47,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-48",
+    "view": 48,
+    "title": "A Fred Lagnel · 17 marte 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 48,
+      "text": "Tallinn, 17 III 36"
      },
      {
       "view": 48,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-48"
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 48,
+      "text": "Ci junt Vu trova du circulares del president del senat Dr. Homolka, queles il peti bentost polygrafar e dismisser al membres del senat (e al landal organisations, quant yo save?) por accelerar li votation e election. Dr. H. scrit me que forsan Vu vell preparar un altri circulare in quel Vu mey indicar li nov órdine del payamentes del cotisationes (eventualmen motivar). Il peti Vos anc informar le pri eventual altri propositiones a elaborar."
+     },
+     {
+      "view": 48,
+      "text": "In haste por ne retener li paperes de Dr. H. yo clude ci mi lettre e desira Vos max bon success e mult laures por li desfacil e responsabil officie quel Vu ha prendet sur Vor larg e fort epoles. Mult mersí pro omnicos!"
+     },
+     {
+      "view": 48,
+      "text": "Vor sempre devoet"
+     },
+     {
+      "view": 48,
+      "text": "E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-49",
+    "view": 49,
+    "title": "A Fred Lagnel · 5–6 may 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 49,
+      "text": "A Sr F. Lagnel, Chapelle (Vaud)"
      },
      {
       "view": 49,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-49"
+      "text": "Tallinn 5 Mai"
+     },
+     {
+      "view": 49,
+      "text": "Car coidealist,"
+     },
+     {
+      "view": 49,
+      "text": "Yo ne comprendi quo to es. Li 13 II yo scrit Vos, que li proposition pri li simplificat ortografie, quel Vu ha publicat in Cglta-Inf, ne esset just intentet quam norm a sequer, ma quam proposition a discusser e provar in practica. Li 21 II yo juntet a mi lettre a Vos un articul con motives al proposit ortografie, por publicar it in li sequent N° de Cosmoglotta o Cgta Inf. Desde ti témpor ja ha aparit du numerós de Cglta, ma mi articul ne es publicat. Divers anecdotes e minucies, ma ti extremmen necessi articul ne trova loc. Yo trova to ínpossibil. Proque Vu es indicat quam editor e redactor responsabil yo deve tornar me a Vos. O esque to depende de Sr Berger? Ma tande pro quó il ne es nominat, mem in li comité de redaction? On posi mi nómin quam membre del redaction, ma, sin dir parol, retene mi articules urgent del publication. Yo peti Vos quant bentost possibil reparar ti cose. Li articul deve aparir in li sequent N° de Cglta. To es absolut urgent por nor movement. Si Cgta-Informationes va aparir ante li sequent N° de Cgta, tande Vu va dever insertar ta un indication, que in li sequent N° de Cosmoglotta va aparir mi articul pri ti tema, e que pro typografic o administrativ (?) causas o pro erra it ne posset aparir in li ultim NN de Cglta. Just nu in li controverse pri li ortografie e li edition de lexicos e manuales it es necessi haver claritá in ti question, e chascun ajornation noce a nor movement. Ples do far omnicos por accelerar ti cose.",
+      "segments": [
+       {
+        "view": 49,
+        "text": "Yo ne comprendi quo to es. Li 13 II yo scrit Vos, que li proposition pri li simplificat ortografie, quel Vu ha publicat in Cglta-Inf, ne esset just intentet quam norm a sequer, ma quam proposition a discusser e provar in practica. Li 21 II yo juntet a mi lettre a Vos un articul con motives al proposit ortografie, por publicar it in li sequent N° de Cosmoglotta o Cgta Inf. Desde ti témpor ja ha aparit du numerós de Cglta, ma mi articul ne es publicat. Divers anecdotes e minucies, ma ti extremmen necessi articul ne trova loc. Yo trova to ínpossibil. Proque Vu es indicat quam editor e redactor responsabil yo deve tornar me a Vos. O esque to depende de Sr Berger? Ma tande pro quó il ne es nominat, mem in li comité de redaction? On posi mi nómin quam membre del redaction, ma, sin dir parol, retene mi articules urgent del publication. Yo peti Vos quant bentost possibil reparar ti cose. Li articul deve aparir in li sequent N° de Cglta. To es absolut urgent por nor movement. Si Cgta-Informationes va aparir ante li sequent N° de Cgta, tande Vu va dever insertar ta un indication, que in li sequent N° de Cosmoglotta va aparir mi articul pri ti tema, e que pro typografic o administrativ (?) causas o pro erra it ne posset aparir in li ultim NN de Cglta. Just nu in li controverse pri li ortografie e li edition de lexicos e manuales it es necessi haver claritá"
+       },
+       {
+        "view": 50,
+        "text": "in ti question, e chascun ajornation noce a nor movement. Ples do far omnicos por accelerar ti cose.",
+        "anchor": "art-50"
+       }
+      ]
      },
      {
       "view": 50,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-50"
+      "text": "Ci junt yo expedi Vos por Cglta (Inf.) li rapport pri li unesim Austrian Occ-Conferentie. Secun desir del austrianes it es scrit in li historic ortografie, quo ples indicar in li cap."
+     },
+     {
+      "view": 50,
+      "text": "6 mai",
+      "runs": [
+       "",
+       "6 mai",
+       ""
+      ]
+     },
+     {
+      "view": 50,
+      "text": "Just yo recive Vor lettre del 30 IV. In Austria on es inquietat que til nu ne ha aparit un circulare quel anuncia Vor election quam administrator. Ples haver li bontá un poc accelerar ti circulare. Yo bon comprende Vor immens labor ma nu chascun de nos es superchargiat, Federn, Berger, Vu e anc yo. Correctura e examination del lexicos Angles (Kemp), sved (Blomé, Berggren), claves (Federn), russ (Hofman), grammatica hispan (Varela), corespondentie con IALA e altri labor vernal in li jardin (it comensa ja verdear), lu sam in li yacht-club, u on prepara omnicos por li seson navigatori (yo es in li comité administrativ) etc. etc., vernal labores, p. ex. piction del mures de un dom, quel yo administra etc etc. —"
+     },
+     {
+      "view": 50,
+      "text": "Pri li contributiones al Union it sembla me, que Vu ne ha bon comprendet mi idé. Nor hodial Union consiste solmen de landal organisationes. Ma ti organisationes con poc exceptiones es tre lax liga, proque nor adherentes es disperset in mult singul locs. A me sembla esser plu efectiv li unesim grand organisation de Espo, creat de Privat, li conosset UEA, quel on nu ha re-organisat in altri maniere. Ti UEA esset fundat sur li contributiones del singul membres. Ili paya chascun su payament annual, p. ex. 10 laborhores, ma ne minu quam 8 Frs sv. e ne plu quam 25 Frs sv. Ili recive Cglta, Informationes, e circulares — gratuitmen. Ili have voce in votationes general, secun conossentie de Occ (examines), officies administrativ, etc. forsan anc chascun 10 Frs sv. da un voce plu?",
+      "segments": [
+       {
+        "view": 50,
+        "text": "Pri li contributiones al Union it sembla me, que Vu ne ha bon comprendet mi idé. Nor hodial Union consiste solmen de landal organisationes. Ma ti organisationes con poc exceptiones es tre lax liga, proque nor adherentes es disperset in mult singul locs. A me sembla esser plu efectiv li unesim grand organisation de Espo, creat de Privat, li conosset UEA, quel on nu ha re-organisat in altri maniere. Ti UEA esset fundat sur li contributiones del singul membres. Ili paya chascun su"
+       },
+       {
+        "view": 51,
+        "text": "payament annual, p. ex. 10 laborhores, ma ne minu quam 8 Frs sv. e ne plu quam 25 Frs sv. Ili recive Cglta, Informationes, e circulares — gratuitmen. Ili have voce in votationes general, secun conossentie de Occ (examines), officies administrativ, etc. forsan anc chascun 10 Frs sv. da un voce plu?",
+        "anchor": "art-51"
+       }
+      ]
      },
      {
       "view": 51,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-51"
+      "text": "To da nos li possibilitá haver un clar supervision sur nor ver forties, to da nos li possibilitá far un plebiscite, si necessi, e in general un plu grand connex inter li disperset membres, quo es extremmen necessi. Yo interesse me ye Vor plan de reorganisation."
+     },
+     {
+      "view": 51,
+      "text": "IALA",
+      "runs": [
+       "",
+       "IALA",
+       ""
+      ]
+     },
+     {
+      "view": 51,
+      "text": "Tre desfacil diplomatie! Ili ha fat un conferentie de scientistes (i. e. de laicos in L. I.!) queles nu sub guidantie de Collinson va elaborar li necessi idéas directiv e far studies comparativ! Yo ja ha recivet quelc listas de questiones comparativ. Sempre Espo es li model a comparar. O far un traduction de un text ad Occ: li texte es prendet ex Novial de Jespersen! Yo demandat li adresses del scientistes. On me ha refusat les, sub pretext que ili ne have sat témpor por un grand corespondentie. Do noi mem ne posse expedir les nor literatura! Omnicos es in li manus de Espistes! Asakawa quel expresset su opinion pro Occ, in li annu sequent pos ti enunciation ja ne esset in li comité de IALA. Jespersen es un figura decorativ, ne have null influentie, e diplomaticmen il es quasi un infant. Li grand question nu es, qualmen acter? Far bon face por ne esser simplicmen escartat ex li conferenties, o comensar apert guerre con revelation del unilateral e partial installation e protection de Esperanto, li bluff e fraude pri li afere impartial e scientic!?",
+      "segments": [
+       {
+        "view": 51,
+        "text": "Tre desfacil diplomatie! Ili ha fat un conferentie de scientistes (i. e. de laicos in L. I.!) queles nu sub guidantie de Collinson va elaborar li necessi idéas directiv e far studies comparativ! Yo ja ha recivet quelc listas de questiones comparativ. Sempre Espo es li model a comparar. O far un traduction de un text ad Occ: li texte es prendet ex Novial de Jespersen! Yo demandat li adresses del scientistes. On me ha refusat les, sub pretext que ili ne have sat témpor por un grand corespondentie. Do noi mem ne posse expedir les nor literatura! Omnicos es in li manus de Espistes! Asakawa quel expresset su opinion pro Occ, in li annu sequent pos ti enunciation ja ne esset in li comité de IALA. Jespersen es un figura decorativ, ne have null influentie, e diplomaticmen il es quasi un infant. Li grand question nu es, qualmen acter? Far bon face por ne esser simplicmen escartat ex li conferenties, o comensar apert guerre con revelation del"
+       },
+       {
+        "view": 52,
+        "text": "unilateral e partial installation e protection de Esperanto, li bluff e fraude pri li afere impartial e scientic!?",
+        "anchor": "art-52"
+       }
+      ]
      },
      {
       "view": 52,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-52"
+      "text": "Nu on va vider."
+     },
+     {
+      "view": 52,
+      "text": "Essentie de Occ",
+      "runs": [
+       "",
+       "Essentie de Occ",
+       ""
+      ]
+     },
+     {
+      "view": 52,
+      "text": "Ples publicar un appel al samideanos, quant chascun va prender e payar in li interesses del propaganda. Naturalmen anc edition ADF vell esser bon, ma to por futuri!"
+     },
+     {
+      "view": 52,
+      "text": "Quo vell esser bentost Occ si noi vell posser expenser li 21.000 dollares per annu de IALA! Advere on posse far multcos per moné ma ne omnicos! Li moné expensat por Espo malgré omnicos va esser perdit! e li cose del L. I. solmen ajornat!"
+     },
+     {
+      "view": 52,
+      "text": "Svedes",
+      "runs": [
+       "",
+       "Svedes",
+       ""
+      ]
+     },
+     {
+      "view": 52,
+      "text": "Regretabilmen yo ne ha audit ancor nullcos pri su activitá propagandistic in Lund. Nu il ja ha forviageat til Upsala por li semestre de estive."
+     },
+     {
+      "view": 52,
+      "text": "Novialiste",
+      "runs": [
+       "",
+       "Novialiste",
+       ""
+      ]
+     },
+     {
+      "view": 52,
+      "text": "Jespersen scrit me que il va solmen dar un raport pri li ultim congress de linguistes in quel es tractat li L. I. ma nommen ti question ne es sur li programma del actual congress."
+     },
+     {
+      "view": 52,
+      "text": "Vor lettre a Voženilek es excellent."
+     },
+     {
+      "view": 52,
+      "text": "Examines",
+      "runs": [
+       "",
+       "Examines",
+       ""
+      ]
+     },
+     {
+      "view": 52,
+      "text": "Quande yo va haver un poc plu de líber témpor yo va consacrar me con Federn a ti labor."
+     },
+     {
+      "view": 52,
+      "text": "Cordialmen Vor sempre amicalmen devoet"
+     },
+     {
+      "view": 52,
+      "text": "E. Wahl",
+      "signature": true
+     },
+     {
+      "view": 51,
+      "text": "EW a F. L. · 6 Mai 36",
+      "footnote": true
+     },
+     {
+      "view": 52,
+      "text": "P.S. Esque Vu conosse li actual adresse de Edmond Privat, li renovet old leon de Espo? Si Vu conosse it ples misser le un exemplare de OdW con compliment de me, e posir in mi debit. E. W.",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-53",
+    "view": 53,
+    "title": "A Fred Lagnel · 27 may 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 53,
+      "text": "Tallinn 27 Mai 36"
      },
      {
       "view": 53,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-53"
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 53,
+      "text": "Pri articules in Cglta e Inf. yo va sequer Vor consilie."
+     },
+     {
+      "view": 53,
+      "text": "Li polemica con Jespersen ne deve esser publicat. Noi concordat con il, que 1) li cose ja es antiquat e 2) que it ne es tactic bon dar al Espistes just nu un exemple de discordie. In li lucte contra Espo noi es alliates."
+     },
+     {
+      "view": 53,
+      "text": "Li anonymitá de Berger yo ha notat e prende it in consideration."
+     },
+     {
+      "view": 53,
+      "text": "Cglt. Inf.",
+      "runs": [
+       "",
+       "Cglt. Inf.",
+       ""
+      ]
+     },
+     {
+      "view": 53,
+      "text": "Yo anc concorda, que it ne es bon publicar in Cosmoglotta solmen litteratura e li informationes mimeografat, proque just ili es bon por propaganda. Yo primarimen pensat li informationes mimeografat quam un quasi intern information in nor concentrat círcules, do ne por externes. Ma nu eveni just lu contrari. Existe pluri coses quel noi deve comunicar a nor fidel coidealistes. On ne posse scrir a chascun, e tamen on ne posse publicar to in Cosmoglotta, quel es leet anc de nor adversarios. Pro nor privatim es suficent mimeografat informationes. Ma por li grand publica nor publicationes deve esser printat e far bon impression. Yo pensa que si li covriment custa mult it vell esser plu bon printar Cglta sin it, quam Novialiste e Kosmoglott in anteyan annus, e utilisar li moné economisat, por plu ampli o soventi aparition."
      },
      {
       "view": 54,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Yo pensa, que li númer de abonnates a Cglta depende ne tant del precie quant del qualitá e númer del interessates. Vu save que li vienneses presc ne abonna Cglta pro su contenete. Li revue „Occidental“ editet antey esset mult plu seriós. — Si Sr Berger ne have poc témpor pro su professional ambiciones, tande yo ja vell posser prender sur me ti labor. Advere nu un grand nós es tant ocupat pro li ISA e su code.",
       "anchor": "art-54"
      },
      {
+      "view": 54,
+      "text": "Ma por 1937, si necessi. On vell posser anc printar it ci. Noi ci have omni divers necessi litteres, quel manca che Vos in Lausanne. Nam Vu ne posse printar ni li sved å, ni li tchec ř, š, č, ni altri special litteres quam Ruman ț, ļ etc. Solmen li expedition fa desfacilitás, e semble anc, custas."
+     },
+     {
+      "view": 54,
+      "text": "E. Privat",
+      "runs": [
+       "",
+       "E. Privat",
+       ""
+      ]
+     },
+     {
+      "view": 54,
+      "text": "Mersí pro expedition de OdW. Noi mey atender li resultate."
+     },
+     {
+      "view": 54,
+      "text": "Statutes",
+      "runs": [
+       "",
+       "Statutes",
+       ""
+      ]
+     },
+     {
+      "view": 54,
+      "text": "Yo pensa: votar posse solmen tis quel have ne li certificat de aprension, ma ti de instruction, o almen li ultimes deve haver 2 voces. Vor altri propositiones place me. Pri li Senat yo pensa altrimen. Ne li represententes del landal federationes, ma un sort de unesim camera parlamentari quam li camera de lords in Anglia, un sort de areopag."
+     },
+     {
+      "view": 54,
+      "text": "Li clave russ",
+      "runs": [
+       "",
+       "Li clave russ",
+       ""
+      ]
+     },
+     {
+      "view": 54,
+      "text": "Ne es un nov apparition ma sam con li altri claves un del unesimes. In Russia on ne posse far multcos. Ante quelc témpor yo misset a Hofman un serie de printates (registrat) proque il plende que ne recive printates. Nu on ha retornat me ti pacce, fortmen lacerat, con stamp „ne permisset por intrada in U.S.S.R.“ Probabilmen li censor es un esp-ist!"
+     },
+     {
+      "view": 54,
+      "text": "Con Bürri e Kürschner ne vale perdir témpor, responder in maniere del printat cart de Federn!"
+     },
+     {
+      "view": 54,
+      "text": "Cordial salutationes de Vor devoet"
+     },
+     {
+      "view": 54,
+      "text": "E. W.",
+      "signature": true
+     },
+     {
+      "view": 54,
+      "text": "Pri Auslese [?] forsan max bon concordar con li editoria por editar un nov edition in Occ per non-germanes [?]. Forsan noi va trovar traductores si li editoria va payar, ma forsan ili self va aprender Occ!",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-55",
+    "view": 55,
+    "title": "A Fred Lagnel · 25 junio 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
       "view": 55,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-55"
+      "text": "25 VI 36"
+     },
+     {
+      "view": 55,
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 55,
+      "text": "Un fort lésion de mi dextri epol per un cadida hat fat me invalid. Nu yo ja posse un poc scrir, ma con dolores."
+     },
+     {
+      "view": 55,
+      "text": "Polemica Jespersen",
+      "runs": [
+       "",
+       "Polemica Jespersen",
+       ""
+      ]
+     },
+     {
+      "view": 55,
+      "text": "Yo ha prilaborat mi articul pri ti cose talmen, que it ne es un polemica con J. ma un scientific explication ye sovent criticas per pluri autores, specialmen ya anc contra Espistes. Yo justmen hat destinat ti articul por li linguistic N°. Visibilmen Sr. B. ne ha comprendet to. Do yo es totalmen in consens con Vos. Just in li N° linguistic!!"
+     },
+     {
+      "view": 55,
+      "text": "Yo ne comprendi pro quo B. recive poc bon articules. Ples memorar Occ. de Kajš, quel havet mult tre valorosi colaboratores. On vell dever tornar se a ili. Ma it sembla me, que on ne vole haver articules plu long quam 1–2 págines, e queles on ne posse illustrar. Secun me minu li illustrationes quam li nivell del materiale es de primissim valore. In Heroldo de Espo it es certmen ancor plu bass, ma ti gazette appari chascun seman e to es altricos quam un revue de du menses. Ci es li essentie. Ne li bon desires, ma li excellent polemic articules de B. es li valora de Cgta."
+     },
+     {
+      "view": 55,
+      "text": "Printation",
+      "runs": [
+       "",
+       "Printation",
+       ""
+      ]
+     },
+     {
+      "view": 55,
+      "text": "It es tre important por nor linguistic articules que on mey haver li divers types, proque altrimen on ne posse far li comparationes. Yo sempre vide que in Cglta manca ne solmen li sved å, dan ø, ruman ț, letton ļ, polones ń, hispan ñ, ma mem li german ä, ö, ü etc. Qualmen on posse publicar un scientific linguistic articul, si on ne have ti signes e ancor altri necessi. Ma scientic articules es vermen plu necessi, quam anecdotes illustrat."
      },
      {
       "view": 56,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Nu pro quó noi ya posse nu scrir per y.",
       "anchor": "art-56"
+     },
+     {
+      "view": 56,
+      "text": "Articules",
+      "runs": [
+       "",
+       "Articules",
+       ""
+      ]
+     },
+     {
+      "view": 56,
+      "text": "Líber Témpor, hodie ISA, lexico Telefonie etc have unesim valor. Li necessi traductiones in Occ ples misser me, quó es dubitabil. Multissim mersí de me e omni coidealistes por Vor ínfatigabil admirabil labor."
+     },
+     {
+      "view": 56,
+      "text": "Martello [?] bombarda me con materiales e propositiones, yo un poc calmat le per li necessi purgatorie por idistes. On ne deve monstrar tro mult joy por tal acquisitiones queles poy vole ganiar su sporones per propositiones de changes! Noi deve haver nu un poc plu de reserve, quam Sr Pigal in antiqui témpor quel didonat titules e honores a forenes quo ha mult nocet nos. Micri ma fort e laborant gurdie de homes es mult plu bon quam titulat persones ex omni campes con max divers gustas e poc comprension por li spiritu de Occ."
+     },
+     {
+      "view": 56,
+      "text": "Lettre de Ido",
+      "runs": [
+       "",
+       "Lettre de Ido",
+       ""
+      ]
+     },
+     {
+      "view": 56,
+      "text": "Es un resultate del discussion de Blomé con […]. In general un geste sin alcun valore. Hodie necessi junter omni systemas contra Espo, poy noi va regular li cose inter nos. Ma it sembla me que Ido resta plu voluntarimen alliar-se a Espo quam a nos. Do omni precautions!"
+     },
+     {
+      "view": 56,
+      "text": "Mi brass dole mult, yo ja scri du hores ti lettre."
+     },
+     {
+      "view": 56,
+      "text": "Ancor mersí por omnicos."
+     },
+     {
+      "view": 56,
+      "text": "Ples misser me li italian grammatica de Occ. Yo til nu ne possede it. Yo peti omni editiones misser me, almen 1 exemplare, e posir in mi debit-conto."
+     },
+     {
+      "view": 56,
+      "text": "Cordialissim salutationes de Vor mersiosi"
+     },
+     {
+      "view": 56,
+      "text": "E. Wahl",
+      "signature": true
      }
     ]
    },
@@ -55682,53 +57281,361 @@
    {
     "id": "art-62",
     "view": 62,
-    "title": "Manuscrites · 62",
+    "title": "A Fred Lagnel · 29 julí 1936",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 62,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "29 VII 36"
+     },
+     {
+      "view": 62,
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 62,
+      "text": "Ja long yo ne ha respondet Vor amabil lettres del 30 VI e 17 VII. Yo havet mult altri necessi corespondenties e sempre ancor es invalid. Por machine yo totalmen ne posse scrir, it fa me grand dolore e fatigation, anc li scritura per plum deve esser restrictet."
+     },
+     {
+      "view": 62,
+      "text": "Li orthoped a quel yo unesimli hat tornat me visibilmen ha fat un fals diagnose, il consiliat far quant possibil movementes por que li brass ne mey restar fix in li epolzone. Ma it devenit tre dolorosi e ne volet sanar, hodie nu ja 6 semanes desde mi cadida yo consultat un chirurg quel constatat li veritá de mi propri hypothese, que lídet es ne li articul del epol ma li appendice musculari apu li epol. Specialmen yo constatat to per un fort acut dolore quel yo sentit yer ye un micri involuntari movement. Do yo nu deve sequer extrem cautesse in mi moves e ne fatigar o tender li muscules. Talmen mi colaboration plenipotential es tre reductet."
+     },
+     {
+      "view": 62,
+      "text": "Yo peti Vos ye occasion de un circulare junter un information, por que li coidealistes ne essent in constant collaboration ne mey attender response ye omni lor aspirationes. Li medico dit me que li cose va esser un tre long e dolorosi afere, forsan ye annus e forsan va restar por li ultim annus un cert invaliditá."
+     },
+     {
+      "view": 62,
+      "text": "Con Vor epistule del 30 junio yo concorda completmen exceptet li cose con li printería. Por un revue official de Occ quel necessimen va dever far discussiones linguistic es absolutmen necessi li possibilitá printar omni usat litteres. Till Chapelle noi sempre havet ti possibilitá! Esque vermen on ne posse comendar ti litteres quel resta nor proprieté e dar les por usation al printería. Esque vermen to va custar tant? It ya ne es necessi haver omni divers types: grass, cursiv etc.",
+      "segments": [
+       {
+        "view": 62,
+        "text": "Con Vor epistule del 30 junio yo concorda completmen"
+       },
+       {
+        "view": 63,
+        "text": "exceptet li cose con li printería. Por un revue official de Occ quel necessimen va dever far discussiones linguistic es absolutmen necessi li possibilitá printar omni usat litteres. Till Chapelle noi sempre havet ti possibilitá! Esque vermen on ne posse comendar ti litteres quel resta nor proprieté e dar les por usation al printería. Esque vermen to va custar tant? It ya ne es necessi haver omni divers types: grass, cursiv etc.",
+        "anchor": "art-63"
+       }
+      ]
      },
      {
       "view": 63,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-63"
+      "text": "Uli — tractar dilatorimen."
+     },
+     {
+      "view": 63,
+      "text": "Tache, Tarea, poche",
+      "runs": [
+       "",
+       "Tache, Tarea, poche",
+       ""
+      ]
+     },
+     {
+      "view": 63,
+      "text": "Plu noi fa nov changes, plu nor lexicos e manuales es desvalorat. Noi ne have ancor suficent moné. Quand on va vider plu clari pos li congress de ISA in septembre, noi va posser occupar nos anc ye ti question."
+     },
+     {
+      "view": 63,
+      "text": "Pri Jespersen Sr Pigal ne desira que on mey informar le pri ISA. Yo ne comprende to! Il sembla voler escartar omni altres ultra Espo e Occ! Yo tamen vell preferer li alliantie con Jesp. e LsF. proque Wüster certmen va invitar les al conferentie por monstrar li dissipation del systemas contra li disciplinat organisation de Espo."
+     },
+     {
+      "view": 63,
+      "text": "Yo va serchar li possibilitá reciver un subvention de nor guvernament por posser assister al congress de linguistes e session de IALA. To sembla me esser max important proque ti session es just ante li congress de Budapest, do posse influentiar li votation de ISA. On ya save, qualmen li espistes retira resolutiones in su favor!! Alqui deve assister. E yo have invitation quam membre del congress de linguistes. Ma Federn ne va haver un tal!"
+     },
+     {
+      "view": 63,
+      "text": "Cordial salutationes de Vor sempre devoet E. W.",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-64",
+    "view": 64,
+    "title": "A E. Pigal e I. F. · 13 august 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 64,
+      "text": "E. W. a E. P. + I. F. → F. L."
      },
      {
       "view": 64,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-64"
+      "text": "Tallinn, 13.8.36"
+     },
+     {
+      "view": 64,
+      "text": "Max mult yo time nu li IALA conferentie. Li preparation del linguistes (i.e. in I.L. laicos) per Collinson, Miss Eaton etc in espistic sense es clar. Vu save, on ha fat un lexico comparativ in 5–6 lingues (Miss Eaton) del medie paroles de Espo por talmen monstrar li quasi identitá de Espo con li principal Europ. lingues. Naturalmen li derivationes ne es dat. Nu ili fa anc un comparation inter li interlingues in li sam maniere, eliminante talmen li principal diferenties. Poy on da li Espo statistica con li 130 metres e li comparation in metres pri altri lingues, e talmen va evocar un votum del linguistes por Espo, quel on va presentar a ISA."
+     },
+     {
+      "view": 64,
+      "text": "Regretabilmen yo desespera ne posser ear a Kopenh. Ja plu quam 2 semanes yo vole reciver un audientie che nor president ma li date de audientie sempre es ajornat, annullat per divers causes, e li témpor flue. Talmen malgré nor presentie in li IALA-meeting quam yo es cert que sub li sam partition quam antey on ne va admisser I. F., proque invitat es solmen li membres del congress!"
+     },
+     {
+      "view": 64,
+      "text": "On va dever lassar far plu mult tirages de nor comparationes e argumentes por distribuer a omni partiprendentes del IALA-meeting. Yo va scrir a Jespersen. Il es tro inocent e afabil por li banda de zelatores. To il save e va explotar it. It sembla me necessi multiplicar ne li german traduction de „Arguments against Espo“ ma li angles originale self, nam chascun del linguistes va posser leer angles, sam anc li technicos, ma just angles, franceses e altri ne es sempre comprendent german. Por necessi reproduction-labores yo posi in disposition de Sr F. Lagnel 25 frs sv. ex mi crédit-conto che Chapelle. Forsan on posse haver petit subventiones che Dr. Wanner, Helldén, un grand collecte per micri summas, anc che li altri coidealistes. Regretabilmen omni ti trublas veni in li témpor de vacanties, u nequí es captibil. Yo va misser anc un grand partie del unesim claves in A e F a I. Federn por gratuit distribution che IALA."
+     },
+     {
+      "view": 64,
+      "text": "Si desirabil yo posse anc misser a Vienna o Budapest, ma in ti casu a quel adresse? Cordial salutationes"
+     },
+     {
+      "view": 64,
+      "text": "E. W.",
+      "signature": true
+     },
+     {
+      "view": 64,
+      "text": "An I. F. Esque yo posse misser a Vos a Køpn. un pacce de brochures e libres por distribution e vendition a IALA membres?",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-65",
+    "view": 65,
+    "title": "A Fred Lagnel e I. F. · 18 august 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 65,
+      "text": "F. L. → I. F. → F. L."
      },
      {
       "view": 65,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-65"
+      "text": "E. W. a Sr Fred Lagnel e I. F., copie a E. P."
+     },
+     {
+      "view": 65,
+      "text": "Response a lettre de F. L."
+     },
+     {
+      "view": 65,
+      "text": "Tallinn 18 Aug 36"
+     },
+     {
+      "view": 65,
+      "text": "Car coidealistes."
+     },
+     {
+      "view": 65,
+      "text": "It sembla reyer un íncomprensibil miscomprense quel yo self ne comprende. Li austrianes pro tactic causes che ISA insiste sur solmen un, li historic ortografie. Si E. P. adjuntet que to es anc necessi por ti cause que on deve far alcun concessiones al Espistes. Yo tande scrit al austrianes (E. P.) plenipotentie in ti cose. Nu subitmen yer vespere yo recivet un cedul scrit de E. P. per crayon in quel il peti strax posir al votation in academie li sequent resolution (yo scri secun memorie) „Li sol ortografie oficial es li simplificat ma in scientic scrites es permisset li historic“. Yo ne ha posit ti formul in votation ante li clar explication de Sr E. P. ma til nu yo ne recivet respons. Yo proposit por alleviar li situation li altri formulation, que li „futur“ orto a introducter es li simplificat ma que in scientic e transitori (to posse ya durar 25–100 annus) es permisset li historic. E yo proposit a E. P. ti formulation, ma til hodie null respons. Yo certmen nequand intentet posir un tal question in votation. E anc scrit a Sr I. F. que il mey atender til noi vide clar, quo significa ti strangi mutat tactica de E. P. Forsan il espera que li academie va desaprobar li tro rigorosi forma e talmen li historic i.e. H. va esser stabilisat por sempre."
+     },
+     {
+      "view": 65,
+      "text": "Ma yo es cert, que quand nor movement va esser portat ne quasi de scientistes e academicos, ma de omni persones interessat, anc slavs, ugro-finnes, turcos, japaneses etc. tande li sol possibil ortografie va esser li simplificat. Just pro to e por calmar tal persones yo indicat li historic quam permisset e transitori. Quel noi in fact va usar es un question de tactica e yo tutmen ne insiste in li usation in Cglta. Just pro to yo ha dat a Sr Pigal plenipotentie, il decida por li bon. Nu bon. Ma li zigzag ne es desirabil, pro to yo atende de E. P. argumentes, pro quó ti subit mutation."
+     },
+     {
+      "view": 65,
+      "text": "Cordial salutationes, E. W. Si absolut necessi Vu posse prender de mi conto ancor 20 Frs.",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-66",
+    "view": 66,
+    "title": "A Fred Lagnel · 25 august 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 66,
+      "text": "Tallinn, li 25 Aug 36"
      },
      {
       "view": 66,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-66"
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 66,
+      "text": "Yo nequand e nullmen ha suspectet alquicos pri un intervention che Vos pri ti ortografic question. Yo simplicmen comprendet que li question de Sr Federn posir in votation li proposition de Pigal hat evocat che Vos dubitas, e pro to yo ya scrit Vos que yo ancor ne posse posir in votation li extrem proposition de Pigal, quel yo absolutmen ne comprendet just pro su postulation de absolut historic ortografie, e pro to yo consiliat a Federn abstener de un strax votation til que noi recive explicationes de Pigal, e por motivar li ajornation yo proposit a Sr F. li altri formulation minu extrem."
+     },
+     {
+      "view": 66,
+      "text": "Pri li tactica yo ya hat ja concedet a P. acter quam il trova bon, e il scrit que il va defender li historic ortografie. Do yo ne comprende necos, e it es absolut superflu que Vu pleda che me pri ti question. Mi absolut favorisé Vu conosse, e li tactica nu depende de Pigal, do ples tornar a il. Yo ya self ne comprende necos in ti afere. Ma til nu P. ne scri necos. Yo ja scrit, que yo nullmen vole far votar pri li orto. Just in contrari, yo desira trenar li afere, til que li practica self decide."
+     },
+     {
+      "view": 66,
+      "text": "Anc pri li clar response pri Cosmoglotta, ples tornar Vos a Pigal quel ya decide por li actual témpor pri ti coses. Ma probabilmen il self ancor ne posse decider proque to depende ya del decision del ISA congress. Solmen tande noi va saver quo on va far. Ples do attender til comensa del septembre, quande noi va reciver instructiones de Sr P. Li N° de Spt.-Oct. ya va just apparir in comensa de Septembre, do noi have ancor suficent témpor.",
+      "segments": [
+       {
+        "view": 66,
+        "text": "Anc pri li clar response pri Cosmoglotta, ples tornar Vos a Pigal quel ya decide por li actual témpor pri ti"
+       },
+       {
+        "view": 67,
+        "text": "coses. Ma probabilmen il self ancor ne posse decider proque to depende ya del decision del ISA congress. Solmen tande noi va saver quo on va far. Ples do attender til comensa del septembre, quande noi va reciver instructiones de Sr P. Li N° de Spt.-Oct. ya va just apparir in comensa de Septembre, do noi have ancor suficent témpor.",
+        "anchor": "art-67"
+       }
+      ]
      },
      {
       "view": 67,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-67"
+      "text": "Mersí pri Vor exclerationes pri li statutes."
+     },
+     {
+      "view": 67,
+      "text": "Pri §2 consenti, sam pri Vor proposition pri §3."
+     },
+     {
+      "view": 67,
+      "text": "Pri 5. Forsan it vell esser rect quam in Ido haver divers quantitá de voces secun fat examina a) aprension b) conossentie c) jure de instruction, etc. Quo Vu pensa."
+     },
+     {
+      "view": 67,
+      "text": "§7 In Vor proposition just manca li indication quant membres es necessi por postular un referendum e initiative. Tande yo concorda con Vor proposition pri ti plenum."
+     },
+     {
+      "view": 67,
+      "text": "§10 concorda, 11) concorda 12) yes. 13) concorda."
+     },
+     {
+      "view": 67,
+      "text": "Yo espera que Vu nu completmen comprende mi position in li questiones del ortografie e del statutes."
+     },
+     {
+      "view": 67,
+      "text": "Ples creder in mi sinceritá, yo ne es un intrigant ma regretabilmen yo havet sovente in mi vive occasion incontrar intrigues. To aporta li ocules e aures. Ma ancor nu yo sovente es tro credaci. Ma plu bon to, quam lu contrari. Yo espera que noi du che bon volentie sempre va bon comprender unaltre sin pensar pri alcun suspectation."
+     },
+     {
+      "view": 67,
+      "text": "Tre cordial e sinceri salutationes de Vor sempre mersiosi"
+     },
+     {
+      "view": 67,
+      "text": "E. Wahl",
+      "signature": true
+     },
+     {
+      "view": 67,
+      "text": "Ples leer li ultim N° 10 de Novialiste. It es interessantissim. On occidentalisa Novial in un gradu de esser un sol micri dialect de Occ!",
+      "footnote": true
+     }
+    ]
+   },
+   {
+    "id": "art-68",
+    "view": 68,
+    "title": "Pigal scri fro Budapest · 2 septembre 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 68,
+      "text": "2.9.36"
      },
      {
       "view": 68,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-68"
+      "text": "Pigal scri fro Budapest:"
+     },
+     {
+      "view": 68,
+      "text": "Li ISA conferentie ci esset un repetition de ti ci in Wien, ma plu autoritativ, plu successosi por nor idé. Solmen li Espist Sirk criticat Occ. Yo havet plen libertá in exposir detalialmen nor conceptiones. Omnicos confidential!"
+     },
+     {
+      "view": 68,
+      "text": "Raport secue pos un semane circa."
+     }
+    ]
+   },
+   {
+    "id": "art-69",
+    "view": 69,
+    "title": "Statutes · septembre 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 69,
+      "text": "EW → FL → EP → FL"
      },
      {
       "view": 69,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-69"
+      "text": "Statutes",
+      "runs": [
+       "",
+       "Statutes",
+       ""
+      ]
+     },
+     {
+      "view": 69,
+      "text": "Sembla me que Statutes deve contener quant minu possibil, e solmen to quo demanda li leges del land. Ma li jures del organisation deve esser indicat quant larg possibil, por ne esser fortiat revider li statutes."
+     },
+     {
+      "view": 69,
+      "text": "Yo ha fat mi remarcas per crayon."
+     },
+     {
+      "view": 69,
+      "text": "Yo pensa que on ne posse rangear li honorari membres quam membres passiv in li sam rubrica. It vell esser strangi dar al membres honorari solmen consultativ vote!"
+     },
+     {
+      "view": 69,
+      "text": "Yo vell dir: A membres honorari. (Ili have omni jures del ordinari membres, ma ne paya cotisation) B ordinari C extraordinari"
+     },
+     {
+      "view": 69,
+      "text": "Cotisation",
+      "runs": [
+       "",
+       "Cotisation",
+       ""
+      ]
+     },
+     {
+      "view": 69,
+      "text": "Yo ne pensa que it fa grand desfacilitás contar li voces. In li cedul de votation chascun scri li númer de su voces e li argument, quo es tre facil controlar. Un tro grand influentie ne es a timer si on limita li númer de voces p. ex. a 10. Anc it es desirabil que persones consacrant su témpor e labor por Occ mey haver un plu grand influentie ye li fate de Occ quam li grand amasse, sin naturalmen posser majorisar li tot movement. Pri to on vell dever far un circumquestionation in Cgl. Inf. por audir li opinion del hodial interessates."
+     },
+     {
+      "view": 69,
+      "text": "Tribunal",
+      "runs": [
+       "",
+       "Tribunal",
+       ""
+      ]
+     },
+     {
+      "view": 69,
+      "text": "3 membres ne suffice, 1 posse esser malad, o forviageat etc yo proposi 5, ma 3 suffice por aportar un verdict."
      },
      {
       "view": 70,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Academie ne posse esser subordinat al Central Oficie.",
       "anchor": "art-70"
+     },
+     {
+      "view": 70,
+      "text": "Delegates",
+      "runs": [
+       "",
+       "Delegates",
+       ""
+      ]
+     },
+     {
+      "view": 70,
+      "text": "Yo pensa que on deve nominar „delegates“ tis, quel es misset al congress del landal organisations con numer de voces secun li amplore del L. O."
+     },
+     {
+      "view": 70,
+      "text": "Li constant (quam Espo-Consules) deve haver un altri nómin. Forsan „local representant del O. U.“? o quel nómin Vu proposi?"
+     },
+     {
+      "view": 70,
+      "text": "Yo pensa it es necessi misser li project de Statutes anc a Sr Pigal, quel ya ha fat li unesim Statut. Il vell posser dar bon suggestiones."
+     },
+     {
+      "view": 70,
+      "text": "E. W.",
+      "signature": true
      }
     ]
    },
@@ -55817,28 +57724,166 @@
    {
     "id": "art-73",
     "view": 73,
-    "title": "Manuscrites · 73",
+    "title": "A Fred Lagnel · 16 octobre 1936",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 73,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "16 Oct. 36"
+     },
+     {
+      "view": 73,
+      "text": "Car Senior Lagnel."
+     },
+     {
+      "view": 73,
+      "text": "Ci junt yo misse Vos un articul, quel yo peti insertar in Cosmoglotta Nov-Dec. It es necessi pro tactic causes, proque noi per to liga Jespersen a nos. Federn pensa que forsan desirabil haver poy Haislund li amabil secretario de Jespersen in nor academie (To vell indicar un quasi fusion) o almen quam correspondent. Si Jespersen fa ancor quelc progress in comprension de necessitás on vell posser haver le in nor academie. To vell esser por nos un grand prestigie. Ja nu coram IALA nor collaboration es de grandissim importantie. Sin il, Federn nequand vell har recivet possibilitá prender parte in li IALA conferentie, e to esset tam important."
+     },
+     {
+      "view": 73,
+      "text": "It sembla que mi politica in su témpor suggestet a Berger, ne ataccar plu Novial quam nor futur alliate, ha monstrat se quam rect. Ma Jespersen certmen va esser por li simplificat orto. To es che nos li mal fate que li max activ es por li antiqui orto, anc nu in ISA, u li nov code probabilmen va esser redactet in historic orto, si it va ear secun Pigal e Janotta, Švec, Lagnel etc. Ma yo es absolut convictet que li futur L. I. ne va conservar ti orto, ma usar li simplificat, e autonom!",
+      "segments": [
+       {
+        "view": 73,
+        "text": "It sembla que mi politica in su témpor suggestet a Berger, ne ataccar plu Novial quam nor futur alliate, ha monstrat se quam rect. Ma Jespersen certmen va esser por li simplificat orto. To es che nos li mal fate que li max activ es por li antiqui orto, anc nu in ISA, u li nov code probabilmen va esser redactet in historic orto, si it va ear secun Pigal e Janotta, Švec, Lagnel etc. Ma yo es absolut convictet que li futur L. I. ne va conservar"
+       },
+       {
+        "view": 74,
+        "text": "ti orto, ma usar li simplificat, e autonom!",
+        "anchor": "art-74"
+       }
+      ]
      },
      {
       "view": 74,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-74"
+      "text": "Forsan tamen li espistes va in ISA postular almen li simplificat orto, si ja ne Espo. Ma quande ti dilemma va clarar se? ISA ya ne va laborer tre rapidmen, proque ti obligation nu apartene a Berlin-ISA e Berlin es Espo-phil, do ili va sabotar li cose. E til tande on va dever lassar libertá e li alternativ form in li dictionarios [a(n)nullar, col(l)ision etc]."
+     },
+     {
+      "view": 74,
+      "text": "Nu es anc important nor futur tactica con IALA. Su Espo-philie nu ja es apert, e pro to forsan un clar declaration de guerre e desvelation del practicas de ti institution es lu max bon! Ma yo ne vole decider sol. Jul. Prorok ha scrit un articul tre agressiv por Cosmoglotta, yo misse le a Pigal e poy a Federn por lor opinion e poy a Chapelle si on va aprobat it, ma in omni casu it deve tande anc apparir in Cosmoglotta N° Nov-Dec. Pro to on vell ancor attender un poc e lassar loc por it. It es circa presc li duplic de mi ci junt articul. It es bon si ili ambi appari junt. On va saver que Jespersen es con nos, e que noi attacca IALA."
+     },
+     {
+      "view": 74,
+      "text": "Omnicos to naturalmen solmen, si li opinion es secun li tactica de attacca, secun li maxime de Napoleon. „Attacca es li max bon defense“. Ceterum censeo Esperanto esse delendum! Attacca in ISA — attacca in IALA e partú u on audi e posse!"
+     },
+     {
+      "view": 74,
+      "text": "Vor cordialmen E. Wahl",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-75",
+    "view": 75,
+    "title": "A Fred Lagnel · 20 octobre 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 75,
+      "text": "EW a F. L. · Tallinn, 20 Oct. 36"
      },
      {
       "view": 75,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-75"
+      "text": "Car Senior Lagnel."
+     },
+     {
+      "view": 75,
+      "text": "Kosmoglott ne es ancor completmen exhaustet. Existe mult singul N° pri quel yo juncte ci un liste."
+     },
+     {
+      "view": 75,
+      "text": "Statistica de litteratura",
+      "runs": [
+       "",
+       "Statistica de litteratura",
+       ""
+      ]
+     },
+     {
+      "view": 75,
+      "text": "Ne es rect."
+     },
+     {
+      "view": 75,
+      "text": "In Estonia es publicat 1) Radicarium 2) Gär, 3) Index français 4) Takur, Nationalism 5) Paneuropan manifest 6) Clave German 7) Clave Angles 8) Clave Frances 9) clave russ 10) Occ., gemeinwest. europ. Kultursprache 11) Linzbach, Transcendent Algebra"
+     },
+     {
+      "view": 75,
+      "text": "Do 11 ne 9."
+     },
+     {
+      "view": 75,
+      "text": "Pri stenografie 1) Den Outer 2) Pigal, 3) Creux 4) Mass."
+     },
+     {
+      "view": 75,
+      "text": "Societé de garanties",
+      "runs": [
+       "",
+       "Societé de garanties",
+       ""
+      ]
+     },
+     {
+      "view": 75,
+      "text": "Ples prender de mi conto che Vos 20 SFr. por ti societé quam mi contribution."
+     },
+     {
+      "view": 75,
+      "text": "Lettre Kersch",
+      "runs": [
+       "",
+       "Lettre Kersch",
+       ""
+      ]
+     },
+     {
+      "view": 75,
+      "text": "Fantast, yo misse it a Federn por ad acta. Ne vale parlar, Germania self ha excludet se del question de I. L. Do noi va far sin it. Adplu nonsens! german ne es international."
+     },
+     {
+      "view": 75,
+      "text": "„ne ancor“",
+      "runs": [
+       "",
+       "„ne ancor“",
+       ""
+      ]
+     },
+     {
+      "view": 75,
+      "text": "To ne es rect secun li regules de Occ. e ne secun logica. p. ex. „il ne ancor parlat“. Secun reg. de Occ. li negation deve esser immediatmen ante li verb resp. li auxiliare, do „il ancor ne parlat“ o „il ne parlat ancor“. „ne“ ya ne nega „ancor“. It vell negar „ja“. Pro to li idistes di „ne ja“. Ma ti metode ne es usat in Europa quant yo save, mem ne in estonian quel apartene al ugro-finnic gruppe. Li F pas encore solmen sembla talmen, proque li „pas“ relate al verb, il ne parle pas, encore o encore il ne parle pas. Adplu ne „ne“ defini „ancor“ ma in contrari „ancor“ defini „ne“. In Angles li negation secue li verb auxiliari he does not yet speak. —",
+      "segments": [
+       {
+        "view": 75,
+        "text": "To ne es rect secun li regules de Occ. e ne secun logica. p. ex. „il ne ancor parlat“. Secun reg. de Occ. li negation deve esser immediatmen ante li verb resp. li auxiliare, do „il ancor ne parlat“ o „il ne parlat ancor“. „ne“ ya ne nega „ancor“. It vell negar „ja“. Pro to li idistes di „ne ja“. Ma ti metode ne es usat in Europa quant yo save, mem ne in estonian quel apartene al ugro-finnic gruppe. Li F pas encore solmen sembla talmen, proque"
+       },
+       {
+        "view": 76,
+        "text": "li „pas“ relate al verb, il ne parle pas, encore o encore il ne parle pas. Adplu ne „ne“ defini „ancor“ ma in contrari „ancor“ defini „ne“. In Angles li negation secue li verb auxiliari he does not yet speak. —",
+        "anchor": "art-76"
+       }
+      ]
      },
      {
       "view": 76,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-76"
+      "text": "Li articul de Homolka pri „quel“ es tre bon. It es desirabil publicar it. Tal articules es mult plu decisiv por li propaganda quam li desirat historicittes. Yo retromisse it ci junt."
+     },
+     {
+      "view": 76,
+      "text": "Li desirat 10 Gär yo va misser quam separat pacce."
+     },
+     {
+      "view": 76,
+      "text": "Cordial salutationes e mult mersí por Vor infatigabil labor!"
+     },
+     {
+      "view": 76,
+      "text": "Sempre Vor E. W.",
+      "signature": true
      }
     ]
    },
@@ -56017,23 +58062,105 @@
    {
     "id": "art-79",
     "view": 79,
-    "title": "Manuscrites · 79",
+    "title": "A Fred Lagnel · 27 octobre 1936",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 79,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "Respons a N° 10/1605, 24 oct 36 · 27 Oct 36"
+     },
+     {
+      "view": 79,
+      "text": "Car Senior Lagnel!"
+     },
+     {
+      "view": 79,
+      "text": "Ci junt li necrolog por Dr. Kemp. Anc scrit lettres de Sr Davies e Mra Kemp. Yo scrit les que ili mey misser me omnicos concernent li lexico e omni altri Occidentalica a Chapelle por Vor archive. Ples petir de ili anc un foto por li necrolog."
+     },
+     {
+      "view": 79,
+      "text": "Ortografie",
+      "runs": [
+       "",
+       "Ortografie",
+       ""
+      ]
+     },
+     {
+      "view": 79,
+      "text": "Yo es totalmen del sam opinion quam Vu scrit in Vor lettre. Ma yo pensa que it es superflui far special decisiones del academie. Noi simplicmen posse comensante del annu 37 scrir in Cosmoglotta li historic ortografie, con li simplification del grec F = Ph etc., sive mem sin tal simplification. Li sol cose necessi es que it mey esser unitari in ti articul. Naturalmen it es forsan bon si li un o altri articul es scrit in li simplificat orto. Ma tande on va dever signar to in un micri nota in supra „Ti art. es scrit in li simplificat orto…“ por judication. Talmen noi va contenter omni desires, e ne have un prejudicat decision del academie, quel forsan on va dever anullar poy, quo ne es desirabil. Esque Vu consenti? In li dictionarios noi […]"
      },
      {
       "view": 80,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "[…] que just de ili es tre mult in mi stock.",
       "anchor": "art-80"
      },
      {
+      "view": 80,
+      "text": "Subventiones O. U.",
+      "runs": [
+       "",
+       "Subventiones O. U.",
+       ""
+      ]
+     },
+     {
+      "view": 80,
+      "text": "Ples prender ancor 20 Sv. Fr de mi conto por li necessitás del Union. Contant moné yo regretabilmen ne posse misser pro barreres financial de guvernament. Adplu ti cose manca me self, yo ya es pensionat, do yo posse auxiliar solmen per printates."
+     },
+     {
+      "view": 80,
+      "text": "Con il, con le",
+      "runs": [
+       "",
+       "Con il, con le",
+       ""
+      ]
+     },
+     {
+      "view": 80,
+      "text": "Ti contradiction deveni de un correcture in Occ fat de Ramstedt, Moore, de Guesnet e altri plu-bon-saventes! Li cose es ti: Yo havet nominativ mi, tu, il etc. accus. me te, le etc. possessiv mu, tu, su, etc. Li publica comensat criar: mu es cri de vaccas, on deve mutar ye mi! (Ma quó pri ma, tchec muj, eston mu, russ moi, F mon, ma, A my, meu etc). Pro to on mutat mi (personal) ye „yo“. Li resultate es que antey omni prepositiones reget li nominative, de mi, con il, de qui, etc. Nu noi have li caos! On ne posse dir con yo, de yo etc. Do on posit li regul li prepositiones rege li accusativ de me, de te etc! Bon do on deve dir „de quem, con quem, de le etc!“ o quem me, on di quam on vole ci acc., ci nom., plen caos! Regretabilmen mi auxiliatores ha quant possibil destructet li regularitá possibil. Lu sam per centuplí vice centuplic, multiplicabil [?] etc. etc!"
+     },
+     {
       "view": 81,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Julian Prorok es un russ emigrant, quel ne vole que on mey saver su nómin, proque il esset in dangere pri li bolscheviks, con queles il havet contrarietás e queles il attaccat in divers articules. Vu save que anc in extrania on ne es in securitá. Li articul yo va misser quande Vienna remisser me it con lor remarcas. Yo pensat que it vell esser junter li articul a ti de Federn pri li conferentie de IALA tande li duplic divers factes es tre significativ! Nu on posse ya anc attender un poc. It ya ne es tam hastativ. IALA ya ne labora tro rapidmen.",
       "anchor": "art-81"
+     },
+     {
+      "view": 81,
+      "text": "Expenses",
+      "runs": [
+       "",
+       "Expenses",
+       ""
+      ]
+     },
+     {
+      "view": 81,
+      "text": "Si Homolka e Pigal hat grand expenses pro viage a Budapest it es desirabil in alcun maniere distribuer to inter li altri coidealistes. Forsan far un appel pri subventiones pro ISA-expenses. Ples prender 10 Fsv de mi conto por ti scope."
+     },
+     {
+      "view": 81,
+      "text": "10 Gär",
+      "runs": [
+       "",
+       "10 Gär",
+       ""
+      ]
+     },
+     {
+      "view": 81,
+      "text": "Yo espera que Vu ha bon recivet les. Yo inviat les ne recomandat."
+     },
+     {
+      "view": 81,
+      "text": "Tre cordial salutationes de Vor"
+     },
+     {
+      "view": 81,
+      "text": "E. Wahl",
+      "signature": true
      }
     ]
    },
@@ -56118,63 +58245,251 @@
    {
     "id": "art-83",
     "view": 83,
-    "title": "Manuscrites · 83",
+    "title": "A Fred Lagnel · 6 novembre 1936",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 83,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "Respons a Vor 2.Nov.36 N° 10/1624 · 6.11.36"
+     },
+     {
+      "view": 83,
+      "text": "Car Senior e coidealist"
+     },
+     {
+      "view": 83,
+      "text": "Mersí pro Vor amabil lettre. Do nor opiniones coincide totalmen anc pri li decisiones in li academie, do recommendationes. Just in ti sense yo scrit anc a Sr Federn."
+     },
+     {
+      "view": 83,
+      "text": "Li perde de Dr. Kemp es tre deplorabil. Yo just hat proposit le in li academie. Li membres del academie deve completmen mastrizar Occ e ultra to haver anc bon conossenties pri altri lingues e cert general-linguistic comprension. Regretabilmen just che li romanic collaboratores franceses, hispanos, italianes on posse remarcar just pro lor romanicitá, un ne complet mastrization de Occ, e sovent usation de pur romanic formes, queles ne es international. To es comprensibil. Ma per to li introduction de anglo-romanic irregularitás, quel naturalmen ne es remarcat per li romanes, expande se e talmen fa Occ plu irregulari e it perdi su fort position de regularitá anc contra li ataccas del Espistes etc! Talmen, sin mem voler to, ili es auxiliatores del Janottism. Yo vell esser tre injoyat posser trovar un tal Frances! De ili omni it sembla me que Vu, car coidealist, ancor max bon mastriza Occ, plu bon quam Sr Berger, li grand merite de quel es minu in li linguistic camp, quam in ti del organisation, de propaganda, polemica, e li immens labor-capabilitá e energie. Ma certmen li collaboration de nor romanic coidealistes es tre desirabil. Noi ha discusset con I. F. li possibilitá de „correspondentes del academie“ con voce consultativ. Forsan on posse far un tal amendament in li statutes del academie. Quo Vu pensa?",
+      "segments": [
+       {
+        "view": 83,
+        "text": "Li perde de Dr. Kemp es tre deplorabil. Yo just hat proposit le in li academie. Li membres del academie deve completmen mastrizar Occ e ultra to haver anc bon conossenties pri altri lingues e cert general-linguistic comprension. Regretabilmen just che li romanic collaboratores franceses, hispanos, italianes on posse remarcar just pro lor romanicitá, un ne complet mastrization de Occ, e sovent usation de pur romanic formes, queles ne es international. To es comprensibil. Ma per to li introduction de anglo-romanic irregularitás, quel naturalmen ne es remarcat per li romanes, expande se e talmen fa Occ plu irregulari e it perdi su fort position de regularitá anc contra li ataccas del Espistes etc! Talmen, sin mem voler to, ili es auxiliatores del Janottism. Yo vell esser tre injoyat posser trovar un tal Frances! De ili omni it sembla me que Vu, car coidealist, ancor max bon mastriza Occ, plu bon quam Sr Berger, li grand merite de quel es minu in li linguistic camp, quam in ti del organisation, de propaganda,"
+       },
+       {
+        "view": 84,
+        "text": "polemica, e li immens labor-capabilitá e energie. Ma certmen li collaboration de nor romanic coidealistes es tre desirabil. Noi ha discusset con I. F. li possibilitá de „correspondentes del academie“ con voce consultativ. Forsan on posse far un tal amendament in li statutes del academie. Quo Vu pensa?",
+        "anchor": "art-84"
+       }
+      ]
      },
      {
       "view": 84,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-84"
+      "text": "Mersí pro li retromisset postmarcas, regretabilmen just ti quel yo desirat (ti de 80 s) esset lacerat. Li cose es ti que li postmarcas de alt valore, on ne posse reciver in li inland proque ili sempre ea ad extraland. Just pro to yo petit it. It es sempre max bon exciser li postmarcas per cisores. Nu, it ya ne es li ultim vez, yo espera, que yo va misser Vos printates. Tande forsan Vu va posser egardar mi desire, naturalmen si Vu self ne besona ti postmarcas por Vos."
+     },
+     {
+      "view": 84,
+      "text": "Yo misse Vos nu li articul de Prorok in quel yo ha fat li correcturas secun li suggestiones de Vienna e Federn. Forsan anc Russia va far quelc plu. Juntet es un project de Homolka de lettre a Sra Morris. Naturalmen on va dever traducter it, sive in F sive A, si Vu consenti, e far copies por Sra M e li professores (secun suggestion de Dr. H.) Forsan Vu va consultar Sr Berger, Nidecker etc pri nor action. Dr H. prepara un detalliat articul pri li activitá de IALA. Do yo ne vole decider necos. Adplu li cose con IALA ne hasta. It labora tre lentmen. Quo Vu pensa pri li nov proposition de Federn, venir a Chapelle? Yo dubita, ca it va esser possibil."
+     },
+     {
+      "view": 84,
+      "text": "Tre cordialmen Vor E. W.",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-85",
+    "view": 85,
+    "title": "A Fred Lagnel · 21 novembre 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 85,
+      "text": "Tallinn, 21 Nov 1936"
      },
      {
       "view": 85,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-85"
+      "text": "Respons a Vor del 14 Nov 36"
+     },
+     {
+      "view": 85,
+      "text": "Car Senior Lagnel"
+     },
+     {
+      "view": 85,
+      "text": "Il es cert que si li idé de Sr F. va posser esser realisat to vell causar a nor movement un grand passu adavan e li sacrificies de Vos ambi es vermen extraordinari."
+     },
+     {
+      "view": 85,
+      "text": "Ma li max important cose es li liveration del necessi moné. Certmen li regulari propaganda labor va posser in cert gradu anc crescentar nor revenues junt con li amplification de nor valentie e publicitá de Occ. Ma yo time que li custas de ti crescentie de nor ponder international va esser plu grand quam ti del revenues. Noi ja havet un vez un tal situation. Vu save que li mort Sr Hörbiger fortmen subventionat nor movement, e tande it expandet se fortmen, ma poy noi devet subitmen restricter omnicos proque noi ne posset subtener ti standard e yo ne save, ca li stabilitá de nor movement va esser suficent garantit per subvention de 500 frs por un annu. Vu save que mem li Espo-movement in Genève ha fat bancrott. Yo time que, anc just pro li íncert politic situation in li munde, noi ne va posser subtener nor movement in un constant fluentie sin catastrofal chocs. Advere yo ne posse vider clarmen que posse esser plu bon por nos: abrupt success sequet de longores de vegetada, o lent ma constant crescentie. Pro to anc si noi va posser reciver li 500 frs por un annu, noi ne vell dever tro bruscmen elargar nor activitá, ma plu bon retener reserves por posser si necessi restricter nos poc a poc e ne subitmen. Advere tre desirabil it vell esser, si possibil, editer Cosmoglotta chascun mensu, mem in minu nobli vestiment. Elevar li precie de it ne es desirabil. Noi deve prender in calcul que li majorité de nor adherentes es povri homes.",
+      "segments": [
+       {
+        "view": 85,
+        "text": "Ma li max important cose es li liveration del necessi moné. Certmen li regulari propaganda labor va posser in cert gradu anc crescentar nor revenues junt con li amplification de nor valentie e publicitá de Occ. Ma yo time que li custas de ti crescentie de nor ponder international va esser plu grand quam ti del revenues. Noi ja havet un vez un tal situation. Vu save que li mort Sr Hörbiger fortmen subventionat nor movement, e tande it expandet se fortmen, ma poy noi devet subitmen restricter omnicos proque noi ne posset subtener ti standard e yo ne save, ca li stabilitá de nor movement va esser suficent garantit per subvention de 500 frs por un annu. Vu save que mem li Espo-movement in Genève ha fat bancrott. Yo time que, anc just pro li íncert politic situation in li munde, noi ne va posser subtener nor movement in un constant fluentie sin catastrofal chocs. Advere yo ne posse vider clarmen que posse esser plu bon por nos: abrupt success sequet de longores de vegetada, o lent ma constant crescentie. Pro to anc si noi"
+       },
+       {
+        "view": 86,
+        "text": "va posser reciver li 500 frs por un annu, noi ne vell dever tro bruscmen elargar nor activitá, ma plu bon retener reserves por posser si necessi restricter nos poc a poc e ne subitmen. Advere tre desirabil it vell esser, si possibil, editer Cosmoglotta chascun mensu, mem in minu nobli vestiment. Elevar li precie de it ne es desirabil. Noi deve prender in calcul que li majorité de nor adherentes es povri homes.",
+        "anchor": "art-86"
+       }
+      ]
      },
      {
       "view": 86,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-86"
+      "text": "Nu, tamen, clari se li question, u reciver li 500 frs. Austria pro li grand expenses por ISA certmen ne posse far necos, tam plu que ili ja expresset desir ye restitution de lor expenses. Moore es mort. Dr. Wanner in Offenbach (Frankfurt a. M.) quam Hebreo e pro li draconic leges in Germania es cautissim. Il nequalmen va posser misser moné ex Germania! Mem si il posse sacrificar alquicos e vole far to. Til nu il anc esset tre caut in ti direction. Apotecario Helldén in Eskilstuna, Svedia esset bon situat. Ma nu il es escartat del apoteca secun li novat leges pro su etá, il have ja 70 annus, e ante poc témpor ha denove maritat se. Do ci reye un „madame“ e yo ne save quant interesse financial madame have ye Occ!"
+     },
+     {
+      "view": 86,
+      "text": "Talmen yo es vermen in un dilemma, quem nominar por agressar le pri un subvention, o „presta“ quel in omni casu es tre incert, ca it reveni alquande?"
      },
      {
       "view": 87,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Nam yo es in contrari con Vos tre skeptic pri li possibilitá ganiar moné per nor developation. Li exemple de Vienna ha monstrat just lu contrari. Noi restat con grand debites, queles noi garantes devet payar poy. Regretabilmen mi propri position desde ti témpor ha fortmen astrictet se. Yo ne have plu labor, e mi pension, antey 170 est. Kr., per pluri restrictiones es nu 90 Kr. Mi marita anc ne have plu li forties anteriori e ne posse ganiar tant per su labor (massage e gymnastica medical). Pluri de mi infantes anc besona subventiones pro mal economic situation, e por continuation de studies. Talmen anc yo ne posse auxiliar li Union financialmen. P. ex. yo ya ne posset ear al linguist-congress in Copenhag solmen pro financial motives. Mi manu ne vell har impedit me.",
       "anchor": "art-87"
      },
      {
+      "view": 87,
+      "text": "Forsan un general appell in Cosmoglotta vell posser trovar per micri subventiones li necessi moné, eventualmen in micri „acties“ à 10–20 frs. Si noi trova 50 persones à 10 frs noi vell haver li necessi capitale. O, proque ya ne li tot summa es necessi strax, un obligation payar chascun mensu p. ex. 5 frs. „à fond perdu“. Naturalmen ti appel ne vell dever esser printat in Cglta self ma sur un folie juntet a tis de queles on posse expecter un auxilie. Esque Vu vermen pensa que it va esser possibil que li Occ.-U. vell posser pos quelc témpor payar mem li micri summa de 40 frs per mensu? Yo ne es cert ca to es possibil sin sacrificies de nor coidealistes. Yo mem ne parla pri li augmentat salarie por Sr F. Yo vell absolut joyar, si yo vell errar! Ma yo ne ha videt null exemple, que un tal puremen idéic movement vell posser exister per se self. Pri li valore del junt collaboration de Sr F con Vos por nor movement yo certmen have li max grand estime e conviction. Li financial question por me naturalmen es un incognit. Yo solmen peti far un tre pessimistic calculation por poy posser attinger un max optimistic resultate, e yo va joyar de tot corde si ti combination va esser possibil!",
+      "segments": [
+       {
+        "view": 87,
+        "text": "Forsan un general appell in Cosmoglotta vell posser trovar per micri subventiones li necessi moné, eventualmen in micri „acties“ à 10–20 frs. Si noi trova 50 persones à 10 frs noi vell haver li necessi capitale. O, proque ya ne li tot summa es necessi strax, un obligation payar chascun mensu p. ex. 5 frs. „à fond perdu“. Naturalmen ti appel ne vell dever esser printat in Cglta self ma sur un"
+       },
+       {
+        "view": 88,
+        "text": "folie juntet a tis de queles on posse expecter un auxilie. Esque Vu vermen pensa que it va esser possibil que li Occ.-U. vell posser pos quelc témpor payar mem li micri summa de 40 frs per mensu? Yo ne es cert ca to es possibil sin sacrificies de nor coidealistes. Yo mem ne parla pri li augmentat salarie por Sr F. Yo vell absolut joyar, si yo vell errar! Ma yo ne ha videt null exemple, que un tal puremen idéic movement vell posser exister per se self. Pri li valore del junt collaboration de Sr F con Vos por nor movement yo certmen have li max grand estime e conviction. Li financial question por me naturalmen es un incognit. Yo solmen peti far un tre pessimistic calculation por poy posser attinger un max optimistic resultate, e yo va joyar de tot corde si ti combination va esser possibil!",
+        "anchor": "art-88"
+       }
+      ]
+     },
+     {
       "view": 88,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-88"
+      "text": "Un „minus“ advere ti combination contene: Nor Centre Copenhag strax va liquidar se, proque Sr F. esset li unic mann quel representat it. Sr […] ya ne fa necos, e li altres esset sive infantes sive passives! Ma to naturalmen ne es essential in comparation con li avantages. — Nu, mi benediction al interprense, ma yo ne posse regretabilmen indicar un fonte de financies."
      },
      {
       "view": 89,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "EW a FL · 21 Nov 36",
       "anchor": "art-89"
      },
      {
+      "view": 89,
+      "text": "Nu li afere IALA! Esque Sr Berger ha ja expedit su lettre o to es solmen un project. Yo trova que li lettre de Dr. H. es plu diplomatic. Adplu li Occ.-U. ya ne ha postulat li publication del articul mentionat per Sr Berger. (Esque Vu es ligat telefonicmen con il?) Quel articul il mentiona? Ti de Julian Prorok, o un nov de Sr Federn pri li conferentie de Copenhag? Sembla me que secun li rapport pri Cop. IALA ne ha fat grand passus adavan in ti conferentie. Ma on ne posse vider un Espophilie in li assistentie de Sra Morris che un Espo-festa! Quam „neutral“ IALA ya posse far conossentie practic con omni movementes do anc con Espo. Si noi vell far un simil festa e invitar Sra M. illa certmen vell anc venir por far comparationes! Un manca che nos in comparation con Espo es li poc practica in parla. Ci Sr Federn es un de nor max bon metoderos. Yo pensa que li practica de usation in Svissia va multissim ganiar per su presentie."
+     },
+     {
+      "view": 89,
+      "text": "Mult plu mal quam li cose IALA sembla me esser nor Pyrrhus-Victorie che ISA. In fact, quó noi ha attinget. On ha instituet un comission in quel nor Sr Pigal etc va collaborar con Dr. Wüster e pluri altri Espistes por far un „vermen international code“. Ti va esser quasi pur latino-anglo-frances de antiquité. It ne va completmen coincider con li fluent modern lingue Occ. Do ne haver grand utilitá por nos! Nam un lingue deve esser autonom in se self si it vole viver, on ne posse viver solmen de latin antiquaglia. Vi LsF! To es li fundamental idé per quel Occ distinge se del altri 400 projectes, per li biologie vivent! — Nu, per ti labores, forsan 10–20 annus on va ligar li laborforties de Sr Pigal in un camp por nos nu totalmen ínutil, e pro li absolut confidentialitá, alias celerie e mystification, nor victorie super li Espo-project va esser ínconosset e Espo posse continuar su propaganda in un altri dominion, e noi es ínpossibilisat posser trumpetar li fiasco de Espo! In omni casu nu nor propaganda deve sempre strax intruder-se in omni locs e organisationes u Espo intra, e pri to noi va saver ex lor presse „Esperanto“ e „Heroldo“. Sequer li presse Espistic e straxissim contra-action deve esser un del max necessi passus. Simil articules in li national presse de omni landes! Plendas public in li presse etc. —",
+      "segments": [
+       {
+        "view": 89,
+        "text": "Mult plu mal quam li cose IALA sembla me esser nor Pyrrhus-Victorie che ISA. In fact, quó noi ha attinget. On ha instituet un comission in quel nor Sr Pigal etc va collaborar con Dr. Wüster e pluri altri Espistes por far un „vermen international"
+       },
+       {
+        "view": 90,
+        "text": "code“. Ti va esser quasi pur latino-anglo-frances de antiquité. It ne va completmen coincider con li fluent modern lingue Occ. Do ne haver grand utilitá por nos! Nam un lingue deve esser autonom in se self si it vole viver, on ne posse viver solmen de latin antiquaglia. Vi LsF! To es li fundamental idé per quel Occ distinge se del altri 400 projectes, per li biologie vivent! — Nu, per ti labores, forsan 10–20 annus on va ligar li laborforties de Sr Pigal in un camp por nos nu totalmen ínutil, e pro li absolut confidentialitá, alias celerie e mystification, nor victorie super li Espo-project va esser ínconosset e Espo posse continuar su propaganda in un altri dominion, e noi es ínpossibilisat posser trumpetar li fiasco de Espo! In omni casu nu nor propaganda deve sempre strax intruder-se in omni locs e organisationes u Espo intra, e pri to noi va saver ex lor presse „Esperanto“ e „Heroldo“. Sequer li presse Espistic e straxissim contra-action deve esser un del max necessi passus. Simil articules in li national presse de omni landes! Plendas public in li presse etc. —",
+        "anchor": "art-90"
+       }
+      ]
+     },
+     {
       "view": 90,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-90"
+      "text": "Pri „recommendation vice decisiones“. It sembla esser necessi, por ne evocar schisma inter historicistes e simplistes in li ortografie question. Noi posse ganiar Jespersen e Novial solmen per dar libertá al simplistes e regularistes. Ma lu sam libertá anc al historicistes. Li publica neutral ne va mult remarcar. E a Espo noi posse bon responder per lor propri du divers dialectes o mem 3–4, si on lee p. ex. li japanes e chines Espo-revues!!"
+     },
+     {
+      "view": 90,
+      "text": "Nu, fine! Cordial salutationes e max bon desires e auspicies al nov espera-lumine sur nor ciel!"
+     },
+     {
+      "view": 90,
+      "text": "Vor sempre devoet E. W.",
+      "signature": true
+     }
+    ]
+   },
+   {
+    "id": "art-91",
+    "view": 91,
+    "title": "A Fred Lagnel · 4 decembre 1936",
+    "authors": [],
+    "ocr": false,
+    "blocks": [
+     {
+      "view": 91,
+      "text": "Tallinn, 4 Dec 1936"
      },
      {
       "view": 91,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-91"
+      "text": "Car Sr Lagnel"
+     },
+     {
+      "view": 91,
+      "text": "Mersí pro Vor curagiosi lettre del 28 Nov. Mey omnicos ear bon. On ne posse tro mult blamar li Vienneses. Li samideanes self, Pigal, Dominger, Hörbiger, Graber nequand ha recivet subventiones, e ili self laborat sempre gratuitmen. Li sol quel volet ganiar moné esset Janotta, ma il esset sin labor pos har esset magistrat de un del Viennes suburbies. Tre bon que noi nu save qualmen on ne deve far por ne cader."
+     },
+     {
+      "view": 91,
+      "text": "Si Vu va posser editar Cglta-Inf. 6 vez per annu inter li cadences de Cglta, to va esser excellent. Nor information del publica pri li evenimentes es vermen defectiv. Vi. Li 27 Oct. yo missat Vos li necrolog de Dr. Kemp. Li 27 Nov. yo recivet li N° Nov-Dec de Cosmoglotta ma sin minimal indication pri ti important fact. Che un regulari functionament del printería it vell dever esser un minimal cose forprender ex li cadre alcun anecdote e composir li necrolog. Yo ha editet Kosmoglott durant 5 annus, e yo save que por to es necessi 1–2 dies ad maxim. It ne vell har causat desavantages, si on vell har recivet li N° de Cosmoglotta al 1–5 Decembre. Nu nor letores recive li information pri Dr. Kemp quar menses pos li fact, do antiquat, e tal retard evoca sovente grav miscomprenses e inconvenienties."
      },
      {
       "view": 92,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "It es por me tre desagreabil esser nominat in li númer del comité de redaction, si li ver responsabil redactor cela se pro divers privat causes. —",
       "anchor": "art-92"
      },
      {
+      "view": 92,
+      "text": "Vu parla pri li action de Fr 10–20, que ili deve esser reimborsat, ma yo pensa chascun presta deve esser retropayat, ca per 10–20 frs, ca per 500 frs in un vez es in principie egal, ma forsan ne tam facil strax payar un grand summa. Ma yo ne vole nullmen mixter me in li comercial coses, quel Vu certmen conosse mult plu bon quam yo, yo solmen fat quelc propositiones proque Vu volet saver mi opinion. — Certmen si Vu trova li 50 membre-protectores quel paya 10 frs. sv. por singul annu, omnicos es bon."
+     },
+     {
+      "view": 92,
+      "text": "Yo va comensar e misser a Sr Federn quam subvention al li unesim preparationes 10 krones sved, quel yo recivet ante poc de un consorte."
+     },
+     {
+      "view": 92,
+      "text": "IALA",
+      "runs": [
+       "",
+       "IALA",
+       ""
+      ]
+     },
+     {
+      "view": 92,
+      "text": "Per li juntet copies Vu vide li efect del action de Sr Berger. Sembla que ili es tre disturbat. Cecil Rhodes ha dit un vez: Omni hom es comprabil, li max efectiv e módic metode es li ambitá. On vole comprar me per honores!"
+     },
+     {
+      "view": 92,
+      "text": "Nu, on va dever posir conditiones, sub quel yo vell prender parte in li labores de IALA."
+     },
+     {
+      "view": 92,
+      "text": "Pos li lettre de Sr B. it sembla superflui misser li lettre de Dr. H. H. Noi posse attender ancor."
+     },
+     {
       "view": 93,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "EW a FL · 4.XII.36",
       "anchor": "art-93"
+     },
+     {
+      "view": 93,
+      "text": "Pri recommendationes e decisiones yo totalmen concordi con Vos. Adplu to es un question del academie self e Sr. B. ya ne es in li academie."
+     },
+     {
+      "view": 93,
+      "text": "Yo mersia Vos pro Vor grand sacrificies, esperosi corage e ínfatigabil energie. Yo crede ye Vos."
+     },
+     {
+      "view": 93,
+      "text": "Li benediction del munde va esser Vor recompensa. —"
+     },
+     {
+      "view": 93,
+      "text": "Yo misse Vos un excision ex nor gazette u esset publicat li decision del australian senat pri creation de un mundlingue. Ples strax far li necessi passus por informar li australian Senat pri Occ e petir nor angles coidealistes informar Vos a quel institution in Anglia ili ha tornat se por posser acter anc ta. To posse esser che favorabil conditiones un extraordinari occasion presentar Occ al governamentes."
+     },
+     {
+      "view": 93,
+      "text": "Yer yo misset Cosmoglotta N° 111, li frances propaganda folie con portret de Sr Nidecker e me, e li verd clave german a Sr Director Peper in Amersfoort (Holland). Ples vider Heroldo de Esperanto N° 7 (902) del 22 Nov. 1936. Li propaganda section de nor organisation deve sempre sequer li Espo jurnales, almen Heroldo e Esperanto. Con IALA e Espo noi deve far quam Soviet Russia „colaborar in li societé de nationes e descomposir li armés per comunistic propaganda“. Che nos to es: „colaborar in IALA e misser nor materiales al Espistes!“"
+     },
+     {
+      "view": 93,
+      "text": "Cordial salutationes de Vor sempre mersiosi"
+     },
+     {
+      "view": 93,
+      "text": "E. W.",
+      "signature": true
      }
     ]
    },
@@ -56255,38 +58570,215 @@
    {
     "id": "art-95",
     "view": 95,
-    "title": "Manuscrites · 95",
+    "title": "Al Institute Occidental in Chapelle · 20 februar 1937",
     "authors": [],
     "ocr": false,
     "blocks": [
      {
       "view": 95,
-      "text": "[Manuscrit · vide li facsimile.]"
+      "text": "Al Institute Occidental Chapelle"
+     },
+     {
+      "view": 95,
+      "text": "20 Febr 37"
+     },
+     {
+      "view": 95,
+      "text": "Car coidealistes e auxiliatores F. L. e I. F."
+     },
+     {
+      "view": 95,
+      "text": "Cordialissim felicitations e bondesires por inauguration del comun labor, quel mey esser fructosi por nos omnes e ne minst anc por Vos self."
+     },
+     {
+      "view": 95,
+      "text": "Regretabilmen R. B. solmen nu ha dat Vos mi articul por publication. Ja de to que es juntet un postscript quel allude al nov invitation de Jespersen al reformat Novial Vu posse vider que it esset scrit bentost pos li Kopenhag conferentie. It es nu quasi plu quam 4 menses! Desde ti témpor ha apparit 3 NN de Cosmoglotta, o almen du, si li unesim esset ja in printa. To sembla me ínpossibil. Samli mi necrolog pri Kemp apparit solmen nu, durant que yo hat scrit it 2 semanes pos li morte. It sembla me que ti lentitá deve esser reformat. R. B. retene tro long li articules. Tre impedient es anc li fact que Cglta appare solmen pos 2 menses. Yo ne save quo es plu bon elegant equipa o sovent apparition e actualitá. Li max bon diné ne gusta, si li servit delicatesses ha devenit frigid e sicc! E si un response a un articul apparit in un revue appari un demi-annu pos it! Naturalmen nu noi ne posse publicar li articul e to es damage proque noi talmen totalmen ne responde a ti vermen injuriant articul de Sr Ahlstedt. On va pensar que noi vole ignorar ti articul!"
      },
      {
       "view": 96,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Forsan on posse expedir mi articul al autores del occidentalisat Novial, (ev. anc a Prof. Jesp.) por conossentie e indication que noi ne responde publicmen, proque noi vole evitar omni polemica inter nor movementes, queles es natural alliates.",
       "anchor": "art-96"
      },
      {
+      "view": 96,
+      "text": "Vu scri in Vor lettre que Vu juncte un circulare de E. P. e Wü. Ma in ti lettre it ne esset includet. Forsan Vu ha misset it sub separat covriment. Tande yo va reciver it deman. It va esser interessant quel effecte it va haver. Esque Wüster ha anc subscrit ti circulare?!!"
+     },
+     {
+      "view": 96,
+      "text": "Li lettre de Prof Martinet clarmen monstra Vos que li scientistes in generale ne subtene li historic scrition, til nu ni un sol de ili ha expresset su opinion in favor de it. To pensa solmen nor docti doctores i.e. tis quel bon conosse L. A. e F. e pensa que to es suficent. Quasi omnes con queles yo hat occasion parlar o comunicar desira mult plu grand simplicitá in ortografie e regularitá, ili mem ne abhorre un cert skematism. Si do noi vole pleser a ili per li rigoros AF ortografie, to es un fals speculation. Li pur scientistes es por simplification. Yo ne di que pri un rigoros simplification ili es plu competent quam noi self, ma yo sublinea quel es li ver statu del linguistes!"
+     },
+     {
+      "view": 96,
+      "text": "Pro un tal diferent statu in nor ranges mi position in IALA es tre desfacil. It es clar que che un tal installation del scientistes e omni altri systemas nor position ta es quasi isolat nam anc nor alliat Jespersen es por simplification. Pro to nu va esser un dualism. Cosmoglotta e nor official scrites va esser scrit secun AF e noi in IALA, queles labora pri un futur L. I. clarmen ne posse proposir un ortografie de Metusalem! Do yo deve dar li exemples in li simplificat form. To es anc necessi por mantener li alliantie con J. Yo es vermen inter Scylla e Charybdis. Li vienneses denove scri pri necessitá del hist. ort. Janotta mem prepara un nov edition de su cursu, quel visibilmen va esser subventionat del Viennes Club Progress!",
+      "segments": [
+       {
+        "view": 96,
+        "text": "Pro un tal diferent statu in nor ranges"
+       },
+       {
+        "view": 97,
+        "text": "mi position in IALA es tre desfacil. It es clar que che un tal installation del scientistes e omni altri systemas nor position ta es quasi isolat nam anc nor alliat Jespersen es por simplification. Pro to nu va esser un dualism. Cosmoglotta e nor official scrites va esser scrit secun AF e noi in IALA, queles labora pri un futur L. I. clarmen ne posse proposir un ortografie de Metusalem! Do yo deve dar li exemples in li simplificat form. To es anc necessi por mantener li alliantie con J. Yo es vermen inter Scylla e Charybdis. Li vienneses denove scri pri necessitá del hist. ort. Janotta mem prepara un nov edition de su cursu, quel visibilmen va esser subventionat del Viennes Club Progress!",
+        "anchor": "art-97"
+       }
+      ]
+     },
+     {
       "view": 97,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-97"
+      "text": "Un mal situation! Absolut parallel a Tchiang Kai-shek! Ma il have moné! e yo ne! Un dictator sin armé es un nonsens! E li rol de un rey à la Victor Emanuel III ne plese me nullmen. Tande plu bon totalmen retirar se, ma qui tande va reyer che nos? Janotta?"
+     },
+     {
+      "view": 97,
+      "text": "It es ya un nonsens, noi labora por li futuritá e acroca nos a obsolet traditiones. Ja unvez li tactica de Vienna (J et P.) ha productet un schisma e un horribil stagnation e desconcentrie de nor movement. Esque vermen nor simplificat ortografie es talmen revolutionari, que on ne posse reconosser li originari formes? Adplu un armé de solmen generales sin soldates es li atribut del central american republicas! E soldates noi nequand va haver si noi postula de ili li conossenties del officeres!",
+      "segments": [
+       {
+        "view": 97,
+        "text": "It es ya un nonsens, noi labora por li futuritá e acroca nos a obsolet traditiones. Ja unvez li tactica de Vienna (J et P.) ha productet un schisma e un horribil stagnation e desconcentrie de nor movement. Esque vermen nor simplificat ortografie es talmen revolutionari, que on ne posse reconosser li originari formes? Adplu un armé de solmen"
+       },
+       {
+        "view": 98,
+        "text": "generales sin soldates es li atribut del central american republicas! E soldates noi nequand va haver si noi postula de ili li conossenties del officeres!",
+        "anchor": "art-98"
+       }
+      ]
      },
      {
       "view": 98,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-98"
+      "text": "Espo victe per li masses. On ne mey obliviar Constantin, quel dat al armé li standardes con cruce!"
+     },
+     {
+      "view": 98,
+      "text": "Nu, noi mey atender ancor un poc por audir quo va dir li altri scientistes e li ingenieros!"
+     },
+     {
+      "view": 98,
+      "text": "Yo juncte ci li comensa de un corespondentie con Debrunner. Pos har scrit le anc mi opinion yo va misser Vos un copie. It esset necessi ganiar témpor."
+     },
+     {
+      "view": 98,
+      "text": "Pri lexico",
+      "runs": [
+       "",
+       "Pri lexico",
+       ""
+      ]
+     },
+     {
+      "view": 98,
+      "text": "Yo ne comprende pro quo ne usar simplicmen li tiré: construct-er, -ibil, --itá, sam quam in Radicarium?"
+     },
+     {
+      "view": 98,
+      "text": "Pri editiones",
+      "runs": [
+       "",
+       "Pri editiones",
+       ""
+      ]
+     },
+     {
+      "view": 98,
+      "text": "Yo sempre desira reciver almen un exemplare de omni editiones in o pri Occ. Esque on ne posse indicar to in „Informationes“? Til nu yo ne ha recivet un lexico Tchec-Occ. de Kj. Py. Šv. Solmen Vor exemplare. Por simplificar li cose e economisar post-custas, yo va retener ti exemplare che me e peti Vos scrir it in mi conto in Chapelle. Vu ya posse reciver ti „slovník“ del editores ye rabatt precie."
+     },
+     {
+      "view": 98,
+      "text": "Sr Géza Hont e Krogstad ha recivet de me un partie de cadernes de Kosmoglott e un avis payar a Chapelle. Ples informar me pos quelc témpor ca ili ha payat o ne."
      },
      {
       "view": 99,
-      "text": "[Manuscrit · vide li facsimile.]",
+      "text": "Yo vell desirar reciver anc un exemplare del lettre polygrafat al linguistes.",
       "anchor": "art-99"
      },
      {
+      "view": 99,
+      "text": "Ancor Debrunner",
+      "runs": [
+       "",
+       "Ancor Debrunner",
+       ""
+      ]
+     },
+     {
+      "view": 99,
+      "text": "Su confession que il ha collaborat durant annus con li espistes es un excellent trump contra le in nor manus! Con nos il ne ha collaborat! To yo va sublinear le! Il va grattar su cap pro su diplomatic misvia!"
+     },
+     {
+      "view": 99,
+      "text": "OAC 12",
+      "runs": [
+       "",
+       "OAC 12",
+       ""
+      ]
+     },
+     {
+      "view": 99,
+      "text": "Etc. Yo vell proposir que on mey misser ti circulare anc con li articul de Dr. Ho a Sra Morris quel certmen va transdar to a IALA. Nu ya li organisation es concentrat in Brussel. It vell esser tre bon si ili recive tal circulare. To monstra de nor parte collaboration e ultra to linguistic labor fat."
+     },
+     {
+      "view": 99,
+      "text": "Un remarca pri li duplic negation e altri linguistics",
+      "runs": [
+       "",
+       "Un remarca pri li duplic negation e altri linguistics",
+       ""
+      ]
+     },
+     {
+      "view": 99,
+      "text": "Yo evita scrir li duplic negation si in li comensa ja es usat un negativ parol, ma sempre si un negativ pronomin o adverb sta in avan. P. ex. „nequi save u il es“, ma „yo ne conosse nequem,“ etc."
+     },
+     {
+      "view": 99,
+      "text": "Ne montanie ma montania = Gebirge (Bergland)"
+     },
+     {
+      "view": 99,
+      "text": "Yo pensa que abstener es plu bon quam abstiner. In omni lingues rom. germ e slavic es conservat li coherentie con tener! Adplu es un diferentie inter abstinentie e abstention. E qualmen derivar li ultim parol de abstiner. Yo save it es in Radicarium, ma yo ne save proquó retropussar li nov usa."
+     },
+     {
+      "view": 99,
+      "text": "Pri li „principies“ a sequer in li lexico de Occ., yo vell plu bon usar li parol „directives“ nam in un vivent cose on ne posse sempre sequer rigid „principies“, quam un tren sur reles, ma plu quam un aeroplan quel secue li compass (bussola) e direction, ma evita montes o altri impedimentes per far un micri deturn. P. ex. si advere abstener ne es rectmen e regularimen derivabil de tener proque noi in Occ ne possede un suffix abs, ma por li psychologie del aprendent li connex es certmen totalmen clar quasi per instincte e solmen pedantes vell trovar ci desfacilitás ne existent. Sempre ancor on pensa tro logic-mecanicmen.",
+      "segments": [
+       {
+        "view": 99,
+        "text": "Pri li „principies“ a sequer in li lexico de Occ., yo"
+       },
+       {
+        "view": 100,
+        "text": "vell plu bon usar li parol „directives“ nam in un vivent cose on ne posse sempre sequer rigid „principies“, quam un tren sur reles, ma plu quam un aeroplan quel secue li compass (bussola) e direction, ma evita montes o altri impedimentes per far un micri deturn. P. ex. si advere abstener ne es rectmen e regularimen derivabil de tener proque noi in Occ ne possede un suffix abs, ma por li psychologie del aprendent li connex es certmen totalmen clar quasi per instincte e solmen pedantes vell trovar ci desfacilitás ne existent. Sempre ancor on pensa tro logic-mecanicmen.",
+        "anchor": "art-100"
+       }
+      ]
+     },
+     {
       "view": 100,
-      "text": "[Manuscrit · vide li facsimile.]",
-      "anchor": "art-100"
+      "text": "Si on adopte li principie de Podobský §7 B (4) on ne va posser subtener li historic scrition con assimilation quel es absolutmen irregulari, adplu noi have li exemple del hispan."
+     },
+     {
+      "view": 100,
+      "text": "In coses lingual on deve plu fider al instincte quam a mecanic skematism. Li arte consiste in adaptar li schema al vive. Arte es combination de instincte, intuition e intelligentie."
+     },
+     {
+      "view": 100,
+      "text": "A.F.L. „esperar“ genite [?] esperabil ne esperibil."
+     },
+     {
+      "view": 100,
+      "text": "Cordialissim salutationes"
+     },
+     {
+      "view": 100,
+      "text": "Vor sempre mersiosi"
+     },
+     {
+      "view": 100,
+      "text": "E. W.",
+      "signature": true
+     },
+     {
+      "view": 100,
+      "text": "N° 1, 1922 e 1923 ne es recivibil plu ma existe ancor un minim de plen collectiones 1922, custa 6 frs adminim. 1923 ne vendibil.",
+      "footnote": true
      }
     ]
    }
@@ -56316,7 +58808,7 @@
     ]
    },
    {
-    "article": "art-2",
+    "article": "art-1",
     "page": "p-2",
     "status": "reviewed",
     "points": [
@@ -56336,10 +58828,11 @@
       10,
       990
      ]
-    ]
+    ],
+    "anchor": "art-2"
    },
    {
-    "article": "art-2",
+    "article": "art-1",
     "page": "p-3",
     "status": "reviewed",
     "points": [
@@ -56363,7 +58856,7 @@
     "anchor": "art-3"
    },
    {
-    "article": "art-2",
+    "article": "art-4",
     "page": "p-4",
     "status": "reviewed",
     "points": [
@@ -56383,11 +58876,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-4"
+    ]
    },
    {
-    "article": "art-2",
+    "article": "art-5",
     "page": "p-5",
     "status": "reviewed",
     "points": [
@@ -56407,11 +58899,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-5"
+    ]
    },
    {
-    "article": "art-2",
+    "article": "art-6",
     "page": "p-6",
     "status": "reviewed",
     "points": [
@@ -56431,11 +58922,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-6"
+    ]
    },
    {
-    "article": "art-2",
+    "article": "art-6",
     "page": "p-7",
     "status": "reviewed",
     "points": [
@@ -56459,7 +58949,7 @@
     "anchor": "art-7"
    },
    {
-    "article": "art-2",
+    "article": "art-8",
     "page": "p-8",
     "status": "reviewed",
     "points": [
@@ -56479,11 +58969,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-8"
+    ]
    },
    {
-    "article": "art-2",
+    "article": "art-8",
     "page": "p-9",
     "status": "reviewed",
     "points": [
@@ -56507,7 +58996,7 @@
     "anchor": "art-9"
    },
    {
-    "article": "art-2",
+    "article": "art-10",
     "page": "p-10",
     "status": "reviewed",
     "points": [
@@ -56527,8 +59016,7 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-10"
+    ]
    },
    {
     "article": "art-11",
@@ -56577,7 +59065,7 @@
     ]
    },
    {
-    "article": "art-12",
+    "article": "art-13",
     "page": "p-13",
     "status": "reviewed",
     "points": [
@@ -56597,11 +59085,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-13"
+    ]
    },
    {
-    "article": "art-12",
+    "article": "art-13",
     "page": "p-14",
     "status": "reviewed",
     "points": [
@@ -56625,7 +59112,7 @@
     "anchor": "art-14"
    },
    {
-    "article": "art-12",
+    "article": "art-13",
     "page": "p-15",
     "status": "reviewed",
     "points": [
@@ -56649,7 +59136,7 @@
     "anchor": "art-15"
    },
    {
-    "article": "art-12",
+    "article": "art-16",
     "page": "p-16",
     "status": "reviewed",
     "points": [
@@ -56669,11 +59156,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-16"
+    ]
    },
    {
-    "article": "art-12",
+    "article": "art-16",
     "page": "p-17",
     "status": "reviewed",
     "points": [
@@ -56697,7 +59183,7 @@
     "anchor": "art-17"
    },
    {
-    "article": "art-12",
+    "article": "art-18",
     "page": "p-18",
     "status": "reviewed",
     "points": [
@@ -56717,11 +59203,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-18"
+    ]
    },
    {
-    "article": "art-12",
+    "article": "art-18",
     "page": "p-19",
     "status": "reviewed",
     "points": [
@@ -56745,7 +59230,7 @@
     "anchor": "art-19"
    },
    {
-    "article": "art-12",
+    "article": "art-18",
     "page": "p-20",
     "status": "reviewed",
     "points": [
@@ -56769,7 +59254,7 @@
     "anchor": "art-20"
    },
    {
-    "article": "art-12",
+    "article": "art-18",
     "page": "p-21",
     "status": "reviewed",
     "points": [
@@ -56793,7 +59278,7 @@
     "anchor": "art-21"
    },
    {
-    "article": "art-12",
+    "article": "art-22",
     "page": "p-22",
     "status": "reviewed",
     "points": [
@@ -56813,8 +59298,7 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-22"
+    ]
    },
    {
     "article": "art-23",
@@ -56934,7 +59418,7 @@
     "anchor": "art-27"
    },
    {
-    "article": "art-26",
+    "article": "art-28",
     "page": "p-28",
     "status": "reviewed",
     "points": [
@@ -56954,11 +59438,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-28"
+    ]
    },
    {
-    "article": "art-26",
+    "article": "art-28",
     "page": "p-29",
     "status": "reviewed",
     "points": [
@@ -56982,7 +59465,7 @@
     "anchor": "art-29"
    },
    {
-    "article": "art-26",
+    "article": "art-28",
     "page": "p-30",
     "status": "reviewed",
     "points": [
@@ -57006,7 +59489,7 @@
     "anchor": "art-30"
    },
    {
-    "article": "art-26",
+    "article": "art-28",
     "page": "p-31",
     "status": "reviewed",
     "points": [
@@ -57030,7 +59513,7 @@
     "anchor": "art-31"
    },
    {
-    "article": "art-26",
+    "article": "art-32",
     "page": "p-32",
     "status": "reviewed",
     "points": [
@@ -57050,11 +59533,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-32"
+    ]
    },
    {
-    "article": "art-26",
+    "article": "art-33",
     "page": "p-33",
     "status": "reviewed",
     "points": [
@@ -57074,11 +59556,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-33"
+    ]
    },
    {
-    "article": "art-26",
+    "article": "art-33",
     "page": "p-34",
     "status": "reviewed",
     "points": [
@@ -57220,7 +59701,7 @@
     "anchor": "art-39"
    },
    {
-    "article": "art-36",
+    "article": "art-40",
     "page": "p-40",
     "status": "reviewed",
     "points": [
@@ -57240,11 +59721,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-40"
+    ]
    },
    {
-    "article": "art-36",
+    "article": "art-40",
     "page": "p-41",
     "status": "reviewed",
     "points": [
@@ -57268,7 +59748,7 @@
     "anchor": "art-41"
    },
    {
-    "article": "art-36",
+    "article": "art-40",
     "page": "p-42",
     "status": "reviewed",
     "points": [
@@ -57292,7 +59772,7 @@
     "anchor": "art-42"
    },
    {
-    "article": "art-36",
+    "article": "art-40",
     "page": "p-43",
     "status": "reviewed",
     "points": [
@@ -57316,7 +59796,7 @@
     "anchor": "art-43"
    },
    {
-    "article": "art-36",
+    "article": "art-44",
     "page": "p-44",
     "status": "reviewed",
     "points": [
@@ -57336,11 +59816,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-44"
+    ]
    },
    {
-    "article": "art-36",
+    "article": "art-44",
     "page": "p-45",
     "status": "reviewed",
     "points": [
@@ -57364,7 +59843,7 @@
     "anchor": "art-45"
    },
    {
-    "article": "art-36",
+    "article": "art-44",
     "page": "p-46",
     "status": "reviewed",
     "points": [
@@ -57388,7 +59867,7 @@
     "anchor": "art-46"
    },
    {
-    "article": "art-36",
+    "article": "art-44",
     "page": "p-47",
     "status": "reviewed",
     "points": [
@@ -57412,7 +59891,7 @@
     "anchor": "art-47"
    },
    {
-    "article": "art-36",
+    "article": "art-48",
     "page": "p-48",
     "status": "reviewed",
     "points": [
@@ -57432,11 +59911,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-48"
+    ]
    },
    {
-    "article": "art-36",
+    "article": "art-49",
     "page": "p-49",
     "status": "reviewed",
     "points": [
@@ -57456,11 +59934,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-49"
+    ]
    },
    {
-    "article": "art-36",
+    "article": "art-49",
     "page": "p-50",
     "status": "reviewed",
     "points": [
@@ -57484,7 +59961,7 @@
     "anchor": "art-50"
    },
    {
-    "article": "art-36",
+    "article": "art-49",
     "page": "p-51",
     "status": "reviewed",
     "points": [
@@ -57508,7 +59985,7 @@
     "anchor": "art-51"
    },
    {
-    "article": "art-36",
+    "article": "art-49",
     "page": "p-52",
     "status": "reviewed",
     "points": [
@@ -57532,7 +60009,7 @@
     "anchor": "art-52"
    },
    {
-    "article": "art-36",
+    "article": "art-53",
     "page": "p-53",
     "status": "reviewed",
     "points": [
@@ -57552,11 +60029,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-53"
+    ]
    },
    {
-    "article": "art-36",
+    "article": "art-53",
     "page": "p-54",
     "status": "reviewed",
     "points": [
@@ -57580,7 +60056,7 @@
     "anchor": "art-54"
    },
    {
-    "article": "art-36",
+    "article": "art-55",
     "page": "p-55",
     "status": "reviewed",
     "points": [
@@ -57600,11 +60076,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-55"
+    ]
    },
    {
-    "article": "art-36",
+    "article": "art-55",
     "page": "p-56",
     "status": "reviewed",
     "points": [
@@ -57790,7 +60265,7 @@
     "anchor": "art-63"
    },
    {
-    "article": "art-62",
+    "article": "art-64",
     "page": "p-64",
     "status": "reviewed",
     "points": [
@@ -57810,11 +60285,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-64"
+    ]
    },
    {
-    "article": "art-62",
+    "article": "art-65",
     "page": "p-65",
     "status": "reviewed",
     "points": [
@@ -57834,11 +60308,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-65"
+    ]
    },
    {
-    "article": "art-62",
+    "article": "art-66",
     "page": "p-66",
     "status": "reviewed",
     "points": [
@@ -57858,11 +60331,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-66"
+    ]
    },
    {
-    "article": "art-62",
+    "article": "art-66",
     "page": "p-67",
     "status": "reviewed",
     "points": [
@@ -57886,7 +60358,7 @@
     "anchor": "art-67"
    },
    {
-    "article": "art-62",
+    "article": "art-68",
     "page": "p-68",
     "status": "reviewed",
     "points": [
@@ -57906,11 +60378,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-68"
+    ]
    },
    {
-    "article": "art-62",
+    "article": "art-69",
     "page": "p-69",
     "status": "reviewed",
     "points": [
@@ -57930,11 +60401,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-69"
+    ]
    },
    {
-    "article": "art-62",
+    "article": "art-69",
     "page": "p-70",
     "status": "reviewed",
     "points": [
@@ -58051,7 +60521,7 @@
     "anchor": "art-74"
    },
    {
-    "article": "art-73",
+    "article": "art-75",
     "page": "p-75",
     "status": "reviewed",
     "points": [
@@ -58071,11 +60541,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-75"
+    ]
    },
    {
-    "article": "art-73",
+    "article": "art-75",
     "page": "p-76",
     "status": "reviewed",
     "points": [
@@ -58287,7 +60756,7 @@
     "anchor": "art-84"
    },
    {
-    "article": "art-83",
+    "article": "art-85",
     "page": "p-85",
     "status": "reviewed",
     "points": [
@@ -58307,11 +60776,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-85"
+    ]
    },
    {
-    "article": "art-83",
+    "article": "art-85",
     "page": "p-86",
     "status": "reviewed",
     "points": [
@@ -58335,7 +60803,7 @@
     "anchor": "art-86"
    },
    {
-    "article": "art-83",
+    "article": "art-85",
     "page": "p-87",
     "status": "reviewed",
     "points": [
@@ -58359,7 +60827,7 @@
     "anchor": "art-87"
    },
    {
-    "article": "art-83",
+    "article": "art-85",
     "page": "p-88",
     "status": "reviewed",
     "points": [
@@ -58383,7 +60851,7 @@
     "anchor": "art-88"
    },
    {
-    "article": "art-83",
+    "article": "art-85",
     "page": "p-89",
     "status": "reviewed",
     "points": [
@@ -58407,7 +60875,7 @@
     "anchor": "art-89"
    },
    {
-    "article": "art-83",
+    "article": "art-85",
     "page": "p-90",
     "status": "reviewed",
     "points": [
@@ -58431,7 +60899,7 @@
     "anchor": "art-90"
    },
    {
-    "article": "art-83",
+    "article": "art-91",
     "page": "p-91",
     "status": "reviewed",
     "points": [
@@ -58451,11 +60919,10 @@
       10,
       990
      ]
-    ],
-    "anchor": "art-91"
+    ]
    },
    {
-    "article": "art-83",
+    "article": "art-91",
     "page": "p-92",
     "status": "reviewed",
     "points": [
@@ -58479,7 +60946,7 @@
     "anchor": "art-92"
    },
    {
-    "article": "art-83",
+    "article": "art-91",
     "page": "p-93",
     "status": "reviewed",
     "points": [
@@ -58670,77 +61137,52 @@
    }
   ],
   "aliases": {
-   "art-3": "art-2",
-   "art-4": "art-2",
-   "art-5": "art-2",
-   "art-6": "art-2",
-   "art-7": "art-2",
-   "art-8": "art-2",
-   "art-9": "art-2",
-   "art-10": "art-2",
-   "art-13": "art-12",
-   "art-14": "art-12",
-   "art-15": "art-12",
-   "art-16": "art-12",
-   "art-17": "art-12",
-   "art-18": "art-12",
-   "art-19": "art-12",
-   "art-20": "art-12",
-   "art-21": "art-12",
-   "art-22": "art-12",
+   "art-2": "art-1",
+   "art-3": "art-1",
+   "art-7": "art-6",
+   "art-9": "art-8",
+   "art-14": "art-13",
+   "art-15": "art-13",
+   "art-17": "art-16",
+   "art-19": "art-18",
+   "art-20": "art-18",
+   "art-21": "art-18",
    "art-25": "art-24",
    "art-27": "art-26",
-   "art-28": "art-26",
-   "art-29": "art-26",
-   "art-30": "art-26",
-   "art-31": "art-26",
-   "art-32": "art-26",
-   "art-33": "art-26",
-   "art-34": "art-26",
+   "art-29": "art-28",
+   "art-30": "art-28",
+   "art-31": "art-28",
+   "art-34": "art-33",
    "art-37": "art-36",
    "art-38": "art-36",
    "art-39": "art-36",
-   "art-40": "art-36",
-   "art-41": "art-36",
-   "art-42": "art-36",
-   "art-43": "art-36",
-   "art-44": "art-36",
-   "art-45": "art-36",
-   "art-46": "art-36",
-   "art-47": "art-36",
-   "art-48": "art-36",
-   "art-49": "art-36",
-   "art-50": "art-36",
-   "art-51": "art-36",
-   "art-52": "art-36",
-   "art-53": "art-36",
-   "art-54": "art-36",
-   "art-55": "art-36",
-   "art-56": "art-36",
+   "art-41": "art-40",
+   "art-42": "art-40",
+   "art-43": "art-40",
+   "art-45": "art-44",
+   "art-46": "art-44",
+   "art-47": "art-44",
+   "art-50": "art-49",
+   "art-51": "art-49",
+   "art-52": "art-49",
+   "art-54": "art-53",
+   "art-56": "art-55",
    "art-63": "art-62",
-   "art-64": "art-62",
-   "art-65": "art-62",
-   "art-66": "art-62",
-   "art-67": "art-62",
-   "art-68": "art-62",
-   "art-69": "art-62",
-   "art-70": "art-62",
+   "art-67": "art-66",
+   "art-70": "art-69",
    "art-74": "art-73",
-   "art-75": "art-73",
-   "art-76": "art-73",
+   "art-76": "art-75",
    "art-78": "art-77",
    "art-80": "art-79",
    "art-81": "art-79",
    "art-84": "art-83",
-   "art-85": "art-83",
-   "art-86": "art-83",
-   "art-87": "art-83",
-   "art-88": "art-83",
-   "art-89": "art-83",
-   "art-90": "art-83",
-   "art-91": "art-83",
-   "art-92": "art-83",
-   "art-93": "art-83",
+   "art-86": "art-85",
+   "art-87": "art-85",
+   "art-88": "art-85",
+   "art-89": "art-85",
+   "art-90": "art-85",
+   "art-92": "art-91",
+   "art-93": "art-91",
    "art-96": "art-95",
    "art-97": "art-95",
    "art-98": "art-95",
@@ -58749,8 +61191,8 @@
   },
   "path": "/biblioteca/lettres-in-occidental/",
   "pagesAsArticles": true,
-  "status": "OCR partialmen reviset",
-  "notice": "Li epistoles dactilografat ha esset reviset. Por li manuscrites e li passus íncert, ples consultar li facsimile."
+  "status": "Transcrition reviset",
+  "notice": "Li manuscrites es transcrit secun li facsimiles. […] indica un lacune e [?] un letura íncert. Li notas marginal e li post-scrites se trova in fine de chascun lettre."
  },
  "lib-letura-international": {
   "articles": [
