@@ -1,5 +1,7 @@
 # Suivi de l’expérimentation
 
+> **Archive du projet.** Ce document conserve les observations et les commandes de l’époque. Pour l’état actuel, consulter le [README](../../README.md), les [tâches en cours](../TODO.md) et la [procédure de publication sur main](../../PUBLICATION.md).
+
 ## Faisabilité — 12 décembre 2026
 
 Les transcriptions HTML des quatre pilotes sont disponibles. A 38, A 100 et B 1 ont une page dans l’édition mdBook d’Occidental-lang.com. A 158 est accessible sous sa notice individuelle PBworks. Le portail Occidental-lang.com annonce une orthographe actualisée et PBworks affiche une mention d’usage non commercial.
@@ -214,4 +216,4 @@ Ajout de 28 numéros de 1951 à 1972, du n° 326 de 2020 et de trois numéros de
 
 ## Bibliothèque thématique
 
-Les 110 fichiers du répertoire resources sont répertoriés. Les 69 PDF supplémentaires donnent 1 623 vues, dont 191 redressées. Le texte parallèle de Žalosti complète le fac-similé. Les 40 fichiers de périodiques sont accessibles avec 37 renvois aux numéros déjà publiés. Les ouvrages restent en dehors du tableau historique et des décomptes de la presse. Voir [le bilan éditorial](sources/annotations/biblioteca.md).
+Les 110 fichiers du répertoire resources sont répertoriés. Les 69 PDF supplémentaires donnent 1 623 vues, dont 191 redressées. Le texte parallèle de Žalosti complète le fac-similé. Les 40 fichiers de périodiques sont accessibles avec 37 renvois aux numéros déjà publiés. Les ouvrages restent en dehors du tableau historique et des décomptes de la presse. Voir [le bilan éditorial](../../sources/annotations/biblioteca.md).

@@ -1,9 +1,26 @@
 # Sources documentaires
 
+## État des transcriptions
+
+Les relevés de collation décrivent les exemplaires consultés et les méthodes utilisées à chaque étape. Pour retrouver le texte affiché, suivre également les corrections intervenues après l’import. Les mentions de première lecture ou d’OCR provisoire dans les anciens relevés décrivent la version examinée à cette date. Une relecture ne garantit pas une transcription diplomatique.
+
+| Corpus | État actuel et origine des corrections |
+| --- | --- |
+| Kosmoglott | Après le [premier relevé OCR](sources/annotations/kosmoglott-ocr.md), les 22 fascicules disponibles des n° 1 à 32 ont été [repris sur les PDF](sources/annotations/kosmoglott/README.md). Les n° 33 à 37 figurent dans la seconde lecture. A 13 et A 15 restent sans exemplaire identifié. |
+| Séries A et B | Les [regroupements d’articles](data/article_groups.json) préservent les anciennes ancres. Les [premières transcriptions](sources/annotations/lectura-revision.md) des B 100 à B 107 ont été relues. La vue 4 de B 105 est le verso sans texte propre du feuillet. |
+| Suppléments | Les [relevés des suppléments](sources/annotations/supplements.md) distinguent les textes de 1926, les 60 pages des suppléments 7 à 11 de 1927, les encarts A 92 à A 94 et A 110, les annexes de la série B et le complément de 162. Les corrections sont réparties entre [les données des suppléments](data/supplements.json), le dossier Kosmoglott et [le plan du n° 162](sources/annotations/cg162_articles.json). |
+| Revues suisses | Les [34 relevés par fascicule](sources/annotations/helvetia/) précisent le découpage, les textes et les renvois de la version révisée. Les zones de lecture restent approximatives. |
+| Cosmoglotta de 1951 à 1972 | Les [plans par article](sources/annotations/continuation.md) couvrent les 28 numéros retenus. Les notes conservent leurs folios et les liens antérieurs restent accessibles. |
+| Seconde lecture | Le [relevé de relecture](sources/annotations/relectures.md) documente 25 numéros (A 33 à A 37, B 100 à B 107, n° 326 et 331 à 338, Comunité 1 à 3) et 57 ouvrages. Les [textes et zones révisés](data/relectures.json) s’appliquent après les imports et avant l’indexation. |
+
+Le [rapport sur les textes en regard](sources/annotations/presentation-comparaisons.md) explique quand réunir les colonnes d’un même article et quand maintenir une comparaison. Le [guide de maintenance](docs/maintenance.md) indique les commandes par collection. Les [lacunes à examiner](docs/TODO.md) sont suivies séparément.
+
+**Accès direct** · [Textes et bibliographie](#textes-et-bibliographie) · [Fac-similés](#fac-similés) · [Revues suisses](#helvetia-et-svissia) · [Éditions modernes et IE-Munde](#cosmoglotta-moderne-et-ie-munde) · [Salute, Jonathan!](#salute-jonathan) · [Après 1950](#cosmoglotta-après-1950-et-cosmoglotta-comunité) · [Bibliothèque](#libres-e-documentes) · [Narod](#cosmoglotta-de-2000-à-2004)
+
 ## Textes et bibliographie
 
 - Le fonds numérisé de la série A à l’ÖNB couvre 1922–1950. Le plan de parution imprimé identifie les fascicules de Kosmoglott, leurs huit numéros doubles et les dates d’A 13 et A 15. [Catalogue ÖNB](https://webarchiv.onb.ac.at/web/20160503095430/http%3A/www.onb.ac.at/sammlungen/plansprachen/19056.htm), [plan de parution](https://web.archive.org/web/20210415025601/https://anno.onb.ac.at/cgi-content/anno-plus?aid=e0g&datum=1922&page=73&size=45).
-- Pour A 1, PBworks publie une transcription partielle. Pour A 32 à A 37, le texte publié est celui des six suppléments en Occidental. Les autres numéros de Kosmoglott sont consultables dans les PDF disponibles. [Index PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage), [premier fascicule](https://cosmoglotta.pbworks.com/Kosmoglott-001).
+- Pour A 1, PBworks publie une transcription partielle. Pour A 32 à A 37, PBworks fournit le texte des six suppléments en Occidental. Les transcriptions du corps des fascicules disponibles ont été complétées à partir des PDF. [Index PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage), [premier fascicule](https://cosmoglotta.pbworks.com/Kosmoglott-001).
 - Les notices d’A 13 et A 15 signalent les lacunes du fonds numérisé. Princeton recense un ensemble papier de février 1922 à décembre 1923. Son inventaire ne précise pas quels fascicules de 1923 sont présents. [Inventaire de l’Auxiliary Language Collection, notice 80](https://static-prod.lib.princeton.edu/visual_materials/Misc/Bib.9604465.Auxiliary.Language.Collection.pdf#page=20).
 
 - A 38, A 100 et B 1 proviennent des pages individuelles d’Occidental-lang.com. Le [Plan de Aparition](https://occidental-lang.com/cosmoglotta/planDeAparition.html) distingue A 38 de son supplément nº 7 et référence A 100 à côté de B 1. [A 38](https://occidental-lang.com/cosmoglotta/nro/038.html), [A 100](https://occidental-lang.com/cosmoglotta/nro/100.html), [B 1](https://occidental-lang.com/cosmoglotta/nro/B-001.html).
@@ -137,19 +154,23 @@ Le thème KBooks a été lu dans la copie locale au commit `edab71f`. Le rapproc
 
 Les [fac-similés de l’ÖNB](https://anno.onb.ac.at/cgi-content/anno-plus?aid=e1e&) sont référencés avec leur manifeste IIIF, la notice de la bibliothèque et l’URL originale de chaque image. Les deux numéros de 1928 sont réunis dans [Svissia](https://data.onb.ac.at/rep/10265CB9). Le corpus de 1929 à 1933 comprend 32 fascicules de Helvetia. Le volume de mai 1929 inclut juin. Les numéros 8, 10 et 11 sont absents des sources consultées.
 
-Les [14 transcriptions PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage) s’arrêtent en cours de fascicule en juillet–août 1930. Elles sont complétées par une lecture provisoire, vue par vue, avec Windows OCR. Voir le [relevé de collation](sources/annotations/helvetia.md) et les métadonnées de [chaque numéro](data/helvetia.json). Les onze renvois dans l’index des auteurs comprennent deux traductions. L’attribution des articles reste partielle.
+Les [14 transcriptions PBworks](https://cosmoglotta.pbworks.com/w/page/130687236/FrontPage) s’arrêtent en cours de fascicule en juillet–août 1930. La première lecture complémentaire par Windows OCR a servi à la révision par article des 34 fascicules. Les anciennes ancres sont conservées par [le script de révision](scripts/review_helvetia.py). Voir le [relevé de collation](sources/annotations/helvetia.md) et les métadonnées de [chaque numéro](data/helvetia.json). Les onze renvois dans l’index des auteurs comprennent deux traductions. L’attribution des articles reste partielle.
 
 Les mentions d’origine sont conservées. PBworks indique un usage non commercial et les manifestes de la bibliothèque renvoient à digital@onb.ac.at pour les informations sur les droits des images. L’édition ne confère pas de licence supplémentaire sur les sources.
 
 ## Cosmoglotta moderne et IE-Munde
 
-Les douze fascicules modernes de [Cosmoglotta](https://archive.org/search?query=creator%3A%22Interlingue-Union%22&sort=-date) sont classés d’après les dates et les numéros imprimés. Les deux dépôts du n° 338 sont comptés une seule fois. La liste des onze numéros d’[IE-Munde](https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html) a été rapprochée des fichiers du [fonds iemunde11](https://archive.org/details/iemunde11) qui fournit les PDF.
+Les douze fascicules 327 à 338 de [Cosmoglotta](https://archive.org/search?query=creator%3A%22Interlingue-Union%22&sort=-date) sont classés d’après les dates et les numéros imprimés. Les deux dépôts du n° 338 sont comptés une seule fois. La liste des onze numéros d’[IE-Munde](https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html) a été rapprochée des fichiers du [fonds iemunde11](https://archive.org/details/iemunde11) qui fournit les PDF.
 
-Le [manifeste](sources/periodica.json) donne la provenance des documents et les mentions de licence disponibles. Le [relevé de collation](sources/annotations/periodica.md) décrit les particularités des PDF, les doublons, le traitement OCR et les limites des attributions. Les textes OCR doivent être vérifiés sur les fac-similés.
+Le [manifeste initial](sources/periodica.json) donne la provenance de ces 23 documents et les mentions de licence disponibles. Le [relevé de collation](sources/annotations/periodica.md) décrit les particularités des PDF, les doublons, le traitement OCR et les limites des attributions. Les textes OCR doivent être vérifiés sur les fac-similés.
+
+Les PDF des n° [309](sources/annotations/cm309.json), [318](sources/annotations/cm318.json) et [319](sources/annotations/cm319.json) ont été fournis séparément. Chaque relevé associe l’empreinte de l’original, l’ordre des pages et les zones par article. Les quatre planches du n° 309 ont été remises dans l’ordre de lecture. Le [catalogue des périodiques](data/periodica.json) réunit ainsi 26 entrées. Le n° 326 provient du fonds occidental-lang et le n° 317 fait l’objet d’un [renvoi au PDF archivé](data/cg317.json).
 
 ## Salute, Jonathan!
 
-Les [100 chapitres de Wikibooks](https://en.wikibooks.org/wiki/Salute,_Jonathan!) et les enregistrements parlés de Mithridates sont présentés sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La [préface](https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface) identifie l’auteur et la date de première publication. Chaque chapitre renvoie à sa révision, à l’historique des contributions et à sa notice audio sur Wikimedia Commons. Les images conservent leurs licences individuelles.
+Les [100 chapitres de Wikibooks](https://en.wikibooks.org/wiki/Salute,_Jonathan!) et les enregistrements parlés de Mithridates sont présentés sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La [préface](https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface) identifie l’auteur et la date de première publication. Chaque chapitre renvoie à sa révision, à l’historique des contributions et à sa notice audio sur Wikimedia Commons. Les images d’origine conservent leurs licences individuelles.
+
+Le [manifeste des dessins](data/jonathan_drawings.json) détermine les illustrations affichées pour les 100 chapitres. Il réunit 429 emplacements pour 426 fichiers WebP distincts. Le pictogramme [commun aux chapitres 2, 3 et 4](static/jonathan/dessins/comun/CC0.txt) est partagé et le chapitre 46 réutilise un dessin. Les fichiers `CC0.txt` de chaque dossier précisent la portée de la dédicace, limitée aux dessins originaux. Les légendes, le texte, les enregistrements et les images sources Wikimedia sont exclus. Les notes sur le remplacement des six premières illustrations décrivent la phase initiale du projet.
 
 Voir [le relevé des sources](sources/jonathan.json), [les empreintes des fichiers audio publiés](sources/jonathan_audio.json) et [les notes de préparation](sources/annotations/jonathan.md).
 
@@ -159,7 +180,9 @@ Les 32 PDF proviennent du [dépôt occidental-lang](https://github.com/occidenta
 
 ## Libres e documentes
 
-Le [manifeste](sources/biblioteca.json) relie chacun des 110 fichiers du [répertoire resources](https://github.com/occidental-lang/occidental-lang.github.io/tree/9618fd5033e01c199459f3a1740a98522e17b0cb/resources) à sa destination. Les 69 nouveaux fac-similés gardent les crédits et liens vers les PDF originaux. Les [notes](sources/annotations/biblioteca.md) précisent les limites de l’OCR et l’origine des notices.
+Le [manifeste](sources/biblioteca.json) relie chacun des 110 fichiers du [répertoire resources](https://github.com/occidental-lang/occidental-lang.github.io/tree/9618fd5033e01c199459f3a1740a98522e17b0cb/resources) à sa destination. Les 69 fac-similés gardent les crédits et liens vers les PDF originaux. Les [notes](sources/annotations/biblioteca.md) précisent les limites de l’OCR et l’origine des notices.
+
+Le tableau des méthodes OCR dans les notes de préparation correspond à la première passe sur 1 623 vues. La [seconde lecture](sources/annotations/relectures.md) porte sur 57 ouvrages. Pour *Lettres in Occidental*, les 84 vues manuscrites sont réparties en 35 pièces, auxquelles s’ajoutent 14 pièces dactylographiées. Les incertitudes de lecture et les raccords incomplets sont signalés dans ce relevé.
 
 ### Éditions numériques Ne Alinome
 
@@ -179,7 +202,7 @@ La traduction de Goldoni réserve les droits à la maison d’édition et au tra
 
 ### Cosmoglotta n° 317 · janvier–juin 2014
 
-Le [PDF de l’Interlingue-Union](https://web.archive.org/web/20230921082813id_/https://www.ie-munde.com/get_file.php?id=27899270&vnr=562803) signalé par IE-Munde contient huit pages numérotées de 1 à 8. La [notice et le sommaire](data/cg317.json) conservent la provenance et l’empreinte SHA-256. Les liens pointent sur les pages du PDF archivé, sans redistribution ou indexation du texte en l’absence de licence explicite. Ce supplément reste distinct des 37 numéros d’occidental-lang.
+Le [PDF de l’Interlingue-Union](https://web.archive.org/web/20230921082813id_/https://www.ie-munde.com/get_file.php?id=27899270&vnr=562803) signalé par IE-Munde contient huit pages numérotées de 1 à 8. La [notice et le sommaire](data/cg317.json) conservent la provenance et l’empreinte SHA-256. Les liens pointent sur les pages du PDF archivé, sans redistribution ou indexation du texte en l’absence de licence explicite. Cette notice reste distincte des 37 numéros d’occidental-lang.
 
 ## Cosmoglotta de 2000 à 2004
 

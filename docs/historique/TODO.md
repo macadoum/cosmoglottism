@@ -1,5 +1,7 @@
 # Suite du lecteur de 1927
 
+> **Archive du projet.** Ce document conserve les observations et les commandes de l’époque. Pour l’état actuel, consulter le [README](../../README.md), les [tâches en cours](../TODO.md) et la [procédure de publication sur main](../../PUBLICATION.md).
+
 1. Relire les 191 tracés provisoires, surtout les colonnes bilingues, les annonces et les limites entre articles. Conserver les identifiants et les empreintes des PDF.
 2. Rechercher une transcription sourcée des suppléments 7 à 11. Ne pas remplacer les textes absents par l’OCR.
 3. Vérifier les cinq sommaires éditoriaux, le texte allemand d’A 39 et la photographie signalée dans A 41 sur d’autres exemplaires. Ils restent accessibles par le sommaire, sans correspondance forcée.

@@ -1,5 +1,7 @@
 # Cosmoglotta en fac-similé · 1927
 
+> **Archive du projet.** Ce document conserve les observations et les commandes de l’époque. Pour l’état actuel, consulter le [README](../../README.md), les [tâches en cours](../TODO.md) et la [procédure de publication sur main](../../PUBLICATION.md).
+
 Le pilote de 1927 comporte A 38 à A 43 et cinq suppléments. [Catalogue local](http://127.0.0.1:8338/lectura/) et [catalogue public](https://cosmoglottism.netlify.app/lectura/). Le serveur local ouvre également A 38 à la racine pour conserver les anciens liens.
 
 - `themes/cosmoglotta-facsimile/` contient les modèles Twig et le lecteur statique. Le catalogue classique conserve ses 247 fiches et ajoute les accès aux publications de `data/readers.json` quand cet export est présent.
