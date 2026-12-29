@@ -1,6 +1,6 @@
 # Publier Cosmoglotta
 
-Depuis PowerShell à la racine du dépôt complet, utiliser une révision validée et poussée sur la branche cosmoglotta-facsimile de macadoum/cosmoglottism.
+Depuis PowerShell à la racine du dépôt complet, utiliser une révision validée et poussée sur `main`, seule branche de publication de macadoum/cosmoglottism.
 
 ~~~powershell
 Set-Location C:\ProjetIA\Cosmoglotta

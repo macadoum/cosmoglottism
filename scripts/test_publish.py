@@ -8,10 +8,24 @@ import unittest
 from unittest.mock import patch
 
 import netlify_digest as api
-from publish import BASE, JS, check_links, git, outputs, plan, sha, static_changes
+from publish import BASE, JS, check_links, git, outputs, plan, revision, sha, static_changes
 
 
 class DigestTest(unittest.TestCase):
+    @patch('publish.git')
+    def test_publication_main(self, command):
+        origin = b'https://github.com/macadoum/cosmoglottism.git'
+        command.side_effect = [origin, b'main', b'', b'abc', b'abc refs/heads/main']
+        self.assertEqual(revision(), 'abc')
+        command.assert_called_with('ls-remote', 'origin', 'refs/heads/main')
+        command.side_effect = [origin, b'autre']
+        with self.assertRaisesRegex(ValueError, 'branche main'):
+            revision()
+        for remote in (b'', b'def refs/heads/main'):
+            command.side_effect = [origin, b'main', b'', b'abc', remote]
+            with self.assertRaisesRegex(ValueError, 'GitHub'):
+                revision()
+
     @unittest.skipUnless(os.name == "nt", "Windows sharing violation")
     def test_busy_journal(self):
         with tempfile.TemporaryDirectory() as tmp:

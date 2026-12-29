@@ -14,7 +14,7 @@ from assemble import (BASE, BUILD, BUNDLE, CACHE, CHAPTER, MARK, ORIGIN, ROOT, T
                       bootstrap, build, git, read, require, save, sha, variants)
 import netlify_digest as api
 
-BRANCH = 'cosmoglotta-facsimile'
+BRANCH = 'main'
 JS = 'static/js/theme.js'
 EXACT = re.compile(r'^/(?:sercha/\d+|jonathan/search|libres/search|lectura/[^/]+/(?:reading|issue))\.json$')
 TOOLING = {'scripts/assemble.py', 'scripts/publish.py', 'scripts/netlify_digest.py',
@@ -27,9 +27,12 @@ def revision():
     require(git('remote','get-url','origin').decode().strip().removesuffix('.git') in
             ('https://github.com/macadoum/cosmoglottism','git@github.com:macadoum/cosmoglottism'),
             'Dépôt Git inattendu')
+    require(git('branch','--show-current').decode().strip() == BRANCH,
+            'Publier depuis la branche ' + BRANCH)
     require(not git('status','--porcelain'), 'Valider ou isoler les changements locaux avant publication')
     ref = git('rev-parse','HEAD').decode().strip()
-    require(git('ls-remote','origin','refs/heads/'+BRANCH).decode().split()[0] == ref,
+    remote = git('ls-remote','origin','refs/heads/'+BRANCH).decode().split()
+    require(remote and remote[0] == ref,
             'HEAD doit être la révision GitHub vérifiée de ' + BRANCH)
     return ref
 

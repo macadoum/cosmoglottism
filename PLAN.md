@@ -1,6 +1,6 @@
 # Cosmoglotta en fac-similé · 1927
 
-La branche `cosmoglotta-facsimile` comporte A 38 à A 43 et cinq suppléments. [Catalogue local](http://127.0.0.1:8338/lectura/) et [catalogue public](https://cosmoglottism.netlify.app/lectura/). Le serveur local ouvre également A 38 à la racine pour conserver les anciens liens.
+Le pilote de 1927 comporte A 38 à A 43 et cinq suppléments. [Catalogue local](http://127.0.0.1:8338/lectura/) et [catalogue public](https://cosmoglottism.netlify.app/lectura/). Le serveur local ouvre également A 38 à la racine pour conserver les anciens liens.
 
 - `themes/cosmoglotta-facsimile/` contient les modèles Twig et le lecteur statique. Le catalogue classique conserve ses 247 fiches et ajoute les accès aux publications de `data/readers.json` quand cet export est présent.
 - `pilot/build.mjs` assemble dans `pilot/.local/` un projet Cecil autonome avec `pilot/cecil.yml`. Il reprend les six pages Markdown et isole les préambules. Les bandeaux des suppléments sont exclus du corps de la revue dans cette copie. La sortie est `pilot/.local/_site/lectura/`.
