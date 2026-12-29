@@ -61,7 +61,7 @@ def scope(old, ref):
                 continue
         if path.startswith(('pages/','layouts/','themes/','data/','static/')) or path in (
                 'cecil.yml','package.json','package-lock.json','scripts/build.mjs','scripts/publication.mjs','scripts/seo.mjs',
-                'scripts/helvetia.mjs','scripts/review-readers.mjs','scripts/search-index.mjs',
+                'scripts/helvetia.mjs','scripts/relectures.mjs','scripts/review-readers.mjs','scripts/search-index.mjs',
                 'scripts/reader-links.mjs','scripts/cecil.mjs'):
             full = True
         if path.startswith(('pilot/','sources/','illustrations/')) or path == 'netlify.toml':

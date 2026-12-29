@@ -54,6 +54,7 @@ assert len(set(i['theme'] for i in books))==7
 assert len(doc(site/'biblioteca/zalosti-textu').xpath('//tbody/tr'))==len(data(root/'data/parallel.json'))
 assert (site/'libres/Zalosti.txt').read_bytes()==(root/'static/libres/Zalosti.txt').read_bytes()
 assert [item['id'] for item in data(site/'lectura/navigation.json') if item['series']=='L']==[item['id'] for item in books]
+revised=data(root/'data/relectures.json')
 methods=Counter()
 for book in books:
     code=book['id']
@@ -65,6 +66,25 @@ for book in books:
     zones=data(base/'zones.json')['zones']
     assert book['pdf'] in scan.xpath('//a/@href') and book['pdf'] in reading.xpath('//a/@href')
     assert book['url'] in library.xpath('//a/@href')
+    if code in revised:
+        text=data(base/'reading.json')['text']
+        assert meta['revised'] and text and not routes
+        assert len(meta['pages'])==len(index[code])==book['total']
+        assert {k for _,k in text}=={z['article']+'/'+z['page'] for z in zones}
+        for a in revised[code]['articles']:
+            for node in [scan.get_element_by_id(a['id']),reading.get_element_by_id(a['id'])]:
+                assert node.xpath('./h2')[0].text_content()==a['title']
+        for p in meta['pages']:
+            methods[p['method']]+=1
+            reading.get_element_by_id('ocr-art-'+str(p['view']))
+            assert p['source']==book['pdf']+'#page='+str(p['view'])
+            for kind in ['scan','preview']:
+                with Image.open(site/p[kind][1:]) as im:
+                    if kind=='scan':assert im.size==(p['width'],p['height'])
+                    assert im.format=='WEBP'
+                    im.verify()
+        with Image.open(site/book['cover'][1:]) as im:im.verify()
+        continue
     assert len(meta['pages'])==len(zones)==len(routes)==len(index[code])==book['total']
     with Image.open(site/book['cover'][1:]) as im:im.verify()
     for i,(p,a,z,route) in enumerate(zip(meta['pages'],content[code]['articles'],zones,routes),1):

@@ -81,7 +81,7 @@
                     {% endif %}
                     <span class="swiss-number">{{ issue.title|split(' ')|first }} · {{ issue.series }} {{ issue.number_label|default(issue.number) }}</span>
                     <strong>{{ issue.period|split(' ')|first }}<span class="sort-year"> {{ year }}</span></strong>
-                    <span class="swiss-source">{% if cover %}{{ view.total|default(issue.views|default(0)) }} images · {% if issue.extracts|default(false) %}OCR provisori{% elseif issue.transcript|default(false) %}Transcription{% elseif site.data.ocr[issue.id] is defined %}OCR provisori{% else %}Facsimile{% endif %}{% else %}Notice bibliografic{% endif %}</span>
+                    <span class="swiss-source">{% if cover %}{{ view.total|default(issue.views|default(0)) }} images · {% if site.data.relectures[issue.id] is defined %}OCR reviset{% elseif issue.extracts|default(false) %}OCR provisori{% elseif issue.transcript|default(false) %}Transcription{% elseif site.data.ocr[issue.id] is defined %}OCR provisori{% else %}Facsimile{% endif %}{% else %}Notice bibliografic{% endif %}</span>
                   </a>
                   {% if readers and (issue.transcript is defined or site.data.ocr[issue.id] is defined or issue.extracts|default(false)) %}
                     <a class="reader-access" href="{{ issue.path }}" aria-label="Letura continuat · {{ issue.title }}">Letura continuat</a>

@@ -101,7 +101,7 @@ export function withPublicationPages(build) {
       if (existsSync(file)) throw Error('New historical transcription: '+info.id);
       mkdirSync(dirname(file), {recursive:true});
       const title = info.title + ' · ' + info.period;
-      const description = title + ' · Transcription provisori per OCR. ' + info.articles[1].title;
+      const description = title + ' · OCR reviset. ' + info.articles[1].title;
       writeFileSync(file, ['---','layout: provisional','issue_id: '+info.id,
         'title: '+JSON.stringify(title),'description: '+JSON.stringify(description),
         'date: '+info.date,'share_image: /facsimiles/'+info.id+'/p001.webp','---',''].join('\n'));

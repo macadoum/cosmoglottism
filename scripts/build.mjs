@@ -2,6 +2,7 @@ import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import { reviewReaders } from './review-readers.mjs';
+import { publishRevisions } from './relectures.mjs';
 import { publishBulletins } from './helvetia.mjs';
 import { withPublicationPages } from './publication.mjs';
 import { publishDiscovery } from './seo.mjs';
@@ -39,6 +40,7 @@ withPublicationPages(config => run(process.env.PHP_BIN || 'php',
   [phar, 'build', config, '--no-interaction', '--no-ansi', ...options]));
 reviewReaders('_site/lectura');
 publishBulletins(media);
+publishRevisions('_site');
 publishDiscovery('_site');
 copyFileSync('_site/404/index.html', '_site/404.html');
 if (!incremental) {

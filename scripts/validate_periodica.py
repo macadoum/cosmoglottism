@@ -18,6 +18,11 @@ assert set(sources)=={i['id'] for i in extra}
 assert len({sources[i['id']]['sha256'] if i['id'] in sources else i['sha256'] for i in issues})==58
 assert not {i['number'] for i in extra} & set(map(str,range(327,339)))
 content={**data(root/'data/periodica_text.json'), **data(root/'data/continuation_text.json')}
+revisions=data(root/'data/relectures.json')
+for item in issues:
+    if item['id'] in revisions:
+        content[item['id']].update(revisions[item['id']])
+        item.update(hasOCR=False,revised=True)
 calendar=doc(site/'annus')
 assert len(calendar.xpath('//*[@class="calendar-issue"]'))==255
 assert not set(calendar.xpath('//*[@class="calendar-issue"]/@href')) & {n['url'] for n in issues}

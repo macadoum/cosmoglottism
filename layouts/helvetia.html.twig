@@ -126,7 +126,7 @@
             <img src="{{ issue.cover }}" {% if issue.thumbnail|default %}srcset="{{ issue.thumbnail }} 288w, {{ issue.cover }} {{ issue.previewWidth }}w" sizes="(max-width: 700px) 46vw, 270px"{% else %}{{ thumbs.sources(issue.cover, [288,576], '(max-width: 700px) 46vw, 270px') }}{% endif %} alt="" loading="lazy">
             <span class="swiss-number">{{ issue.publication }} · Nr {{ issue.number }}</span>
             <strong>{{ issue.period|split(' ')|first }}</strong>
-            <span class="swiss-source">{{ issue.total }} images · {{ issue.status }}</span>
+            <span class="swiss-source">{{ issue.total }} images · {{ site.data.relectures[issue.id].status|default(issue.status) }}</span>
           </a>
           <a class="reader-access" href="{{ issue.path }}" aria-label="Letura continuat · {{ issue.title }} · {{ issue.period }}">Letura continuat</a>
         </li>
@@ -138,11 +138,11 @@
   <aside class="swiss-foot">
     <h2>Fontes</h2>
     {% if series in ['G','C'] %}
-    <p>PDF de <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">occidental-lang</a>{% if series == 'G' %}, includente anc <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/Cosmoglotta_1957_I.pdf">nr 196</a>{% endif %}. Li textu per OCR es provisori. Ples verificar it in li facsimile.</p>
+    <p>PDF de <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">occidental-lang</a>{% if series == 'G' %}, includente anc <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/Cosmoglotta_1957_I.pdf">nr 196</a>{% endif %}. Li textu per OCR posse contener erras. Ples verificar it in li facsimile.</p>
     {% elseif series == 'M' %}
     <p>Nres 289–302 e suplement 302A · <a href="https://cosmoglotta.narod.ru/">Edition web de Sergey Belitzky</a>. Li nres 291, 294, 295 e 296 es disponibil quam scans e in PDF. Li altri textus de ti collection es serchabil.</p>
     <p>Nres 309, 318 e 319 · PDF original del Interlingue-Union. Transcription del PDF completat per OCR.</p>
-    <p>Nr 326 de <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/resources/Cg_326_2020.pdf">occidental-lang</a> (OCR provisori). Nres 327–338 · PDF del Interlingue-Union che <a href="https://archive.org/search?query=creator%3A%22Interlingue-Union%22&amp;sort=-date">Internet Archive</a>. Li dates seque li númeres printat. Del nr 331 li textu per OCR es provisori. Ples verificar it in li facsimile.</p>
+    <p>Nr 326 de <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/resources/Cg_326_2020.pdf">occidental-lang</a> (OCR reviset). Nres 327–338 · PDF del Interlingue-Union che <a href="https://archive.org/search?query=creator%3A%22Interlingue-Union%22&amp;sort=-date">Internet Archive</a>. Li dates seque li númeres printat. Del nr 331 li textu per OCR ha esset reviset. Ples verificar it in li facsimile.</p>
     {% elseif series == 'I' %}
     <p><a href="https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html">Índex original de IE-Munde</a> · <a href="https://archive.org/details/iemunde11">PDF che Internet Archive</a>. Li textu es extraet del PDF. Li sommarie seque li comense del articules.</p>
     {% else %}

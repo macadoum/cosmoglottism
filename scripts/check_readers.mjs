@@ -7,6 +7,7 @@ const root = '_site/lectura/';
 const json = (id,name) => read(root+id+'/'+name+'.json');
 const reviews = read('data/article_groups.json');
 const ocr = read('data/facsimile_ocr.json');
+const revisions = read('data/relectures.json');
 const supplements = read('data/supplements.json');
 let documents=0, groups=0, parts=0, articles=0, views=0;
 for (const {id,parent} of read(root+'catalog.json')) {
@@ -57,6 +58,26 @@ for (const {id,parent} of read(root+'catalog.json')) {
       continue;
     }
     if (ocr[id]?.tab!==tab) continue;
+    if (revisions[id]) {
+      const reading = json(id,'reading');
+      assert(!reading.ocr.length && reading.text.length && doc.revised);
+      const seen = new Set();
+      for (const old of ocr[id].articles) {
+        const key = doc.aliases[old.id] ?? old.id;
+        assert(ids.has(key));
+        for (const {view} of old.parts) {
+          const page = 'p-'+view;
+          assert(source.querySelector('#'+key+' [data-leaf="'+page+'"]'),id+'/'+key+'/'+page);
+          assert(zones.some(z=>z.page===page && z.article===key));
+          assert(reading.text.some(([,target])=>target===key+'/'+page));
+          seen.add(view);
+        }
+        articles++;
+      }
+      assert.equal(seen.size,doc.pages.length-(id==='b105'?1:0));
+      views+=seen.size;
+      continue;
+    }
     const routes=json(id,'reading').ocr;
     const seen=new Set();
     for (const {id:key,parts} of ocr[id].articles) {

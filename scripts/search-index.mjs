@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseHTML } from 'linkedom';
 import { readerLinks } from './reader-links.mjs';
-import { searchText } from '../static/js/matches.js';
+import { blocks, searchText } from '../static/js/matches.js';
 
 // Count matches using the same text as the destination page. Keep OCR separate
 // because some issues also contain an editorial transcription.
@@ -20,6 +20,11 @@ for (const id of Object.keys(reviewed)) delete supplements[id];
 const provisional = JSON.parse(readFileSync('data/facsimile_ocr.json', 'utf8'));
 for (const [id, info] of Object.entries(provisional)) if (info.tab !== id) delete provisional[id];
 catalogue.push(...Object.values(provisional).filter(i => i.path));
+const revisions = JSON.parse(readFileSync('data/relectures.json','utf8'));
+for (const id of Object.keys(revisions)) {
+  delete supplements[id];
+  delete provisional[id];
+}
 const readers = existsSync('_site/lectura/catalog.json');
 const years = new Map();
 const destinations = new Map();
@@ -28,7 +33,7 @@ for (const { id, path, series, year, date, transcript } of catalogue) {
   const { document } = parseHTML(readFileSync(join('_site', path, 'index.html'), 'utf8'));
   const transcription = searchText(document.querySelector('.transcription'));
   const ocr = searchText(document.querySelector('.ocr-supplement'));
-  if (((transcript || reviewed[id]) && !transcription.trim()) || ((supplements[id] || provisional[id]) && !ocr.trim())) {
+  if (((transcript || reviewed[id] || revisions[id]) && !transcription.trim()) || ((supplements[id] || provisional[id]) && !ocr.trim())) {
     throw Error('Missing searchable text for ' + id);
   }
   if (!transcription && !ocr) continue;
@@ -38,7 +43,7 @@ for (const { id, path, series, year, date, transcript } of catalogue) {
   if (reader) {
     for (const [anchor, article] of citations) {
       destinations.set(path + '#' + anchor, '/lectura/' + id + '/#' + article);
-      if (reviewed[id]) destinations.set(path + '#ocr-' + anchor, '/lectura/' + id + '/#' + article);
+      if (reviewed[id] || revisions[id]) destinations.set(path + '#ocr-' + anchor, '/lectura/' + id + '/#' + article);
     }
     const dir = join('_site', 'lectura', id);
     const file = join(dir, 'issue.json');
@@ -87,6 +92,20 @@ const library = {};
 for (const {id,path,total} of books) {
   const {document} = parseHTML(readFileSync(join('_site', path, 'index.html'),'utf8'));
   const routes = readerLinks(id,document);
+  if (revisions[id]) {
+    const pages = Array.from({length:total},()=>[]);
+    const root = document.querySelector('.transcription');
+    const lines = searchText(root).split('\n');
+    let index = 0;
+    for (const block of blocks(root)) {
+      pages[Number(block.dataset.view)-1].push(lines[index++]);
+    }
+    if (index !== lines.length) throw Error('Block index mismatch '+id);
+    if (pages.some(p=>!p.length) || !routes.text.length || routes.ocr.length) throw Error('Incomplete library text '+id);
+    library[id] = pages.map(page=>page.join('\n'));
+    writeFileSync(join('_site','lectura',id,'reading.json'),JSON.stringify(routes));
+    continue;
+  }
   if (routes.ocr.length !== total) throw Error('Incomplete library routes '+id);
   writeFileSync(join('_site','lectura',id,'reading.json'),JSON.stringify(routes));
   library[id] = [...document.querySelectorAll('.ocr-supplement details')].map(section => searchText(section));
