@@ -46,7 +46,16 @@ def save(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix('.tmp')
     tmp.write_text(json.dumps(data, sort_keys=True, separators=(',', ':')), encoding='utf8')
-    tmp.replace(path)
+    # On Windows, a concurrent reader can briefly block atomic replacement.
+    # Retry only the local rename, never the request to create a deploy.
+    for attempt in range(7):
+        try:
+            tmp.replace(path)
+            break
+        except PermissionError:
+            if os.name != 'nt' or attempt == 6:
+                raise
+            time.sleep(.05 * 2 ** attempt)
 
 
 def sha(data):

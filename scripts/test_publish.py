@@ -1,6 +1,8 @@
 """Tests hors ligne, sans compte Netlify et sans lecture de scans."""
 import json
 from pathlib import Path
+import os
+import assemble
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -10,6 +12,22 @@ from publish import BASE, JS, check_links, git, outputs, plan, sha, static_chang
 
 
 class DigestTest(unittest.TestCase):
+    @unittest.skipUnless(os.name == "nt", "Windows sharing violation")
+    def test_busy_journal(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            journal = Path(tmp) / 'pending.json'
+            original = Path.replace
+            attempts = []
+            def replace(source, target):
+                attempts.append(target)
+                if len(attempts) == 1:
+                    raise PermissionError("File in use")
+                return original(source, target)
+            with patch.object(Path, 'replace', replace), patch.object(assemble.time, 'sleep'):
+                assemble.save(journal, {'id': 'existing'})
+            self.assertEqual(attempts, [journal, journal])
+            self.assertEqual(assemble.read(journal), {'id': 'existing'})
+
     def test_static(self):
         files = {'/js/theme.js': sha(git('show',BASE+':'+JS))}
         direct = {'/js/theme.js': JS}
