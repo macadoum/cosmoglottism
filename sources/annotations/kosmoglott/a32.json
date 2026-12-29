@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonnament annual 2 frs. aur.",
-          "columns": 2
+          "text": "Abonnament annual 2 frs. aur."
         },
         {
           "view": 1,
@@ -28,9 +27,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se respons-cupones por 1 fr. nominal, o bancnote.",
-          "nextColumn": true,
-          "endColumns": true
+          "text": "A omni correspondentie deve junter-se respons-cupones por 1 fr. nominal, o bancnote."
         },
         {
           "view": 1,
@@ -604,8 +601,7 @@
           "text": "*) litti proposit in vice de micri.",
           "footnote": true
         }
-      ],
-      "beside": true
+      ]
     },
     {
       "id": "art-97",
@@ -624,8 +620,7 @@
           "text": "- Trad. E.W.",
           "signature": true
         }
-      ],
-      "right": true
+      ]
     },
     {
       "id": "art-117",
@@ -637,15 +632,12 @@
         {
           "view": 10,
           "text": "Un unic segle blanc lontan\nSur fond del mar blucolorat.\nQuo sercha it in land extrani?\nIn hem quo ha abandonat?",
-          "verse": true,
-          "columns": 2
+          "verse": true
         },
         {
           "view": 10,
           "text": "In supra lu azur celesti,\nIn sub li flute scintillósi -\nMa it rebellic vol' tempeste,\nQuam si in stormes es repos.",
-          "verse": true,
-          "nextColumn": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 10,
@@ -723,8 +715,7 @@
           "text": "Quande on perdi per circumstantie\nSu esperantie\nE gayitá,\nLi remedie al melancolie\nEs li music'\nE bellitá.\nNos obliga con plu eficacie\nUn bell facie,\nQuam hom armat.\nE necos es audir plu bon,\nQuam dulci son\nUn vez amat.",
           "verse": true
         }
-      ],
-      "beside": true
+      ]
     },
     {
       "id": "art-245",
@@ -743,8 +734,7 @@
           "text": "Ex francés trad. E.W.",
           "signature": true
         }
-      ],
-      "right": true
+      ]
     },
     {
       "id": "art-275",
@@ -756,15 +746,12 @@
         {
           "view": 12,
           "text": "Un flech mi in li aer misset,\nE mi ne sav' u it cadet.\nProque it passa tam rapid,\nSequer ne posse it li vid'.",
-          "verse": true,
-          "columns": 2
+          "verse": true
         },
         {
           "view": 12,
           "text": "Un cant in li aer mi ha vocat,\nNe save, u it til terr' arivat.\nNam qui hav' ocul tam penetrant,\nQuel mey sequer li vol del cant.",
-          "verse": true,
-          "nextColumn": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 12,
@@ -788,15 +775,12 @@
         {
           "view": 12,
           "text": "Témpor-rote rota\nSusurrante,\nDies die seque\nTumultuante.\nYe chascun volue\nNu on ya\nAudi un parol:\nEstonia.",
-          "verse": true,
-          "columns": 2
+          "verse": true
         },
         {
           "view": 12,
           "text": "Deo-donationes\nEs numerosi,\nPosit in lor manus\nEs vive joyosi.\nPlu bon don ne have\nIli nequam,\nQue mi ha nascet quam\nEstonian.",
-          "verse": true,
-          "nextColumn": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 12,

@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur.",
-          "columns": 2
+          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur."
         },
         {
           "view": 1,
@@ -28,9 +27,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se respons-cupones por 1 fr. nominal, o bancnote.",
-          "nextColumn": true,
-          "endColumns": true
+          "text": "A omni correspondentie deve junter-se respons-cupones por 1 fr. nominal, o bancnote."
         },
         {
           "view": 1,
@@ -112,15 +109,12 @@
         {
           "view": 2,
           "text": "ree — de nov\nnepri — persister\npliigho — augmentation\nenujigi — incapsular\nrompighema — fragil\nkuntaraj — brutto\nneeblajho — cose impossibil\niomete — un poc",
-          "verse": true,
-          "columns": 2
+          "verse": true
         },
         {
           "view": 2,
           "text": "malanigi — excluder\nlaui — corresponder\nilo — instrument\npori — aprobar\nobligi — multiplicar\nneo — negation\neke — subitmen\nendas — deve esser",
-          "verse": true,
-          "nextColumn": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 2,

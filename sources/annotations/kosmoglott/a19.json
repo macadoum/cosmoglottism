@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur.",
-          "columns": 2
+          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur."
         },
         {
           "view": 1,
@@ -32,8 +31,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se bancnote 0.30 fr. aure o respons-cupones por 1 fr.",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se bancnote 0.30 fr. aure o respons-cupones por 1 fr."
         },
         {
           "view": 1,
@@ -41,8 +39,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },
@@ -520,15 +517,12 @@
         {
           "view": 9,
           "text": "-ist viceat per -er\nmal des\n-em \" ac\n-ul on",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 9,
           "text": "re- viceat per ri\nre ÿ » retro\nantau, », pre",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         },
         {
           "view": 9,
@@ -537,15 +531,12 @@
         {
           "view": 9,
           "text": "-al quam in Ido e Occidental\n08 richi ve\n-al\n-ar quam in Occidental ari\n-i- dominie (lokal e abstrakt)\n-ach quam in Ido\n-ari- karakterizatiper alque external\n-ch quam in Ido\n-er- quam in Occ.\n-idade= ec, (Ido es), qualidade\n-ier que porten, poseden,",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 9,
           "text": "-ifik-er - produkter\n-k esent tal\n-in orijinant de\n-ist adherent di un sisteme,\nokupacione\n-ism sistem\n-iz facer ye ( Ido -ig)\n-uor- quam in Occidental\n-el 1 instrumentes 1 pasiv\n-er s iaktiv",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         },
         {
           "view": 9,
@@ -1031,28 +1022,22 @@
         {
           "view": 15,
           "text": "Academia pro Interlingua Nr. 3.\nArbeiter Esperantist Nr. 11, 12, 1.\nBrazila Esperantisto Nr. 6—9.\nBulletin Français-Ido Nr. 61—62.\nCorriere Balcanico Esperant. Nr. 29.\nEesti Kirjanduse Selts — Raamatu\nleht, okt.\nKesti Politseileht Nr. 1, 2, 3 4, 5.\nEsperantida N 1 (V y).\nEsperantista Junularo Nr. 15.\nEsperanto Nr. 281 (1).\nEugenia Nr. 34.\nGazetta del Populo 8. Jan. 24 (con,\narticul de prof. M. Bartoli-Torino\npri latin quam L. I.)\nKombato Nr. 19, 20.\nL'Antinationaliste Nr. 1, 2, 3 (polemica con Occidental).",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 15,
           "text": "La Moderna Edukisto Nr. 7.\nLa unuigita Tuthomaro, Nov.-Dec.23.\nLa Revuo Orienta Nr. 12, 1.\nLa verda Lumo Nr. 1 (Aug.-Dec.) III.\nl'en dehors Nr. 25/26, 27,\nLes Presses Universitaires de France\nNov. 1923.\nLibero Accordo Nr. 87,\nLinguo Internaciona Nr. 12.\nL'Internationaliste Nr. 2.\nNia Standardo 9—11 (14—16).\nParaviana Nr. 10, 11.\nScänteia, Ploesti Nr. 2 {con mention\nde Kosmoglott) Nr. 5.\nSennacieca Revuo Nr. 4 (45), 5(46).\nVox Populorum Nr. 12.\nL'Idiste Français Nr. 2.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         },
         {
           "view": 16,
           "text": "Libres e brochures.\nAppel aux intellectuels. — Groupe,\nHumanitariste, Bucarest.\nE Armand, L'Initiation individ.\nW.E. Collinson, Esperanto and its\ncrities.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 16,
           "text": "G. de Kolovrat Dr. ès-lettres. L'Inversion du Complement direct et\nl'accent oratoire dans le Roman\nde Troie.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },

@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonement annual (valuta sviss) 3.— Fr.",
-          "columns": 2
+          "text": "Abonement annual (valuta sviss) 3.— Fr."
         },
         {
           "view": 1,
@@ -36,8 +35,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances).",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances)."
         },
         {
           "view": 1,
@@ -45,8 +43,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },
@@ -410,15 +407,12 @@
         {
           "view": 8,
           "text": "azetes recivet Academia pro Interlingua Nr. 4.\nArguso Nr. 1, Octob. 1922.\nBrazila Esperantisto Nr. 7—#,\nB\nBoletin Comercial, San Cristobal\nlas Casas Nr. 12, Nr. 1.\nBulletin Français Ido Nr. 47-48,\n49—50.\nCorriere Balcanico Esperant. Nr. 12.\nEclessi, Rivista di Sintesi Vitale,\nIl annu.\nEugenia Nr. 22.\nExport Esperantist, Nr. 9, 11.\nFreedom Nr. 401, 402.\nFrance-Esperanto Nr. 1.\nLa Feuille Nr. 9, 10 (con articul\npri Ido-Congress).",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 8,
           "text": "La Moderna Edukisto Nr. #6.\nL' Amiko Idista Nr. 17.\nLa Nova Epoko Nr. 3.\nl'en dehors Nr. 2, 3, 4.\nLe Neo Naturien Nr. 8.\nL' Esperanto Nr. 11.\nLibero Accordo Nr. 64.\nL’ Idisto Katolika Nr. 70, 71, 72.\nOriental Idisto Nr. 5, %. P\nParaviana Nr. 11, 1\nSennacieca Revuo Nr. 2, 3.\nThe British Esperantist Nr. 212, 213.\nVerda Utopio, Octobro 22.\nVox Populorum Nr. 5.\nWiener Blätter für die Freunde der\nAntike, Nr. 29.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },
@@ -430,15 +424,12 @@
         {
           "view": 8,
           "text": "A synthetic Language for internatlonal use.. F, Me Pike-Chicago.\nClavi practico ad Interlingua-Lavagnini.\nDictionary of Ro by Rev. Edward\nP. Foster.\nMeazzini, Novo Vocabolario Esperanto-ltaliano.\nMeazzini, Novo Vocabolario Italano-Esperanto.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 8,
           "text": "Optoez, Sidni Bond, Wellington.\nPanebianco, Lege de Haüy et\nLege de Symmetria.\nRo — Evangelium secundum 7\nannem.\nRoap. Englisch Key to Ro-Language.\nRomanal, par A. Michaux.\nTime is money, Stenografie de Ka:\nPompiati.\nMersias a omni missentes!",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },
@@ -482,19 +473,16 @@
       "blocks": [
         {
           "view": 8,
-          "text": "Julian Prorók, Ketzereien. Keimzellen einer Philosophie. Leipzig. Xenien Verlag 1910. Nu pos li grand guerre denove tre actual. Recivibil che li administration del revue Kosmoglott.",
-          "columns": 2
+          "text": "Julian Prorók, Ketzereien. Keimzellen einer Philosophie. Leipzig. Xenien Verlag 1910. Nu pos li grand guerre denove tre actual. Recivibil che li administration del revue Kosmoglott."
         },
         {
           "view": 8,
-          "text": "Mu car correspondentes es petit misser me su fotogramm. Mi va misser les anc un de mi.",
-          "nextColumn": true
+          "text": "Mu car correspondentes es petit misser me su fotogramm. Mi va misser les anc un de mi."
         },
         {
           "view": 8,
           "text": "E. de Wahl.",
-          "signature": true,
-          "endColumns": true
+          "signature": true
         },
         {
           "view": 8,

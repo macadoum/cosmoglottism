@@ -59,7 +59,7 @@
         [
           3,
           1,
-          17,
+          16,
           13,
           986
         ],
@@ -73,14 +73,14 @@
         [
           5,
           1,
-          12,
+          11,
           13,
           986
         ],
         [
           6,
           1,
-          14,
+          13,
           13,
           986
         ],
@@ -151,8 +151,7 @@
           55,
           504
         ]
-      ],
-      "pairStart": true
+      ]
     },
     {
       "id": "art-10c",
@@ -168,8 +167,7 @@
           505,
           961
         ]
-      ],
-      "pairEnd": true
+      ]
     },
     {
       "id": "art-11b",
@@ -193,21 +191,21 @@
         [
           12,
           1,
-          27,
+          26,
           115,
           986
         ],
         [
           13,
           1,
-          37,
+          36,
           13,
           986
         ],
         [
           14,
           1,
-          27,
+          26,
           13,
           986
         ],
@@ -340,8 +338,7 @@
     "2": [
       {
         "text": "Li grand dictionarium INTERLINGUA-Anglesi, publicat per li stab de IALA, ha in fine aparit. It es un respectabil ovre quel, sur 145 págines. contene ca. 27.000 paroles con lor traduction in lingue anglesi. Noi posse afirmar, sin hesitation, que li prodigiosi summa de scientic resercha condensat in ti libre fa ex it un fonte de documentation unic in li annales del movement mundlingual.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "Li tre favorabil acceptation quel esset reservat a ti standard. ovre in li circules de ILe explica se quande on observa li frappant congruentie inter li structura morfologic del lingue de IALA e li nor. Si noi abstrae de litt diferenties in li usa del vocales final e del diferent ortografies (historic e simplificat) queles ne tucha realmen al essentie del coses, noi trova que plu quam 90% del tot materiale es identic in li du lingues. To explica se facilmen per li comunitá del principies sur queles ambi es constructet (cf. li articul NOR PRINCIPIES JÙSTIFICAT in Cgl. 158). Li divergenties ancor existent es debit al particulari metodes queles li stab de IALA adoptet in li election del radicas e in li fixation del formes del vocabules. Ti metodes conditiona li diferenties in li aspecte del du lingues e, secun li importantie quel noi atribue a ili, noi es inclinat opiner diversmen in li apreciation del valore respectiv del un o altri sistema.",
@@ -357,8 +354,7 @@
       },
       {
         "text": "Li spacie manca por far un detalliat examination de ti resultates; yo deve contentar me con ilustrar li teses in presentie per poc exemples prendet in hasarde; it es ano apene necessi mentionar que mi critica reflexe solmen mi opinion personal. Yo espera que it va esser acceptat ne quam un manifestation de sectarisme, ma quam un constructiv contribution al solution del problema.",
-        "kind": "text",
-        "nextColumn": true
+        "kind": "text"
       },
       {
         "text": "I PRINCIPIES",
@@ -382,15 +378,13 @@
       },
       {
         "text": "Li verbe mortar es representat in F per tuer, in I per uccidere, in HPor per matar, in A per to kill, ma li Iatin prototip occidere ha lassat tracies ne solmen in li current I uccidere, ma anc in F occis (occire) e H occiso. Por trovar li forme international, noi dunc ne posse limitar nor investigationes al current vocabulariums modern, na deve recurrer",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "3": [
       {
         "text": "quelcvez al historic formes super vivent in li fonte-lingues.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "Li prototip de terra es ni F terre, ni H tierra, ma terra, nam li finale F -e e li diftong",
@@ -421,13 +415,8 @@
         "kind": "text"
       },
       {
-        "text": "(DIA) ha devenit li sclaves de ior principies vice far ex tis-ci lor servitores. Un - mem superficial-exámine del vocabularium fa nos decovrir radicas totalmen antiquat queles posse apene esser tolerat in un LI modern. Vi quele",
+        "text": "(DIA) ha devenit li sclaves de ior principies vice far ex tis-ci lor servitores. Un - mem superficial-exámine del vocabularium fa nos decovrir radicas totalmen antiquat queles posse apene esser tolerat in un LI modern. Vi quele exemples, chascun de ili sequet de un derivate quel permisse retrovar li sense del radica primitiv: mear/permeabil, sancir/sanction, foder/fossil, obir/obituari sarcir/sartor, haurir/exhaustion, ambir/ambiente, bellar/belliciet, finder/fission, Cubar/concubine.",
         "kind": "text"
-      },
-      {
-        "text": "exemples, chascun de ili sequet de un derivate quel permisse retrovar li sense del radica primitiv: mear/permeabil, sancir/sanction, foder/fossil, obir/obituari sarcir/sartor, haurir/exhaustion, ambir/ambiente, bellar/belliciet, finder/fission, Cubar/concubine.",
-        "kind": "text",
-        "nextColumn": true
       },
       {
         "text": "Noi concede que latinistes ne va haver tro mult pena por traducter ti paroles, ma it es impossibil postular de un hom con medial instruction retrovar li etimologic conection inter mear e permeabile, ambir e ambiente, sarcir (lappar, reparar) e sartor Ttaliero),finder e fission etc.",
@@ -455,15 +444,13 @@
       },
       {
         "text": "Li DIA accepta li infinitives introspicer, inspicer, afficer benque ti radicas ne retrova se in un sol derivate e malgré que latin oferta ultra circumspicere, inspicere, afficere, anc li formes circumspectare, inspectare, affectare. Sat strangimen li paroles objectar, infectar, suspectar,",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "4": [
       {
         "text": "queles trova se in exactmen li sam casu es representat per li forme supinal, benque por ex. li forme suspicer es li sol quel vell eventualmen posser esser justificat, pro que it retrova se efectivmen in cert derivates. Adplu li formes inspectar e injectar es admisset apu inspicer e injicer quam sinónimes, durant que I{ parol affectar es acceptat ultra afficer con un signification diferent, benque in li lingues vivent li du senses es expresset per li sam radica affect. It ne es facil vider clar in li afere.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "Li autores del DIA ha rejectet li regul De Wahl quel permisse formar li imens majorité de omni derivates ex un sol radica. Vice to IaLA opera con duplic, triplic e mem quadriplic radicas queles es indicat apu li formes infinitival. In li parte introductori del DIA noi trova quelc indicationes summari pri qualmen usar li diferent radicas, ma li regules dat es tre sovente contradit per li concret exemples trovabil in li lexico. It es plu facil consultar li dictionarium in chascun casu quam provar aplicar ti regules.",
@@ -487,8 +474,7 @@
       },
       {
         "text": "Si retention, detention, e obtention Justifica' li radica ten-, tande anc abstention e contenete postula quam radica fundamental li formes abstener e contener, conform al exemples del IIngues vivent. Por conciliar omni exigenties, it vell har esset facil operar anc in ti-ci casu con duplic radicas e on posse solmen mirar que li autores del lexico, tam Liberal in li usa del multiplic radicas, ha renunciat a ti solution just ta u it vell har esset max util.",
-        "kind": "text",
-        "nextColumn": true
+        "kind": "text"
       },
       {
         "text": "Ne tre felici es li formes \"nonne (never?), granoncle (grandoncle, Switza (Svissia). Ti ultim parol es hideosi e etimologicmen insubtenibil (radica alemanic tra vestit in ortografie anglosaxonic e completat per un finale latin). Esque ne Helvetia es li sol forme acceptabil in INTERLINGUA?",
@@ -528,15 +514,13 @@
       },
       {
         "text": "In contrast a Latino sine flexione, INTERLINGUA possede un sis",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "5": [
       {
         "text": "tema de derivation, representat per un liste de afixes de aueles li signification es explicat in li lexico e queles es considerat quam autonom, dunc líbermen usabil. Li desfacilitá consiste in lor combination con li multiplic radicas. Un possibil simplification ja ha esset suggestet sub 1): supression del historic radicas. On vell conservar duplic o triplie radicas solmen in casus u chascun de ili es capabil furnir current derivates, por ex.: ag- (agenda, agente, agentia) e act- (activ, actor, activar); frang- (frangibile) e fract- (fractura, fraction); ung- (unguento) e unct- (unction) etc. On vell ancor posser tolerar li radica etimologic in verbes queles es usat sub ti forme anc in li lingues vivent, benque ili furni nuli derivate (junger, construer, corrumper etc.).",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "Ma in funde to es solmen demimesuras. Noi tucha ci li problema fundamental quel marca li separation del vias inter li solution de IALA e ti de De Wahl. It existe un trate comun inter li cardinal sistemas de LI: lor structura revela li intention del autor, obtener li maximum de facilitá.",
@@ -547,13 +531,8 @@
         "kind": "text"
       },
       {
-        "text": "(advere max important e mem indispensabil) medies por obtener li desirat facilitá. Li precessores de De Wahl fallit pro diversi motives, sive pro gue ili usat fals metodes (Volapük), sive pro que li medies usat esset insuficent por atinger li scope (Espo/Ido). Por Espo e Ido li fals structura del lingue esset un obstacul al obtention de un gradu maximal de naturalitá, durant que li grand merite de De Wahl es har successat posir naturalitá in li servicie del regularitá. Ma ti success esset li resultate de un dur labor. Li ovre de De Wahl comensat ta u su precessores del scole naturalistic hat lassat li lor. Li impossibilitá, por Rosenberger, soluer",
+        "text": "(advere max important e mem indispensabil) medies por obtener li desirat facilitá. Li precessores de De Wahl fallit pro diversi motives, sive pro gue ili usat fals metodes (Volapük), sive pro que li medies usat esset insuficent por atinger li scope (Espo/Ido). Por Espo e Ido li fals structura del lingue esset un obstacul al obtention de un gradu maximal de naturalitá, durant que li grand merite de De Wahl es har successat posir naturalitá in li servicie del regularitá. Ma ti success esset li resultate de un dur labor. Li ovre de De Wahl comensat ta u su precessores del scole naturalistic hat lassat li lor. Li impossibilitá, por Rosenberger, soluer li problema del derivation sin li admission de duplic radicas es just to quo caracterisa ano li iingue de IALA. Ti-ci ha furnit nos omni elementes del problema, ma li problema self ha manet insoluet. In relation con li question del radicas verbal",
         "kind": "text"
-      },
-      {
-        "text": "li problema del derivation sin li admission de duplic radicas es just to quo caracterisa ano li iingue de IALA. Ti-ci ha furnit nos omni elementes del problema, ma li problema self ha manet insoluet. In relation con li question del radicas verbal",
-        "kind": "text",
-        "nextColumn": true
       },
       {
         "text": "INTERLINGUA ne ha preterpassat li stadie de Idiom Neutral.",
@@ -581,15 +560,13 @@
       },
       {
         "text": "Li absentie de omni sucie pri",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "6": [
       {
         "text": "facilitá e regularitá, e li fugida de omni decision quel ti grand problema implica, monstra se ancor plu clarmen in li dominia del pronunciation, accentuation e ti del ortografie.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "fronunciation: Li líttere J ha ve in general li sam valore quam in ILe, ma it posse anc esser pronunciat quam dj o y consonantic. Ti ultim pronunciation sembla clarmen impossibil in : jardin, jelosie, joieleria, jornal, junger, joco etc.",
@@ -628,13 +605,8 @@
         "kind": "text"
       },
       {
-        "text": "Ti facte monstra clarmen li",
+        "text": "Ti facte monstra clarmen li manca de practic experientie che 11 autores del DIA. It es comod cantonar se in li dominia del pur teorie e fugir omni genant decisiones imposit per li exigenties del practica, ma li factes es sempre plu fort quam li teorie e on ne successa salvar li situation per escamotar les. Li",
         "kind": "text"
-      },
-      {
-        "text": "manca de practic experientie che 11 autores del DIA. It es comod cantonar se in li dominia del pur teorie e fugir omni genant decisiones imposit per li exigenties del practica, ma li factes es sempre plu fort quam li teorie e on ne successa salvar li situation per escamotar les. Li",
-        "kind": "text",
-        "nextColumn": true
       },
       {
         "text": "Ortografie es forsan li punctu max vulnerabil del ovre de Dr. Gode. Mem tis de nor amicos queles professe un grand admiration por INTERLINGUA, monstra se chocat per li arcaic ortografie. Si it existe un dominia u li LI have li possibilitá e mem li deve monstrar un alt gradu de independentie it es certmen ti del scrition. On ha provat defender li ortografie historic per li argument que it es imposit per li exemple del grand lingues de civilisation, precipue anglesi e francesi. To quo on oblivia es, que li popules anglesi e francesi accepta ti ortografie in lor lingue, pro que ili ne posse far altrimen, ma nequó pruva que ti sam popules es pret acceptar li complicat ortografie historic anc in un LI quel ne es ligat a tradition e tirannic usu. Ili va in contrari sentir li desegardation del modern tendenties vers simplification quam un defecte fundamental del LI.",
@@ -642,8 +614,7 @@
       },
       {
         "text": "On ancor di nos que li mantention del historic ortografie es conditionat per li exigenties del scientic terminologie. Qui va afirmar seriosimen que li terminologie scientic hispan es inferior al t. anglesi, pro que it seque li ortografie simplificat? Ín quo li paroles philosophia, phosphoro, hydrographia, lithosphera, hydrophobia, theospho, autochthono, chromophor, chrysolitho vell esser plu apt quam filosofie, fosfor, hidrografia, litosfere, hidrofobie, teosof, autocton, cromofor, crisalite? Ili solmen complica li letura. Ti qui conosse grec ne besona li scrition chrysolitho por reconosser li parol, e a quo servi ti ortografie al non-hellenist? Si realmen li un o altri scientist declara se incapabil",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "7": [
@@ -743,8 +714,7 @@
       },
       {
         "text": "ALGERIA :",
-        "kind": "heading",
-        "columns": 2
+        "kind": "heading"
       },
       {
         "text": "Secretario : CHABAUD René, Ecole de garçons, Rue du 58-e de Ligne, SOUK AHRAS (Dep. Constantine). (Nov adr.)",
@@ -812,8 +782,7 @@
       },
       {
         "text": "Informator : AGUIRÉ Georges, 22 rue Trebois, LEVALLOIS (Seine).(**)",
-        "kind": "text",
-        "nextColumn": true
+        "kind": "text"
       },
       {
         "text": "391. WAISS Jean, 9 rue de la République, AVIGNON (Vaucluse), editor del naturalistic revúe VIE LIBRE. Exch. revúes de naturisme, vive in liber aer, nudisme, vegetarisme.",
@@ -861,15 +830,13 @@
       },
       {
         "text": "Informator : 398 (vice 388). ROSSING",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "9": [
       {
         "text": "H., Windmühlstr. 58, KOTHEN, Sachsen-Anh.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "GERMANIA (West):",
@@ -933,8 +900,7 @@
       },
       {
         "text": "414. SPECHT Gerhard, Sonthofenerstr. 1, IMMENSTADT/Allg., scolero, 1934, G.-G.A.F.H.Esp.IL - A.IL.Esp. 32,33,94 lingues national e artif.",
-        "kind": "text",
-        "nextColumn": true
+        "kind": "text"
       },
       {
         "text": "HISPANIA :",
@@ -1038,8 +1004,7 @@
       },
       {
         "text": "KŘESINA Josef, director. Na Přikopě",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "10": [
@@ -1190,8 +1155,7 @@
     "11": [
       {
         "text": "expresser su pensas clarmen sin li ballast del historic ortografie, noi va far nos un rason e permisser le usar ti ortografie anc in ILe, ma noi senti null beson inflicter ti arcaic heredage anc a tis queles ne besona it.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "Si ancor it vell exister in li lingues vivent un generalmen valid e uniformmen aplicat metode in li transscrition del sones grec! Ma ti congruentie ne existe. Malgré G Phantasie, F scri fantaisie e A fancy. Li grec digrammas ph, rh e th anc ja ha desaparit in",
@@ -1219,8 +1183,7 @@
       },
       {
         "text": "Resumante lu dit in supra, e parlante quam interlinguist quel have detra se un practic experientie de plu quam 30 annus in' li movement mundlingual, yo es fortiat admisser que li Dia ne responde in omni detallies al exigenties de un lingue max facil por li besones omnidial. Ma - e in to jace li grand diferentie inter li solution de IALA e Espo/Ido - li possibilitá de un modernisation del vocabularium in li sense del conceptiones de De Wahl ne es irremediabilmen barrat per un vicie fundamental de structura. It existe poc coses in ILe queles vell posser esser considerat quam realmen incompatibil con li solution adoptet de IALA, e nequó in li principies etablisset de Dr. Gode e su colaboratores sembla inconciliabil con tis de De Wahl..",
-        "kind": "text",
-        "nextColumn": true
+        "kind": "text"
       },
       {
         "text": "De altri látere, si li critic observationes exposit in ti-ci articul limita se al punctus contestabil in li ovre de IALA, to nullmen significa que yo es ciec por li incontestabil qualitás de INTERLINGUA. Li DIA furni un gramd númere de solutiones de queles noi vell posser utilmen inspirar nos por ameliorar li vocabularium de ILe. Precipue in li dominia semantic li stab de IALA ha furnit un labor quel, tam de scientic quam de practic vispunctu, re presenta un valor inestimabil. It es un del max important contributiones al scientie interlinguistic in general.",
@@ -1236,8 +1199,7 @@
       },
       {
         "text": "A. Matejka",
-        "kind": "signature",
-        "endColumns": true
+        "kind": "signature"
       },
       "Un amico dit un vez a Cato, li Censor : \"It es un scandal que null statue ha ancor esset erectet in tui honor in Roma. Yo va ear formar un comité.\"",
       "\"No, dit Cato. Yo prefere que li publica mey dir \"Pro quo ne existe un statue por Cato\" quam \"Pro quo existe un tal ?\""
@@ -1246,8 +1208,7 @@
       "aprobat li 10 decembre 1948 del Assemblé general del Nationes Unit",
       {
         "text": "INTRODUCTION",
-        "kind": "heading",
-        "columns": 2
+        "kind": "heading"
       },
       {
         "text": "CONSIDERANTE que li aconossentie del dignitá inherent a omni membres del familie homan e de lor jures egal e inalienabil constitue li fundament del libertá, del justicie e del pace in li munde,",
@@ -1282,13 +1243,8 @@
         "kind": "heading"
       },
       {
-        "text": "PROCLAMA ti-ci Declaration universal del Jures homan quam li ideale devent esser realisat de omni popules e de omni nationes, por que omni individues e omni organes del societé, havente sempre ti Declaration in mente, mey efortiar se, per li instruction e li education,",
+        "text": "PROCLAMA ti-ci Declaration universal del Jures homan quam li ideale devent esser realisat de omni popules e de omni nationes, por que omni individues e omni organes del societé, havente sempre ti Declaration in mente, mey efortiar se, per li instruction e li education, developar li respecte de ti jures e de ti libertás, e, securar per progressiv mesuras national e international lor aconossentie e aplication universal e efectiv, tam inter popules del States associat quam inter tis del territories stant sub lor juridiction.",
         "kind": "text"
-      },
-      {
-        "text": "developar li respecte de ti jures e de ti libertás, e, securar per progressiv mesuras national e international lor aconossentie e aplication universal e efectiv, tam inter popules del States associat quam inter tis del territories stant sub lor juridiction.",
-        "kind": "text",
-        "nextColumn": true
       },
       {
         "text": "1",
@@ -1348,15 +1304,13 @@
       },
       {
         "text": "Omnes es egal coram li lege e have egal jure de protection legal sin discrimination. Omnes have li jure a egal protection contra omni discrimination contrari al spíritu de ti-ci Declaration e contra omni incitament a un tal discrimination.",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "13": [
       {
         "text": "8",
-        "kind": "heading",
-        "columns": 2
+        "kind": "heading"
       },
       {
         "text": "Chascun person have li jure a un recurse efectiv ante li competent juridictiones national contra actes violant li jures fundamental queles es garantit a il per li constitution o li lege. 2.",
@@ -1419,13 +1373,8 @@
         "kind": "text"
       },
       {
-        "text": "2. Ti jure ne posse esser invocat in casus de persecutiones realmen",
+        "text": "2. Ti jure ne posse esser invocat in casus de persecutiones realmen fundat sur crímines de jure comun o sur actes contrari al scopes e al principies del Nationes Unit.",
         "kind": "text"
-      },
-      {
-        "text": "fundat sur crímines de jure comun o sur actes contrari al scopes e al principies del Nationes Unit.",
-        "kind": "text",
-        "nextColumn": true
       },
       {
         "text": "15",
@@ -1501,15 +1450,13 @@
       },
       {
         "text": "1. Chascun person have li jure partiprender",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "14": [
       {
         "text": "li direction del public aferes de su país, sive directmen, sive per li medie de representantes libermen electet.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "2. Chascun person have li jure de egal access al public servicies de su país.",
@@ -1560,13 +1507,8 @@
         "kind": "heading"
       },
       {
-        "text": "1. Chascun person have li jure a un standard de vive suficent por seourar su sanitá, su benessere e ti de su familie, specialmen concernent li nutrition, li vestimentes, li",
+        "text": "1. Chascun person have li jure a un standard de vive suficent por seourar su sanitá, su benessere e ti de su familie, specialmen concernent li nutrition, li vestimentes, li logí, cuidas medical e li necessi servicies social ; il have jure al seouritá in casu de chomage, maladie, invaliditá, viduage, oldesse o altri perde de su medies de existentie debit a circumstanties extra su control.",
         "kind": "text"
-      },
-      {
-        "text": "logí, cuidas medical e li necessi servicies social ; il have jure al seouritá in casu de chomage, maladie, invaliditá, viduage, oldesse o altri perde de su medies de existentie debit a circumstanties extra su control.",
-        "kind": "text",
-        "nextColumn": true
       },
       {
         "text": "2. Maternitá e infantie have jure a special auxilie e assistentie. Omni infantes nascet in o extra matrinonie have jure al sam protection social.",
@@ -1614,15 +1556,13 @@
       },
       {
         "text": "1. Li individue have obligas al comunitá quel sol possibilisa li líber",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       }
     ],
     "15": [
       {
         "text": "e complet developament de su personalita.",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "2. In li exercitie de su jures e in li juition de su libertás, chascun es solmen subjectet al limitationes fixat per li lege con li unic scope securar li aconossentie e li respecte del jures e libertás del altres, e por satisfar li just exigenties del morale, del public órdine e del benessere general in un societé democratic.",
@@ -1630,8 +1570,7 @@
       },
       {
         "text": "3. Ti jures e libertás deve in null casu esser usat contrarimen al scopes e al principies del Nationes",
-        "kind": "text",
-        "nextColumn": true
+        "kind": "text"
       },
       {
         "text": "Unit.",
@@ -1643,13 +1582,11 @@
       },
       {
         "text": "Null disposition de ti-ci Declaration posse esser interpretat quam implicant por un state, un association o un individue, quelcunc jure exercir un activitá o far alcun acte havent quam scope li destruction del jures e libertás enunciat in it.",
-        "kind": "text",
-        "endColumns": true
+        "kind": "text"
       },
       {
         "text": "Con plesura, noi publica ci li prim contribution interlinguistic de nor eminent colaborator K. Feder",
-        "kind": "text",
-        "columns": 2
+        "kind": "text"
       },
       {
         "text": "Omni coidealistes queles interessa se a ti rubrica mey inviar lor questiones a sr. Kurt Feder,",
@@ -1701,8 +1638,7 @@
       },
       {
         "text": "Li streca inter Ruman e -ia ja indica, que on posse dir \"ruman lingue\". In \"Occidental, die Weltsprache\" ti forme es dat explicitmen.",
-        "kind": "text",
-        "nextColumn": true
+        "kind": "text"
       },
       {
         "text": "(b) Esque it es possibil usar li adverbie \"sovente\" anc quam adjective \"sovent\", p. ex. : tre sovent visitas?",
@@ -1868,8 +1804,7 @@
             "N",
             "E"
           ]
-        ],
-        "endColumns": true
+        ]
       }
     ],
     "16": [

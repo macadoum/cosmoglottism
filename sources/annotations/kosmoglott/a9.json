@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonement annual (valuta frances) 4.— Fr.",
-          "columns": 2
+          "text": "Abonement annual (valuta frances) 4.— Fr."
         },
         {
           "view": 1,
@@ -36,8 +35,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs.",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs."
         },
         {
           "view": 1,
@@ -45,8 +43,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },
@@ -468,15 +465,12 @@
         {
           "view": 8,
           "text": "Academia pro Interlingua Nr. 3.\nArguso Nr. 12.\nHoletin Comercial, Chiapas Mexico,\nNr. 10.\nBulletin de la Chambre de Commerce de Marseille, Nr. 12.\nelessi, Rivisia di Sintesi Vitale\nNr. 10-11.\nExport Esperantist Nr. S.\nFreedom Nr. 399 September.\nd Amiko Idista Nr, 16.\nLa Nova Epoko Nr. 2.\nl' Esperanto Nr. 9.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 8,
           "text": "«Libero Accordo Nr. 61.\nL' Idisto Katolika Nr. 68—69.\nKatolika Sento Nr. 3.\nMikra Buletino, Moskva Nr. 4, 5, 6.\nParaviana Nr. 8, 9.\nPalestra del Clero Nr. 18.\nSennacieca Revuo, Oktobro Nr. 1.\nThe Argentine Exchange Nr. 15.\nThe British Esperantist Nr. 210, 211.\nVox Populorum Nr. 4.\nWiener blätter für Freunde der\nAntike Nr. 7.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },
@@ -507,8 +501,7 @@
         {
           "view": 8,
           "text": "EKLEXI",
-          "runs": true,
-          "columns": 2
+          "runs": true
         },
         {
           "view": 8,
@@ -533,8 +526,7 @@
         {
           "view": 8,
           "text": "EDITIONES DE KOSMOGLOTT",
-          "runs": true,
-          "nextColumn": true
+          "runs": true
         },
         {
           "view": 8,
@@ -564,8 +556,7 @@
         },
         {
           "view": 8,
-          "text": "Omni ti editiones es recivibil che l’administration de nor jurnal.",
-          "endColumns": true
+          "text": "Omni ti editiones es recivibil che l’administration de nor jurnal."
         }
       ]
     }

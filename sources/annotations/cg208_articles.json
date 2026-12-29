@@ -321,35 +321,47 @@
       },
       {
         "text": "Est deus in nobis agitante calescimus illo.",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Deo noi have in nos, agitando il da nos ardore.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Tu quamcumque deus tibi fortunaverit horam\ngrata sume manu neu dulcia differ in altum.",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Tu, quandocunc li celestes ha benedicet tui hora,\ncapi con manu grat sin procrastinar quo es dulci.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Naturam expellas furca tamen usque recurret",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Expeller li natura es van, li natura recurre.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Nitimur in vetitum semper cupimusque negata",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Verso lo prohibet tende noi, desirando it semper.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Págine 3 · * Por evitar maximalmente li accentus graphic e por evitar anc attaccabil formes del plurale (in -itás), li autore de ti articule servi se del forme -itad con d final debil o mut in li singulare, e de -itades con d normalmente pronunciat in li plurale.",
@@ -359,83 +371,113 @@
     "4": [
       {
         "text": "Iliacos intra muros peccatur et extra",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Intra li muros de Troia li homines pecca — anc extra.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Tu ne cede malis sed contra audentior ito",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Nunquam cede al male, ma brava it audacimen.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Principiis obsta, sero medicina paratur",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Ja in comence obstar! Medicina veni tro tarde.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Ut desint vires tamen est laudanda voluntas",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Forties etsi caduc — li vole es tamen laudabil.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Tua iam res agitur proximus si paries ardet",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Tui affar’ it es ja, si li casa vicin sta in flammes.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Et semel emissum volat irrevocabile verbum",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Unves pronunciat, li parol vola irrevocabil.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Quidquid agis prudenter agas et respice finem",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Quocunc tu face, procede prudent e pensa al fine.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Est modus in rebus, sunt certi denique fines",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Coses have lor modo, lor leges, e cert es li fines.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Munera, crede mihi, placant hominesque deosque",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Crede me: dones calma li homines, calma li deos.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Orandum est ut sit mens sana in corpore sano",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Mente san in corpore san: nihil plu desirabil.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Pentametres",
@@ -443,35 +485,47 @@
       },
       {
         "text": "Fortiter ille facit     qui miser esse potest",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Ille vermente es fort     qui posse miser’ esser.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Quod natura negat     reddere nemo potest",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Quo li natur’ ha negat,     isto nequí posse dar.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Multa quae dum fiunt     turpia, facta placent",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Multo quo vil in facer     place sitost it es fat.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Dummodo sit dives     barbarus ipse placet",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Supposti, il es ric,     mem un barbar va placer.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Distiches",
@@ -479,53 +533,71 @@
       },
       {
         "text": "Si quotiens peccant homines sua fulmina mittat\nJuppiter, exiguo     tempore inermis erit.",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Si omni-ves quando homines pecca, Jove mittesse\nfulmines, ille bentost     sin armes velle esser!",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       }
     ],
     "5": [
       {
         "text": "Donec eris sospes multos numerabis amicos,\ntempora si fuerint     nubila, solus eris.",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Quando tu es fortunat, tu va contar mult amicos,\nma in tempor’ obscur     tu va esser con te sol.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Crescunt et opes et opum furiosa cupido\net cum possideant     plurima, plura petunt.",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Con li fortunes cresce li cupiditad furiosi;\nqui posside ja mult     plus il ancor vol’ haver.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Curando fieri quaedam maiora videmus\nvulnera quae melius     non tetigisse fuit",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Es cert vulneres devenient plu grav per curar les,\nqueles on velle aver     fat melior sin tanger.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Hectora quis nosset si felix Troia fuisset?\nPublica virtuti     per mala facta via est.",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Héctor, qui vell’ conosser li heroe, si Troia felici?\nVías al glorie vast     per malfortune es fat!",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       {
         "text": "Dic hospes Spartae nos te hic vidisse iacentes\ndum sanctis patriae     legibus obsequimur.",
-        "kind": "verse"
+        "kind": "verse",
+        "columns": 2
       },
       {
         "text": "Di’, viatore, in Sparta que ci jacer tu videt nos\npropter aver obedit     leges del patria sanct.",
-        "kind": "translation"
+        "kind": "translation",
+        "nextColumn": true,
+        "endColumns": true
       },
       "Como on vide particularmente clar p. ex. in li verses «Tua iam res agitur ...» o «Curando fieri...» li metrica « q u a n t i t a n t » latin, basat sur un differentiation distinct de long e de curt syllabes, exige sovente un arrangeament irregulari del paroles quel diminue li intelligibilitad immediat. Ma Interlingua Occidental, monstrant un vocalic quantitad (longore) plu o minu medial, representa li metrica « a c c e n t u a n t »; it conserva li accentuation habitual del lingua parlat e li position normal del paroles, in maniere que anc in li stil elevat li comprension es tam facil quam in simplic prosa.",
       "Per nostri parvi excurse in li metrica noi absolutmente n o n vole incoragear inclinationes fatal de taluno o taluna por fabricar rimes o componer «poemas» o por traducer just lyric poesies dal litteraturas national. Ma quo presta se in modo apt e ampli al ambitiones del advocates de un «stil elevat» anc in un affare tam «cerebral» quam un «interlingua,» to es ante omne: sententies, epigrammes, proverbies. In isto noi espera trovar li plen consense del benevolent lectore.",

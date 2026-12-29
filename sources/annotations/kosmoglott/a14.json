@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonement annual (valuta sviss) 3.— Fr.",
-          "columns": 2
+          "text": "Abonement annual (valuta sviss) 3.— Fr."
         },
         {
           "view": 1,
@@ -36,8 +35,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances).",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances)."
         },
         {
           "view": 1,
@@ -45,8 +43,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },
@@ -295,28 +292,22 @@
         {
           "view": 3,
           "text": "bon-o o : personne\naltr-u u : personne\nqu-a a : personne",
-          "verse": true,
-          "columns": 2
+          "verse": true
         },
         {
           "view": 3,
           "text": "qu-o o : chose\nakumulat-oro : accumulateur\nkondens-ilo : condenseur",
-          "verse": true,
-          "nextColumn": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 4,
           "text": "ventilat-oro : ventilateur\nsufi-ilo : soufflet\ntrakt-oro : tracteur\nremork-ero : remorqueur\nmashin-sut-ar : coudre à la machine\n(sutorar?)\nsut-mashino : machine à coudre\n(sutore’)\nmashin-sut-isto : couseurà lamachine\n(sutoriste\nmi-var-ala : bi-annuel??? (bianual\ndu-mast-o : deux mats = (bi.\nmast\nkuras-nav-o : Cuirassé (pour-quoi\npas aussi bi-mastnavo?)\nmiel-aquo 2=sens : hydromel DEFIS.\nvin de miel\nmali-o : mail (vovez trad.\nde —- ail)\nseray-o : sérail (id)\nvit-o : vigne (la plante)\nvit-rekolt-ar ‘récolter la vigne,\nla plante,\nlabor-o : travail, labeur, E.\nlabour\nplug-ar : travailler à la charrue (et non F. labourer)\nrast-ar : rateler\nhers-ag-ar : herser\nspad-ag-ar : bêcher\n„dahlia“ :F. L. dahlia (pourquoi pas : dalio)\nfuxio :F. L, fuchsia {pourquoipas, fuchsia\narbor-eduk-isto : pépinièriste\narbor-kultiv-isto : arboriculteur",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 4,
           "text": "muc-o, cuc-iero : noix, noyer (juglandacée (L juglans\nvomik-nuc-iero — : vomiquier (logoniacée) L. strychnos\nframb-o : framboise L. rubus\nrov-bero : mûreL. rubus‘pourquoi pas : rovo\nrov-iero\naveno-grano : avoine (grain)\nlino-semino : lin (id)\nfrumento : froment (id)\nquerk-o : chêne (plante)\neben-arbor-o : ebénier (aussi néde\nhier ?) (plante)\nindigo-planto : indigotier (plante)\ndianto-stipo : oeillet (sans doute\nstipo = plante)?\n(plante)\nmuzel-floro : muflier (sans doute\nfloro — plante)?.\n(plante)\nsun-floro floro : fleur d'héliante, de\ntournesol\nmaifloro : fleur de mai— (pas\npartout ?) muguet\nmughetto\nroz-o : fleur du rosier 2)\nrosacée, 3) forme,\n4) couleur,\n4 sens\nroz-lauro blanka : oléandre D. E. F. I.\n(ni la fleur, ni la\nfamille, ni la forme, ni la couleur.)\nleon-o : lion\nleon-dento. pissenlit(dandelione\nE. F. S. ou L.\ntaraxacum)",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         },
         {
           "view": 4,
@@ -602,15 +593,12 @@
         {
           "view": 11,
           "text": "A comuna Nr. |.\nA\nArguso Nr. 4—5.\nBrazila Esperantisto Nr. 11—12.\nBolletin Informativo Nr. 11.\nBulletin Francais-Ido Nr. 51—52,\nCorriere Balcanico Esperantista Nr, 21,\nDefirs Nr. 3—4.\nEklexi Nr, 12.\nEugenia Nr. 25, 26,\nEsperantida Nr. 1-—2.\nEsperanto Finlanda Jan.-Febr.\nExport Esperantist Nr, 1.\nFreedom Nr. 405.\nItala Esperanta Revuo Nr, 2, 3.\nLa feuille Nr, !.\nL\nLa Moderna Edukisto Nr. 3.\nLa Nova Epoko Nr. 4, 5.\nLa Policisto Nr. 4—6,\nLa Revuo Orienta Nr. 1.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 11,
           "text": "L’Emancipation Nr. 2.\nl'en dehors Nr. 6. 7, 8, 9.\nLe Neonaturien Nr. 10,\nLibero Accordo Nr. 69.\nL'idisto katolika Nr. 2, 3.\nL’Esperantist Revolutionnaire Nr. 4.\nLinguo Internaciona Nr. 3, 4.\nLibereso Nr, 11— 12.\nMondo annucolection 1922 (encadernat)\nNr. 1, 2, 3 — 1923.\nParaviana Nr. 2.\nSennacieca Revuo Nr. 5, 6.\nSociété des Nations. Bulletin trimestriel.\nThe British Esperantist Nr, 216, 217.\nThe Register Leader — Marietta, Ohio\nNr. 104,\nVerda Utopio. Decembro.\nWiener Blätter für die Freunde der\nAntike Nr. 1.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },
@@ -622,15 +610,12 @@
         {
           "view": 11,
           "text": "P. Ahlberg, Hela Ido.\nApl, Historia de Interlingua.\nH. Brenier, Pourquoi la France est\ndans ia Ruhr.\nCirkularo de Scienca Asocio.\nSt. Blicher, Taglibro de vilag-pedelo.\nOsc. Macdonald, Va teder ap azod Ro.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 11,
           "text": "P. Remy, Stenographie et Autosteno.\ngraphie.\nO. Rieck, Oni ridas,\nEd. Stamm, Connexiones inter operationes arithmetica et logica.\nMersias a omni missentes.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },

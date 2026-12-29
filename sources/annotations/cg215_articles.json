@@ -342,8 +342,7 @@
       "(Poema original de A. Kofman)*",
       {
         "text": "In li ost esset un duco\nNominat Vladimir Sant\nSant ne pro su fratricide\nO pro su deboch constant.",
-        "kind": "verse",
-        "columns": 2
+        "kind": "verse"
       },
       {
         "text": "No! Essente del yunesse\nPur model de un pagan,\nIl renunciat l’idoles\nE se fat devot cristan.",
@@ -367,8 +366,7 @@
       },
       {
         "text": "A nor duc venit hebréo\nCon su tempies buclat\nE li cred del mosaisme\nIl habilmen explicat.",
-        "kind": "verse",
-        "nextColumn": true
+        "kind": "verse"
       },
       {
         "text": "Il narrat eloquentissim\nPri li Rubi Mare quel\nPor li mal Egiptianes\nDevenit un tomb cruel.",
@@ -388,15 +386,13 @@
       },
       {
         "text": "E alor in grand colere\nNor Vladimir exclamat:\n«Do, tu vole que vor deo\nAnc expulse nos del stat?»",
-        "kind": "verse",
-        "endColumns": true
+        "kind": "verse"
       }
     ],
     "7": [
       {
         "text": "Pos to aproximat se\nUn fezat mahometan\n«Li Islam es un doctrina\nMax sublim e pur e san.",
-        "kind": "verse",
-        "columns": 2
+        "kind": "verse"
       },
       {
         "text": "Nor Allah es grand maestro\nIn chascun ocasion,\nIn miracules il certmen\nEs li unic champion.",
@@ -412,8 +408,7 @@
       },
       {
         "text": "L’Islaman embarassat se\nE il dit con malhumor:\n«Li coran nos interdicte\nConsumar ti-ci liquor».",
-        "kind": "verse",
-        "nextColumn": true
+        "kind": "verse"
       },
       {
         "text": "Contrant alor li broves,\nNor Vladimir exclamat:\n«Vor Islam nos ne conveni\nNe por nos Allah it fat!",
@@ -425,8 +420,7 @@
       },
       {
         "text": "Talmen, li real criterie\nDel max bon religion\nDevenit in fin li brandy\nQuel noi glotti sin passion.",
-        "kind": "verse",
-        "endColumns": true
+        "kind": "verse"
       },
       {
         "text": "Págine 23 · * A. Kofman de Odessa, hodie morit, esset un del prim adeptes russ de Occidental. Li supra poema esset publicat, por li unesim vez, in li nré 24/25 (May/Junio 1930) del revúe «Helvetia», organ oficial del Sviss Association por Occidental. Noi reproducte it quasi quam introduction a un articul pri poesie quel va esser eventualmen publicat in un del proxim numerós de Cosmoglotta. Noi peti li letores pardonar a nor old pionero li contenete levimen heretic de su poema. Il va vider, in seque, que it ne es sin intention que noi ha selectet just ti poema por li besones de nor demonstration.",

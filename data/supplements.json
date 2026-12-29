@@ -18,8 +18,12 @@
           {
             "view": 1,
             "text": "A nor letores · 1\nPersian sententies de Saadi · 2\nAngelus Silesius: Epigramm · 3\nE. de Wahl: Du profeties · 3\nPos li unesim Congress Paneuropan · 5",
-            "kind": "pair",
-            "right": "Comte Richard Coudenhove-Kalergi · 7\nK. Pelant: Bonissim stenographos · 7\nR. R. Hofmeister: Nubete · 8\nSententies de R. Thákur · 8"
+            "kind": "lines"
+          },
+          {
+            "view": 1,
+            "text": "Comte Richard Coudenhove-Kalergi · 7\nK. Pelant: Bonissim stenographos · 7\nR. R. Hofmeister: Nubete · 8\nSententies de R. Thákur · 8",
+            "kind": "lines"
           },
           {
             "view": 1,
@@ -460,8 +464,12 @@
           {
             "view": 1,
             "text": "H. Keyserling: Li Francia depos li guerre · 9",
-            "kind": "pair",
-            "right": "T. G. Masaryk: Ex li ovre: Suicide · 16"
+            "kind": "lines"
+          },
+          {
+            "view": 1,
+            "text": "T. G. Masaryk: Ex li ovre: Suicide · 16",
+            "kind": "lines"
           },
           {
             "view": 1,
@@ -700,8 +708,12 @@
           {
             "view": 1,
             "text": "K. Scheithauer: Li superioritá del scrit parole · 17\nSaadi: Proverbie (E. W.) · 18\nK. G. Ossian-Nilsson: Ante Austerlitz (A. Z. R.) · 19\nOmar Khayyam: Rubaiyat. II. (A. Z. R.) · 19\nM. J. Lermontov: Angel. (A. T.) · 20\nA. Berget: Spiral-Nebules — enigmas del ciel. (H. P.) · 21",
-            "kind": "pair",
-            "right": "Peregrinor: Mu Deo, mu Deo, proquó mi abandonat Vos? · 24\nA. Z. R.: Li ultim paroles de un moriento · 25\nC. Siegel: Tri brasilian problemas · 27\nE. de Wahl: Comparativ textus · 30\nE. de Wahl — E. Pigal: Proverbies · 32\nA. Valenti: Rose-legende · 32"
+            "kind": "lines"
+          },
+          {
+            "view": 1,
+            "text": "Peregrinor: Mu Deo, mu Deo, proquó mi abandonat Vos? · 24\nA. Z. R.: Li ultim paroles de un moriento · 25\nC. Siegel: Tri brasilian problemas · 27\nE. de Wahl: Comparativ textus · 30\nE. de Wahl — E. Pigal: Proverbies · 32\nA. Valenti: Rose-legende · 32",
+            "kind": "lines"
           },
           {
             "view": 1,
@@ -1558,8 +1570,12 @@
           {
             "view": 1,
             "text": "A. Z. R.: Un antiqui parabol · 33\nE. Wahl: Leye natural e ethica · 34\nAncor un profetie. (Dr. Mell-Rudolstadt) · 36\nG. de Nerval: Fantasie · 37\nG. Brandes: Ex: Proto-christianisme · 37\nPles ne obliviar terrar vor antenne! (M. den Outer) · 38\nJ. de la Fontaine: Fox e Buc · 39",
-            "kind": "pair",
-            "right": "C. Siegel: Comunisme de insectes, secun M. Maeterlinck · 40\nW. Raabe: Ex li Fame-pastor · 43\nComte H. Keyserling: Labore · 45\nM. Jiránek: Un volant follo · 45\nAngelus Silesius: Epigramm · 47\nLi verme in li libre (A. Valenti) · 48\nAncian anecdotes pri buffones (E. Moess) · 48"
+            "kind": "lines"
+          },
+          {
+            "view": 1,
+            "text": "C. Siegel: Comunisme de insectes, secun M. Maeterlinck · 40\nW. Raabe: Ex li Fame-pastor · 43\nComte H. Keyserling: Labore · 45\nM. Jiránek: Un volant follo · 45\nAngelus Silesius: Epigramm · 47\nLi verme in li libre (A. Valenti) · 48\nAncian anecdotes pri buffones (E. Moess) · 48",
+            "kind": "lines"
           },
           {
             "view": 1,
@@ -2294,8 +2310,12 @@
           {
             "view": 1,
             "text": "I. Kant: Preliminari articuls pri un continui pace (Dr. Karl Schüppel) · 49\nM. Maeterlinck: Ex li ovre: Sagess e destine (H. P.) · 53\nE. Biddle: L’Ideale · 54",
-            "kind": "pair",
-            "right": "H. Jelínek: Li cult del libre in Tchecoslovacia (H. P.) · 55\nJ. Conrad: A Anglia (A. Z. R.) · 57\nV. Forbin: Instinctes e mores del tortugos de mare (H. P.) · 58"
+            "kind": "lines"
+          },
+          {
+            "view": 1,
+            "text": "H. Jelínek: Li cult del libre in Tchecoslovacia (H. P.) · 55\nJ. Conrad: A Anglia (A. Z. R.) · 57\nV. Forbin: Instinctes e mores del tortugos de mare (H. P.) · 58",
+            "kind": "lines"
           }
         ],
         "zones": [
@@ -3539,8 +3559,12 @@
           {
             "view": 12,
             "text": "1. Lee con directiv intention.",
-            "right": "2. Strax utilisa to quo vu lee.",
-            "kind": "pair"
+            "kind": "lines"
+          },
+          {
+            "view": 12,
+            "text": "2. Strax utilisa to quo vu lee.",
+            "kind": "lines"
           },
           {
             "view": 12,
@@ -3745,7 +3769,6 @@
         "column": 2
       }
     ],
-    "columns": true,
     "path": "/numeros/b/1935/001/"
   },
   "praha3": {
@@ -3994,7 +4017,6 @@
         "column": 2
       }
     ],
-    "columns": true,
     "path": "/numeros/b/1935/002/"
   },
   "praha7": {
@@ -4194,7 +4216,6 @@
         "column": 2
       }
     ],
-    "columns": true,
     "path": "/numeros/b/1935/003/"
   },
   "praha10": {
@@ -4391,7 +4412,6 @@
         "column": 2
       }
     ],
-    "columns": true,
     "path": "/numeros/b/1935/004/"
   },
   "praha11": {
@@ -4540,7 +4560,6 @@
         "column": 2
       }
     ],
-    "columns": true,
     "path": "/numeros/b/1935/004/"
   },
   "pedagogic": {
@@ -4800,29 +4819,7 @@
   },
   "a35": {
     "parent": "a35",
-    "path": "/numeros/a/1926/035/",
-    "pairs": {
-      "art-31": [
-        1,
-        7,
-        10
-      ],
-      "art-75": [
-        2,
-        8,
-        14
-      ],
-      "art-142": [
-        1,
-        13,
-        28
-      ],
-      "art-201": [
-        1,
-        13,
-        23
-      ]
-    }
+    "path": "/numeros/a/1926/035/"
   },
   "a36": {
     "parent": "a36",

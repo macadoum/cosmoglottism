@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonement annual (valuta frances) 4.— Fr.",
-          "columns": 2
+          "text": "Abonement annual (valuta frances) 4.— Fr."
         },
         {
           "view": 1,
@@ -36,8 +35,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs.",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs."
         },
         {
           "view": 1,
@@ -45,8 +43,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },

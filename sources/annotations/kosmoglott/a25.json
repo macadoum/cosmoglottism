@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur.",
-          "columns": 2
+          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur."
         },
         {
           "view": 1,
@@ -28,9 +27,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se respons-cupones por 1 fr. nominal, o bancnote.",
-          "nextColumn": true,
-          "endColumns": true
+          "text": "A omni correspondentie deve junter-se respons-cupones por 1 fr. nominal, o bancnote."
         },
         {
           "view": 1,
@@ -547,8 +544,7 @@
         {
           "view": 10,
           "text": "In tu jardin, ó Jesu car,\nmult arbores tu have,\nma soli mi fructificar\nne posse, ó tu save.\nSovente mi ha meditat:\npro quo tu ha me tolerat?",
-          "verse": true,
-          "columns": 2
+          "verse": true
         },
         {
           "view": 10,
@@ -558,14 +554,12 @@
         {
           "view": 10,
           "text": "E mi, tam multe quam alquí,\nha experit tu cuida,\ntu sempre ha monstrat a mi\namor in omni guida.\nPro quó mi do malgré l’ amor,\nes nu tam sicc e sin valor?",
-          "verse": true,
-          "nextColumn": true
+          "verse": true
         },
         {
           "view": 10,
           "text": "Mi vell esser ja abattet\ne har cadet in morte,\nma che tu patre defendet\ntu me ha in su corte:\n„Lass le viver un annu plu,\nforsan il dar va fructe nu!“",
-          "verse": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 10,

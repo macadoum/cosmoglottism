@@ -1,5 +1,6 @@
 // Apply the same editorial decisions to the compact facsimile export and pilot.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { publishComparisons } from './comparisons.mjs';
 import { publishSupplements } from './supplements.mjs';
 import { join } from 'node:path';
 import { parseHTML } from 'linkedom';
@@ -204,4 +205,5 @@ export function reviewReaders(base) {
     write(zoneFile,map);
   }
   publishSupplements(base);
+  publishComparisons(base);
 }

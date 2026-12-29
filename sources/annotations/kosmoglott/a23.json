@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur.",
-          "columns": 2
+          "text": "Abonnament es calculat per singli 8 págines 0,25 frs. aur."
         },
         {
           "view": 1,
@@ -28,9 +27,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se bancnote 0.30 fr. aure o respons-cupones por 1 fr.",
-          "nextColumn": true,
-          "endColumns": true
+          "text": "A omni correspondentie deve junter-se bancnote 0.30 fr. aure o respons-cupones por 1 fr."
         },
         {
           "view": 1,
@@ -132,8 +129,7 @@
         {
           "view": 2,
           "text": "Derivation: Prefixes",
-          "runs": true,
-          "columns": 2
+          "runs": true
         },
         {
           "view": 2,
@@ -143,14 +139,12 @@
         {
           "view": 2,
           "text": "Nuanciant Finitiones",
-          "runs": true,
-          "nextColumn": true
+          "runs": true
         },
         {
           "view": 2,
           "text": "-e general e eufonic\n-a action, loc, témpore; commun, collectiv; feminin che viventes\n-o concret, material, special, singli; che viventes masculin\n-u abstract, neutri, relativ\n-i adjectiv",
-          "verse": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 2,
@@ -159,8 +153,7 @@
         {
           "view": 3,
           "text": "Sufixes: substantivic",
-          "runs": true,
-          "columns": 2
+          "runs": true
         },
         {
           "view": 3,
@@ -170,9 +163,7 @@
         {
           "view": 3,
           "text": "-essa dignitá feminin\n-ette negrand objectes, instrumentes\n-ess statu, qualitá\n-ia loc, land\n-ie abstract conception\n-iero portant\n-iere contenent\n-itá qualitá\n-ité collectiv (totalité)\n-on person caracterisat per intern qualitá\n-or (che radic perfect) actent person\n-ore statu de affecte, moventie, luce, temperature\n-uor utensile, vase\n-ura concretisat action",
-          "verse": true,
-          "nextColumn": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 3,
@@ -181,15 +172,12 @@
         {
           "view": 3,
           "text": "-aci inclinat\n-al general relation\n-an apartenent a\n-ari conform, servent a\n-at (ad subst.) provisat per\n-atr simil\n-bil possibil",
-          "verse": true,
-          "columns": 2
+          "verse": true
         },
         {
           "view": 3,
           "text": "-ic essent\n-in provenient, fat de, consistent de\n-iv havent li effect\n-ori destinat a\n-os rich in\n-ut exuberant",
-          "verse": true,
-          "nextColumn": true,
-          "endColumns": true
+          "verse": true
         },
         {
           "view": 3,
@@ -197,14 +185,11 @@
         },
         {
           "view": 3,
-          "text": "-ear status dynamic\n-etar diminutiv-frequentativ",
-          "columns": 2
+          "text": "-ear status dynamic\n-etar diminutiv-frequentativ"
         },
         {
           "view": 3,
-          "text": "-ijar devenir, far-se\n-isar far tal",
-          "nextColumn": true,
-          "endColumns": true
+          "text": "-ijar devenir, far-se\n-isar far tal"
         },
         {
           "view": 3,

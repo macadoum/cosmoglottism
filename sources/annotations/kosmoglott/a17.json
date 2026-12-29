@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonement annual (valuta sviss) 3.— Fr.",
-          "columns": 2
+          "text": "Abonement annual (valuta sviss) 3.— Fr."
         },
         {
           "view": 1,
@@ -36,8 +35,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances).",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances)."
         },
         {
           "view": 1,
@@ -45,8 +43,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },
@@ -650,15 +647,12 @@
         {
           "view": 9,
           "text": "arle, D Aar, F aigle\navernir. Favertir, Dwarnen\neoste, Fest,D Ost\nforemdi,A foreign. Dfremd\nglelme, glutin, DLeim\ngolombe, Rgolub, Fcolombe\ngral, Rgrad, Fgrêle\nlofke, R loshka, D Löffel\nmonse, D Monat, Lmense",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 9,
           "text": "plarir, Rplákat',L. plorare\nskafre,Gr. scarabeos, D Käfer\nsolsase, F saueisse,R kolbasá\nlokle, D Locke, F boucle\nsvonje, D Schwanum,f éponge\nsvoste, I) Sehwanz, R hwost\ntelte, Ftente,D Zelt\ntinke, D Tinte, A ink\nL mense linpe, D Linde, R lipa etc.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         },
         {
           "view": 9,
@@ -871,15 +865,12 @@
         {
           "view": 12,
           "text": "Agronoomia Nr. T7, &. ]\nA\nAmerika Esperantisto Nr. 2, 3, 4.\nAujourd'hui Nr. 6.\nBoletin Comercial. San Cristobal\nlas Casas Nr. 11, 12.\nDe Wapens neder Nr. 11.\nEesti Politseileht Nr. 45-—52.\nEsperantida Nr.6.\nEugenia Nr. 33.\nExport Esperantist Nr. 6.\nFlugfolio: 1 Hannover Esperanto-Asocio.\nInjormoj de Esperanto-Asocio de\nEstonio Nr. 1, 2.\nLu Feuille Nr. 6.\nL'amiko Idista Nr. 22, 23.\nLa revuo Orienta Nr. 9, 10, 11.\nLa unuigita tuthomaro, Sept-Okt. 123.\nl'en dehors Nr. 21, 24.\nLes Presses universitaires de France\naoût. Sept. Oct. 1923.\nLibero Nr. 19, 20.\nLibero Aécordo Nr. NS.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 12,
           "text": "d'idisto Katolika Nr. 10, 11-12.\nLinguo Internaciona Nr. 10, 11.\nMedicamienta, Rio de Janeiro, Nr. 14.\nMondo Nr. 10. 11\nMonistische Monatsschrift, = Sept.\n1923.\nNia Standardo, Nr. 7, 8.\nOmul Liber, Bucarest Nr. 2.\nPioniro Nr. 4, 5, 6.\nRenascenza, Sâo Paulo, Brasil\nNr. 3, 4, 5.\nScienza ed Arte, / nnali di Chimica Nr. 2.\nScienza ed Arte, Annali di Estesologia Nr. 2.\nScienza ed Arte, Annali di Teosofia Nr. 1.\nSennacieca Revuo Nr. 2, Nr. (44).\nSociété des Nations, Bulletin Trimestrial Nr. 5.\nVox Populorum Nr 10.\nWiener Blätter für die Freunde der\nAntike Nr 5.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },
@@ -891,15 +882,12 @@
         {
           "view": 12,
           "text": "Jean Barral. La Langue Fédérale de la Société des Nations.\nL. utherH. Dyer. The Problem\nof an international auxiliary language and its solution in ido.\nA. Michaux Romanal, Langue\nAuxilaire Anglo-Latine. 2. edition",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 12,
           "text": "Republic of Esthonia. Edition de\nÉstouian Consulate in N. Y.\nHelente: chev-Riesz.La Ondo.\nTallinna Eesti Kirjastus Ühisuse\nRaamatu nimekiri.\nLa Unismo, Fremantle, West-Australia.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },

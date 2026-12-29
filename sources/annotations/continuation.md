@@ -52,18 +52,20 @@ La nouvelle lecture des lignes utilise le détecteur mobile et le modèle latin 
 
 ### Édition et maintenance
 
-Chaque plan contient les paragraphes relus dans « pages », indexés par numéro de vue. Les entrées « articles » reprennent le format du n° 185. Les deux valeurs facultatives après les bornes verticales indiquent les limites gauche et droite en millièmes. L’ordre des parties suit l’article. Le contrôle de couverture garantit la présence de chaque bloc une seule fois. « continued » raccorde les paragraphes sur deux vues consécutives sans perdre les repères de recherche. « aliases » conserve les anciens liens. Les notes portent leur folio d’origine et sont rassemblées par l’import après la fin de l’article. Les groupes de colonnes se lisent de haut en bas puis de gauche à droite. Les tableaux conservent leurs cellules par ligne. Les dessins, filets et particularités typographiques complexes restent visibles dans les originaux.
+Chaque plan contient les paragraphes relus dans « pages », indexés par numéro de vue. Les entrées « articles » reprennent le format du n° 185. Les deux valeurs facultatives après les bornes verticales indiquent les limites gauche et droite en millièmes. L’ordre des parties suit l’article. Le contrôle de couverture garantit la présence de chaque bloc une seule fois. « continued » raccorde les paragraphes sur deux vues consécutives sans perdre les repères de recherche. « aliases » conserve les anciens liens. Les notes portent leur folio d’origine et sont rassemblées par l’import après la fin de l’article. Une colonne imprimée qui continue le même passage se lit à la suite. Les traductions et les schémas comparatifs restent en regard. Les tableaux conservent leurs cellules par ligne. Les dessins, filets et particularités typographiques complexes restent visibles dans les originaux.
 
 Pour corriger le texte, modifier le fichier du fascicule dans ce dossier puis relancer scripts/import_continuation.py. Les fichiers de données et les pages sont des sorties générées.
 
 ### Repères de contrôle
 
-- N° 161, p. 30. La définition du radian donne la fraction 1/(2π) de la circonférence et π/2 pour l’angle droit. La note de la rédaction au-dessus du nouvel article se lit sur deux colonnes.
+- N° 161, p. 30. La définition du radian donne la fraction 1/(2π) de la circonférence et π/2 pour l’angle droit. La note de la rédaction au-dessus du nouvel article se lit en continu.
 - N° 162. Le texte de Matejka reprend p. 51 après l’Informator. « Quo vale ti metodes? » et « Conclusiones » restent des divisions de ce texte. Les 30 articles de la Déclaration sont numérotés. La solution du mot croisé conserve sa grille.
 - Nos 189 et 196. Les deux renvois sur les abonnements concernent Berlin et la zone espagnole. Le catalogue du n° 196 garde les prix en regard des ouvrages.
 - N° 197. Les notes 1 et 2 de la p. 30 et la note 3 de la p. 31 sont réunies après les remarques sur les collections. N° 198, les carrés de lettres et de nombres sont représentés en cellules.
 - N° 200. La lettre commerciale présente l’interlingua à gauche et l’interlingue à droite. Les notes des p. 66–67 suivent l’article de Matejka.
 - Nos 201, 207 et 213. Les index de 1957, 1958 et 1959 associent rubriques, titres et folios. Les références imprimées sont conservées même lorsque le fascicule correspondant est absent.
-- Nos 205, 206, 208 et 209. Les tableaux morphologiques, statistiques et linguistiques sont remis en regard. Les exemples latins du n° 208 alternent avec leur traduction en retrait. La note sur Ovide du n° 209 se rapporte à l’hommage à E. Pigal.
-- N° 215, p. 22–23. Le poème « Criterie » conserve ses strophes sur deux colonnes et se termine par la note concernant A. Kofman.
+- Nos 205, 206, 208 et 209. Les tableaux morphologiques, statistiques et linguistiques sont remis en regard. Les exemples latins du n° 208 sont en regard de leur traduction. La note sur Ovide du n° 209 se rapporte à l’hommage à E. Pigal.
+- N° 215, p. 22–23. Le poème « Criterie » présente ses strophes en continu et se termine par la note concernant A. Kofman.
 - N° 266. Les fins imprimées p. 14 et 15 rejoignent respectivement « Retrospective sur li ovre de De Wahl » et « Li 70-im annu de A. Matejka ». Les quatre pages de calligraphie gardent la lecture manuelle précédente.
+
+Voir le [rapport sur les textes en regard](presentation-comparaisons.md) pour le détail des choix de présentation.

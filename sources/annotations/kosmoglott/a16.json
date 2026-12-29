@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonement annual (valuta sviss) 3.— Fr.",
-          "columns": 2
+          "text": "Abonement annual (valuta sviss) 3.— Fr."
         },
         {
           "view": 1,
@@ -36,8 +35,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances).",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se response-cupones o un bancnote de 1 fr. (valuta frances)."
         },
         {
           "view": 1,
@@ -45,8 +43,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },
@@ -750,15 +747,12 @@
         {
           "view": 12,
           "text": "Agronoomia, II] aastakäik, Sept. 1623.\nAmerika Esperantisto, No. 5, 5.\nArchivio di Storia della scienza, con\narticul de Prof. G. Semprini pri\nNeolatine.\nAujourd'hui, No. 7—B.\nBrazila Esperantisto, No. 1—B,\nBulletin de la Chambre de Commerce\nde Marseille, No. 16.\nBulletin Ido-Français, 57—5R,\nCorriere Balcanico Esperantista, No. 24.\néclexi, Annu HI, No. 13.\nEesti Politacileht, No. 26/27, 29/30,\n31/32, 33, 34/35, 37/38, 39, 40/41,\nEsperantida, No: 4.\nFugenia, No. 31.\nExport Esperantist, No. 5.\nHungaria, Kayero 8—9,",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 12,
           "text": "ltala Esperanta Revuo, No. 7.\nLa Feuille, No. 4.\nLa Moderna Edukisto, No 5, 6,\nLa Mondo, No 7.\nLa Policisto, No. 7-9.\nLa Revuo Orienta, No. 6.\nl‘en déhors, No. 14. 15, 16, 17,\nLes Presses Universitaires, Juin,\nJuillet 1923.\nLibereso, No, 1, Z (1924).\nLibero Accordo, No. 77, 78, 79.\nl’araviana, No. 7.\nScienza ed Arte, Annal. di Chimica,\nNo. 1.\nSennacieca Revuo, No, 10, 11—12.\nSocicté des Nations, Bulletin trimestrial,\nNo. 4.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },
@@ -770,15 +764,12 @@
         {
           "view": 12,
           "text": "L. de Beaufront. Dr. Luis Couturat.\nk. t. „Looduse\". Raamatute Tutwus.\ntaja, No. 4.\nEug en Relgis. Principiile Unitariste.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 12,
           "text": "Société des Nations. Repertoire\ndes Organisations Internationales.\n1923.\nMersias a omni missentes.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },

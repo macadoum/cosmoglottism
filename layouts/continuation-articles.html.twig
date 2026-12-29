@@ -35,7 +35,7 @@ data-view="{{ b.view }}" data-leaf="p-{{ b.view }}"{% if b.anchor|default %} id=
             {%- endfor -%}
           </p>
         {% elseif b.translation|default %}
-          <p {{ _self.position(b) }} style="white-space:pre-wrap;text-align:left;text-indent:0;margin-inline-start:18%;margin-top:0">{{ b.text }}</p>
+          <p {{ _self.position(b) }} style="white-space:pre-wrap;text-align:left;text-indent:0;margin-inline-start:{{ b.nextColumn|default ? "0" : "18%" }};margin-top:0">{{ b.text }}</p>
         {% elseif b.verse|default %}
           <p {{ _self.position(b) }} style="white-space:pre-wrap;text-align:left;text-indent:0"><em>{{ b.text }}</em></p>
         {% elseif b.runs|default %}

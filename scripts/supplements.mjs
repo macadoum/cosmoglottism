@@ -27,6 +27,7 @@ function render({id,title,blocks,zones}, lang='ie') {
     }
     if (kind==='heading') return '<h3'+where+'>'+esc(text)+'</h3>';
     const style={
+      lines:'text-align:start;text-indent:0',
       signature:'text-align:end;font-style:italic', author:'text-align:center;font-style:italic',
       verse:'text-align:start;margin:1em auto;width:fit-content;max-width:100%;text-indent:0',
       note:'border-top:1px solid currentColor;padding-top:.7em;font-size:.9em;text-indent:0'
@@ -74,34 +75,23 @@ function partition(root, edition, reader) {
       sections.set(a.id,part);
     }
   }
-  if (!edition.columns) return;
-  const [header,...items]=edition.articles;
-  const columns=node(pair('',''));
-  sections.get(header.id).after(columns);
-  for (const a of items) {
-    const part=sections.get(a.id);
-    // In the continuous B2 edition the next regular page begins in the
-    // last PBworks section. Keep it outside the two printed columns.
+  // The first regular page after the Prague supplement still belongs
+  // to the last PBworks section in the continuous B2 edition.
+  if (!reader && edition.parent==='b2') {
+    const part=sections.get(edition.articles.at(-1).id);
     const next=part.querySelector('#p-23');
-    if (!reader && next) {
+    if (next) {
       const tail=node('<section class="review-article" id="praha-return"></section>');
       let child=next;
       while (child) { const sibling=child.nextSibling; tail.append(child); child=sibling; }
-      columns.after(tail);
+      part.after(tail);
     }
-    columns.children[a.column-1].append(part);
   }
 }
 
 // Numbered predecessors in Kosmoglott, whose texts already exist in PBworks.
 function early(root, tab, edition, reader) {
   const section=id=>requireNode(root,'art-'+id);
-  function juxtapose(paragraphs,first,middle,end) {
-    if (!paragraphs[end-1]) throw Error('Incomplete columns '+tab);
-    const cols=node(pair('',''));
-    paragraphs[first].before(cols);
-    for (let i=first;i<end;i++) cols.children[Number(i>=middle)].append(paragraphs[i]);
-  }
   if (tab==='a33') {
     section(101).querySelector('h2').textContent='Ex «Doloras» de Ramón de Campoamor';
     const ps=section(101).querySelectorAll('p');
@@ -119,8 +109,6 @@ function early(root, tab, edition, reader) {
     const note=section(110).querySelector('p:last-of-type');
     if (!plain(note).startsWith('(*)')) throw Error('Urgentie');
     note.classList.add('footnote');
-    for (const [id,indices] of Object.entries(edition.pairs))
-      juxtapose(requireNode(root,id).querySelectorAll('h2,p'),...indices);
   }
   if (tab==='a36') {
     const story=section(reader?8:10);
@@ -141,7 +129,6 @@ function early(root, tab, edition, reader) {
       ps[i+1].innerHTML=esc(text);
       ps[i+1].setAttribute('style','text-indent:0;text-align:start');
     }
-    juxtapose(ps,1,5,9);
   }
 }
 

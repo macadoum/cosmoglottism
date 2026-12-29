@@ -19,8 +19,7 @@
         },
         {
           "view": 1,
-          "text": "Abonement annual (valuta frances) 4.— Fr.",
-          "columns": 2
+          "text": "Abonement annual (valuta frances) 4.— Fr."
         },
         {
           "view": 1,
@@ -36,8 +35,7 @@
         },
         {
           "view": 1,
-          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs.",
-          "nextColumn": true
+          "text": "A omni correspondentie deve junter-se un response-cupon, o postmarcas in valor de un response-cupon segun curs."
         },
         {
           "view": 1,
@@ -45,8 +43,7 @@
         },
         {
           "view": 1,
-          "text": "REVAL, NIKITINSTRAD 10",
-          "endColumns": true
+          "text": "REVAL, NIKITINSTRAD 10"
         }
       ]
     },
@@ -477,15 +474,12 @@
         {
           "view": 8,
           "text": "Arguso Nr. 12,\nBulletin sous patronage de la\nChambre de Commerce de Marseille Nr. 13.\nCl'orriere Balcanico-Esperantista\nNr. 9.\nDefirs 15. 8. 1922.\nEclessi, Rivista de Sintesi Vitale\nNr. 1, 2, 3, 4, 5, 6, 7, 8, 9.\nErkenntnis und Befreiung\nNr. 29.\nEsperantista Junularo, Augusto, Septembre.\nEugenia Nr. 19—21.\nFreedom October 1922, Nr. 400.",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 8,
           "text": "La Feuille Nr.8 (con li fin de un\ntre bon articul de prof. Jespersen\npri lingues natural e lingue artificial).\nLa Moderna Edukisto Nr. 5.\nLu Policisto Nr. 5—6.\nLe Neo-Naturien Nr. 7.\nL'en dehors Nr. 1-bis.\nL'Esperanto/Nr. 10.\nLibereso Nr. 9, 10,\nOriental Idisto Nr, 4.\nVerda Utopio Juli—Sept.\nWiener Blätter für die Freunde der\nAntike Nr. 8.\nExport Esperantist Nr. 9.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         }
       ]
     },
@@ -497,15 +491,12 @@
         {
           "view": 8,
           "text": "Pr, Lavaro L. Zamenhof. Ediçao de:\nRondeto Verda Stelo - Brasilia.\ndines. Dr. A. Schrag. Adversar, devenit\namie al limbei mondiale Ido\nTraducere de D. J. Monasterianu.\nE. clessi, Manualetto di Astrologia.\nLa Leipzig-Foiro. Printempo 1923",
-          "lines": true,
-          "columns": 2
+          "lines": true
         },
         {
           "view": 8,
           "text": "Giuseppe Peano, Operationes\nsuper magnitudines.\nTime is money. Stenographie de\nKarl Pompiati.\nThe Ultimate Language, by H.\nKirkwood.\nMazzini. Devoj de la homo, trad.\nde Mikaelo Arabeno.",
-          "lines": true,
-          "nextColumn": true,
-          "endColumns": true
+          "lines": true
         },
         {
           "view": 8,
