@@ -262,6 +262,8 @@ def assemble_articles(item,pages,outline):
         blocks.extend(notes)
         first,row=spec['parts'][0][:2]
         article=dict(id=aid,view=first,title=title,authors=spec['authors'],ocr=False,blocks=blocks)
+        if spec.get('pairStart'):article['pairStart']=True
+        if spec.get('pairEnd'):article['pairEnd']=True
         if row==1:
             article['folio']=pages[first-1]['label'].split()[-1]
         for signed in article['authors']:

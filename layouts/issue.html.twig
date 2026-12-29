@@ -100,7 +100,7 @@
       {% endfor %}
     </div>
   {% endif %}
-  {% if site.data.facsimile_ocr[issue.id] is defined %}
+  {% if site.data.facsimile_ocr[issue.id] is defined and site.data.facsimile_ocr[issue.id].tab == issue.id %}
     {% include 'ocr-text.html.twig' with {supplement: site.data.facsimile_ocr[issue.id]} %}
   {% endif %}
   <nav class="issue-navigation" aria-label="Navigation inter númeres">

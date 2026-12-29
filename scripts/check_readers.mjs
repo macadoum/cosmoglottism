@@ -7,6 +7,7 @@ const root = '_site/lectura/';
 const json = (id,name) => read(root+id+'/'+name+'.json');
 const reviews = read('data/article_groups.json');
 const ocr = read('data/facsimile_ocr.json');
+const supplements = read('data/supplements.json');
 let documents=0, groups=0, parts=0, articles=0, views=0;
 for (const {id,parent} of read(root+'catalog.json')) {
   if (parent) continue;
@@ -29,6 +30,31 @@ for (const {id,parent} of read(root+'catalog.json')) {
         parts+=entry.parts.length-1;
         for (const key of entry.parts.slice(1)) assert.equal(doc.aliases[key],entry.id);
       }
+    }
+    const edition=supplements[tab];
+    if (edition) {
+      const routes=json(id,'reading').text;
+      for (const a of edition.articles || [edition.song].filter(Boolean)) {
+        assert(ids.has(a.id),tab+'/'+a.id);
+        for (const [view] of a.zones) {
+          const page='p-'+view;
+          assert(zones.some(z=>z.page===page && z.article===a.id));
+          assert(routes.some(([,r])=>r.endsWith(a.id+'/'+page)),tab+'/'+a.id+'/'+page);
+        }
+        const el=source.querySelector('#'+a.id);
+        for (const b of a.blocks || []) {
+          assert(el.textContent.includes(b.text.replaceAll('\n','')),tab+'/'+a.id);
+          if (b.right) assert(el.textContent.includes(b.right.replaceAll('\n','')));
+          if (b.kind==='note') assert(el.lastElementChild.classList.contains('footnote'));
+        }
+      }
+      if (ocr[id]?.tab===tab) {
+        for (const old of ocr[id].articles) assert(ids.has(old.id));
+        assert(doc.pages.every(p=>zones.some(z=>z.page===p.id)));
+        articles+=ocr[id].articles.length;
+        views+=doc.pages.length;
+      }
+      continue;
     }
     if (ocr[id]?.tab!==tab) continue;
     const routes=json(id,'reading').ocr;

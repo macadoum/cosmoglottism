@@ -1,5 +1,6 @@
 // Apply the same editorial decisions to the compact facsimile export and pilot.
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { publishSupplements } from './supplements.mjs';
 import { join } from 'node:path';
 import { parseHTML } from 'linkedom';
 
@@ -145,6 +146,7 @@ export function reviewReaders(base) {
     write(zoneFile,map);
   }
   for (const {id,tab,articles} of Object.values(read('data/facsimile_ocr.json'))) {
+    if (tab!==id) continue; // Revised bound supplements are rendered below.
     const file = join(base,tab,'issue.json');
     const doc = read(file);
     const zoneFile = join(base,tab,'zones.json');
@@ -201,4 +203,5 @@ export function reviewReaders(base) {
     write(file,doc);
     write(zoneFile,map);
   }
+  publishSupplements(base);
 }

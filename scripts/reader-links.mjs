@@ -73,6 +73,7 @@ export function readerLinks(id, document, ocr, citations) {
       const number = Number(block.dataset.view) || marks.get(block);
       const view = provisional && (number || ocr.articles.find(a => a.id === key)?.view);
       const page = pages.find(p => provisional ? (entry.target.startsWith('s') && entry.target.includes('/') ? p.id === 'p-'+view : p.view === view) :
+        block.hasAttribute('data-supplement') ? p.id === 'p-'+number :
         block.hasAttribute('data-view') && block.hasAttribute('data-kosmoglott') ? p.view === number :
         p.key === number || p.label === 'Págine ' + number ||
         p.label.endsWith('· Págine ' + number) || p.label === 'Image ' + number) || pages[0];

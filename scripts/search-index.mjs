@@ -18,6 +18,7 @@ const supplements = JSON.parse(readFileSync('data/ocr.json', 'utf8'));
 const reviewed = JSON.parse(readFileSync('data/kosmoglott.json', 'utf8'));
 for (const id of Object.keys(reviewed)) delete supplements[id];
 const provisional = JSON.parse(readFileSync('data/facsimile_ocr.json', 'utf8'));
+for (const [id, info] of Object.entries(provisional)) if (info.tab !== id) delete provisional[id];
 catalogue.push(...Object.values(provisional).filter(i => i.path));
 const readers = existsSync('_site/lectura/catalog.json');
 const years = new Map();

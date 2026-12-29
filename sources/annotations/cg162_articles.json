@@ -115,25 +115,25 @@
         [
           8,
           1,
-          35,
-          74,
-          986
+          37,
+          52,
+          925
         ],
         [
           9,
           1,
-          53,
-          13,
-          986
+          43,
+          35,
+          932
         ],
         [
           10,
           1,
-          15,
-          0,
-          498,
-          25,
-          507
+          11,
+          70,
+          494,
+          55,
+          504
         ]
       ]
     },
@@ -144,14 +144,15 @@
       "parts": [
         [
           10,
-          16,
-          22,
-          498,
-          983,
-          25,
-          507
+          12,
+          17,
+          495,
+          890,
+          55,
+          504
         ]
-      ]
+      ],
+      "pairStart": true
     },
     {
       "id": "art-10c",
@@ -160,14 +161,15 @@
       "parts": [
         [
           10,
-          23,
-          37,
-          0,
-          983,
-          507,
-          975
+          18,
+          29,
+          70,
+          890,
+          505,
+          961
         ]
-      ]
+      ],
+      "pairEnd": true
     },
     {
       "id": "art-11b",
@@ -645,7 +647,10 @@
       }
     ],
     "7": [
-      "A.P.I.S.",
+      {
+        "text": "A.P.I.S.",
+        "kind": "text"
+      },
       {
         "text": "INFORMATOR",
         "kind": "heading"
@@ -654,8 +659,14 @@
         "text": "DEL ASSOCIATION POR INTERNATIONAL SERVICIE",
         "kind": "heading"
       },
-      "3-im annu",
-      "April 1951",
+      {
+        "text": "3-im annu",
+        "kind": "text"
+      },
+      {
+        "text": "April 1951",
+        "kind": "text"
+      },
       {
         "text": "Nr. 4",
         "kind": "signature"
@@ -664,26 +675,72 @@
         "text": "A NOR MEMBRES",
         "kind": "heading"
       },
-      "Li circumstanties ne esset til nu favorabil al developament del Association Por International Servicie (APIS). Nor car amico Jan A. Kajš, in Brno, quel ha initiat e developat ti organisation ja ante plu quam duant annus, hat creat INFORMATOR in 1949 por dar un nov inpulsion a ti special movement por li relationes international. Regretabilmen sr. Kajš incontrat mult desfacilitás in li printation de ti organ. Pinalmen pro li liquidation de su printeria, il devet renunciar printar it just quande devet aparir li nr. 4.",
-      "Li central oficie del Interlingue-Union judicant li necessitá ne abandonar un tal util medie de interrelationes decidet incorporar 4 págines de INFORMATOR in du numerós de COSMOGLOTTA 1951. Noi va vider esque it va esser possibil anexer les chascun trimestre, in li future.",
-      "Regretabilmen, pro desfacilitás tecnic, noi ne posset mantener li formate A.6. Adplu un cert númere de membres consultat desirat que on mey usar li sam formate quam Cosmoglotta. Li interessates es petit scrir nos si ili aprecia ti modification.",
-      "Pro li tard aparition de ti numeró, noi ne posset inserter informationes concernent festiv semanes de artes, festival, international curses, feries, manifestationes sportiv, filatelic, etc. In future, noi va publicar ci ti evenimentes de caractere international. Noi peti omni nor letores inviar nos li calendarium del divers manifestationes previdet in lor laná.",
-      "Noi va anc publicar \"micri anuncies\" interessant nor membres. Ples vider li págine 4 por li tarifes, anc tis del reclames.",
-      "Fortunosimen, nor amico Kaj successat publicar li statutes, li code de abreviationes e del general abreviationes e del sectiones de APIs in li practic formate A.6. Ples demandar les con li cartes de adhesion por vor propaganda in favor de APIs.",
-      "Nu, omnes al labor! Nor organ mey devenir un potent ligament por li interrelationes e li corespondentie international!",
-      "Ci noi vole ancor mersiar sr. Kaj, nor sempre activ pionero malgré su 76 annus, pro su devotion a APIs e a Interlingue particularimen.",
+      {
+        "text": "Li circumstanties ne esset til nu favorabil al developament del Association Por International Servicie (APIS). Nor car amico Jan A. Kajš, in Brno, quel ha initiat e developat ti organisation ja ante plu quam duant annus, hat creat INFORMATOR in 1949 por dar un nov inpulsion a ti special movement por li relationes international. Regretabilmen sr. Kajš incontrat mult desfacilitás in li printation de ti organ. Finalmen pro li liquidation de su printeria, il devet renunciar printar it just quande devet aparir li nr. 4.",
+        "kind": "text"
+      },
+      {
+        "text": "Li central oficie del Interlingue-Union judicant li necessitá ne abandonar un tal util medie de interrelationes decidet incorporar 4 págines de INFORMATOR in du numerós de COSMOGLOTTA 1951. Noi va vider esque it va esser possibil anexer les chascun trimestre, in li future.",
+        "kind": "text"
+      },
+      {
+        "text": "Regretabilmen, pro desfacilitás tecnic, noi ne posset mantener li formate A.6. Adplu un cert númere de membres consultat desirat que on mey usar li sam formate quam Cosmoglotta. Li interessates es petit scrir nos si ili aprecia ti modification.",
+        "kind": "text"
+      },
+      {
+        "text": "Pro li tard aparition de ti numeró, noi ne posset inserter informationes concernent festiv semanes de artes, festival, international curses, feries, manifestationes sportiv, filatelic, etc. In future, noi va publicar ci ti evenimentes de caractere international. Noi peti omni nor letores inviar nos li calendarium del divers manifestationes previdet in lor land.",
+        "kind": "text"
+      },
+      {
+        "text": "Noi va anc publicar \"micri anuncies\" interessant nor membres. Ples vider li págine 4 por li tarifes, anc tis del reclames.",
+        "kind": "text"
+      },
+      {
+        "text": "Fortunosimen, nor amico Kajš successat publicar li statutes, li code de abreviationes e del general abreviationes e del sectiones de APIS in li practic formate A.6. Ples demandar les con li cartes de adhesion por vor propaganda in favor de APIS.",
+        "kind": "text"
+      },
+      {
+        "text": "Nu, omnes al labor! Nor organ mey devenir un potent ligament por li interrelationes e li corespondentie international!",
+        "kind": "text"
+      },
+      {
+        "text": "Ci noi vole ancor mersiar sr. Kajš, nor sempre activ pionero malgré su 76 annus, pro su devotion a APIS e a Interlingue particularimen.",
+        "kind": "text"
+      },
       {
         "text": "F.L.",
         "kind": "signature"
       }
     ],
     "8": [
-      "A.P.I.s. es un international organisation por reciproc servicie in corespondentie, exchanges cultural, scientific e comercial, turisme, inter colectores, etc. It es neutral in politic e religiosi questiones.",
-      "Inscrition: 2 respons-cupones (o equivalent). Annual contribution : 5 resp.-cup. (o equiv.). N.B. : Li membres del Interlingue-Union paya solmen li inscrition ; ili deve anc plenar li carte de adhesion.",
-      "Li Informatores de APIs obliga se responder a chascun demande de information, si on adjunte li porte. Comercial servicie deve esser payat secun convention.",
-      "TOR. Li lingue oficial de APIS es INTERLINGUE e su organ oficial INFORMA- 3. serie",
-      "Contene : l) Complet liste del secretarios landal, del informatores. 2) Changes de adresse. 3) Modificationes e completationes. 4) Nov membres.",
-      "DIRECTOR : Fred LAGNEL, CHESEAUX s/L., Svissia",
+      {
+        "text": "A.P.I.S. es un international organisation por reciproc servicie in corespondentie, exchanges cultural, scientific e comercial, turisme, inter colectores, etc. It es neutral in politic e religiosi questiones.",
+        "kind": "text"
+      },
+      {
+        "text": "Inscrition: 2 respons-cupones (o equivalent). Annual contribution : 5 resp.-cup. (o equiv.). N.B. : Li membres del Interlingue-Union paya solmen li inscrition ; ili deve anc plenar li carte de adhesion.",
+        "kind": "text"
+      },
+      {
+        "text": "Li Informatores de APIS obliga se responder a chascun demande de information, si on adjunte li porte. Comercial servicie deve esser payat secun convention.",
+        "kind": "text"
+      },
+      {
+        "text": "Li lingue oficial de APIS es INTERLINGUE e su organ oficial INFORMATOR.",
+        "kind": "text"
+      },
+      {
+        "text": "3. serie",
+        "kind": "heading"
+      },
+      {
+        "text": "Contene : 1) Complet liste del secretarios landal, del informatores. 2) Changes de adresse. 3) Modificationes e completationes. 4) Nov membres.",
+        "kind": "text"
+      },
+      {
+        "text": "DIRECTOR : Fred LAGNEL, CHESEAUX s/L., Svissia",
+        "kind": "text"
+      },
       {
         "text": "ALGERIA :",
         "kind": "heading",
@@ -698,7 +755,11 @@
         "kind": "heading"
       },
       {
-        "text": "Secretario : DICKINSON George, 25 Gwadys St., LIVERPooL 4. (Nov.adr.) 390. TAYLOR Bert, Rigshaw Bridge, Adlington, CHoRLEY, Lancs. Redactor de The Right to Happiness (Jure al Felicitá). Cor pri general Ben-esser e economic emancipation. Exch. revúes.",
+        "text": "Secretario : DICKINSON George, 25 Gwadys St., LIVERPOOL 4. (Nov.adr.)",
+        "kind": "text"
+      },
+      {
+        "text": "390. TAYLOR Bert, Rigshaw Bridge, Adlington, CHORLEY, Lancs. Redactor de The Right to Happiness (Jure al Felicitá). Cor pri general Ben-esser e economic emancipation. Exch. revúes.",
         "kind": "text"
       },
       {
@@ -706,11 +767,7 @@
         "kind": "heading"
       },
       {
-        "text": "Secretario : BRADFIELD Raymond A., VAUGHAN, Via Castlemaine, Victoria. Informator : DALzIEL Norman, 39",
-        "kind": "text"
-      },
-      {
-        "text": "Station St., ST.MARy'S, N.S.W. (Nov ad.)",
+        "text": "Secretario : BRADFIELD Raymond A., VAUGHAN, Via Castlemaine, Victoria. Informator : DALZIEL Norman, 39 Station St., ST. MARY’S, N.S.W. (Nov ad.)",
         "kind": "text"
       },
       {
@@ -718,11 +775,11 @@
         "kind": "heading"
       },
       {
-        "text": "Secretario : MOEss Eugen, Weinzingergasse 1/5, WIEN XIX/117.",
+        "text": "Secretario : MOESS Eugen, Weinzingergasse 1/5, WIEN XIX/117.",
         "kind": "text"
       },
       {
-        "text": "Informatores : STALLINGER Hans jr., Loferer Bundesstr. 10, ZELL AM SEE. BLASCHKE Wilhelm, Burggasse 7, WELS (0-ost.)",
+        "text": "Informatores : STALLINGER Hans jr., Loferer Bundesstr. 10, ZELL AM SEE. BLASCHKE Wilhelm, Burggasse 7, WELS (O-Ost.)",
         "kind": "text"
       },
       {
@@ -738,48 +795,52 @@
         "kind": "text"
       },
       {
-        "text": "Informatores : DONHoLr S., Ostre",
+        "text": "Informatores : DONHOLT S., Ostre Stationsvej 4, ODENSE.",
         "kind": "text"
       },
       {
-        "text": "Stationsvej 4, ODENSE.",
+        "text": "MØLLER Carl, Skt. Severinsgade 9a, HADERSLEV",
         "kind": "text"
-      },
-      {
-        "text": "MØLLER Cari, Skt. Severinsgade 9a,",
-        "kind": "text"
-      },
-      {
-        "text": "HADERSLEV",
-        "kind": "heading"
       },
       {
         "text": "FRANCIA :",
         "kind": "heading"
       },
       {
-        "text": "Secretario : GUESNET L.M. de, 83 rue Rochechouart, PARIs IX.",
+        "text": "Secretario : GUESNET L.M. de, 83 rue Rochechouart, PARIS IX.",
         "kind": "text"
       },
       {
-        "text": "Informator : AGUIkE Georges, 22 rue Trebois, LEVALLoIs (Seine).(**) 391. WAISS Jean, 9 rue de la République, AVIGNON (Vaucluse), editor del naturalistic revúe VIE LIBRE. Exch. revúes de naturisme, vive in liber aer, nudisme, vegetarisme.",
+        "text": "Informator : AGUIRÉ Georges, 22 rue Trebois, LEVALLOIS (Seine).(**)",
         "kind": "text",
         "nextColumn": true
       },
       {
-        "text": "394. PEREz Octave, André Lamandé 6, BORDEaUX (Gir.), constructor de domes, 1923, H.F., H.F., intern.cor. 399. GIRAUD Raymond, BORS-DE-MONTMOREAU (Charente), jurnaliste, 1919, F., A.L.Esp.IL. Cor con canadian, anglese o svedese. Exch. pm. e revúes.",
+        "text": "391. WAISS Jean, 9 rue de la République, AVIGNON (Vaucluse), editor del naturalistic revúe VIE LIBRE. Exch. revúes de naturisme, vive in liber aer, nudisme, vegetarisme.",
         "kind": "text"
       },
       {
-        "text": "400. GRAS André, SANATORIUM DE SAINTE FEYRE (Creuse), instructor, 1925, F. - F.A.IL. Cor sin precis scopes. 403. GENESTE Pierre, instructor,",
+        "text": "394. PEREZ Octave, André Lamandé 6, BORDEAUX (Gir.), constructor de domes, 1923, H.F., H.F., intern.cor.",
         "kind": "text"
       },
       {
-        "text": "CHANTEIx (Corrèze), 1914, F., IL, IL.F. Cor pri modern docentie e div. 4ll. HATON Clémence, Preventorium Air et Soleil, S.P. 58.478. B.P.M 517, instructora, 1894, F. Des cor in IL.",
+        "text": "399. GIRAUD Raymond, BORS-DE-MONTMOREAU (Charente), jurnaliste, 1919, F., A.L.Esp.IL. Cor con canadian, anglese o svedese. Exch. pm. e revúes.",
         "kind": "text"
       },
       {
-        "text": "413. IBANEz Carles, Rue de l'Evolution Sociale, LE BOULOU (Pyr.Or.), horlojero, 1920, H., F.Ct. Int.cor.",
+        "text": "400. GRAS André, SANATORIUM DE SAINTE FEYRE (Creuse), instructor, 1925, F. - F.A.IL. Cor sin precis scopes.",
+        "kind": "text"
+      },
+      {
+        "text": "403. GENESTE Pierre, instructor, CHANTEIX (Corrèze), 1914, F., IL, IL.F. Cor pri modern docentie e div.",
+        "kind": "text"
+      },
+      {
+        "text": "411. HATON Clémence, Preventorium Air et Soleil, S.P. 58.478. B.P.M 517, instructora, 1894, F. Des cor in IL.",
+        "kind": "text"
+      },
+      {
+        "text": "413. IBANEZ Carles, Rue de l'Evolution Sociale, LE BOULOU (Pyr.Or.), horlojero, 1920, H., F.Ct. Int.cor.",
         "kind": "text"
       },
       {
@@ -787,19 +848,19 @@
         "kind": "heading"
       },
       {
-        "text": "412. VILKKI Joel, SOMER0, rector de Liceo, 1899, Fn, Esp. un poc li cultur lingues europan. Des cor pri IL e matematic docentie in liceos. Exch taches in matematica por student-examines.",
+        "text": "412. VILKKI Joel, SOMERO, rector de Liceo, 1899, Fn, Esp. un poc li cultur lingues europan. Des cor pri IL e matematic docentie in liceos. Exch taches in matematica por student-examines.",
         "kind": "text"
       },
       {
-        "text": "GERMANIa (Ost) :",
+        "text": "GERMANIA (Ost) :",
         "kind": "text"
       },
       {
-        "text": "Secretario : RAEDLER Walter, Alte Schule 285, H0RKA (Oberlausitz).",
+        "text": "Secretario : RAEDLER Walter, Alte Schule 285, HORKA (Oberlausitz).",
         "kind": "text"
       },
       {
-        "text": "Informator : 398 (vice 388).R0sSING",
+        "text": "Informator : 398 (vice 388). ROSSING",
         "kind": "text",
         "endColumns": true
       }
@@ -815,59 +876,39 @@
         "kind": "text"
       },
       {
-        "text": "Informatores : STEMPLINGER Hans,",
+        "text": "Informatores : STEMPLINGER Hans, Kemptenerstrasse 61, IMMENSTADT (Allgau, Bavaria).",
         "kind": "text"
       },
       {
-        "text": "Kemptenerstrasse 61, IMMENSTAdT",
+        "text": "FINK Peter Heinrich, Burggasse 1, HEIMBACH w/Engers (Rheinland) (Antey in Cornuda, Italia).",
         "kind": "text"
       },
       {
-        "text": "(Allgau, Bavaria).",
+        "text": "STEINHILBER Werner, Jahnstr.95, MICHELSTADT.",
         "kind": "text"
-      },
-      {
-        "text": "FINk Peter Heinrich, Burggasse l,",
-        "kind": "text"
-      },
-      {
-        "text": "HEIMBACH w/Engers (Rheinland) (Antey in Cornuda, Italia).",
-        "kind": "text"
-      },
-      {
-        "text": "STEINHILBER Werner, Jahnstr.95, MI-",
-        "kind": "text"
-      },
-      {
-        "text": "CHELSTADT.",
-        "kind": "heading"
       },
       {
         "text": "FEDER Kurt, ROSENBERG, Post Isen, Oberbayern. (Nov adresse)",
         "kind": "text"
       },
       {
-        "text": "392. SCHRODER Albert, Osloer Strasse 115, BERLIN N.20, oficiario de administration, 1901, G. - G.IL.",
+        "text": "392. SCHRODER Albert, Osloer Strasse 115, BERLIN N.20, oficiario de administration, 1901, G. - G.IL. Cor pri vive-reformes.",
         "kind": "text"
       },
       {
-        "text": "Cor pri vive-reformes.",
+        "text": "393. FRANZEL Walter Dr., GLUSINGEN über Lüneburg, Studienrat, 1889, G. - A.D.F.Gr.H.Hl.I.IL.L.R.Afrikaans. Hebr.Hindi.N.Sv.Esp. Des cor pri antioccultisme, nudisme, 17, 41, 49.",
         "kind": "text"
       },
       {
-        "text": "393. FRANZEL Walter Dr., GLUSINGEN über Lüneburg, Studienrat, 1889, G. - A.D.F.Gr.H.Hl.I.IL.L.R.Afrikaans. Hebr.Hindi.N.Sv.Esp. Des cor pri an tioccultisme, nudisme, 17, 41, 49. 395. BRAND Johann, Minervastrasse 52, NURNBERG (Bavaria), calculator, 1882, G. - G.IL. - Des cor in IL pri 32.33.",
+        "text": "395. BRAND Johann, Minervastrasse 52, NURNBERG (Bavaria), calculator, 1882, G. - G.IL. - Des cor in IL pri 32.33.",
         "kind": "text"
       },
       {
-        "text": "397. LOHSCHELDER Matthias, Stolzestrasse 47, DUISBURG-Meiderich,",
+        "text": "397. LOHSCHELDER Matthias, Stolzestrasse 47, DUISBURG-Meiderich, instructor i.R., 1885, G. - G.A.F. I.L.IL. Des cor in G-steno, IL pri linguistica e interlinguistica.",
         "kind": "text"
       },
       {
-        "text": "instructor i.R., 1885, G. - G.A.F. I.L.IL. Des cor in G-steno, IL pri linguistica e interlinguistica.",
-        "kind": "text"
-      },
-      {
-        "text": "402. LORENz Harald, Ohmstr. 20/0, MUNCHEN, studiante, 1926, G. - G. IL.A.H.N. - IL propa, 51,53,54,62, 67,68,69 specialmen sur li base del Unit states de Europa.",
+        "text": "402. LORENZ Harald, Ohmstr. 20/0, MUNCHEN, studiante, 1926, G. - G. IL.A.H.N. - IL propa, 51,53,54,62, 67,68,69 specialmen sur li base del Unit states de Europa.",
         "kind": "text"
       },
       {
@@ -883,19 +924,15 @@
         "kind": "text"
       },
       {
-        "text": "409. HELLWEG Horst, Heidelbergerstr. 3&, OFTERSHEIM b/Schwetzingen, studiante de lingues in Universitá de Heidelberg, 1927, G. - H.A.F.Hl. A.H.Hl.(F).07.32.49.91.94.",
+        "text": "409. HELLWEG Horst, Heidelbergerstr. 38, OFTERSHEIM b/Schwetzingen, studiante de lingues in Universitá de Heidelberg, 1927, G. - H.A.F.Hl. A.H.Hl.(F).07.32.49.91.94.",
         "kind": "text"
       },
       {
-        "text": "410. GAR Joseph, Bergmannstrasse 35 MUNCHEN 12, buralist (corector),",
+        "text": "410. GAR Joseph, Bergmannstrasse 35 MUNCHEN 12, buralist (corector), 1899, G. - AFH(I)L, Esp.Ido, Vp, Nulik. Ne obliga se resp.a chasc.cor.",
         "kind": "text"
       },
       {
-        "text": "1899, G. - AFH(I)L, Esp.Ido, Vp, Nulik. Ne obliga se resp.a chasc.cor.",
-        "kind": "text"
-      },
-      {
-        "text": "414. SPEcHT Gerhard, Sonthofenerstr. 1, IMMENSTADT/Allg., scolero, 1934, G.-G.A.F.H.Esp.IL - A.IL.Esp. 32,33,94 lingues national e artif.",
+        "text": "414. SPECHT Gerhard, Sonthofenerstr. 1, IMMENSTADT/Allg., scolero, 1934, G.-G.A.F.H.Esp.IL - A.IL.Esp. 32,33,94 lingues national e artif.",
         "kind": "text",
         "nextColumn": true
       },
@@ -904,7 +941,7 @@
         "kind": "heading"
       },
       {
-        "text": "Secretario : CASTELLo Roberto, Calle Iglesia 4,2,2, VILLANUEVA Y GEITRU (Barcelona.",
+        "text": "Secretario : CASTELLO Roberto, Calle Iglesia 4,2,2, VILLANUEVA Y GELTRU (Barcelona).",
         "kind": "text"
       },
       {
@@ -912,7 +949,7 @@
         "kind": "heading"
       },
       {
-        "text": "Secretario : MASCANZoNI Francesco DottRag., Via Calefati 27, BARI.",
+        "text": "Secretario : MASCANZONI Francesco DottRag., Via Calefati 27, BARI.",
         "kind": "text"
       },
       {
@@ -920,7 +957,7 @@
         "kind": "heading"
       },
       {
-        "text": "404. KAGEYAMA Takashi, 194 Makigaya, Minamiwarashina-mura, ABE-GUN (Shizuoka, studiante, 1928, japanesi A.R. chinesi. F.IL. - IL.A.R. exch. libres, pi, gen t., 40 R, 49.",
+        "text": "404. KAGEYAMA Takashi, 194 Makigaya, Minamiwarashina-mura, ABE-GUN (Shizuoka), studiante, 1928, japanesi A.R. chinesi. F.IL. - IL.A.R. exch. libres, pi, gen t., 40 R, 49.",
         "kind": "text"
       },
       {
@@ -960,11 +997,11 @@
         "kind": "text"
       },
       {
-        "text": "Iniormator : HAMBURGER Kurt, Brauerstrasse 31, ST. GALLEN.",
+        "text": "Informator : HAMBURGER Kurt, Brauerstrasse 31, ST. GALLEN.",
         "kind": "text"
       },
       {
-        "text": "401. POLLOG Carl Hanns, Dr., Unterer Rheinweg 124, BASEL, scritor, 1899, G.A. - F.H.P.I.Hl.D.Sv.Fn.Esp.Ido.IL. - Interlinguistica e t gen. .(*)",
+        "text": "401. POLLOG Carl Hanns, Dr., Unterer Rheinweg 124, BASEL, scritor, 1899, G.A. - F.H.P.I.Hl.D.Sv.Fn.Esp.Ido.IL. - Interlinguistica e t gen. (*)",
         "kind": "text"
       },
       {
@@ -972,23 +1009,15 @@
         "kind": "heading"
       },
       {
-        "text": "Informatores : BOrovKA Stanislav, instr.spec., Nerudova 823, HRADEC",
+        "text": "Informatores : BOROVKA Stanislav, instr.spec., Nerudova 823, HRADEC KRAL. II",
         "kind": "text"
       },
       {
-        "text": "KRAL. II",
-        "kind": "heading"
-      },
-      {
-        "text": "CALEK Bohuslav, cat. sacerdote, PO-",
+        "text": "CALEK Bohuslav, cat. sacerdote, PONIKLA 87.",
         "kind": "text"
       },
       {
-        "text": "NIKLA 87.",
-        "kind": "heading"
-      },
-      {
-        "text": "DIMITRIEv Petr, agrilaborero, ZÁBORNÁ LHOTA u Nov. Knína.",
+        "text": "DIMITRIEV Petr, agrilaborero, ZÁBORNÁ LHOTA u Nov. Knína.",
         "kind": "text"
       },
       {
@@ -996,27 +1025,19 @@
         "kind": "text"
       },
       {
-        "text": "KAJS J.A., Soběšice 151, BRNO 12",
+        "text": "KAJŠ J.A., Soběšice 151, BRNO 12 (Nov adresse)",
         "kind": "text"
       },
       {
-        "text": "(Nov adresse)",
+        "text": "KOMENDA Karel, studiante, Pořič 38, PRAHA II.",
         "kind": "text"
       },
       {
-        "text": "KOMENDA Karel, studiante, Pořič 38,",
+        "text": "KOUBELE Miloslav, procurist, Nádražní 708, MILEVSKO.",
         "kind": "text"
       },
       {
-        "text": "PRAHA II.",
-        "kind": "heading"
-      },
-      {
-        "text": "KOUBELE Miloslav, procurist, Nádražní 708, MILEVSK.",
-        "kind": "text"
-      },
-      {
-        "text": "KRESINA Josef, director. Na Přikopě",
+        "text": "KŘESINA Josef, director. Na Přikopě",
         "kind": "text",
         "endColumns": true
       }
@@ -1024,59 +1045,147 @@
     "10": [
       {
         "text": "5, PRAHA I.",
-        "kind": "heading"
+        "kind": "text"
       },
-      "KÚLIG Jan, instructor POJ, Leninova",
       {
-        "text": "19, CESKY TESIN",
-        "kind": "heading"
+        "text": "KULIG Jan, instructor POJ, Leninova 19, CESKY TESIN",
+        "kind": "text"
       },
-      "NOVAKOVA Jana, Nerudova 17/III,",
       {
-        "text": "HRADEC KRAL.",
-        "kind": "heading"
+        "text": "NOVAKOVA Jana, Nerudova 17/III, HRADEC KRAL.",
+        "kind": "text"
       },
-      "PETR Jan Svatopluk, studiante, Zelená 15a, PRAHA XIX.",
-      "PODMELE Ladislav, PhC, LIBUSIN u K1. PODoBskY Jaroslav, instructor, ROVENSKO pod Tr.",
-      "ZVEñINA Jiři, oficiario, Anglická 25, Box 187, KARLOVY VARY.",
-      "370. (Vice nr 390 in Inf. nr.3) SIMON Jan, Zerotinova 180/38, DECIN. U.S.A :",
-      "415. SIMMONS W.Eugene, Box 371,",
-      "SUMMERVILLE, S.C. jurnalist, 1910, A.Ido.IL - IL.Ido.A. - Gen sanitá, sexual docentie, nudisme e prob social.",
       {
-        "text": "(*) SVISSIA :",
-        "kind": "heading"
+        "text": "PETR Jan Svatopluk, studiante, Zelená 15a, PRAHA XIX.",
+        "kind": "text"
       },
-      "396. BIELLER Edouard, Ch. Ritter 11, BIENNE, corespondent, 1892, F. - A. G.I.H. - Des cor A.G.I.H.R. pri ste no, revúes e periodicos.",
       {
-        "text": "(**) FRANCIA :",
+        "text": "PODMELE Ladislav, PhC, LIBUSIN u Kl. PODOBSKÝ Jaroslav, instructor, ROVENSKO pod Tr.",
+        "kind": "text"
+      },
+      {
+        "text": "ZVĚŘINA Jiři, oficiario, Anglická 25, Box 187, KARLOVY VARY.",
+        "kind": "text"
+      },
+      {
+        "text": "370. (Vice nr 390 in Inf. nr.3) SIMON Jan, Zerotinova 180/38, DECIN.",
+        "kind": "text"
+      },
+      {
+        "text": "U.S.A. :",
         "kind": "heading"
       },
-      "Infornator : PFEIFFER Carl August, Dr., 2 rue Dr Potain, PARIs XIx.",
-      "(Ili custa l resp.-cup. intern. per 10 paroles. Abreviationes de 3 iítteres e plu equivale un parol).",
-      "INTERLINGUE-INFORMATION, Dania : 3 prim nrós con interessant articules in IL contra 1 resp.-cup. a Dan Interlingue-Buró, Kochsg. 47, ODENSE, Dania. Abonn. annual : 3 resp.-cup.",
-      "COSMOGLOTTA A/112, B/26,27,28 e 29 es serchat del Administration de",
-      "COSMOGLOTTA, CHESEAUX s/L., Svissia.",
+      {
+        "text": "415. SIMMONS W.Eugene, Box 371, SUMMERVILLE, S.C. jurnalist, 1910, A.Ido.IL - IL.Ido.A. - Gen sanitá, sexual docentie, nudisme e prob social.",
+        "kind": "text"
+      },
+      {
+        "text": "(*) SVISSIA : 396. BIELLER Edouard, Ch. Ritter 11, BIENNE, corespondent, 1892, F. - A. G.I.H. - Des cor A.G.I.H.R. pri steno, revúes e periodicos.",
+        "kind": "footnote"
+      },
+      {
+        "text": "(**) FRANCIA : Informator : PFEIFFER Carl August, Dr., 2 rue Dr Potain, PARIS XIX.",
+        "kind": "footnote"
+      },
+      {
+        "text": "(Ili custa 1 resp.-cup. intern. per 10 paroles. Abreviationes de 3 lítteres e plu equivale un parol).",
+        "kind": "text"
+      },
+      {
+        "text": "INTERLINGUE-INFORMATION, Dania : 3 prim nrós con interessant articules in IL contra 1 resp.-cup. a Dan Interlingue-Buró, Kochsg. 47, ODENSE, Dania. Abonn. annual : 3 resp.-cup.",
+        "kind": "text"
+      },
+      {
+        "text": "COSMOGLOTTA A/112, B/26,27,28 e 29 es serchat del Administration de COSMOGLOTTA, CHESEAUX s/L., Svissia.",
+        "kind": "text"
+      },
       {
         "text": "TARIF DEL RECLAMES",
         "kind": "heading"
       },
-      "1/8 pág. 6 x 4,5 cm. sv.Fr. 5.-- 1/4 ne 6 x 9 cm. \" 10.-- 1/2 \" 9 x 12 cm. li 20.-- 18 x 6 cm. \" 20.-- 1/1 18 x 12 cm. \" 40.--Chascun membre de APIS have un DEVE : Abonnar COSMOGLOTTA, Custa Fr. 8.- annualmen, e..:",
-      "devenir MEMBRE del INTERLINGUEUNION. Li abonnates a Cosmoglotta ne paya suplementari contribution.",
-      "Li developament de APIS besona:",
-      "1) Un activ landal secretario (Ls) in chascun land. Il distribue li",
-      "\"statutes de APIs\" con li \"cartes de Adhesion\" a omni interessates. Il recolie les e verifica si ili es corectmen plenat. Il incassa li taxe de inscrition por li nov meabres (2 respons-cupones international o equivalent summa) e li contribution annual (5 resp.-cup.intern.=r.c.i.) Li membres dei Interlingue-Union ne paya un contribution annual.",
-      "Por su personal ficharium, li landal secretario plena fiches (formate A6) con li auxilie del cartes de adhesion. Li original cartes de adhesion, con li contribution annual es expedit al direction de APIs a Cheseaux.",
-      "2) Informatores (I)",
-      "Li informatores obliga se responder a chascun demande de information a quel es adjuntet li porte. Ili es selectet del landal secretario. In chascun localitá on posse electer un o pluri informatores. Si existe pluri informatores, ili posse specialisar se e selecter li dominias o sectiones queles interessa les.",
-      "3) Sectiones de corespondentie",
-      "Chascun membre de APIS posse inscrir se in li sequent sectiones de corespondentie :",
-      "AGRI = agricultura ; ART = artes ; COM = comercie ; COR = corespondentie ; EDU = education ; FIL = filatelie ; GEo = geografie e historie ; IND = industrie ; IP = Interlingue-Presse ; Oso = ovres social ; SCI = scienties ; STEN =",
-      "stenografie.",
-      "4) Li membres.",
-      "Por aevenir membre de APIs it es necessi plenar un carte de adhesion, corectmen scrit per litteres tipografic e usante li code de abreviationes includet in li statutes.",
-      "Abonnament annual sin membratu :",
-      "sv. Fr. 2.50 o 6 r.c.i.",
-      "Red. e Adm. : Interlingue-Institute CHESEaUx s/Lausanne, Svissia."
+      {
+        "text": "1/8 pág. 6 × 4,5 cm. sv. Fr. 5.— 1/4 6 × 9 cm. 10.— 1/2 9 × 12 cm. 20.— 18 × 6 cm. 20.— 1/1 18 × 12 cm. 40.—",
+        "kind": "table",
+        "cells": [
+          [
+            "1/8 pág.",
+            "6 × 4,5 cm.",
+            "sv. Fr. 5.—"
+          ],
+          [
+            "1/4",
+            "6 × 9 cm.",
+            "10.—"
+          ],
+          [
+            "1/2",
+            "9 × 12 cm.",
+            "20.—"
+          ],
+          [
+            "",
+            "18 × 6 cm.",
+            "20.—"
+          ],
+          [
+            "1/1",
+            "18 × 12 cm.",
+            "40.—"
+          ]
+        ]
+      },
+      {
+        "text": "Chascun membre de APIS have un DEVE : Abonnar COSMOGLOTTA, custa Fr. 8.— annualmen, e… devenir MEMBRE del INTERLINGUE-UNION. Li abonnates a Cosmoglotta ne paya suplementari contribution.",
+        "kind": "text"
+      },
+      {
+        "text": "Li developament de APIS besona:",
+        "kind": "text"
+      },
+      {
+        "text": "1) Un activ landal secretario (Ls) in chascun land. Il distribue li \"statutes de APIS\" con li \"cartes de Adhesion\" a omni interessates. Il recolie les e verifica si ili es corectmen plenat. Il incassa li taxe de inscrition por li nov membres (2 respons-cupones international o equivalent summa) e li contribution annual (5 resp.-cup.intern.=r.c.i.) Li membres del Interlingue-Union ne paya un contribution annual.",
+        "kind": "text"
+      },
+      {
+        "text": "Por su personal ficharium, li landal secretario plena fiches (formate A6) con li auxilie del cartes de adhesion. Li original cartes de adhesion, con li contribution annual es expedit al direction de APIS a Cheseaux.",
+        "kind": "text"
+      },
+      {
+        "text": "2) Informatores (I)",
+        "kind": "text"
+      },
+      {
+        "text": "Li informatores obliga se responder a chascun demande de information a quel es adjuntet li porte. Ili es selectet del landal secretario. In chascun localitá on posse electer un o pluri informatores. Si existe pluri informatores, ili posse specialisar se e selecter li dominias o sectiones queles interessa les.",
+        "kind": "text"
+      },
+      {
+        "text": "3) Sectiones de corespondentie",
+        "kind": "text"
+      },
+      {
+        "text": "Chascun membre de APIS posse inscrir se in li sequent sectiones de corespondentie :",
+        "kind": "text"
+      },
+      {
+        "text": "AGRI = agricultura ; ART = artes ; COM = comercie ; COR = corespondentie ; EDU = education ; FIL = filatelie ; GEO = geografie e historie ; IND = industrie ; IP = Interlingue-Presse ; OSO = ovres social ; SCI = scienties ; STEN = stenografie.",
+        "kind": "text"
+      },
+      {
+        "text": "4) Li membres.",
+        "kind": "text"
+      },
+      {
+        "text": "Por devenir membre de APIS it es necessi plenar un carte de adhesion, corectmen scrit per litteres tipografic e usante li code de abreviationes includet in li statutes.",
+        "kind": "text"
+      },
+      {
+        "text": "Abonnament annual sin membratu : sv. Fr. 2.50 o 6 r.c.i.",
+        "kind": "text"
+      },
+      {
+        "text": "Red. e Adm. : Interlingue-Institute CHESEAUX s/Lausanne, Svissia.",
+        "kind": "text"
+      }
     ],
     "11": [
       {
