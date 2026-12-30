@@ -20,6 +20,11 @@ class DigestTest(unittest.TestCase):
         bodies = {url: (ROOT / ('static' + url)).read_bytes() for url in VICTOR_FILES}
         check_links(None, bodies, set(), bodies)
         check_links(None, bodies, set(), {url: sha(data) for url, data in bodies.items()})
+        self.assertEqual(len(VICTOR_FILES), 8)
+        altered = dict(bodies)
+        altered['/games/victor/victor-03.zip'] = bodies['/games/victor/victor-02.zip']
+        with self.assertRaisesRegex(ValueError, 'Archive Victor individuelle'):
+            check_links(None, altered, set(), bodies)
         with self.assertRaisesRegex(ValueError, 'Archive Victor'):
             check_links(None, bodies, set(), dict.fromkeys(bodies, '0' * 40))
 

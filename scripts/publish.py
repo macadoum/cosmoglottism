@@ -2,6 +2,8 @@
 import argparse
 import concurrent.futures
 import gzip
+import hashlib
+import json
 import os
 from pathlib import Path
 import re
@@ -38,7 +40,9 @@ def revision():
 
 
 VICTOR = '/games/victor/'
-VICTOR_FILES = {VICTOR + name for name in ('index.html', 'service-worker.js', 'manifest.webmanifest', 'victor.zip')}
+VICTOR_SINGLE = {VICTOR + f'victor-{n:02}.zip' for n in range(1, 5)}
+VICTOR_FILES = VICTOR_SINGLE | {VICTOR + name for name in
+                                ('index.html', 'service-worker.js', 'manifest.webmanifest', 'victor.zip')}
 
 
 def static_path(path):
@@ -187,16 +191,26 @@ def check_links(site, bodies, removed, target):
             require(dead.encode() not in data.lower(), 'Référence résiduelle ' + dead + ' dans ' + path)
         if path not in bodies:
             continue
-        if path == VICTOR + 'victor.zip':
+        if path == VICTOR + 'victor.zip' or path in VICTOR_SINGLE:
             import io
             import zipfile
             expected = target.get(VICTOR + 'index.html')
             if isinstance(expected, bytes):
                 expected = sha(expected)
             with zipfile.ZipFile(io.BytesIO(data)) as archive:
-                require(archive.testzip() is None and sorted(archive.namelist()) == ['NOTICE.txt', 'index.html']
-                        and sha(archive.read('index.html')) == expected,
+                require(archive.testzip() is None and sorted(archive.namelist()) == ['NOTICE.txt', 'index.html'],
                         'Archive Victor incohérente')
+                page = archive.read('index.html')
+                if path in VICTOR_SINGLE:
+                    worker = bodies.get(VICTOR + 'service-worker.js')
+                    if worker is None:
+                        worker = (ROOT / 'static/games/victor/service-worker.js').read_bytes()
+                    sums = re.search(rb'^const files=(.+)$', worker, re.M)
+                    require(sums and json.loads(sums.group(1)).get(path.split('/')[-1]) ==
+                            hashlib.sha256(data).hexdigest() and sha(page) != expected,
+                            'Archive Victor individuelle incohérente')
+                else:
+                    require(sha(page) == expected, 'Archive Victor incohérente')
             continue
         text = data.decode('utf8')
         urls = []
