@@ -190,9 +190,12 @@ def check_links(site, bodies, removed, target):
         if path == VICTOR + 'victor.zip':
             import io
             import zipfile
+            expected = target.get(VICTOR + 'index.html')
+            if isinstance(expected, bytes):
+                expected = sha(expected)
             with zipfile.ZipFile(io.BytesIO(data)) as archive:
                 require(archive.testzip() is None and sorted(archive.namelist()) == ['NOTICE.txt', 'index.html']
-                        and sha(archive.read('index.html')) == target.get(VICTOR + 'index.html'),
+                        and sha(archive.read('index.html')) == expected,
                         'Archive Victor incohérente')
             continue
         text = data.decode('utf8')

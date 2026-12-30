@@ -18,6 +18,7 @@ class DigestTest(unittest.TestCase):
             self.assertEqual(static_path('static' + url), url)
         self.assertIsNone(static_path('static/games/victor/private.json'))
         bodies = {url: (ROOT / ('static' + url)).read_bytes() for url in VICTOR_FILES}
+        check_links(None, bodies, set(), bodies)
         check_links(None, bodies, set(), {url: sha(data) for url, data in bodies.items()})
         with self.assertRaisesRegex(ValueError, 'Archive Victor'):
             check_links(None, bodies, set(), dict.fromkeys(bodies, '0' * 40))
