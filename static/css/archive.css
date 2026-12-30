@@ -56,7 +56,12 @@
 .covers img:first-child {left:0; transform:rotate(-12deg)}
 .covers img:last-child {left:31%; transform:rotate(11deg)}
 .covers img:nth-child(2) {z-index:1; top:-7%}
-.mini {float:right; width:24%; max-height:6rem; object-fit:contain; margin:0 0 .7rem .75rem}
+.portal-card:not(.feature) {display:flex; flex-direction:row-reverse; justify-content:space-between; align-items:center; gap:1rem}
+.portal-card .mini {flex:none; width:32%; max-height:9rem; object-fit:contain; filter:drop-shadow(0 3px 4px #241a1326)}
+.portal-card:is(.ludes,.salute-jonathan) {display:block; padding:0; overflow:hidden}
+.portal-card:is(.ludes,.salute-jonathan) div {padding:.85rem 1.2rem 1rem}
+.portal-card:is(.ludes,.salute-jonathan) .mini {display:block; width:100%; max-height:none; aspect-ratio:3; object-fit:cover; filter:none}
+.portal-card.ludes .mini {object-position:center 33%}
 .ludes .eyebrow {color:var(--accent); font-size:.86rem}
 .recent,.game {margin-top:2rem; padding-top:1.5rem; border-top:3px double var(--rule)}
 .recent ul,.episodes {list-style:none; padding:0}

@@ -166,6 +166,12 @@ Le [manifeste initial](sources/periodica.json) donne la provenance de ces 23 doc
 
 Les PDF des n° [309](sources/annotations/cm309.json), [318](sources/annotations/cm318.json) et [319](sources/annotations/cm319.json) ont été fournis séparément. Chaque relevé associe l’empreinte de l’original, l’ordre des pages et les zones par article. Les quatre planches du n° 309 ont été remises dans l’ordre de lecture. Le [catalogue des périodiques](data/periodica.json) réunit ainsi 26 entrées. Le n° 326 provient du fonds occidental-lang et le n° 317 fait l’objet d’un [renvoi au PDF archivé](data/cg317.json).
 
+## Illustrations du portail
+
+La vignette de *Li aventures de Victor* reprend la scène de la gare de Valdora du [jeu](static/games/victor/index.html). Les couvertures, le dessin du congrès (A 95) et le portrait d'Edgar de Wahl (A 106) proviennent des collections du site.
+
+La [bannière de Salute, Jonathan!](static/portal/jonathan.webp) a été créée avec Imagegen d'après les dessins des quatre premiers chapitres. Elle figure en tête du livre et en petit format sur le portail. Les [empreintes](sources/portal_medias.json) couvrent les deux formats et la vignette du jeu.
+
 ## Salute, Jonathan!
 
 Les [100 chapitres de Wikibooks](https://en.wikibooks.org/wiki/Salute,_Jonathan!) et les enregistrements parlés de Mithridates sont présentés sous [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La [préface](https://en.wikibooks.org/wiki/Salute,_Jonathan!/Preface) identifie l’auteur et la date de première publication. Chaque chapitre renvoie à sa révision, à l’historique des contributions et à sa notice audio sur Wikimedia Commons. Les images d’origine conservent leurs licences individuelles.

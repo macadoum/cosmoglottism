@@ -12,6 +12,17 @@ from publish import BASE, JS, check_links, git, outputs, plan, revision, sha, st
 
 
 class DigestTest(unittest.TestCase):
+    def test_portal_media(self):
+        from publish import ROOT, static_path
+        for url, digest in api.PORTAL.items():
+            self.assertEqual(static_path('static' + url), url)
+            self.assertEqual(sha((ROOT / ('static' + url)).read_bytes()), digest)
+        self.assertIsNone(static_path('static/portal/extra.webp'))
+        with patch.object(api, 'validate'):
+            api.protect({}, api.PORTAL, set())
+            with self.assertRaises(ValueError):
+                api.protect(api.PORTAL, {**api.PORTAL, '/portal/victor.webp':'0'*40}, set())
+
     def test_victor(self):
         from publish import VICTOR_FILES, static_path, ROOT
         for url in VICTOR_FILES:

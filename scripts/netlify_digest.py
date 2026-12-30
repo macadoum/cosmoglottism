@@ -125,6 +125,8 @@ def validate(files):
         '/lectura/a1/index.html','/lectura/b105/index.html','/jonathan/search.json',CHAPTER]),
         'Inventaire incomplet')
     # Allow either the intact previous release or the entire new collection.
+    if files.keys() & PORTAL.keys():
+        require(PORTAL.items() <= files.items(), 'Illustrations du portail incomplètes ou modifiées')
     added = bool(files.keys() & MODERN.keys())
     if added:
         require(MODERN.items() <= files.items(), 'Collection moderne incomplète ou modifiée')
@@ -162,7 +164,11 @@ expected_modern = {f'/periodica/{uid}/{file}' for uid in MODERN_IDS
                        f'{n:03}{size}.webp' for n in range(1,9) for size in ('','-s')]]}
 require(MODERN.keys() == expected_modern and all(re.fullmatch('[a-f0-9]{40}', digest)
         for digest in MODERN.values()), 'Manifeste des PDF modernes')
-IMPORTS = {**NAROD, **MODERN}
+PORTAL = read(ROOT / 'sources/portal_medias.json')
+require(PORTAL.keys() == {'/portal/jonathan.webp', '/portal/jonathan-s.webp', '/portal/victor.webp'}
+        and all(re.fullmatch('[a-f0-9]{40}', digest) for digest in PORTAL.values()),
+        'Manifeste du portail')
+IMPORTS = {**NAROD, **MODERN, **PORTAL}
 
 
 def protect(old, new, removed):

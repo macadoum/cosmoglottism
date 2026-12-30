@@ -1,5 +1,5 @@
 ---
-card: {"rank": 0, "group": "", "label": "Ludes", "detail": "Auxilia Victor a solver li enigmas de Valdora.", "title": "Li aventures de Victor"}
+card: {"rank": 0, "group": "", "label": "Ludes", "detail": "Auxilia Victor a solver li enigmas de Valdora.", "title": "Li aventures de Victor", "cover": "/portal/victor.webp"}
 title: Ludes
 layout: portal
 description: "Investiga con Victor e practica Interlingue."

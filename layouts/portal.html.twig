@@ -36,10 +36,12 @@
     {% for item in site.pages.showable|filter(i => i.card is defined)|sort((a,b) => a.card.rank <=> b.card.rank) %}
       {% if home or item.card.group == page.id %}
       <a class="portal-card {{ item.id }}" href="{{ url(item) }}">
-        {% if item.card.cover|default %}<img class="mini" src="{{ item.card.cover }}" loading="lazy" alt="">{% endif %}
-        <span class="eyebrow">{{ item.card.label }}</span>
-        <h2>{{ item.card.title|default(item.title) }}</h2>
-        <p>{{ item.card.detail }}</p>
+        <img class="mini" src="{{ item.card.cover }}" loading="lazy" alt="">
+        <div>
+          <span class="eyebrow">{{ item.card.label }}</span>
+          <h2>{{ item.card.title|default(item.title) }}</h2>
+          <p>{{ item.card.detail }}</p>
+        </div>
       </a>
       {% endif %}
     {% endfor %}

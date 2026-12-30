@@ -48,6 +48,11 @@ try {
   await page.waitForURL('**/salute-jonathan/capitul-99/');
   await page.waitForSelector('#theme:not([hidden])');
   await page.goto('/salute-jonathan/');
+  const banner = page.locator('.book-cover img');
+  assert.equal(await banner.evaluate(async img => {
+    await img.decode();
+    return img.naturalWidth / img.naturalHeight;
+  }), 3);
   await page.waitForSelector('#resume:not([hidden])');
   assert.equal(await page.locator('#resume').evaluate(a=>a.pathname),'/salute-jonathan/capitul-99/');
   await page.click('.book-actions .primary-link');

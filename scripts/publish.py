@@ -48,7 +48,7 @@ VICTOR_FILES = VICTOR_SINGLE | {VICTOR + name for name in
 def static_path(path):
     if path.startswith('static/') and path[6:] in VICTOR_FILES:
         return path[6:]
-    if path.startswith(('static/narod/','static/periodica/')) and path[6:] in api.IMPORTS:
+    if path.startswith(('static/narod/','static/periodica/','static/portal/')) and path[6:] in api.IMPORTS:
         return path[6:]
     if re.fullmatch(r'static/(?:js/[\w-]+\.js|css/[\w-]+\.css|pagines/[\w-]+\.json|libres/[Zz]alosti\.txt)', path):
         return path[6:]

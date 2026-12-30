@@ -50,7 +50,7 @@ function metadata() {
     add(item.path, [item.title, item.period, item.status].join(' · '), item.cover, null, () => item.contents ?? []);
   }
   const drawings = data('jonathan_drawings');
-  add('/salute-jonathan/', 'Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman por aprender Occidental.', drawings[1][0].path);
+  add('/salute-jonathan/', 'Salute, Jonathan! de Mithridates. Leer e audir li 100 capitules del roman por aprender Occidental.', '/portal/jonathan.webp');
   for (const c of data('jonathan')) {
     add(c.path, 'Salute, Jonathan! · ' + c.title + ' · ' + c.excerpt, drawings[c.n][0].path);
   }

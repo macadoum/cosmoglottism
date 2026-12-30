@@ -32,6 +32,11 @@ try {
   };
   await go('/');
   assert.equal(await page.locator('.portal-card').count(),9);
+  assert.equal(await page.locator('.portal-card:has(img)').count(),9);
+  await page.locator('.portal-card img').evaluateAll(images => Promise.all(images.map(img => {
+    img.loading = 'eager';
+    return img.decode();
+  })));
   assert.equal(await page.locator('.site-header nav a').count(),7);
   for (const width of [320,375,768,960,1280]) await fit(width);
   await page.fill('input[name=q]','Occidental');
