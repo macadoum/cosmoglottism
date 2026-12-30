@@ -87,3 +87,7 @@ COSMO_BUNDLE=/mnt/c/Users/Hugo/Documents/ChatGPT/interlingue/netlify-bundle pyth
 ~~~
 
 Le script reprend `publish.sh` dans un répertoire neuf et utilise la révision vérifiée. Il produit `.cache/publication/complet-<commit>` localement, sans mise en ligne. Toute publication exceptionnelle demande une nouvelle référence vérifiée.
+
+## Li aventures de Victor
+
+La démo sous /games/victor/ est construite dans le dépôt privé macadoum/victor-adventures. Depuis ce dépôt, exécuter npm ci, npm test puis node scripts/sync.mjs C:/ProjetIA/Cosmoglotta. Contrôler les quatre fichiers sous static/games/victor/. Le menu Biblioteca est complété par static/js/publications.js. Vérifier la concordance du ZIP avec le HTML via scripts/test_publish.py. La procédure de publication habituelle transfère ces fichiers statiques sans modifier les médias des collections. Tester la portée du service worker, l’entrée directe /games/victor/#01 et le ZIP après publication.

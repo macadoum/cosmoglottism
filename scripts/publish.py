@@ -37,7 +37,13 @@ def revision():
     return ref
 
 
+VICTOR = '/games/victor/'
+VICTOR_FILES = {VICTOR + name for name in ('index.html', 'service-worker.js', 'manifest.webmanifest', 'victor.zip')}
+
+
 def static_path(path):
+    if path.startswith('static/') and path[6:] in VICTOR_FILES:
+        return path[6:]
     if path.startswith(('static/narod/','static/periodica/')) and path[6:] in api.IMPORTS:
         return path[6:]
     if re.fullmatch(r'static/(?:js/[\w-]+\.js|css/[\w-]+\.css|pagines/[\w-]+\.json|libres/[Zz]alosti\.txt)', path):
@@ -60,6 +66,8 @@ def scope(old, ref):
             require(url, 'Ressource hors périmètre, reconstruction explicite requise ' + path)
             require(url.lower() not in direct, 'Collision de casse ' + url)
             direct[url.lower()] = path
+            if url in VICTOR_FILES:
+                continue
             if (path.startswith('static/js/') and path != 'static/js/matches.js') or path.startswith(THEME):
                 continue
         if path.startswith(('pages/','layouts/','themes/','data/','static/')) or path in (
@@ -159,6 +167,8 @@ def plan(files, bodies, removed, allowed=()):
     for p,data in bodies.items():
         api.safe(p)
         target[p] = sha(data)
+    if VICTOR_FILES.intersection(target):
+        require(VICTOR_FILES <= target.keys(), 'Distribution Victor incomplète')
     api.protect(files,target,removed)
     return target
 
@@ -176,6 +186,14 @@ def check_links(site, bodies, removed, target):
         for dead in dropped:
             require(dead.encode() not in data.lower(), 'Référence résiduelle ' + dead + ' dans ' + path)
         if path not in bodies:
+            continue
+        if path == VICTOR + 'victor.zip':
+            import io
+            import zipfile
+            with zipfile.ZipFile(io.BytesIO(data)) as archive:
+                require(archive.testzip() is None and sorted(archive.namelist()) == ['NOTICE.txt', 'index.html']
+                        and sha(archive.read('index.html')) == target.get(VICTOR + 'index.html'),
+                        'Archive Victor incohérente')
             continue
         text = data.decode('utf8')
         urls = []

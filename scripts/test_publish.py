@@ -12,6 +12,16 @@ from publish import BASE, JS, check_links, git, outputs, plan, revision, sha, st
 
 
 class DigestTest(unittest.TestCase):
+    def test_victor(self):
+        from publish import VICTOR_FILES, static_path, ROOT
+        for url in VICTOR_FILES:
+            self.assertEqual(static_path('static' + url), url)
+        self.assertIsNone(static_path('static/games/victor/private.json'))
+        bodies = {url: (ROOT / ('static' + url)).read_bytes() for url in VICTOR_FILES}
+        check_links(None, bodies, set(), {url: sha(data) for url, data in bodies.items()})
+        with self.assertRaisesRegex(ValueError, 'Archive Victor'):
+            check_links(None, bodies, set(), dict.fromkeys(bodies, '0' * 40))
+
     @patch('publish.git')
     def test_publication_main(self, command):
         origin = b'https://github.com/macadoum/cosmoglottism.git'
