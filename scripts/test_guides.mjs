@@ -29,12 +29,12 @@ try {
     await page.setViewportSize({width, height: 850});
     await go('/');
     await fit('home' + width);
-    await page.click('.catalogue-title a');
-    await page.waitForSelector('.guide-tools');
+    await go('/annus/');
+    await page.waitForSelector('#issue-query');
     await fit('years' + width);
     const entries = page.locator('.calendar-issue');
     const count = await entries.count();
-    assert([247,255].includes(count));
+    assert.equal(count,313);
     const paths = await entries.evaluateAll(nodes => nodes.map(n => n.pathname));
     assert.equal(new Set(paths).size, count);
     assert.equal(await page.locator('#annu-1941 td:has(a + a)').count(), 1);
@@ -45,13 +45,11 @@ try {
       assert.equal(await page.locator('.calendar-issue:visible').getAttribute('data-number'),number);
     }
     await page.fill('#issue-query','');
-    await page.selectOption('[name=annu]','1935');
+    await page.fill('#issue-query','1935');
     assert.equal(await page.locator('.calendar-issue:visible').count(),10);
-    await page.selectOption('[name=serie]','B');
+    await page.locator('label:has([name=serie][value=B])').click();
     assert.equal(await page.locator('.calendar-issue:visible').count(),4);
-    await page.click('.clear-guide');
-    await page.fill('#issue-query','1940');
-    await page.click('.gap-year a');
+    await go('/cronologie/#t-1940');
     await page.waitForSelector('.time-controls:not([hidden])');
     await page.waitForSelector('#t-1940');
     assert.equal(await page.locator('.event:visible').count(), 1);
@@ -65,7 +63,8 @@ try {
     await page.selectOption('.time-controls select','1949');
     await page.click('#t-1949 .table-link');
     await page.waitForURL('**/annus/#annu-1949');
-    await page.click('header a[href="/autores/"]');
+    await page.click('header a[href="/historie/"]');
+    await page.click('.portal-grid a[href="/autores/"]');
     await page.waitForSelector('#author-query');
     await fit('authors' + width);
     await page.click('[href="#edgar-de-wahl"]');

@@ -23,18 +23,19 @@ try {
     ['cosmoglotta-comunite','C',3,'cc3','Neogallic','art-3',3],
     ['cosmoglotta-modern','M',16,'cm326','hebreic','art-2',2]
   ]) {
-    await page.goto('/');
-    await page.click('.publications summary');
-    await page.click('.publications a[href="/'+path+'/"]');
-    assert.equal(await page.locator('.swiss-line li .reader-access').count(),count);
-    assert.equal(await page.locator('.swiss-line section').count(),series==='C'?2:series==='M'?15:7);
+    await page.goto('/'+path+'/');
+    const unified = ['G','M'].includes(series);
+    const line = unified ? '.annual' : '.swiss-line section';
+    assert.equal(await page.locator(line+' li .reader-access').count(),count);
+    assert.equal(await page.locator(line).count(),({C:2,M:15,G:7,I:6})[series]);
     for(const width of [1240,768,390,320]) {
       await page.setViewportSize({width,height:840});
       await fit(path+width);
     }
-    await page.click('.swiss-years a:last-child');
-    await page.waitForSelector('.swiss-years a:last-child[aria-current]');
-    await page.locator('.swiss-line li a:first-child').last().click();
+    const last = unified ? '.year-strip a:last-child' : '.swiss-years a:last-child';
+    await page.click(last);
+    await page.waitForSelector(last+'[aria-current]');
+    await page.locator(line+' li a:first-child').last().click();
     await page.locator('.leaf img').first().evaluate(img => img.decode());
     await fit(id+'-reader');
     await page.click('#toc');
@@ -45,6 +46,7 @@ try {
     assert.equal(await page.locator('#choices a').count(),count);
     await page.keyboard.press('Escape');
     await page.click('.brand');
+    if (unified) await page.goto('/sercha/?serie='+series);
     await page.fill('input[name=q]',word);
     await page.click('button[type=submit]');
     const link='/lectura/'+id+'/#'+art+'/p-'+view;
@@ -66,9 +68,8 @@ try {
     await page.goto('/autores/');
     await page.selectOption('#author-filter',series);
     assert(await page.locator('.person:not([hidden])').count()>=2);
-    await page.click('.publications summary');
-    await page.click('.publications a[href="/'+path+'/"]');
-    await page.waitForSelector('.swiss-line');
+    await page.goto('/'+path+'/');
+    await page.waitForSelector(line);
     console.log(path,'OK');
   }
   await page.goto('/lectura/cg162/');

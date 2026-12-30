@@ -53,3 +53,16 @@
     }
   });
 })();
+
+// The standalone scan reader and Cecil editions share this script.
+if (/^\/(?:lectura|numeros|facsimile|biblioteca|salute-jonathan|cosmoglotta-modern|cosmoglotta-1951|cosmoglotta-comunite|helvetia|ie-munde)\/[^/]/.test(location.pathname)) {
+  const remember = () => {
+    try {
+      const path = location.pathname + location.hash;
+      localStorage.setItem('cosmoglottism-lectura', JSON.stringify({path,title:document.title}));
+    } catch { /* Private reading. */ }
+  };
+  window.addEventListener('pageshow',remember);
+  window.addEventListener('hashchange',remember);
+  window.addEventListener('pagehide',remember);
+}

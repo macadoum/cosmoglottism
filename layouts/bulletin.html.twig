@@ -20,6 +20,8 @@
       <a href="{{ site.data.ne_alinome[issue.id].archive }}">Ne Alinome · EPUB, PDF e AZW3 (ZIP) ↗</a>
       {% endif %}{% if issue.parallel|default %}<a href="{{ issue.parallel }}">Textu bilingue</a>{% endif %}
       {% if issue.other|default %}<a href="{{ issue.other }}">Altri edition</a>{% endif %}
+      {% elseif page.neighbours is defined %}
+      <a href="/cosmoglotta/{{ issue.year }}/">Cosmoglotta · {{ issue.year }}</a>
       {% else %}
       <a href="{{ issue.home|default('/helvetia/') }}#annu-{{ issue.year }}">{{ issue.collection|default('Helvetia') }} · {{ issue.year }}</a>
       {% endif %}
@@ -65,5 +67,6 @@
       </details>
     </div>
   </div>
+  {% include 'neighbours.html.twig' %}
 </main>
 {% endblock %}

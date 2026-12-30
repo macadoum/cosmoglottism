@@ -5,6 +5,8 @@ import { parseHTML } from 'linkedom';
 const data = name => JSON.parse(readFileSync('data/' + name + '.json', 'utf8'));
 const book = '/salute-jonathan/';
 const categories = {
+  '/cosmoglotta/': 'Kosmoglott e Cosmoglotta', '/revues/': 'Revúes',
+  '/historie/': 'Historie', '/ludes/': 'Ludes',
   '/numeros/': 'Kosmoglott e Cosmoglotta · Series A e B',
   '/facsimile/': 'Facsimiles',
   '/cosmoglotta-1951/': 'Cosmoglotta 1951–1972',
@@ -22,7 +24,7 @@ function guide(base) {
     '/cronologie/': 'Cronologie', '/sitemap.xml': 'XML sitemap', '/atom.xml': 'Atom feed'
   };
   return [
-    '# Cosmoglotta', '',
+    '# Cosmoglottism', '',
     '> Digital archive of periodicals, books and audio in Occidental (Interlingue, language code ie).', '',
     'Use the canonical HTML editions for reading and citation. The table of contents links to passages by fragment. The interactive /lectura/ views show the original scans. Check provisional OCR against the scans. Some issues are scans or bibliographic records only.', '',
     '## Collections and indexes', '',
@@ -72,7 +74,7 @@ export function publishDiscovery(site) {
   const xml = readFileSync(sitemap, 'utf8');
   const base = new URL(xml.match(/<loc>([^<]+)<\/loc>/)[1]).origin;
   const urls = new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]));
-  const website = {'@type':'WebSite', '@id':base + '/#website', url:base + '/', name:'Cosmoglotta', inLanguage:'ie'};
+  const website = {'@type':'WebSite', '@id':base + '/#website', url:base + '/', name:'Cosmoglottism', inLanguage:'ie'};
   const images = new Map();
   const linked = new Set();
   const titles = new Set();
@@ -101,7 +103,7 @@ export function publishDiscovery(site) {
     if (work) page.mainEntity = {url, image:page.image, ...work};
     if (path !== '/') {
       const parent = '/' + path.split('/')[1] + '/';
-      const trail = [['Cosmoglotta',base + '/']];
+      const trail = [['Cosmoglottism',base + '/']];
       if (parent !== path && categories[parent]) trail.push([categories[parent],base + parent]);
       trail.push([page.name,url]);
       page.breadcrumb = {'@type':'BreadcrumbList', itemListElement:trail.map(([name,item],i) => {

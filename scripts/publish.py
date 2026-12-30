@@ -77,7 +77,7 @@ def scope(old, ref):
         if path.startswith(('pages/','layouts/','themes/','data/','static/')) or path in (
                 'cecil.yml','package.json','package-lock.json','scripts/build.mjs','scripts/publication.mjs','scripts/seo.mjs',
                 'scripts/helvetia.mjs','scripts/relectures.mjs','scripts/review-readers.mjs','scripts/search-index.mjs',
-                'scripts/reader-links.mjs','scripts/cecil.mjs'):
+                'scripts/reader-links.mjs','scripts/cecil.mjs','scripts/catalogue.mjs'):
             full = True
         if path.startswith(('pilot/','sources/','illustrations/')) or path == 'netlify.toml':
             require(any(p.startswith(('pages/','static/','data/')) for p in changes) and

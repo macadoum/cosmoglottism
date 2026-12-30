@@ -1,0 +1,19 @@
+{% import 'thumbnails.html.twig' as thumbs %}
+<a class="archive-item" href="{{ issue.url }}">
+  {% if issue.cover %}
+    <img src="{{ issue.cover }}" {% if issue.thumbnail %}srcset="{{ issue.thumbnail }} 288w, {{ issue.cover }} {{ issue.width }}w" sizes="160px"{% elseif issue.collection in ['G','M'] and issue.url != issue.path %}{{ thumbs.sources(issue.cover,[288,576],'160px') }}{% endif %} loading="lazy" decoding="async" alt="">
+  {% else %}
+    <span class="notice-cover">{{ issue.status }}</span>
+  {% endif %}
+  <strong>{{ issue.title }}</strong>
+  <span>{{ issue.period }}</span>
+  <small>{% if issue.total %}{{ issue.total }} {{ issue.cover ? 'images' : 'págines' }} · {% endif %}{{ issue.status }}</small>
+</a>
+{% if issue.path != issue.url %}
+  <a class="reader-access" href="{{ issue.path }}" aria-label="Letura continuat · {{ issue.title }}">Letura continuat</a>
+{% elseif issue.scan %}
+  <a class="reader-access" href="{{ issue.scan }}">Facsimile</a>
+{% endif %}
+{% for extra in issue.supplements %}
+  <a class="reader-access extra" href="{{ extra.url }}">{{ extra.title }}</a>
+{% endfor %}

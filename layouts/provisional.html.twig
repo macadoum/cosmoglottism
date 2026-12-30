@@ -5,6 +5,7 @@
 {% block body_class %}issue-page bulletin{% endblock %}
 {% block main %}
 <main class="frame" id="contenete">
+  <nav class="crumb"><a href="/cosmoglotta/">Cosmoglotta</a> / <a href="/cosmoglotta/{{ issue.year }}/">{{ issue.year }}</a></nav>
   <header class="issue-masthead">
     <h1>{{ issue.title }}</h1>
     <div class="issue-deck"><p>{{ issue.period }}</p>
@@ -25,5 +26,6 @@
     </aside>
     {% include 'ocr-text.html.twig' with {supplement: issue} %}
   </div>
+  {% include 'neighbours.html.twig' %}
 </main>
 {% endblock %}

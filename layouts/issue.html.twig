@@ -11,6 +11,7 @@
 {% endblock %}
 {% block main %}
 <main id="contenete" class="frame">
+  <nav class="crumb"><a href="/cosmoglotta/">Cosmoglotta</a> / <a href="/cosmoglotta/{{ issue.year }}/">{{ issue.year }}</a></nav>
   <header class="issue-masthead">
     <h1>Serie {{ issue.series }} <span aria-hidden="true">·</span> Nr {{ issue.number_label|default(issue.number) }}</h1>
     <div class="issue-deck">
@@ -103,15 +104,6 @@
   {% if site.data.facsimile_ocr[issue.id] is defined and site.data.facsimile_ocr[issue.id].tab == issue.id %}
     {% include 'ocr-text.html.twig' with {supplement: site.data.facsimile_ocr[issue.id]} %}
   {% endif %}
-  <nav class="issue-navigation" aria-label="Navigation inter númeres">
-    {% for entry in collection %}
-      {% if entry.id == issue.id %}
-        {% set previous = loop.first ? null : collection[loop.index0 - 1] %}
-        {% set next = loop.last ? null : collection[loop.index0 + 1] %}
-        <div>{% if previous %}<a rel="prev" href="{{ previous.path }}"><span>← Precedent</span>{{ previous.title }}</a>{% endif %}</div>
-        <div>{% if next %}<a rel="next" href="{{ next.path }}"><span>Secuent →</span>{{ next.title }}</a>{% endif %}</div>
-      {% endif %}
-    {% endfor %}
-  </nav>
+  {% include 'neighbours.html.twig' %}
 </main>
 {% endblock %}

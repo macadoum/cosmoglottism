@@ -1,3 +1,4 @@
+import { searchBooks } from './book-query.js';
 import { issueMatches, matchPattern, phrase } from './matches.js';
 
 const form = document.querySelector('.search-form');
@@ -194,6 +195,7 @@ async function show(page = 1, mode = 'pushState', focusResults = false) {
   request = new AbortController();
   const { signal } = request;
   const filters = { q: phrase(q.value.slice(0, 250)), serie: serie.value, annu: annu.value, textu: textu.value };
+  searchBooks(filters.serie || filters.annu || filters.textu ? '' : filters.q, signal);
   if (!filters.q) page = 1;
   const url = address(filters, page);
   if (url !== location.pathname + location.search) history[mode](null, '', url);

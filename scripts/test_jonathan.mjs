@@ -144,8 +144,8 @@ try {
   await page.setViewportSize({width:320,height:820});
   await page.locator('.grammar').evaluate(el=>el.scrollIntoView());
   await fit('grammar',320);
-  await page.click('.publications summary');
-  await page.click('.publications a[href="/salute-jonathan/"]');
+  await page.click('.site-header a[href="/biblioteca/"]');
+  await page.click('.shelf-head a[href="/salute-jonathan/"]');
   await page.waitForSelector('.chapters');
   assert.deepEqual(errors,[]);
   console.log('Salute, Jonathan! OK',baseURL);

@@ -1,5 +1,5 @@
 ---
 title: Cosmoglotta
-layout: helvetia
+layout: archive
 series_code: G
 ---

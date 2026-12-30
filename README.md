@@ -1,14 +1,16 @@
-# Cosmoglotta — Archives numériques
+# Cosmoglottism — Portail en Occidental-Interlingue
 
 [Consulter les archives](https://cosmoglottism.netlify.app/) · [Chercher un mot ou une expression](https://cosmoglottism.netlify.app/sercha/) · [Parcourir la bibliothèque](https://cosmoglottism.netlify.app/biblioteca/)
 
-Ce dépôt réunit des revues, des livres et des documents en Occidental-Interlingue. Le lecteur permet de passer du texte à l’image de la page, de suivre un article sur plusieurs feuillets et de vérifier une transcription sur l’original.
+Ce dépôt réunit des revues, des livres, des documents et des jeux en Occidental-Interlingue. Le lecteur permet de passer du texte à l’image de la page, de suivre un article sur plusieurs feuillets et de vérifier une transcription sur l’original.
 
 ## Collections
 
+Le [catalogue Cosmoglotta](https://cosmoglottism.netlify.app/cosmoglotta/) réunit 313 notices sur 50 années documentées. Parcourir les couvertures, la liste compacte ou le [calendrier complet](https://cosmoglottism.netlify.app/annus/). Les années sans document dans cette collection restent indiquées dans le sélecteur. Les [autres revues](https://cosmoglottism.netlify.app/revues/), l’[histoire](https://cosmoglottism.netlify.app/historie/) et les [jeux](https://cosmoglottism.netlify.app/ludes/) ont leurs propres rubriques. Les quatre enquêtes de Victor conservent leurs sauvegardes locales.
+
 | Collection | Contenu disponible |
 | --- | --- |
-| [Kosmoglott et Cosmoglotta, 1922–1950](https://cosmoglottism.netlify.app/#numeros) | 255 notices pour les séries A et B. Les 146 fascicules disponibles de la série A et les 107 de la série B ont un fac-similé et du texte interrogeable. A 13 et A 15 restent à retrouver. |
+| [Kosmoglott et Cosmoglotta, 1922–1950](https://cosmoglottism.netlify.app/cosmoglotta/) | 255 notices pour les séries A et B. Les 146 fascicules disponibles de la série A et les 107 de la série B ont un fac-similé et du texte interrogeable. A 13 et A 15 restent à retrouver. |
 | [Cosmoglotta, 1951–1972](https://cosmoglottism.netlify.app/cosmoglotta-1951/) | Sélection de 28 numéros, avec les articles, les notes et les renvois aux pages. |
 | [Cosmoglotta moderne](https://cosmoglottism.netlify.app/cosmoglotta-modern/) | 13 éditions de Narod, dont le supplément 302A, et 16 numéros avec lecteur intégré (309, 318, 319 et 326 à 338). Une notice distincte renvoie au PDF du n° 317. |
 | [Cosmoglotta Comunité](https://cosmoglottism.netlify.app/cosmoglotta-comunite/) | Numéros 1 à 3, avec leur propre numérotation. |

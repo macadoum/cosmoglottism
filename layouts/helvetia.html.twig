@@ -1,40 +1,22 @@
 {% extends 'base.html.twig' %}
 {% set sectionStyles = ['css/helvetia.css'] %}
-{% block body_class %}swiss{% if page.series_code|default('H') != 'H' %} periodical{% endif %}{% if page.series_code|default == 'G' %} continuation{% endif %}{% endblock %}
-{% block head %}<script defer src="/js/periodica.js"></script>{% if page.series_code|default == 'M' %}
-<style>
-@media(max-width:740px) {
-  .swiss-years {display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-  .swiss-years a {padding:.6rem 0}
-  .swiss-line section {scroll-margin-top:9rem}
-}
-</style>
-{% endif %}{% endblock %}
+{% block body_class %}swiss{% if page.series_code|default('H') != 'H' %} periodical{% endif %}{% endblock %}
+{% block head %}<script defer src="/js/periodica.js"></script>{% endblock %}
 {% block main %}
 {% import 'thumbnails.html.twig' as thumbs %}
 {% set series = page.series_code|default('H') %}
 {% set issues = series == 'H' ? site.data.helvetia : site.data.continuation|merge(site.data.periodica)|filter(n => n.series == series) %}
-{% if series == 'M' %}{% set issues = issues|sort((a,b) => a.date <=> b.date) %}{% endif %}
 {% set years = issues|map(n => n.year)|reduce((years,y) => y in years ? years : years|merge([y]),[]) %}
-{% set supplement = site.data.cg317 %}
-{% set narodYears = site.data.narod|map(n => n.year)|reduce((years,y) => y in years ? years : years|merge([y]),[]) %}
 {% set last = issues|last %}
 {% set name = series == 'H' ? 'Svissia e Helvetia' : page.title %}
 <main class="frame" id="contenete">
   <header class="swiss-head">
     <div>
-      <p class="swiss-label">{{ name }} · {{ series == 'M' ? narodYears|first : years|first }}–{{ years|last }}</p>
+      <p class="swiss-label">{{ name }} · {{ years|first }}–{{ years|last }}</p>
       <h1>{{ series == 'H' ? 'Helvetia' : name }}</h1>
-      {% if series == 'G' %}
-      <p>Pos li <a href="/#numeros">serie de 1922–1950</a>, li revúe continua aparir. Ci vu trova {{ issues|length }} númeres conservat de 1951 a 1972. Altri annus e númeres manca in ti collection.</p>
-      <p class="related">Anc in li biblioteca · <a href="/cosmoglotta-modern/">Cosmoglotta modern</a> · <a href="/cosmoglotta-comunite/">Cosmoglotta Comunité</a></p>
-      {% elseif series == 'C' %}
+      {% if series == 'C' %}
       <p>Un revúe del comunité de Interlingue (Occidental), con su propri numerotation. Li unesim númere aparit in octobre 2025.</p>
-      <p class="related">Anc in li biblioteca · <a href="/cosmoglotta-modern/">Cosmoglotta modern</a></p>
-      {% elseif series == 'M' %}
-      <p>Organ oficial del Interlingue-Union. Pos <a href="/cosmoglotta-1951/">Cosmoglotta de 1951–1972</a>, ci vu trova <a href="#annu-2000">12 númeres e un suplement de 2000 a 2004</a>, li <a href="#annu-{{ supplement.year }}">nr 317 in PDF</a> e li {{ issues|length }} númeres con textu serchabil (309, 318, 319 e 326–338).</p>
-      <p><a href="/narod/collection.zip" download>Descargar li collection de 2000–2004 · ZIP, 3 MB</a></p>
-      <p class="related">Anc in li biblioteca · <a href="/cosmoglotta-comunite/">Cosmoglotta Comunité</a></p>
+      <p class="related">Anc in li portal · <a href="/cosmoglotta/">Cosmoglotta</a></p>
       {% elseif series == 'I' %}
       <p>Revúe in Interlingue-Occidental publicat in li internet. Li {{ issues|length }} númeres reuni novas, litteratura, lectiones de conversation e articules pri li munde.</p>
       {% else %}
@@ -51,48 +33,15 @@
     </a>
   </header>
   <nav class="swiss-years" aria-label="Ear al annu">
-    {% if series == 'M' %}{% for year in narodYears %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}{% endif %}{% for year in years %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
+    {% for year in years %}<a href="#annu-{{ year }}">{{ year }}</a>{% endfor %}
   </nav>
   <div class="swiss-line">
-    {% if series == 'M' %}
-      {% for year in narodYears %}
-      <section id="annu-{{ year }}" aria-labelledby="tit-{{ year }}">
-        <div class="swiss-date">
-          <h2 id="tit-{{ year }}">{{ year }}</h2>
-          {% if year == 2001 %}<p>Li nr 293 manca.</p>{% elseif year == 2002 %}<p>Li nr 297 manca.</p>{% endif %}
-        </div>
-        <ol>
-          {% for issue in site.data.narod|filter(n => n.year == year) %}
-          <li><a href="{{ issue.path }}">
-            <img src="{{ issue.cover }}" alt="" loading="lazy">
-            <span class="swiss-number">{{ issue.title }}</span>
-            <strong>{{ issue.period|split(' ')|first }}</strong>
-            <span class="swiss-source">{{ issue.status }}</span>
-          </a></li>
-          {% endfor %}
-        </ol>
-      </section>
-      {% endfor %}
-    {% endif %}{% for year in years %}
+    {% for year in years %}
     <section id="annu-{{ year }}" aria-labelledby="tit-{{ year }}">
       <div class="swiss-date">
         <h2 id="tit-{{ year }}">{{ year }}</h2>
         {% if series == 'C' %}
         <p>{{ year == 2025 ? 'Li unesim caderne.' : 'Li númeres 2 e 3.' }}</p>
-        {% elseif series == 'G' %}
-        {% if year == 1951 %}<p>Li numeró 162 contene un suplement de quar págines.</p>
-        {% elseif year == 1955 %}<p>Li six númeres del annu. Quelc págines manca in li PDF.</p>
-        {% elseif year == 1957 %}<p>Del nr 196 al nr 201.</p>
-        {% elseif year == 1958 %}<p>Li numeró 202 manca in ti collection.</p>
-        {% elseif year == 1959 %}<p>Del nr 208 al nr 213.</p>
-        {% elseif year == 1960 %}<p>Li du unesim númeres del annu.</p>
-        {% elseif year == 1972 %}<p>Li 70-im anniversarie de A. Matejka.</p>{% endif %}
-        {% elseif series == 'M' and year == 2010 %}<p><a href="/cosmoglotta-modern/nr-309/#art-2">Toine</a> de Guy de Maupassant.</p>
-        {% elseif series == 'M' and year == supplement.year %}
-        <p>{{ supplement.period }} · {{ supplement.total }} págines</p>
-        <p><a href="{{ supplement.source }}">IE-Munde ↗</a></p>
-        {% elseif series == 'M' and year == 2015 %}<p><a href="/cosmoglotta-modern/nr-319/#art-4">Li enigma del tri portas</a> de Hannes Marmsoler.</p>
-        {% elseif year == 2020 %}<p>Un sol númere por li tot annu.</p>
         {% elseif year == 1928 %}<p><em>Svissia</em> · Bulletin mensual. Li serie ci comensa con nr 6.</p>
         {% elseif year == 1929 %}<p><a href="/lectura/h192902/#art-8">Li nov titul <em>Helvetia</em></a> apari in nr 9. Li númeres 8, 10 e 11 manca in ti collection.</p>
         {% elseif year == 1930 %}<p>Un númere por chascun periode de du mensus.</p>
@@ -103,23 +52,9 @@
         {% elseif year == 2013 %}<p><a href="/lectura/ie7/#art-7">Conversation in Interlingue</a>, settim parte.</p>
         {% elseif year == 2014 %}<p><a href="/lectura/ie8/#art-7">Esque Interlingue have du ortografies?</a></p>
         {% elseif year == 2015 %}<p><a href="/lectura/ie11/#art-7">Li Tunnel</a>, raconta original.</p>
-        {% elseif year == 2021 %}<p>80-im annu de publication. <a href="/lectura/cm327/#art-2">Alrond e li magic fox</a> de Evgeny A. Khvalkov.</p>
-        {% elseif year == 2022 %}<p><a href="/lectura/cm329/#art-1">100-im anniversarie</a> de Occidental.</p>
-        {% elseif year == 2023 %}<p>Vicente Costalago e Tazio Carlevaro discusse <a href="/lectura/cm332/#art-2">li situation del lingues artificial</a>.</p>
-        {% elseif year == 2024 %}<p><a href="/lectura/cm334/#art-2">Ultim adío a Claude Gacond</a>.</p>
-        {% elseif year == 2025 %}<p><a href="/lectura/cm336/#art-1">Li aparition de Cosmoglotta Comunité</a>.</p>
-        {% elseif year == 2026 %}<p><a href="/lectura/cm338/#art-1">Li ultim editorial</a> de Bedřich Plavec e Erich Werner.</p>
         {% endif %}
       </div>
       <ol>
-        {% if series == 'M' and year == supplement.year %}
-        <li>
-          <a href="{{ supplement.pdf }}"><strong>{{ supplement.title }} · PDF ↗</strong></a>
-          {% for item in supplement.contents %}
-          <p><a href="{{ supplement.pdf }}#page={{ item.page }}">{{ item.page }} · {{ item.title }}</a></p>
-          {% endfor %}
-        </li>
-        {% endif %}
         {% for issue in issues|filter(n => n.year == year) %}
         <li>
           <a href="{{ issue.url }}">
@@ -137,12 +72,8 @@
   </div>
   <aside class="swiss-foot">
     <h2>Fontes</h2>
-    {% if series in ['G','C'] %}
-    <p>PDF de <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">occidental-lang</a>{% if series == 'G' %}, includente anc <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/Cosmoglotta_1957_I.pdf">nr 196</a>{% endif %}. Li textu per OCR posse contener erras. Ples verificar it in li facsimile.</p>
-    {% elseif series == 'M' %}
-    <p>Nres 289–302 e suplement 302A · <a href="https://cosmoglotta.narod.ru/">Edition web de Sergey Belitzky</a>. Li nres 291, 294, 295 e 296 es disponibil quam scans e in PDF. Li altri textus de ti collection es serchabil.</p>
-    <p>Nres 309, 318 e 319 · PDF original del Interlingue-Union. Transcription del PDF completat per OCR.</p>
-    <p>Nr 326 de <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/resources/Cg_326_2020.pdf">occidental-lang</a> (OCR reviset). Nres 327–338 · PDF del Interlingue-Union che <a href="https://archive.org/search?query=creator%3A%22Interlingue-Union%22&amp;sort=-date">Internet Archive</a>. Li dates seque li númeres printat. Del nr 331 li textu per OCR ha esset reviset. Ples verificar it in li facsimile.</p>
+    {% if series == 'C' %}
+    <p>PDF de <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">occidental-lang</a>. Li textu per OCR posse contener erras. Ples verificar it in li facsimile.</p>
     {% elseif series == 'I' %}
     <p><a href="https://web.archive.org/web/20231211032038/https://www.ie-munde.com/jurnal-ie-munde.html">Índex original de IE-Munde</a> · <a href="https://archive.org/details/iemunde11">PDF che Internet Archive</a>. Li textu es extraet del PDF. Li sommarie seque li comense del articules.</p>
     {% else %}

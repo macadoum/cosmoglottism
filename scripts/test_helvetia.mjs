@@ -17,10 +17,10 @@ try {
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+1),name);
   };
   await page.goto('/annus/');
-  assert.equal(await page.locator('.calendar-issue').count(),255);
+  assert.equal(await page.locator('.calendar-issue').count(),313);
   assert.equal(await page.locator('.calendar-issue[href*="helvetia"],.calendar-issue[href^="/lectura/h"]').count(),0);
-  await page.click('.publications summary');
-  await page.click('.site-header a[href="/helvetia/"]');
+  await page.click('.site-header a[href="/revues/"]');
+  await page.click('.portal-grid a[href="/helvetia/"]');
   assert.equal(await page.locator('.swiss-line li').count(),34);
   assert.equal(await page.locator('.swiss-line section').count(),6);
   for(const width of [1240,768,390,320]) {

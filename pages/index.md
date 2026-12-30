@@ -1,4 +1,4 @@
 ---
-title: "Archives de Cosmoglotta"
-layout: "archive"
+title: Cosmoglottism
+layout: portal
 ---

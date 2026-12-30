@@ -1,6 +1,6 @@
-title: Cosmoglotta
-baseline: Archives del revúe
-description: "Edition digital del archives de Cosmoglotta in Occidental-Interlingue."
+title: Cosmoglottism
+baseline: Occidental-Interlingue
+description: "Revúes, libres, documentes e ludes in Occidental-Interlingue."
 baseurl: http://127.0.0.1:8314/
 canonicalurl: false
 language: ie
@@ -14,8 +14,19 @@ pages:
   frontmatter: yaml
   pagination:
     enabled: false
+  # In Cecil 9.39 each generator is configured by name.
   generators:
-    enabled: false
+    Taxonomy: false
+    ExternalBody: false
+menus:
+  portal:
+    - { id: index, name: Hem, url: /, weight: 10 }
+    - { id: cosmoglotta, name: Cosmoglotta, url: /cosmoglotta/, weight: 20 }
+    - { id: biblioteca, name: Biblioteca, url: /biblioteca/, weight: 30 }
+    - { id: revues, name: Revúes, url: /revues/, weight: 40 }
+    - { id: ludes, name: Ludes, url: /ludes/, weight: 50 }
+    - { id: historie, name: Historie, url: /historie/, weight: 60 }
+    - { id: sercha, name: Sercha, url: /sercha/, weight: 70 }
 output:
   dir: _site
 data:

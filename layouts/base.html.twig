@@ -5,8 +5,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% set labels = {
-    '/': 'Cosmoglotta e Kosmoglott · Archives in Occidental-Interlingue',
-    '/annus/': 'Kosmoglott e Cosmoglotta per annu · 1922–1950',
+    '/': 'Cosmoglottism · Occidental-Interlingue',
+    '/annus/': 'Calendarium de Kosmoglott e Cosmoglotta',
     '/cronologie/': 'Cronologie de Occidental-Interlingue',
     '/biblioteca/': 'Libres e documentes in Occidental-Interlingue',
     '/cosmoglotta-1951/': 'Cosmoglotta · 1951–1972',
@@ -20,8 +20,9 @@
     '/salute-jonathan/': 'Salute, Jonathan! · Libre audio in Occidental'
   } %}
   {% set headline = page.seo_title|default(labels[url(page)]|default(page.title)) %}
+  {% if page.paginator.current|default(1) > 1 %}{% set headline = headline ~ ' · Págine ' ~ page.paginator.current %}{% endif %}
   {% embed 'partials/metatags.html.twig' %}
-    {% block title %}{{ headline }}{% if 'Cosmoglotta' not in headline and headline|length < 52 %} · Cosmoglotta{% endif %}{% endblock %}
+    {% block title %}{{ headline }}{% if 'Cosmoglott' not in headline and headline|length < 52 %} · Cosmoglotta{% endif %}{% endblock %}
     {% block description -%}
       {%- if page.description|default -%}{{ page.description }}
       {%- elseif page.pages is defined -%}{{ page.title }} · {{ page.pages|length }} documentes del archives de Cosmoglotta.
@@ -39,6 +40,11 @@
       {{- parent() -}}
     {% endblock %}
   {% endembed %}
+  {# The original print series span several Cecil sections. #}
+  {% if page.neighbours is defined %}
+    {% if page.neighbours.before is defined %}<link rel="prev" href="{{ url(page.neighbours.before.path, {canonical:true}) }}">{% endif %}
+    {% if page.neighbours.after is defined %}<link rel="next" href="{{ url(page.neighbours.after.path, {canonical:true}) }}">{% endif %}
+  {% endif %}
   <meta name="twitter:card" content="{{ page.share_image|default ? 'summary_large_image' : 'summary' }}">
   {% if page.share_image|default %}
   <meta property="og:image" content="{{ url(page.share_image, {canonical:true}) }}">
@@ -57,26 +63,16 @@
   <a class="skip" href="#contenete">Ear al contenete</a>
   <header class="site-header">
     <div class="frame header-inner">
-      <a class="site-wordmark" href="/" aria-label="Cosmoglotta, págine inicial">Cosmoglotta</a>
+      <a class="site-wordmark" href="/">Cosmoglottism</a>
       <nav aria-label="Navigation principal">
-        <a href="/#numeros"{% if layoutName == 'archive' %} aria-current="page"{% endif %}>Archives</a>
-        <a href="/annus/"{% if layoutName == 'years' %} aria-current="page"{% endif %}>Annus</a>
-        <a href="/cronologie/"{% if layoutName == 'timeline' %} aria-current="page"{% endif %}>Cronologie</a>
-        <a href="/autores/"{% if layoutName == 'authors' %} aria-current="page"{% endif %}>Autores</a>
-        <details class="publications">
-          <summary>Biblioteca</summary>
-          <div>
-            <a href="/biblioteca/">Libres e documentes <small>Per tema</small></a>
-            <a href="/#numeros">Kosmoglott e Cosmoglotta <small>1922–1950</small></a>
-            <a href="/cosmoglotta-1951/">Cosmoglotta <small>1951–1972</small></a>
-            <a href="/helvetia/">Helvetia e Svissia <small>1928–1933</small></a>
-            <a href="/ie-munde/">IE-Munde <small>2010–2015</small></a>
-            <a href="/cosmoglotta-modern/">Cosmoglotta modern <small>2000–2026</small></a>
-            <a href="/cosmoglotta-comunite/">Cosmoglotta Comunité <small>2025–2026</small></a>
-            <a href="/salute-jonathan/">Salute, Jonathan! <small>Libre audio</small></a>
-          </div>
-        </details>
-        <a href="/sercha/"{% if layoutName == 'search' %} aria-current="page"{% endif %}>Sercha</a>
+        {% set branch = url(page)|split('/')[1] %}
+        {% set groups = {'':'index','numeros':'cosmoglotta','facsimile':'cosmoglotta','annus':'cosmoglotta',
+          'cosmoglotta-modern':'cosmoglotta','cosmoglotta-1951':'cosmoglotta','serie-b-1949-1950':'cosmoglotta',
+          'helvetia':'revues','ie-munde':'revues','cosmoglotta-comunite':'revues',
+          'cronologie':'historie','autores':'historie','salute-jonathan':'biblioteca'} %}
+        {% for entry in site.menus.portal|sort_by_weight %}
+          <a href="{{ entry.url }}"{% if entry.id == groups[branch]|default(branch) %} aria-current="{{ entry.url == url(page) ? 'page' : 'location' }}"{% endif %}>{{ entry.name }}</a>
+        {% endfor %}
       </nav>
       <theme-picker></theme-picker>
     </div>
@@ -86,7 +82,7 @@
     <div class="frame footer-inner">
       <a class="cecil-credit" href="https://cecil.app/">Creat con Cecil</a>
       <p>Archives in Occidental-Interlingue</p>
-      <a href="/">Cosmoglotta</a>
+      <a href="/">Cosmoglottism</a>
     </div>
   </footer>
 </body>

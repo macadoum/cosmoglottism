@@ -20,18 +20,6 @@
   background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='%23205849' stroke-width='1.5'%3E%3Cg transform='rotate(-25 16 16)'%3E%3Ccircle cx='16' cy='16' r='14'/%3E%3Cellipse cx='16' cy='16' rx='7.4' ry='14'/%3E%3Cpath d='M2 16h28M16 2v28M4.6 8q11.4 4 22.8 0M4.6 24q11.4-4 22.8 0'/%3E%3C/g%3E%3C/svg%3E");
 }
 .archive-page .site-header nav a { font-size: .9rem; font-weight: 550; letter-spacing: .01em; text-underline-offset: .5em; }
-.archive-intro {
-  display: grid; grid-template-columns: 1.36fr 1fr; align-items: center; gap: 2rem;
-  padding-block: clamp(2.6rem, 5vw, 4.2rem);
-  background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax);
-}
-.archive-period {
-  display: flex; align-items: center; gap: .85rem;
-  font: 650 .85rem/1.3 var(--sans); letter-spacing: .15em; color: var(--rust);
-}
-.archive-period::before { content: ""; width: 2.4rem; height: 2px; background: currentColor; }
-.archive-intro h1 { margin: .64rem 0 .7rem; font-size: clamp(3rem, 6vw, 4.85rem); letter-spacing: -.038em; }
-.archive-description { font-size: clamp(1.05rem, 1.75vw, 1.35rem); line-height: 1.5; color: var(--muted); }
 .archive-search {
   display: flex; align-items: center; gap: .7rem; width: min(100%, 27rem); margin-top: 1.75rem;
   padding: .25rem .25rem .25rem .95rem; background: var(--surface); border: 1px solid var(--soft-rule);
@@ -47,102 +35,126 @@
   padding: 0 1.2rem; height: 2.5rem; border-radius: .36rem; cursor: pointer;
 }
 .archive-search button:hover { background: var(--ink); }
-.archive-covers { width: min(100%, 24rem); justify-self: center; aspect-ratio: 1.44; position: relative; }
-.archive-covers a {
-  position: absolute; width: 46%; top: 4%; left: 27%; z-index: 1;
-  background: #fcf6e8; box-shadow: 0 10px 24px #3427142e, 0 2px 4px #34271426;
-  transform: rotate(1.5deg); transition: translate .18s ease;
-}
-.archive-covers a:first-child { left: 4%; top: 10%; transform: rotate(-12deg); z-index: 0; }
-.archive-covers a:last-child { left: 50%; top: 9%; transform: rotate(12deg); z-index: 0; }
-.archive-covers img { mix-blend-mode: multiply; }
-.archive-covers a:hover, .archive-covers a:focus-visible { translate: 0 -.5rem; }
-.archive-covers a:focus-visible { z-index: 2; }
-@media (prefers-reduced-motion: reduce) {
-  .archive-covers a { transition: none; }
-}
-.archive-shelf { border-top: 1px solid var(--soft-rule); padding-top: 2.25rem; }
-.catalogue-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.2rem; }
-.catalogue-head h2 { font-size: clamp(1.85rem, 3vw, 2.3rem); letter-spacing: -.04em; }
-.catalogue-title a { font: 550 .9rem var(--sans); text-decoration: none; }
-.catalogue-title a:hover { text-decoration: underline; }
-.catalogue-controls { display: flex; gap: .65rem; }
-.catalogue-controls select {
-  font: .9rem var(--sans); min-height: 2.5rem; border-color: var(--soft-rule); cursor: pointer;
-  appearance: none; padding: 0 2.1rem 0 .85rem;
-  background: var(--surface) right .75rem center / .72rem no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23205849' stroke-width='1.5'/%3E%3C/svg%3E");
-}
-.catalogue-controls select:hover { border-color: var(--accent); }
-.archive-shelf { background:var(--paper); padding-bottom:2.2rem }
-.archive-shelf .catalogue-head {align-items:end;margin-bottom:1.55rem}
-.catalogue-title {display:block}
-.catalogue-title h2 {margin:.3rem 0 .58rem}
-.catalogue-title a + a {margin-left:1rem}
-.archive-shelf .swiss-date a {color:var(--muted);text-decoration:none}
-.archive-shelf .swiss-date a:hover {color:var(--accent);text-decoration:underline}
-.archive-shelf .swiss-years a:not([data-year]) {max-width:4rem}
-.archive-shelf .swiss-years a[aria-disabled] {color:var(--rule);background:none}
-.archive-shelf .swiss-years [aria-current]:hover {background:var(--accent)}
-.archive-shelf .swiss-line {min-width:0}
-.archive-shelf .swiss-line:has(.sorted:not([hidden])) {margin:0;border-left:none}
-.archive-shelf .sorted {padding-top:2rem;border-top:1px solid var(--rule)}
-.archive-shelf .swiss-line li {min-width:0}
-.archive-shelf .swiss-line li a {overflow-wrap:anywhere}
-.archive-shelf .archive-item {color:var(--ink)}
-.archive-shelf .swiss-line li .reader-access,.archive-shelf .scan-link {
-  display:block;margin-top:.35rem;text-align:center;font:550 .82rem/1.5 var(--sans);
-}
-.archive-shelf .swiss-line li .reader-access:hover,.archive-shelf .scan-link:hover {text-decoration:underline}
-.archive-shelf .supplement-link .reader-access {font-size:.77rem;font-weight:400}
-.issue-list:not(.sorted) .sort-year {display:none}
-.notice-cover {
-  display:grid;place-items:center;aspect-ratio:3/4;border:1px dashed var(--rule);
-  font:italic 1.1rem/1.45 var(--serif);color:var(--muted);margin-bottom:.6rem
-}
-.archive-pages { display: flex; justify-content: center; align-items: center; gap: .8rem; padding: 1.8rem 0; font: .95rem var(--sans); }
-.archive-pages a {
-  display: grid; place-items: center; min-width: 2.6rem; height: 2.6rem;
-  border-radius: .35rem; text-decoration: none; font-weight: 550;
-}
-.archive-pages a:hover { background: var(--accent-surface); }
-.archive-pages [aria-current] { color: var(--surface); background: var(--accent); pointer-events: none; }
-.no-results, .archive-sources { margin-top: 1rem; color: var(--muted); }
-.archive-sources a { font: .85rem var(--sans); color: var(--muted); }
-.archive-page .site-footer { margin-top: 0; }
 
-@media (max-width: 760px) {
-  .archive-page .header-inner { min-height: 64px; }
-  .archive-page .site-wordmark { font-size: 1.25rem; gap: .35rem; }
-  .archive-page .site-wordmark::before { width: 1.45rem; height: 1.45rem; }
-  .archive-page .site-header nav { gap: .6rem; }
-  .archive-page .site-header nav a { font-size: clamp(.72rem, 3.2vw, .85rem); }
-  .archive-intro { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; padding-block: 2rem 2.5rem; }
-  .intro-copy { text-align: center; }
-  .archive-period { justify-content: center; font-size: .75rem; }
-  .archive-period::after { content: ""; width: 2.4rem; height: 2px; background: currentColor; }
-  .archive-intro h1 { margin: .55rem 0 .4rem; font-size: clamp(2.42rem, 11vw, 3.65rem); }
-  .archive-description { text-wrap: balance; }
-  .archive-search { margin: 1.15rem auto 0; }
-  .archive-search button { padding: 0 .85rem; }
-  .archive-covers { width: 12rem; }
-  .archive-shelf { padding-top: 1.5rem; }
-  .catalogue-head { margin-bottom: 1rem; }
-  .catalogue-controls { gap: .4rem; width: 100%; }
-  .catalogue-controls select { flex: 1; min-width: 0; font-size: .82rem; padding: 0 1.35rem 0 .45rem; background-position: right .45rem center; background-size: .6rem; }
-  .archive-pages { gap: .25rem; }
-  .archive-pages a { min-width: 2.15rem; }
+.archive-search {margin:0; max-width:100%}
+.eyebrow, .return-home {color:var(--rust); font:650 .76rem/1.5 var(--sans); letter-spacing:.075em; text-transform:uppercase}
+.portal-head,.catalogue-head {display:flex; align-items:center; justify-content:space-between; gap:1.3rem; padding:2rem 0}
+.portal-head h1,.catalogue-head h1 {font-size:clamp(2rem,4vw,3rem); letter-spacing:-.04em}
+.portal-head p {font-size:1.18rem; color:var(--muted); line-height:1.45; margin-top:.4rem}
+.portal-grid {display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:1rem}
+.portal-card,.episodes a {padding:1.3rem; border:1px solid var(--soft-rule); border-radius:.6rem; color:var(--ink); text-decoration:none}
+.portal-card {min-width:0; background:var(--paper)}
+.portal-card h2 {margin:.45rem 0; font-size:clamp(1.3rem,2.1vw,1.63rem); letter-spacing:-.03em}
+.portal-card p {line-height:1.45; color:var(--muted)}
+.portal-card:hover,.episodes a:hover {border-color:var(--accent)}
+.portal-card:hover h2 {text-decoration:underline; text-underline-offset:.18em}
+.feature {background:var(--accent-surface); border-color:var(--accent)}
+.feature h2 {font-size:1.92rem}
+.feature strong {display:block; margin-top:1rem; font:650 .88rem var(--sans); color:var(--accent)}
+.covers {float:right; position:relative; margin:1.3rem 0 .4rem .7rem; width:36%; aspect-ratio:1}
+.covers img {position:absolute; width:69%; left:15%; box-shadow:0 3px 9px #241a1333}
+.covers img:first-child {left:0; transform:rotate(-12deg)}
+.covers img:last-child {left:31%; transform:rotate(11deg)}
+.covers img:nth-child(2) {z-index:1; top:-7%}
+.mini {float:right; width:24%; max-height:6rem; object-fit:contain; margin:0 0 .7rem .75rem}
+.ludes .eyebrow {color:var(--accent); font-size:.86rem}
+.recent,.game {margin-top:2rem; padding-top:1.5rem; border-top:3px double var(--rule)}
+.recent ul,.episodes {list-style:none; padding:0}
+.recent li {padding:.6rem 0; border-bottom:1px solid var(--soft-rule)}
+.recent a {font-size:1.1rem}
+.game h2,.game h3 {margin:.6rem 0 1rem}
+.episodes {display:grid; grid-template-columns:repeat(auto-fit,minmax(13rem,1fr)); gap:1rem}
+.episodes a {display:block; font-size:1.25rem; background:var(--paper)}
+.episodes span {font:600 .9rem var(--sans); color:var(--rust); margin-right:.6rem}
+.resume {margin:0 0 1.25rem}
+.catalogue-head .archive-search {width:min(100%,21rem)}
+.catalogue-head h1 {font-size:clamp(1.8rem,3.55vw,2.45rem); margin-top:.3rem}
+.chronology,.catalogue-tools,.year-strip,.archive-pages,.decade-years,.density {display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; font:600 .91rem var(--sans)}
+.chronology {position:relative; padding-bottom:3.25rem}
+.chronology details {flex:1}
+.decade-years {position:absolute; bottom:0; left:0; width:100%; background:var(--paper); padding:.3rem; border-radius:.4rem}
+.chronology summary,.decade-years > *,.year-strip a,.archive-pages a,.catalogue-tools label,.density a {
+  display:block; min-width:2.35rem; padding:.6rem .75rem; text-decoration:none; text-align:center;
+  border-radius:.35rem; cursor:pointer; color:var(--accent); white-space:nowrap;
 }
-@media (max-width: 410px) {
-  .catalogue-controls select { font-size: .75rem; padding-left: .35rem; padding-right: 1rem; background-position: right .3rem center; }
-  .archive-pages a { min-width: 1.93rem; }
+.chronology summary {list-style:none; border:1px solid var(--soft-rule)}
+.chronology summary::-webkit-details-marker {display:none}
+.decade-years a.only-notice {border:1px dashed var(--rule)}
+.decade-years span {cursor:default; color:var(--muted); font-weight:400; text-decoration:line-through}
+.shelf :is(summary,a,label):hover {text-decoration:underline}
+.shelf :is(details[open] summary, a[aria-current], label:has(:checked)) {background:var(--accent); color:var(--surface)}
+.legend,.sources,.results {font:.85rem/1.55 var(--sans); color:var(--muted)}
+.legend {padding:.5rem 0}
+.catalogue-tools {justify-content:space-between; padding:.6rem 0 1rem; gap:.7rem; font-size:.85rem}
+.catalogue-tools fieldset,.density {display:flex; padding:0; border:1px solid var(--soft-rule); border-radius:.42rem; margin:0; min-width:0}
+.catalogue-tools input,.catalogue-tools legend {position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden}
+.catalogue-tools label:has(:focus-visible) {outline:2px solid var(--rust); outline-offset:3px}
+.year-strip {position:sticky; top:0; z-index:2; justify-content:center; flex-wrap:nowrap; overflow-x:auto; background:var(--surface); padding:.33rem 0; border-block:1px solid var(--soft-rule)}
+.year-strip:has(a:nth-child(11)) {justify-content:start}
+.year-strip a {flex-shrink:0}
+.year-strip a:first-child {position:sticky; left:0; background:var(--paper)}
+.annual {scroll-margin-top:3.5rem; border-bottom:1px solid var(--soft-rule); padding:1.6rem 0}
+.year-head {display:flex; align-items:baseline; gap:1rem; margin-bottom:1rem}
+.year-head h2 a {font-size:2rem; color:var(--ink); text-decoration:none}
+.year-head > a,.reader-access {font:.86rem/1.45 var(--sans)}
+.issue-list {list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(145px,1fr)); gap:1.65rem 1.15rem}
+.issue-list li {min-width:0}
+.archive-item {display:grid; gap:.23rem; text-decoration:none; color:var(--ink)}
+.archive-item img,.notice-cover {width:100%; height:clamp(10rem,19vw,13.3rem); object-fit:contain; background:var(--paper); padding:.35rem; margin-bottom:.45rem}
+.notice-cover {display:grid; place-items:center; text-align:center; border:1px dashed var(--rule); color:var(--muted)}
+.archive-item strong {line-height:1.18; font-size:1.04rem}
+.archive-item small {font:.76rem/1.45 var(--sans); color:var(--muted)}
+.reader-access {display:block; margin-top:.35rem}
+.extra {color:var(--rust)}
+.shelf:has([value=liste]:checked) .issue-list {display:block}
+.shelf:has([value=liste]:checked) li {display:grid; grid-template-columns:1fr 10rem; align-items:center; gap:.25rem 1rem; padding:.45rem 0; border-top:1px solid var(--soft-rule)}
+.shelf:has([value=liste]:checked) .archive-item {grid-template-columns:3rem 1.3fr 1fr 1fr; align-items:center; gap:.5rem}
+.shelf:has([value=liste]:checked) :is(.notice-cover,.archive-item img) {width:2.6rem; height:3.45rem; margin:0; padding:0; font-size:0}
+.shelf:has([value=liste]:checked) .extra {grid-column:1/-1}
+.shelf:not(:has([value=calendarium]:checked)) .calendar,
+.shelf:has([value=calendarium]:checked) :is(.issue-list,.year-head) {display:none}
+.shelf:has([value=calendarium]:checked) .annual {padding:.25rem 0}
+.calendar .season {text-align:left; padding-left:.75rem}
+.season a {display:inline-grid; padding:0 .9rem}
+.calendar .series:empty:before {content:none}
+.archive-pages {justify-content:center; margin:1.65rem 0}
+.archive-pages a {border:1px solid var(--soft-rule)}
+.sources p {margin:.55rem 0}
+.sources h2 {margin-top:1.6rem}
+.source-image {float:right; width:22%; max-width:160px; margin:0 0 1rem 1rem}
+@media(max-width:960px) {
+  .portal-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .portal-head,.catalogue-head {flex-wrap:wrap}
+  .chronology {display:grid; grid-template-columns:repeat(6,1fr)}
+}
+@media(max-width:860px) {
+  .chronology {padding-bottom:6rem}
+  .decade-years {display:grid; grid-template-columns:repeat(5,1fr)}
+  .shelf:has([value=liste]:checked) .archive-item {grid-template-columns:3rem 1fr; gap:.15rem .65rem}
+  .shelf:has([value=liste]:checked) :is(.archive-item img,.notice-cover) {grid-row:1/4; width:3rem; height:4rem}
+  .calendar .season {grid-column:1/-1}
+}
+@media(max-width:640px) {
+  .portal-head,.catalogue-head {padding:1.2rem 0; gap:.95rem}
+  .portal-grid {grid-template-columns:1fr; gap:.7rem}
+  .portal-card {padding:1rem}
+  .covers {width:min(32%,7rem); margin-top:.8rem}
+  .portal-card h2 {margin:.28rem 0}
+  .chronology {gap:.3rem}
+  .chronology summary,.decade-years > *,.year-strip a,.catalogue-tools label {min-width:0; padding:.6rem .35rem; font-size:.8rem}
+  .catalogue-tools label {padding-inline:.53rem}
+  .year-strip {gap:.12rem; justify-content:safe center}
+  .issue-list {grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem .85rem}
+  .shelf:has([value=liste]:checked) li {grid-template-columns:1fr}
+  .shelf:has([value=liste]:checked) .reader-access {margin:0 0 0 3.65rem}
+  .archive-search {gap:.45rem; padding-left:.6rem}
+  .archive-search button {padding:0 .75rem}
 }
 
-.archive-description a {white-space:nowrap}
-.archive-description a[href="/salute-jonathan/"] {display:inline-flex;align-items:center;gap:.45rem}
-.archive-description a[href="/salute-jonathan/"]::before {
-  content:"";width:.82em;height:.8em;border:.09em solid currentColor;border-bottom:0;
-  border-radius:1em 1em .2em .2em;background:linear-gradient(currentColor 0 0) left bottom/.15em .35em no-repeat,linear-gradient(currentColor 0 0) right bottom/.15em .35em no-repeat
-}
-@media(min-width:741px) {
-  .archive-description {font-size:clamp(1rem,1.52vw,1.25rem)}
+.year-note p {margin:0 0 .85rem; font:.88rem/1.45 var(--sans); color:var(--muted)}
+.shelf:has([value=calendarium]:checked) .year-note {display:none}
+@media(min-width:861px) {
+  .calendar th:nth-child(2) {width:3.25rem}
+  .calendar tbody th.series {width:3.25rem}
+  .calendar .season {padding:.25rem .75rem}
 }

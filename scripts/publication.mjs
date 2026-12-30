@@ -1,3 +1,4 @@
+import { cataloguePages } from './catalogue.mjs';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 
@@ -10,8 +11,8 @@ function metadata() {
     const filename = path === '/' ? 'index.md' : path.slice(1,-1) + '.md';
     pages.set(filename, {description, image, title, articles});
   }
-  add('/', 'Archives digital de Kosmoglott e Cosmoglotta in Occidental-Interlingue. Explora li númeres per annu, autor o tema.', '/illustrationes/a56/covriment.webp');
-  add('/annus/', 'Kosmoglott e Cosmoglotta de 1922 a 1950. Trova un númere per annu, mensu e serie.');
+  add('/', 'Cosmoglottism · Revúes, libres, documentes, libres audio e ludes in Occidental-Interlingue.', '/illustrationes/a56/covriment.webp');
+  add('/annus/', 'Kosmoglott e Cosmoglotta desde 1922. Trova un númere per annu, mensu e serie.');
   add('/autores/', 'Índex de autores e signatures in li revúes in Occidental-Interlingue, con ligamines al articules.');
   add('/cronologie/', 'Cronologie del historie de Occidental-Interlingue con documentes e articules del archives.');
   add('/sercha/', 'Serchar paroles e frases in li revúes, libres e documentes in Occidental-Interlingue.');
@@ -62,6 +63,7 @@ export function withPublicationPages(build) {
   mkdirSync('.cache', {recursive:true});
   const dir = mkdtempSync('.cache/publication-');
   try {
+    const adjacent = cataloguePages(dir);
     for (const file of readdirSync('pages', {recursive:true, withFileTypes:true})) {
       if (!file.isFile()) continue;
       const source = join(file.parentPath, file.name);
@@ -72,6 +74,7 @@ export function withPublicationPages(build) {
       const info = entries.get(name);
       const hidden = name === '404.md' || name.startsWith('lectura/');
       const lines = [];
+      if (adjacent.has(name)) lines.push(adjacent.get(name));
       if (hidden) lines.push('metatags:', '  robots: "noindex,follow"');
       if (info) {
         let description = info.description;
@@ -104,7 +107,7 @@ export function withPublicationPages(build) {
       const description = title + ' · OCR reviset. ' + info.articles[1].title;
       writeFileSync(file, ['---','layout: provisional','issue_id: '+info.id,
         'title: '+JSON.stringify(title),'description: '+JSON.stringify(description),
-        'date: '+info.date,'share_image: /facsimiles/'+info.id+'/p001.webp','---',''].join('\n'));
+        adjacent.get(info.path.slice(1,-1)+'.md'), 'date: '+info.date,'share_image: /facsimiles/'+info.id+'/p001.webp','---',''].join('\n'));
     }
     const config = dir + '/pages.yml';
     writeFileSync(config, 'pages:\n  dir: ' + dir + '/pages\n');

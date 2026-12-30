@@ -1,5 +1,5 @@
 ---
 title: Cosmoglotta modern
-layout: helvetia
+layout: archive
 series_code: M
 ---

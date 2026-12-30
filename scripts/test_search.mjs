@@ -18,10 +18,12 @@ try {
       document.querySelector('#search-status')?.textContent.replaceAll('\u202f', '') === label, label);
     assert.equal(await results.count(), count);
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
-    assert.equal(await results.locator('a.search-facsimile').count(), await results.locator('mark').count());
+    // The Narod web editions have no corresponding scan.
+    const withoutScans = results.locator('li:has(> a[href^="/cosmoglotta-modern/nr-2"]):not(:has(.search-facsimile)) mark, li:has(> a[href^="/cosmoglotta-modern/nr-30"]):not(:has(.search-facsimile)) mark');
+    assert.equal(await results.locator('a.search-facsimile').count() + await withoutScans.count(), await results.locator('mark').count());
     console.log(label);
   };
-  const full = n => '11738 occurrenties in 326 númeres · Págine ' + n + ' de 33';
+  const full = n => '12221 occurrenties in 344 númeres · Págine ' + n + ' de 35';
   const checkLink = async link => {
     const href = await link.getAttribute('href');
     await link.click();
@@ -47,21 +49,21 @@ try {
   await check(full(1), 10);
   await checkScan(results.first().locator('.search-facsimile').first());
   await check(full(1), 10);
-  await nav.getByRole('link', {name:'Págine 33', exact:true}).click();
-  await check(full(33), 6);
+  await nav.getByRole('link', {name:'Págine 35', exact:true}).click();
+  await check(full(35), 4);
   await page.reload();
-  await check(full(33), 6);
+  await check(full(35), 4);
   assert(!await nav.getByLabel('Págine secuent').count());
   await checkLink(results.last().locator('a').first());
-  await check(full(33), 6);
+  await check(full(35), 4);
   await select('serie', 'B');
-  await check('4404 occurrenties in 99 númeres · Págine 1 de 10', 10);
+  await check('4465 occurrenties in 107 númeres · Págine 1 de 11', 10);
   assert(!new URL(page.url()).searchParams.has('page'));
   await nav.getByLabel('Págine secuent').click();
-  await check('4404 occurrenties in 99 númeres · Págine 2 de 10', 10);
+  await check('4465 occurrenties in 107 númeres · Págine 2 de 11', 10);
   assert.equal(new URL(page.url()).searchParams.get('serie'), 'B');
   await page.goBack();
-  await check('4404 occurrenties in 99 númeres · Págine 1 de 10', 10);
+  await check('4465 occurrenties in 107 númeres · Págine 1 de 11', 10);
   await select('annu', '1935');
   await check('460 occurrenties in 4 númeres', 4);
   await select('textu', 'ocr');
@@ -71,27 +73,23 @@ try {
   await check(full(1), 10);
   assert.equal(await page.inputValue('#q'), 'Occidental');
 
-  // A 32 has two editorial matches followed by ten OCR matches.
+  // The 1926 issues now use the reviewed editorial text.
   await page.goto('/sercha/?q=Occidental&serie=A&annu=1926&textu=ocr&page=999');
-  await check('120 occurrenties in 6 númeres', 6);
+  await check('Null resultate.', 0);
+  await select('textu','editorial');
+  await check('129 occurrenties in 6 númeres', 6);
   assert(!new URL(page.url()).searchParams.has('page'));
   const a32 = results.filter({ hasText: 'Kosmoglott A 32' });
-  assert.match(await a32.locator('a:has(mark)').first().getAttribute('href'), /occ=3#ocr-/);
   await a32.locator('summary').click();
-  await a32.locator('details a').last().waitFor();
-  assert.equal(await a32.locator('a:has(mark)').count(), 10);
   await checkLink(a32.locator('a:has(mark)').last());
-  await check('120 occurrenties in 6 númeres', 6);
+  await check('129 occurrenties in 6 númeres', 6);
   if (!(await a32.locator('details').evaluate(d => d.open))) await a32.locator('summary').click();
   await checkScan(a32.locator('details .search-facsimile').last());
-  await check('120 occurrenties in 6 númeres', 6);
-  await select('textu','editorial');
-  await check('12 occurrenties in 6 númeres', 6);
-  assert.equal(await a32.locator('a:has(mark)').count(), 2);
+  await check('129 occurrenties in 6 númeres', 6);
   assert.equal(await page.locator('.ocr-label').count(), 0);
   await page.setViewportSize({width:320,height:700});
   await page.goto('/sercha/?q=lingue+international&page=11');
-  await check('1641 occurrenties in 286 númeres · Págine 11 de 29', 10);
+  await check('1784 occurrenties in 304 númeres · Págine 11 de 31', 10);
   await page.fill('#q','xyztrouvaillexyz');
   await page.click('button[type=submit]');
   await check('Null resultate.', 0);

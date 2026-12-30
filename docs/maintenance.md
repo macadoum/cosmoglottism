@@ -2,6 +2,16 @@
 
 [Présentation](../README.md) · [Sources](../SOURCES.md) · [Travaux à poursuivre](TODO.md) · [Publication](../PUBLICATION.md)
 
+## Portail et catalogue
+
+- Déclarer les entrées de navigation dans le menu Cecil `menus.portal` de [cecil.yml](../cecil.yml). Le menu `main` auto-alimenté comprend aussi des index techniques de lecteurs. Le front matter YAML `card` fournit les cartes de l’accueil et des rubriques `revues` et `historie`. Pour les nouveautés, indiquer `added` (date d’intégration attestée) et éventuellement `news` sur la page concernée. Les premières entrées suivent les imports Git des 27 au 30 décembre 2026. Aucune date imprimée ou date du système de fichiers ne sert à ce classement. Reporter ces champs lors d’un nouvel import de la page.
+- [Ludes](../pages/ludes.md) décrit les jeux, saisons et épisodes. `upcoming: true` affiche un titre sans lien. Conserver les identifiants texte et les chemins, y compris les zéros initiaux. Elm reste autonome.
+- La première configuration Cecil désactivait la pagination globale alors que la page d’accueil filtrait les notices JSON dans le navigateur. Aucun motif historique plus précis n’est consigné. Dans le PHAR 9.39.0, `pages.generators` est une table de générateurs nommés. La clé `enabled: false` isolée ne désactivait pas les générateurs intégrés. Les sections et les pages par défaut fonctionnaient déjà. Les taxonomies et les corps externes inutilisés sont désactivés.
+- `Pagination` traite les pages d’une section. Les numéros proviennent de plusieurs sections et tableaux JSON. [catalogue.mjs](../scripts/catalogue.mjs) adapte les sources dans les pages Markdown temporaires de `withPublicationPages`. Chaque année représentée reçoit un poids chronologique, une URL stable et ses notices. Seule [la section Cosmoglotta](../pages/cosmoglotta.md) active le paginator de six années. Les liens annuels utilisent `page.prev` et `page.next`. Pour les lectures continues transversales aux anciennes sections, `neighbours` suit la chronologie A puis la continuation et garde B séparée.
+- Le catalogue réunit 247 notices de catalogue, huit B avec chemin dans facsimile_ocr, 28 G et 16 M dans continuation et periodica, 13 éditions Narod et le PDF cg317. Conserver les titres, périodes et numérotations. Les codes G et M restent internes. Les lecteurs fournissent les liens des douze suppléments associés. Le calendrier se fonde sur les mois explicitement nommés, jamais sur une date technique de tri.
+- Les adresses de période servent encore les notes et les sources avec le même modèle. Les liens `/#numeros` et `?page=` sont traités dans le navigateur. Les anciens tris ne sont plus reproduits. Les trois vues sont disponibles sans script par boutons radio et CSS. Les filtres et la reprise locale nécessitent JavaScript. Les formats six ans et intégral évitent de multiplier les sections et pages de filtres.
+- Contrôler une sortie intégrée avec `node scripts/test_archive.mjs` et `node scripts/test_guides.mjs`. Vérifier les lecteurs, les index et la publication selon les consignes ci-dessous.
+
 ## Contrôler les inventaires
 
 Les chiffres ci-dessous décrivent des périmètres différents. Une vue correspond à une image du lecteur et peut contenir plusieurs pages imprimées.

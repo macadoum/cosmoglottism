@@ -1,0 +1,15 @@
+{% import 'thumbnails.html.twig' as thumbs %}
+{% set series = legacy %}
+{% set lastIssue = (years|last).issues|last %}
+<h2 id="fontes">Fontes</h2>
+<img class="source-image" src="{{ lastIssue.cover }}" {{ thumbs.sources(lastIssue.cover,[360,720],'160px') }} loading="lazy" alt="{{ lastIssue.title }}">
+    {% if series == 'G' %}
+    <p>PDF de <a href="https://github.com/occidental-lang/occidental-lang.github.io/tree/master/resources">occidental-lang</a>, includente anc <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/Cosmoglotta_1957_I.pdf">nr 196</a>. Li textu per OCR posse contener erras. Ples verificar it in li facsimile.</p>
+    {% elseif series == 'M' %}
+    <p>Nres 289–302 e suplement 302A · <a href="https://cosmoglotta.narod.ru/">Edition web de Sergey Belitzky</a>. Li nres 291, 294, 295 e 296 es disponibil quam scans e in PDF. Li altri textus de ti collection es serchabil.</p>
+    <p>Nres 309, 318 e 319 · PDF original del Interlingue-Union. Transcription del PDF completat per OCR.</p>
+    <p>Nr 326 de <a href="https://github.com/occidental-lang/occidental-lang.github.io/blob/master/resources/Cg_326_2020.pdf">occidental-lang</a> (OCR reviset). Nres 327–338 · PDF del Interlingue-Union che <a href="https://archive.org/search?query=creator%3A%22Interlingue-Union%22&amp;sort=-date">Internet Archive</a>. Li dates seque li númeres printat. Del nr 331 li textu per OCR ha esset reviset. Ples verificar it in li facsimile.</p>
+    <p><a href="/narod/collection.zip" download>Descargar li collection de 2000–2004 · ZIP, 3 MB</a></p>
+    <p><a href="{{ site.data.cg317.source }}">IE-Munde · Nr 317</a></p>
+    {% for item in site.data.cg317.contents %}<p><a href="{{ site.data.cg317.pdf }}#page={{ item.page }}">{{ item.page }} · {{ item.title }}</a></p>{% endfor %}
+    {% endif %}

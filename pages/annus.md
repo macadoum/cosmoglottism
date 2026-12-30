@@ -1,4 +1,5 @@
 ---
-title: "Tabella per annu"
-layout: "years"
+title: Tabella per annu
+layout: archive
+view: calendarium
 ---

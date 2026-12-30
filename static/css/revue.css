@@ -275,15 +275,19 @@ mark { background: #eed5a6; color: var(--ink); }
   .site-header .header-inner nav a {padding:.37rem .15rem; font-size:.84rem}
 }
 
-.site-header .publications {position:relative;font:650 .79rem var(--sans);letter-spacing:.05em}
-.site-header .publications summary {cursor:pointer;text-align:center}
-.site-header .publications div {position:absolute;top:calc(100% + .65rem);right:0;z-index:15;display:grid;min-width:17rem;background:var(--surface);padding:.5rem;border:1px solid var(--soft-rule);border-radius:.5rem;box-shadow:0 6px 18px #162d201a}
-.site-header .header-inner nav .publications a {display:flex;align-items:center;justify-content:space-between;gap:.8rem;letter-spacing:0;padding:.75rem .45rem;font-size:.81rem}
-.site-header .publications small {color:var(--muted);font-weight:400}
-@media(max-width:740px) {
-  .site-header .publications {font-size:clamp(.72rem,3.2vw,.85rem);letter-spacing:0}
+@media(max-width:1050px) {
+  .site-header nav {gap:1rem}
+  .site-header nav a {letter-spacing:0}
 }
-@media(max-width:475px) {
-  .site-header .publications {font-size:.84rem}
-  .site-header .publications div {right:50%;transform:translateX(50%);width:min(90vw,20rem);min-width:0}
+@media(max-width:680px) {
+  .site-header .header-inner nav {
+    display:flex; flex-wrap:wrap; gap:.1rem 1rem; justify-content:center;
+  }
+  .site-header .header-inner nav a {font-size:.84rem; padding:.45rem 0}
 }
+@media(max-width:360px) {
+  .site-header .header-inner nav {column-gap:.7rem}
+  .site-header .header-inner nav a {font-size:.78rem}
+}
+.book-query {margin-block:1.2rem; font: .94rem/1.65 var(--sans)}
+.search-section {margin-block:1rem}

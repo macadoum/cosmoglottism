@@ -28,7 +28,6 @@
 [data-scheme=dark] mark, [data-scheme=dark] :is(article,figcaption,.transcription,.chapters) mark :is(b,strong) {color:#261e0b}
 
 [data-scheme=dark] :is(.archive-page .site-wordmark, .search-facsimile)::before {filter:brightness(0) invert(1)}
-[data-scheme=dark] .catalogue-controls select {appearance:auto;background-image:none;padding-right:.3rem}
 .header-inner theme-picker {margin-left:0}
 theme-picker {
   display:inline-flex; align-items:center; flex:none; margin-left:auto; color:var(--ink);
@@ -63,4 +62,11 @@ theme-picker option {background:var(--surface,var(--paper)); color:var(--ink)}
   .reading-bar theme-picker #theme {width:30px;height:31px}
   .reading-bar theme-picker #palette {width:26px;height:31px;padding:0;margin:0 3px 0 0;text-indent:-120px}
   .reading-bar theme-picker option {text-indent:0}
+}
+
+@media(max-width:680px) {
+  .site-header .header-inner nav {justify-content:center; column-gap:1.15rem}
+}
+@media(max-width:360px) {
+  .site-header .header-inner nav {column-gap:.7rem}
 }

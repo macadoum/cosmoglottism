@@ -33,6 +33,7 @@
 {% endblock %}
 {% block main %}
 <main class="frame narod" id="contenete">
+  <nav class="crumb"><a href="/cosmoglotta/">Cosmoglotta</a> / <a href="/cosmoglotta/{{ issue.year }}/">{{ issue.year }}</a></nav>
   <header class="issue-masthead">
     <h1>{{ issue.title }}</h1>
     <div class="issue-deck">
@@ -57,12 +58,6 @@
       <div class="transcription" data-pagefind-body>{{ site.data.narod_text[issue.id]|raw }}</div>
     </div>
   {% endif %}
-  <nav class="narod-nav" aria-label="Númeres">
-    {% for n in issues %}{% if n.id == issue.id %}
-      {% if not loop.first %}{% set prev = issues[loop.index0 - 1] %}<a rel="prev" href="{{ prev.path }}">← Nr {{ prev.number }}</a>{% endif %}
-      <a href="/cosmoglotta-modern/#annu-{{ issue.year }}">Cosmoglotta modern</a>
-      {% if not loop.last %}{% set next = issues[loop.index] %}<a rel="next" href="{{ next.path }}">Nr {{ next.number }} →</a>{% endif %}
-    {% endif %}{% endfor %}
-  </nav>
+  {% include 'neighbours.html.twig' %}
 </main>
 {% endblock %}

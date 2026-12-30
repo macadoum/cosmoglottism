@@ -1,0 +1,24 @@
+{% set year = y.annual %}
+{% set supplement = site.data.cg317 %}
+{% if year == 2001 %}<p>Li nr 293 manca in ti collection.</p>
+{% elseif year == 2002 %}<p>Li nr 297 manca in ti collection.</p>
+{% elseif year == 1951 %}<p>Li numeró 162 contene un suplement de quar págines.</p>
+{% elseif year == 1955 %}<p>Li six númeres del annu. Quelc págines manca in li PDF.</p>
+{% elseif year == 1957 %}<p>Del nr 196 al nr 201.</p>
+{% elseif year == 1958 %}<p>Li numeró 202 manca in ti collection.</p>
+{% elseif year == 1959 %}<p>Del nr 208 al nr 213.</p>
+{% elseif year == 1960 %}<p>Li du unesim númeres del annu.</p>
+{% elseif year == 1972 %}<p>Li 70-im anniversarie de A. Matejka.</p>
+{% elseif year == 2010 %}<p><a href="/cosmoglotta-modern/nr-309/#art-2">Toine</a> de Guy de Maupassant.</p>
+{% elseif year == supplement.year %}
+  <p>{{ supplement.period }} · {{ supplement.total }} págines</p>
+  <p><a href="{{ supplement.source }}">IE-Munde ↗</a></p>
+{% elseif year == 2015 %}<p><a href="/cosmoglotta-modern/nr-319/#art-4">Li enigma del tri portas</a> de Hannes Marmsoler.</p>
+{% elseif year == 2020 %}<p>Un sol númere por li tot annu.</p>
+{% elseif year == 2021 %}<p>80-im annu de publication. <a href="/lectura/cm327/#art-2">Alrond e li magic fox</a> de Evgeny A. Khvalkov.</p>
+{% elseif year == 2022 %}<p><a href="/lectura/cm329/#art-1">100-im anniversarie</a> de Occidental.</p>
+{% elseif year == 2023 %}<p>Vicente Costalago e Tazio Carlevaro discusse <a href="/lectura/cm332/#art-2">li situation del lingues artificial</a>.</p>
+{% elseif year == 2024 %}<p><a href="/lectura/cm334/#art-2">Ultim adío a Claude Gacond</a>.</p>
+{% elseif year == 2025 %}<p><a href="/lectura/cm336/#art-1">Li aparition de Cosmoglotta Comunité</a>.</p>
+{% elseif year == 2026 %}<p><a href="/lectura/cm338/#art-1">Li ultim editorial</a> de Bedřich Plavec e Erich Werner.</p>
+{% endif %}

@@ -1,0 +1,7 @@
+{% if page.neighbours is defined %}
+  {% set n = page.neighbours %}
+  <nav class="issue-navigation" aria-label="Navigation inter númeres">
+    <div>{% if n.before is defined %}<a rel="prev" href="{{ n.before.path }}"><span>← Precedent</span>{{ n.before.title }}</a>{% endif %}</div>
+    <div>{% if n.after is defined %}<a rel="next" href="{{ n.after.path }}"><span>Sequent →</span>{{ n.after.title }}</a>{% endif %}</div>
+  </nav>
+{% endif %}

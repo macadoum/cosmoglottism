@@ -1,0 +1,75 @@
+{% extends 'base.html.twig' %}
+{% set sectionStyles = ['css/archive.css'] %}
+{% block body_class %}archive-page{% endblock %}
+{% block main %}
+{% import 'thumbnails.html.twig' as thumbs %}
+{% set home = page.type == 'homepage' %}
+<main class="frame portal" id="contenete">
+  <header class="portal-head">
+    <div>
+      {% if not home %}<a class="return-home" href="/">Hem</a> /{% endif %}
+      <h1>{{ page.title }}</h1>
+      <p>{{ home ? 'Revúes, libres e ludes in Occidental-Interlingue.' : page.description }}</p>
+    </div>
+    {% if home %}
+    <form class="archive-search" action="/sercha/" role="search">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg>
+      <input type="search" name="q" aria-label="Serchar in li portal" placeholder="Parol o frase…" maxlength="250" required pattern=".*\S.*">
+      <button>Serchar</button>
+    </form>
+    {% endif %}
+  </header>
+  {% if home %}<p class="resume" hidden><a></a></p>{% endif %}
+  <div class="archive-description portal-grid">
+    {% if home %}
+    <a class="portal-card feature" id="numeros" data-start="{{ (site.pages['cosmoglotta'].pages|first).annual }}" href="/cosmoglotta/">
+      <span class="covers">{% for id in ['a56','a109','a112'] %}
+        {% set cover = (site.data.catalogue|filter(i => i.id == id)|first).cover %}
+        <img src="{{ cover.web }}" {{ thumbs.sources(cover.web, [112,192,384], '95px') }} alt="" width="{{ cover.width }}" height="{{ cover.height }}">
+      {% endfor %}</span>
+      <span class="eyebrow">Desde 1922</span>
+      <h2>Cosmoglotta</h2>
+      <p>Explora Kosmoglott e Cosmoglotta per annu, serie o númere.</p>
+      <strong>Vider li catalog →</strong>
+    </a>
+    {% endif %}
+    {% for item in site.pages.showable|filter(i => i.card is defined)|sort((a,b) => a.card.rank <=> b.card.rank) %}
+      {% if home or item.card.group == page.id %}
+      <a class="portal-card {{ item.id }}" href="{{ url(item) }}">
+        {% if item.card.cover|default %}<img class="mini" src="{{ item.card.cover }}" loading="lazy" alt="">{% endif %}
+        <span class="eyebrow">{{ item.card.label }}</span>
+        <h2>{{ item.card.title|default(item.title) }}</h2>
+        <p>{{ item.card.detail }}</p>
+      </a>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% for game in page.games|default([]) %}
+    <section class="game">
+      <p class="eyebrow">Serie · Demo</p>
+      <h2>{{ game.title }}</h2>
+      {% for season in game.seasons %}
+        <h3>{{ season.title }}</h3>
+        <ol class="episodes">
+        {% for episode in season.episodes %}
+          <li>{% if episode.upcoming|default(false) %}{{ episode.title }} · In preparation{% else %}
+            <a href="{{ game.path }}#{{ episode.id }}"><span>{{ episode.id }}</span> {{ episode.title }} →</a>
+          {% endif %}</li>
+        {% endfor %}
+        </ol>
+      {% endfor %}
+      <a class="primary-link" href="{{ game.path }}">Aperter li lude →</a>
+    </section>
+  {% endfor %}
+  {% if home %}
+  <section class="recent">
+    <h2>Nov in li portal</h2>
+    <ul>
+    {% for item in (site.pages.showable|filter(i => i.added is defined)|sort((a,b) => b.added <=> a.added))|slice(0,6) %}
+      <li><a href="{{ url(item) }}">{{ item.news|default(item.title) }}</a></li>
+    {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</main>
+{% endblock %}

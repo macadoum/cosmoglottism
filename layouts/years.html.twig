@@ -1,71 +1,36 @@
-{% extends 'guide.html.twig' %}
-{% block guide %}
-{% set collection = site.data.catalogue %}
-{% set available = site.data.readers|default([])|map(r => r.id) %}
-{% for reader in site.data.readers|default([]) %}
-  {% if reader.extracts|default(false) %}
-    {% set collection = collection|merge([reader|merge({path: reader.url})]) %}
-  {% endif %}
-{% endfor %}
-{% set lastMonth = {'Februar':2,'Marte':3,'April':4,'Junio':6,'August':8,'Septembre':9,'Octobre':10,'Decembre':12} %}
-{% set months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'] %}
-<header class="guide-head">
-  <p class="kicker">Kosmoglott · Cosmoglotta</p>
-  <h1>Tabella per annu</h1>
-  <p>Selecte un númere por leer it, o un annu por vider su historie. Por li sequent annus, vide <a href="/cosmoglotta-1951/">Cosmoglotta 1951–1972</a> e <a href="/cosmoglotta-modern/">Cosmoglotta modern</a>.</p>
-</header>
-<form class="guide-tools" role="search" hidden>
-  <input id="issue-query" type="search" aria-label="Númere o annu" placeholder="Númere o annu, p. ex. B 27 o 1935">
-  <select name="serie" aria-label="Serie"><option value="">Omni series</option><option value="A">Serie A</option><option value="B">Serie B</option></select>
-  <select name="annu" aria-label="Annu"><option value="">Omni annus</option>{% for year in 1922..1950 %}<option>{{ year }}</option>{% endfor %}</select>
-  <button type="button" class="clear-guide" hidden>Anullar filtres</button>
-</form>
-<p class="guide-count" role="status">{{ collection|length }} fascicules</p>
-<table class="calendar">
-  <caption>* A 13 e A 15 · Notices sin scan.</caption>
+{% macro cell(issue) %}
+  {% set notice = not issue.cover and issue.scan is empty and issue.status == 'Notice bibliografic' %}
+  {% set label = issue.title ~ ' · ' ~ issue.period ~ ' · ' ~ issue.status %}
+  <a class="calendar-issue" data-id="{{ issue.id }}" data-number="{{ issue.number }}" href="{{ issue.url }}" title="{{ label }}" aria-label="{{ label }}">
+    <span>{{ issue.number }}{{ notice ? '*' : '' }}</span><small>{{ issue.period|split(' ')|first }}</small>
+  </a>
+{% endmacro %}
+<table class="calendar" aria-label="{{ y.annual }}">
   <thead><tr><th scope="col">Annu</th><th scope="col">Serie</th>
-    {% for month in months %}<th scope="col">{{ month }}</th>{% endfor %}
+    {% for month in ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'] %}<th scope="col">{{ month }}</th>{% endfor %}
   </tr></thead>
-  {% for year in 1922..1950 %}
-    {% set yearly = collection|filter(n => n.year == year) %}
-    <tbody id="annu-{{ year }}" data-year="{{ year }}">
-    {% if yearly|length == 0 %}
-      <tr><th scope="row"><a href="/cronologie/#t-{{ year }}">{{ year }}</a></th>
-        <td colspan="13" class="gap-year"><a href="/cronologie/#t-{{ year }}">Null fascicul datat {{ year }} · Cronologie →</a></td>
-      </tr>
-    {% endif %}
-    {% for series in ['A','B'] %}
-      {% set issues = yearly|filter(n => n.series == series) %}
-      {% if issues|length %}
+  <tbody>
+  {% for series in ['A','B',''] %}
+    {% set issues = y.issues|filter(i => i.series == series) %}
+    {% if issues|length %}
+      {% if issues|filter(i => i.start)|length %}
       <tr data-series="{{ series }}">
-        <th scope="row"><a href="/cronologie/#t-{{ year }}">{{ year }}</a></th>
+        <th scope="row"><a href="{{ url(y) }}">{{ y.annual }}</a></th>
         <th scope="row" class="series">{{ series }}</th>
         {% set next = 1 %}
-        {% for month in 1..12 %}
-          {% if month >= next %}
-            {% set group = issues|filter(n => n.date|slice(5,2) == month) %}
-            {% set span = 1 %}
-            {% if group|length %}
-              {% set period = (group|first).period %}
-              {% if '–' in period %}
-                {% set endMonth = period|split(' ')|first|split('–')|last %}
-                {% set span = lastMonth[endMonth] - month + 1 %}
-              {% endif %}
-              {% set next = month + span %}
-            {% endif %}
-            <td colspan="{{ span }}">{% for issue in group %}
-              {% set label = issue.number_label|default(issue.number) %}
-              <a class="calendar-issue" data-number="{{ label }}" href="{{ issue.id in available ? '/lectura/' ~ issue.id ~ '/' : issue.path }}" title="{{ issue.title }} · {{ issue.period }}" aria-label="{{ issue.title }} · {{ issue.period }}{% if issue.id in ['a13','a15'] %} · Notice{% endif %}">
-                <span>{{ label }}{% if issue.id in ['a13','a15'] %}*{% endif %}</span><small>{{ issue.period|split(' ')|first }}</small>
-              </a>
-            {% endfor %}</td>
+        {% for m in 1..12 %}
+          {% if m >= next %}
+            {% set group = issues|filter(i => i.start == m) %}
+            {% set next = group|length ? (group|first).end + 1 : m + 1 %}
+            <td colspan="{{ next - m }}">{% for issue in group %}{{ _self.cell(issue) }}{% endfor %}</td>
           {% endif %}
         {% endfor %}
       </tr>
       {% endif %}
-    {% endfor %}
-    </tbody>
+      {% for issue in issues|filter(i => not i.start) %}
+        <tr data-series="{{ series }}"><th scope="row">{{ y.annual }}</th><td colspan="13" class="season">{{ issue.period }} {{ _self.cell(issue) }}</td></tr>
+      {% endfor %}
+    {% endif %}
   {% endfor %}
+  </tbody>
 </table>
-<p class="guide-note"><a href="/#numeros">Liste del númeres e suplementes</a> · <a href="/serie-b-1949-1950/">Fontes de B 100–107</a></p>
-{% endblock %}
