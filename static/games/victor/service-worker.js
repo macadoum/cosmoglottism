@@ -1,6 +1,6 @@
 const prefix='victor-adventures:'
-const version=prefix+'d598f556e742c5f53e6f'
-const files={"./":"4a17e640773b7868536844a0a5234a7f7828b021c8ceb9fdb9cfd686be9b6fc1","victor.zip":"1ccdecf5d595cafcdc1ee476a9d05df1c2a400f768f01a2d86a0567a8b146b68","manifest.webmanifest":"7eea0c7222fe56f2f2bf12ddedc81812d1c08c72cac3963452299992e2f2e808"}
+const version=prefix+'a13401c3952584522caf'
+const files={"./":"4279647b9f7db7f93ddd72ba4872ae66292fa31a0e150281b62210f537cbdda9","victor.zip":"61d92c58609d5753f8bab0da2260e80c8eff0785b4650742afb44d5db997bd6f","manifest.webmanifest":"7eea0c7222fe56f2f2bf12ddedc81812d1c08c72cac3963452299992e2f2e808"}
 const url=path=>new URL(path,self.registration.scope).href
 const digest=async response=>Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await response.arrayBuffer())),n=>n.toString(16).padStart(2,'0')).join('')
 self.addEventListener('install',event=>event.waitUntil((async()=>{
